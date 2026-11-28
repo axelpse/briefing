@@ -49,6 +49,9 @@ Tu peux les citer seulement pour montrer la position officielle d'un gouvernemen
 - **Les faits** (`faits`) ne reprennent que ce qui est **commun** aux sources : le socle sur lequel elles s'accordent.
 - **Ce qui ne figure que dans une source**, ou ce que les sources rapportent différemment (bilan, chiffre, responsabilité),
   va dans `non_confirme`, en nommant qui dit quoi.
+- **Source unique** : une info importante rapportée par un seul média n'est pas écartée. Si elle mérite L'essentiel,
+  garde-la avec `non_confirme` rempli. Sinon, mets-la dans **Signaux faibles** (0 à 2 sujets), section dédiée aux infos
+  à suivre qui ne sont pas encore reprises ailleurs. L'app affiche pour chaque sujet le nombre de sources croisées.
 - **Regards croisés** (`regards`) : quand des médias de pays différents traitent le même fait sous des angles différents,
   montre-le en 2 ou 3 lignes (par exemple : « Al Jazeera insiste sur les victimes civiles ; Reuters sur les marchés pétroliers »).
   C'est une clé pour comprendre la géopolitique : chaque pays voit l'actualité depuis ses intérêts.
@@ -62,7 +65,8 @@ Tu peux les citer seulement pour montrer la position officielle d'un gouvernemen
      Exemple : « Le prix de l'uranium monte : la France, très dépendante du nucléaire, paie plus cher, alors que le Kazakhstan et le Canada en profitent. »
 3. **Économie** : 2 ou 3 points clés, même format.
 4. **Défense** : 2 ou 3 points clés, même format.
-5. **À surveiller** : 2 événements à venir (date ou période, événement, enjeu en une phrase).
+5. **Signaux faibles** (facultatif) : 0 à 2 infos importantes vues dans une seule source, même format.
+6. **À surveiller** : 2 événements à venir (date ou période, événement, enjeu en une phrase).
 
 Règles d'écriture :
 - Français clair, sans jargon. Si un sigle ou un terme technique est nécessaire, explique-le.
@@ -116,6 +120,7 @@ Un fichier JSON `briefings/AAAA-MM-JJ.json` (date de Mayotte) qui respecte exact
   ],
   "economie": [ "même format (comprendre facultatif)" ],
   "defense": [ "même format (comprendre facultatif)" ],
+  "signaux_faibles": [ "même format, non_confirme obligatoire (facultatif, 0 à 2)" ],
   "a_surveiller": [{ "quand": "Mardi 1er déc.", "evenement": "…", "enjeu": "…" }]
 }
 ```
