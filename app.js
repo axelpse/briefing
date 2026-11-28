@@ -127,6 +127,7 @@ async function viewFiche(date, id) {
     ${item.non_confirme ? `<p class="unconfirmed">⚠️ ${esc(item.non_confirme)}</p>` : ""}
 
     <section class="block"><h2>🧭 C'est quoi ?</h2><p>${esc(c.cest_quoi)}</p></section>
+    ${racines(c.racines)}
     <section class="block"><h2>⏱️ Pourquoi maintenant ?</h2><p>${esc(c.pourquoi_maintenant)}</p></section>
     <div class="duo">
       <section class="block win"><h2>↗ Qui gagne</h2>${list(c.gagnants)}</section>
@@ -153,6 +154,21 @@ async function viewFiche(date, id) {
       .join("")}</ul></section>
   </article>`;
   window.scrollTo(0, 0);
+}
+
+function racines(r) {
+  if (!r) return "";
+  return `<section class="block roots"><h2>📜 Les racines</h2>
+    ${r.origines ? `<p>${esc(r.origines)}</p>` : ""}
+    ${
+      (r.dates_cles || []).length
+        ? `<ol class="timeline">${r.dates_cles
+            .map((x) => `<li><span class="yr">${esc(x.date)}</span><span>${esc(x.fait)}</span></li>`)
+            .join("")}</ol>`
+        : ""
+    }
+    ${r.precedent ? `<p class="precedent"><b>Un précédent :</b> ${esc(r.precedent)}</p>` : ""}
+  </section>`;
 }
 
 async function viewArchives() {

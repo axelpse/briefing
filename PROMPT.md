@@ -81,6 +81,10 @@ Explique les enjeux comme à quelqu'un d'intelligent qui ne connaît pas le suje
 Exemple avec l'uranium : à quoi ça sert, où on en trouve dans le monde, pourquoi le prix est sous pression, à qui ça profite, à qui ça nuit.
 
 - `cest_quoi` (🧭 C'est quoi ?) : le contexte de base, l'histoire utile, la géographie, les acteurs. 3 à 5 phrases.
+- `racines` (📜 Les racines) : la profondeur historique, pour comprendre d'où vient la situation.
+  - `origines` : 2 à 4 phrases sur l'origine du problème (colonisation, traités, guerres, frontières, ressources, religion…).
+  - `dates_cles` : 3 à 6 repères chronologiques `{ "date": "1948", "fait": "…" }`, du plus ancien au plus récent.
+  - `precedent` : une situation comparable dans l'histoire, ce qui s'était passé alors, et ce qui est différent aujourd'hui.
 - `pourquoi_maintenant` (⏱️ Pourquoi maintenant ?) : les causes de l'événement ou de la tension. 2 à 4 phrases.
 - `gagnants` / `perdants` (Qui gagne, qui perd ?) : 2 à 4 éléments chacun (pays, entreprises, populations), chacun avec la raison en quelques mots.
 - `liens` (🔗 Les liens) : 1 à 3 connexions avec d'autres sujets (énergie, Russie, Chine, Afrique, climat…), en priorité avec les autres sujets du briefing du jour ou des jours précédents.
@@ -108,6 +112,11 @@ Un fichier JSON `briefings/AAAA-MM-JJ.json` (date de Mayotte) qui respecte exact
       "regards": [{ "media": "Al Jazeera (Qatar)", "angle": "…" }],
       "comprendre": {
         "cest_quoi": "…",
+        "racines": {
+          "origines": "…",
+          "dates_cles": [{ "date": "1991", "fait": "…" }],
+          "precedent": "…"
+        },
         "pourquoi_maintenant": "…",
         "gagnants": ["…"],
         "perdants": ["…"],

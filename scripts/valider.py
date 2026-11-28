@@ -20,6 +20,8 @@ for sec in ("essentiel", "economie", "defense", "signaux_faibles"):
         if it.get("id") in ids: err.append(f"id en double : {it.get('id')}")
         ids.add(it.get("id"))
         if sec == "essentiel" and not it.get("comprendre"): err.append(f"{it.get('id')} : fiche comprendre manquante")
+        if sec == "essentiel" and it.get("comprendre") and not (it["comprendre"].get("racines") or {}).get("dates_cles"):
+            avert.append(f"{it.get('id')} : racines historiques manquantes")
         for s in it.get("sources", []):
             if not str(s.get("url", "")).startswith("https://"): err.append(f"{it.get('id')} : lien invalide")
         medias = {x.get("nom") for x in it.get("sources", [])}

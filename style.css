@@ -130,3 +130,8 @@ h1 {
 .badge.b1 { background: color-mix(in srgb, #c77700 18%, transparent); color: #b06a00; }
 @media (prefers-color-scheme: dark) { .badge.b3 { color: #79c99a; } .badge.b1 { color: #f0b04a; } }
 .section-title.weak { color: #b06a00; }
+.timeline { list-style: none; padding: 0; margin: 10px 0 6px; border-left: 2px solid var(--line); }
+.timeline li { display: grid; grid-template-columns: 72px 1fr; gap: 8px; padding: 0 0 8px 12px; position: relative; }
+.timeline li::before { content: ""; position: absolute; left: -6px; top: 8px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+.timeline .yr { font-weight: 700; font-variant-numeric: tabular-nums; }
+.precedent { background: var(--soft); border-radius: 10px; padding: 9px 11px; margin-top: 8px; }
