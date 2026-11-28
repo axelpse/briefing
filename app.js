@@ -161,6 +161,7 @@ function racines(r) {
   if (!r) return "";
   return `<section class="block roots"><h2>📜 Les racines</h2>
     ${r.origines ? `<p>${esc(r.origines)}</p>` : ""}
+    ${r.en_une_phrase ? `<p class="precedent"><b>En une phrase :</b> ${esc(r.en_une_phrase)}</p>` : ""}
     ${
       (r.dates_cles || []).length
         ? `<ol class="timeline">${r.dates_cles
@@ -249,7 +250,7 @@ async function viewLecon(id) {
     ${(l.sections || []).map((s) => `<section class="block"><h2>${esc(s.titre)}</h2>${String(s.texte || "").split(/\n\n+/).map((t) => `<p>${esc(t)}</p>`).join("")}</section>`).join("")}
     ${
       (l.chiffres || []).length
-        ? `<div class="figures">${l.chiffres.map((c) => `<div class="figure"><b>${esc(c.valeur)}</b><span>${esc(c.legende)}</span></div>`).join("")}</div>`
+        ? `<div class="figures">${l.chiffres.map((c) => `<div class="figure"><b>${esc(c.valeur)}</b><span>${esc(c.legende)}${c.sens ? `<br><i>→ ${esc(c.sens)}</i>` : ""}</span></div>`).join("")}</div>`
         : ""
     }
     ${racines(l.racines)}
@@ -433,6 +434,7 @@ async function viewPaysSemaine() {
 
 async function viewFichePays(id) {
   const f = await getJSON(`pays/fiches/${id}.json`);
+  const carte = await carteHtml(f.id, f.carte);
   app.innerHTML = `
   <article class="fiche lecon">
     <a class="back" href="#/pays">← Le pays de la semaine</a>
@@ -442,9 +444,12 @@ async function viewFichePays(id) {
     <section class="block"><h2>🪪 Carte d'identité</h2><dl class="ident">${(f.identite || [])
       .map((x) => `<dt>${esc(x.label)}</dt><dd>${esc(x.valeur)}</dd>`)
       .join("")}</dl></section>
+    ${carte}
     ${
       (f.chiffres || []).length
-        ? `<div class="figures">${f.chiffres.map((c) => `<div class="figure"><b>${esc(c.valeur)}</b><span>${esc(c.legende)}</span></div>`).join("")}</div>`
+        ? `<section class="block"><h2>🔢 Les chiffres et ce qu'ils veulent dire</h2>${f.chiffres
+            .map((c) => `<div class="fig2"><b>${esc(c.valeur)}</b><div><div>${esc(c.legende)}</div>${c.sens ? `<div class="sens">→ ${esc(c.sens)}</div>` : ""}</div></div>`)
+            .join("")}</section>`
         : ""
     }
     ${(f.sections || []).map((s) => `<section class="block"><h2>${esc(s.titre)}</h2>${String(s.texte || "").split(/\n\n+/).map((t) => `<p>${esc(t)}</p>`).join("")}</section>`).join("")}
@@ -456,7 +461,60 @@ async function viewFichePays(id) {
       .join("")}</ul></section>
   </article>`;
   brancherQuiz(f.quiz, (qi) => `pays:${id}:${qi}`);
+  const sc = app.querySelector(".mapscroll"), on = app.querySelector(".mapscroll .land.on");
+  if (sc && on) {
+    const b = on.getBoundingClientRect(), c = sc.getBoundingClientRect();
+    sc.scrollLeft = b.left - c.left + b.width / 2 - c.width / 2;
+  }
   window.scrollTo(0, 0);
+}
+
+// Carte du monde en projection équirectangulaire : x = (lon + 180) * 10, y = (90 - lat) * 10.
+const XY = (lat, lon) => [(lon + 180) * 10, (90 - lat) * 10];
+
+async function carteHtml(code, carte) {
+  let monde;
+  try {
+    monde = await getJSON("pays/monde.json");
+  } catch (e) {
+    return "";
+  }
+  const pays = (focus) =>
+    Object.entries(monde)
+      .map(([k, d]) => `<path d="${d}" class="${k === code ? "land on" : "land"}"${focus ? ' vector-effect="non-scaling-stroke"' : ""}/>`)
+      .join("");
+  const pts = (carte && carte.points) || [];
+  const r = 44;
+  const monde_svg = `<p class="meta">Fais glisser la carte pour explorer.</p><div class="mapscroll"><svg class="map wide" viewBox="0 40 3600 1720" role="img" aria-label="Carte du monde">
+    <rect x="0" y="40" width="3600" height="1720" class="sea"/>${pays()}
+    ${pts
+      .map((p, i) => {
+        const [x, y] = XY(p.lat, p.lon);
+        return `<g class="pin"><circle cx="${x}" cy="${y}" r="${r}"/><text x="${x}" y="${y + 15}" font-size="44">${i + 1}</text></g>`;
+      })
+      .join("")}
+  </svg></div>`;
+  const legende = pts.length
+    ? `<ol class="maplegend">${pts.map((p) => `<li>${esc(p.nom)}</li>`).join("")}</ol>`
+    : "";
+  let zoom = "";
+  const z = carte && carte.zoom;
+  if (z && z.bbox) {
+    const [lo1, la1, lo2, la2] = z.bbox;
+    const [x1, y1] = XY(la2, lo1), [x2, y2] = XY(la1, lo2);
+    const w = x2 - x1, h = y2 - y1, fs = w / 28;
+    zoom = `<p class="maptitle">${esc(z.titre || "Zoom")}</p>
+    <svg class="map" viewBox="${x1} ${y1} ${w} ${h}" role="img" aria-label="${esc(z.titre || "Zoom")}">
+      <rect x="${x1}" y="${y1}" width="${w}" height="${h}" class="sea"/>${pays(true)}
+      ${(z.points || [])
+        .map((p) => {
+          const [x, y] = XY(p.lat, p.lon);
+          return `<g class="pin"><circle cx="${x}" cy="${y}" r="${fs / 3}"/><text class="lbl" x="${x + fs / 2}" y="${y + fs / 3}" font-size="${fs}">${esc(p.nom)}</text></g>`;
+        })
+        .join("")}
+    </svg>`;
+  }
+  return `<section class="block"><h2>🗺️ Où est-ce ?</h2>${monde_svg}${legende}${zoom}</section>`;
 }
 
 function quizHtml(quiz) {

@@ -160,7 +160,7 @@ Chaque matin, une fois le briefing validé et poussé, rédige **une nouvelle le
   "id": "…", "titre": "…", "temps_lecture": 5,
   "accroche": "une question ou un fait qui donne envie de lire",
   "sections": [{ "titre": "emoji + titre", "texte": "paragraphes séparés par une ligne vide" }],
-  "chiffres": [{ "valeur": "≈ 30 %", "legende": "… (2024)" }],
+  "chiffres": [{ "valeur": "≈ 30 %", "legende": "… (2024)", "sens": "ce que ça change concrètement" }],
   "racines": { "origines": "…", "dates_cles": [{ "date": "…", "fait": "…" }], "precedent": "…" },
   "a_retenir": ["3 idées clés"],
   "dans_l_actu": "lien avec l'actualité récente du briefing",
@@ -180,12 +180,31 @@ Chaque matin, une fois le briefing validé et poussé, rédige **une nouvelle le
 
 1. Choisis le pays : le premier de `a_la_demande` dans `pays/programme.json`, sinon le premier de `ordre` qui n'a pas encore
    de fichier dans `pays/fiches/`. `pays/pays.json` donne le nom, le drapeau et la capitale de chaque pays.
-2. Rédige `pays/fiches/CODE.json` (code ISO à 2 lettres), environ 10 minutes de lecture, sur le modèle de `pays/fiches/FR.json` :
-   - `identite` : capitale, population (année et source), superficie, langues, monnaie, régime, dirigeants actuels,
-     organisations. **Vérifie les dirigeants actuels par une recherche web du jour**, ils changent.
-   - `sections` : 🗺️ Géographie, 🏛️ Le système politique, 💶 Économie et ressources, 🌐 Place dans le monde, 📍 Et pour Mayotte ?
-     (relations avec la France, l'océan Indien, ou effet concret ; si le lien est faible, dis-le en une phrase).
-   - `chiffres` (4), `racines` (origines, 5 à 8 dates clés, un précédent), `a_retenir` (3), `quiz` (3 questions), `sources`.
+2. Rédige `pays/fiches/CODE.json` (code ISO à 2 lettres), environ 10 minutes de lecture, **sur le modèle exact de `pays/fiches/FR.json`**
+   (relis-le avant d'écrire : c'est la référence de niveau de détail validée par Axel).
+   - `identite` : capitale, population (année et source), superficie, espace maritime si pertinent, langues, monnaie, régime,
+     dirigeants actuels, organisations. **Vérifie les dirigeants actuels par une recherche web du jour**, ils changent.
+   - `carte` : `points` (lat, lon, nom) pour situer les territoires éloignés, îles, enclaves ou zones disputées, et un `zoom`
+     (`titre`, `bbox` [lonMin, latMin, lonMax, latMax], `points`) sur la région du pays ou la zone la plus parlante. Le pays est
+     coloré automatiquement sur la carte du monde à partir de son code ISO.
+   - `chiffres` (4) : chaque chiffre a un champ `sens` qui dit **concrètement ce que ça change** (« ça apporte quoi ? »).
+     Ne jamais donner un chiffre sans expliquer son intérêt.
+   - `sections`, au minimum :
+     - 🗺️ Géographie **complète** : relief, climat, fleuves, mais aussi tous les territoires du pays, même inhabités
+       (îles, territoires d'outre-mer, revendications en Antarctique, zones disputées), avec qui les conteste.
+     - 🏛️ Le système politique : comment le pouvoir fonctionne vraiment (pas seulement la Constitution), prochaines élections.
+     - 💶 Économie et ressources : **la répartition du PIB par secteur en %** (services, industrie, agriculture, et les secteurs
+       phares avec leur poids quand il est connu), les ressources naturelles, les partenaires commerciaux, les dépendances.
+     - Une section qui explique **le pourquoi** des grandes évolutions (déclin ou essor d'un secteur, crise, décollage),
+       dans les grandes lignes, avec les causes principales.
+     - 🌐 Place dans le monde (alliances, rivalités, influence).
+     - 📍 Et pour Mayotte ? (relations avec la France, l'océan Indien, ou effet concret ; si le lien est faible, dis-le).
+     - Ajoute toute autre section utile qui répond à une question qu'Axel pourrait se poser (« ça sert à quoi ? »,
+       « pourquoi c'est important ? »).
+   - `racines` : `origines`, `en_une_phrase` (l'histoire du pays résumée en une phrase chronologique),
+     `dates_cles` (6 à 9 dates, chacune avec **une phrase complète** qui dit ce qui s'est passé et ce que ça a changé),
+     `precedent`.
+   - `a_retenir` (3), `quiz` (3 questions), `sources`.
 3. Fiabilité : au moins 4 sources de natures différentes (institutions comme la Banque mondiale, l'ONU, la CIA World Factbook,
    le ministère des Affaires étrangères ; encyclopédies ; grands médias de la liste). Pour les régimes autoritaires et les sujets
    disputés (frontières, territoires revendiqués), présente les positions de chaque partie.

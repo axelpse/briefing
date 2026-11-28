@@ -5,29 +5,67 @@
   "date": "2026-11-28",
   "accroche": "Un pays de taille moyenne en Europe, mais présent sur tous les océans grâce à ses outre-mer, doté de l'arme nucléaire et d'un siège permanent au Conseil de sécurité de l'ONU. Mayotte en est le 101e département.",
   "identite": [
-    { "label": "Capitale", "valeur": "Paris" },
-    { "label": "Population", "valeur": "≈ 68,6 millions d'habitants, outre-mer compris (Insee, 2025)" },
-    { "label": "Superficie", "valeur": "≈ 552 000 km² en métropole, ≈ 640 000 km² avec l'outre-mer" },
-    { "label": "Espace maritime", "valeur": "≈ 10,2 millions de km² : 2e zone économique exclusive au monde" },
-    { "label": "Langue officielle", "valeur": "Français" },
-    { "label": "Monnaie", "valeur": "Euro (depuis 2002)" },
-    { "label": "Régime", "valeur": "République semi-présidentielle (Ve République, 1958)" },
-    { "label": "Président", "valeur": "Emmanuel Macron (depuis 2017, mandat jusqu'en 2027)" },
-    { "label": "Premier ministre", "valeur": "Sébastien Lecornu (depuis septembre 2025)" },
-    { "label": "Organisations", "valeur": "ONU (membre permanent du Conseil de sécurité), UE, OTAN, G7, G20, Francophonie" }
+    {
+      "label": "Capitale",
+      "valeur": "Paris"
+    },
+    {
+      "label": "Population",
+      "valeur": "≈ 68,6 millions d'habitants, outre-mer compris (Insee, 2025)"
+    },
+    {
+      "label": "Superficie",
+      "valeur": "≈ 552 000 km² en métropole, ≈ 640 000 km² avec l'outre-mer (sans la Terre Adélie, revendication gelée)"
+    },
+    {
+      "label": "Espace maritime",
+      "valeur": "≈ 10,2 millions de km² : 2e zone économique exclusive au monde"
+    },
+    {
+      "label": "Langue officielle",
+      "valeur": "Français"
+    },
+    {
+      "label": "Monnaie",
+      "valeur": "Euro (depuis 2002)"
+    },
+    {
+      "label": "Régime",
+      "valeur": "République semi-présidentielle (Ve République, 1958)"
+    },
+    {
+      "label": "Président",
+      "valeur": "Emmanuel Macron (depuis 2017, mandat jusqu'en 2027)"
+    },
+    {
+      "label": "Premier ministre",
+      "valeur": "Sébastien Lecornu (depuis septembre 2025)"
+    },
+    {
+      "label": "Organisations",
+      "valeur": "ONU (membre permanent du Conseil de sécurité), UE, OTAN, G7, G20, Francophonie"
+    }
   ],
   "sections": [
     {
       "titre": "🗺️ Géographie",
-      "texte": "La France métropolitaine est l'« Hexagone » : une façade sur la Manche, l'Atlantique et la Méditerranée, des montagnes (Alpes, Pyrénées, Massif central) et de grands fleuves (Seine, Loire, Rhône, Garonne). C'est le plus grand pays de l'Union européenne par la superficie.\n\nMais la France, c'est aussi l'outre-mer : cinq départements et régions (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte) et des collectivités dans le Pacifique (Nouvelle-Calédonie, Polynésie…) ou l'Atlantique. Grâce à eux, elle possède la deuxième plus grande zone maritime du monde, juste derrière les États-Unis, et elle est présente dans l'océan Indien, le Pacifique, les Caraïbes et près de l'Antarctique."
+      "texte": "La France métropolitaine, l'« Hexagone », a une façade sur la Manche, l'Atlantique et la Méditerranée, des montagnes (Alpes, Pyrénées, Massif central) et de grands fleuves (Seine, Loire, Rhône, Garonne). C'est le plus grand pays de l'Union européenne par la superficie, Corse comprise.\n\nLa France, c'est aussi un archipel de territoires sur tous les océans. Les territoires habités : cinq départements et régions d'outre-mer (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte), des collectivités comme la Polynésie française, Saint-Pierre-et-Miquelon, Wallis-et-Futuna, Saint-Martin et Saint-Barthélemy, et la Nouvelle-Calédonie, au statut particulier.\n\nLes territoires sans habitants permanents, qui pèsent surtout par leurs eaux : les Terres australes et antarctiques françaises (TAAF), avec les îles Kerguelen, Crozet, Saint-Paul et Amsterdam, où vivent seulement des scientifiques et des militaires ; les îles Éparses autour de Madagascar (Glorieuses, Juan de Nova, Europa, Bassas da India, Tromelin) ; l'atoll de Clipperton dans le Pacifique.\n\nEnfin, la France revendique en Antarctique la Terre Adélie, un secteur découvert par Dumont d'Urville en 1840, où elle a une base scientifique. Mais le traité sur l'Antarctique de 1959 a gelé toutes les revendications : aucun pays n'y exerce de souveraineté reconnue."
+    },
+    {
+      "titre": "🌊 Être la 2e zone maritime du monde, ça rapporte quoi ?",
+      "texte": "Autour de chaque île, même minuscule et inhabitée, un pays contrôle une zone économique exclusive (ZEE) jusqu'à 370 km des côtes. Il y a seul le droit d'exploiter le poisson, le pétrole, le gaz et les minerais du sous-sol. C'est pour cela que des îlots perdus comme Clipperton ou Europa valent cher : ils donnent des centaines de milliers de km² de mer.\n\nConcrètement, cela apporte à la France : de la pêche (la légine des Kerguelen, un poisson très recherché, et le thon de l'océan Indien) ; des réserves potentielles d'hydrocarbures et de minerais des grands fonds, pour l'instant non exploités (la France défend un moratoire sur l'exploitation minière des fonds marins) ; des points d'appui militaires et des escales sur tous les océans ; et du poids diplomatique, puisqu'elle est riveraine de l'océan Indien, du Pacifique et de l'Atlantique.\n\nLe revers : ces eaux immenses sont difficiles à surveiller avec une marine limitée, la pêche illégale y est fréquente, et plusieurs voisins contestent certaines îles. Madagascar revendique quatre des îles Éparses, les Comores revendiquent les Glorieuses et Mayotte, et Maurice revendique Tromelin."
     },
     {
       "titre": "🏛️ Le système politique",
-      "texte": "La Ve République, fondée en 1958 par le général de Gaulle, donne beaucoup de pouvoir au président, élu au suffrage universel direct depuis 1962. Il nomme le Premier ministre, dirige la diplomatie et les armées, et peut dissoudre l'Assemblée nationale.\n\nLe Premier ministre conduit la politique du gouvernement, qui doit avoir le soutien de l'Assemblée nationale : les députés peuvent le renverser par une motion de censure. Depuis la dissolution de 2024, aucun camp n'a de majorité à l'Assemblée, d'où une instabilité inédite : plusieurs Premiers ministres se sont succédé en peu de temps (Attal, Barnier, Bayrou, puis Lecornu). Le Parlement compte aussi le Sénat, et le Conseil constitutionnel vérifie que les lois respectent la Constitution."
+      "texte": "La Ve République, fondée en 1958 par le général de Gaulle, donne beaucoup de pouvoir au président, élu au suffrage universel direct depuis 1962. Il nomme le Premier ministre, dirige la diplomatie et les armées, et peut dissoudre l'Assemblée nationale.\n\nLe Premier ministre conduit la politique du gouvernement, qui doit avoir le soutien de l'Assemblée nationale : les députés peuvent le renverser par une motion de censure. Depuis la dissolution de 2024, aucun camp n'a de majorité à l'Assemblée, d'où une instabilité inédite : plusieurs Premiers ministres se sont succédé en peu de temps (Attal, Barnier, Bayrou, puis Lecornu). Le Parlement compte aussi le Sénat, et le Conseil constitutionnel vérifie que les lois respectent la Constitution. Prochaine élection présidentielle : printemps 2027."
     },
     {
       "titre": "💶 Économie et ressources",
-      "texte": "La France est l'une des dix premières économies mondiales et la deuxième de l'Union européenne après l'Allemagne. Ses points forts : l'aéronautique (Airbus, Safran), le luxe (LVMH, Hermès, Kering), l'agroalimentaire et le vin, le tourisme (premier pays le plus visité au monde), l'armement (deuxième exportateur mondial d'armes sur 2020-2024, selon le SIPRI) et l'énergie nucléaire, qui produit la majorité de son électricité.\n\nSes faiblesses : une industrie qui a beaucoup reculé depuis les années 1980, un commerce extérieur déficitaire et une dette publique élevée, autour de 115 % du PIB. La France n'a presque ni pétrole ni gaz : elle importe ses hydrocarbures et l'uranium de ses centrales (Kazakhstan, Niger, Namibie, Ouzbékistan…)."
+      "texte": "La France est l'une des dix premières économies mondiales et la deuxième de l'Union européenne après l'Allemagne. Sa richesse se répartit à peu près ainsi (part de la valeur ajoutée, ordres de grandeur récents) : services ≈ 79 % (commerce, finance, santé, éducation, administration, tourisme…), industrie ≈ 13 % dont l'industrie manufacturière ≈ 10 %, construction ≈ 6 %, agriculture ≈ 2 %.\n\nSes points forts : l'aéronautique (Airbus, Safran), qui est le premier poste excédentaire de son commerce ; le luxe (LVMH, Hermès, Kering) ; l'agroalimentaire et le vin ; le tourisme, qui pèse autour de 7 à 8 % du PIB, la France étant le pays le plus visité au monde ; l'armement (deuxième exportateur mondial d'armes sur 2020-2024, selon le SIPRI) ; et l'énergie nucléaire, qui produit environ deux tiers de son électricité.\n\nSes faiblesses : une dette publique élevée, autour de 115 % du PIB, un commerce extérieur déficitaire, et la quasi-absence de pétrole et de gaz, qu'elle importe, tout comme l'uranium de ses centrales (Kazakhstan, Niger, Namibie, Ouzbékistan…)."
+    },
+    {
+      "titre": "🏭 Pourquoi l'industrie a reculé",
+      "texte": "Dans les années 1970, l'industrie représentait environ un quart de la richesse produite en France ; aujourd'hui, l'industrie manufacturière en représente environ un dixième, et le pays a perdu de l'ordre de 2 millions d'emplois industriels depuis 1980.\n\nLes grandes causes : la concurrence des pays à bas salaires (l'Europe de l'Est puis surtout la Chine, entrée dans l'Organisation mondiale du commerce en 2001), qui a poussé à délocaliser ; la stratégie des grands groupes français, qui ont davantage produit à l'étranger que leurs concurrents allemands ou italiens ; des coûts de production (salaires, impôts sur la production) jugés plus lourds qu'ailleurs, et un positionnement « milieu de gamme » plus exposé à la concurrence par les prix ; enfin un mouvement général de toutes les économies riches vers les services.\n\nDepuis la crise du Covid, qui a montré la dépendance aux usines lointaines (masques, médicaments, puces), l'État cherche à réindustrialiser (plan France 2030, batteries, nucléaire, défense). La part de l'industrie s'est stabilisée, mais la remontée reste lente."
     },
     {
       "titre": "🌐 Place dans le monde",
@@ -39,21 +77,63 @@
     }
   ],
   "chiffres": [
-    { "valeur": "2e", "legende": "zone maritime du monde (ZEE)" },
-    { "valeur": "≈ 115 %", "legende": "dette publique / PIB (2025)" },
-    { "valeur": "≈ 2/3", "legende": "de l'électricité vient du nucléaire" },
-    { "valeur": "2025", "legende": "plus de décès que de naissances, une première depuis 1945" }
+    {
+      "valeur": "2e",
+      "legende": "zone maritime du monde (≈ 10,2 millions de km²)",
+      "sens": "Des droits exclusifs sur la pêche et les ressources du sous-sol marin, et une présence sur tous les océans."
+    },
+    {
+      "valeur": "≈ 115 %",
+      "legende": "dette publique / PIB (2025)",
+      "sens": "Plus l'État est endetté, plus il paie d'intérêts (autant d'argent en moins pour les écoles ou les hôpitaux) et plus il dépend de la confiance des prêteurs."
+    },
+    {
+      "valeur": "≈ 2/3",
+      "legende": "de l'électricité vient du nucléaire",
+      "sens": "Une électricité peu carbonée et peu dépendante du gaz russe, mais une dépendance à l'uranium importé."
+    },
+    {
+      "valeur": "2025",
+      "legende": "plus de décès que de naissances, une première depuis 1945",
+      "sens": "La population vieillit : à terme, moins d'actifs pour financer les retraites et la santé, et un besoin accru d'immigration de travail."
+    }
   ],
   "racines": {
     "origines": "La France s'est construite pendant des siècles autour du pouvoir royal installé à Paris, qui a peu à peu unifié des régions très différentes. La Révolution de 1789 en fait une nation de citoyens et lui lègue sa devise « Liberté, Égalité, Fraternité ». Au XIXe siècle, elle bâtit le deuxième empire colonial du monde, dont les outre-mer actuels sont l'héritage.",
+    "en_une_phrase": "D'un royaume centralisé autour de Paris, la France devient avec la Révolution une république de citoyens, bâtit au XIXe siècle un vaste empire colonial, sort affaiblie mais victorieuse des deux guerres mondiales, choisit l'Europe et la bombe atomique, puis transforme une partie de ses colonies en départements d'outre-mer.",
     "dates_cles": [
-      { "date": "1789", "fait": "Révolution française, Déclaration des droits de l'homme" },
-      { "date": "1841", "fait": "Mayotte devient française" },
-      { "date": "1945", "fait": "Victoire alliée ; la France obtient un siège permanent à l'ONU" },
-      { "date": "1957", "fait": "Traité de Rome : la France cofonde la Communauté européenne" },
-      { "date": "1958", "fait": "Naissance de la Ve République" },
-      { "date": "1960", "fait": "Première bombe atomique française ; indépendance de la plupart des colonies africaines" },
-      { "date": "2011", "fait": "Mayotte devient le 101e département" }
+      {
+        "date": "1789",
+        "fait": "La Révolution abolit la monarchie absolue et les privilèges : la France devient une nation de citoyens, modèle exporté dans toute l'Europe."
+      },
+      {
+        "date": "1830-1914",
+        "fait": "Conquête d'un empire colonial en Afrique, en Asie et dans l'océan Indien (Mayotte en 1841, Madagascar en 1896), le deuxième du monde."
+      },
+      {
+        "date": "1945",
+        "fait": "Dans le camp des vainqueurs, la France obtient un siège permanent au Conseil de sécurité de l'ONU, avec droit de veto."
+      },
+      {
+        "date": "1946",
+        "fait": "La Guadeloupe, la Martinique, la Guyane et La Réunion deviennent des départements : la naissance de l'outre-mer actuel."
+      },
+      {
+        "date": "1957",
+        "fait": "Le traité de Rome fonde la Communauté européenne avec l'Allemagne et quatre autres pays : la réconciliation devient la base de la construction européenne."
+      },
+      {
+        "date": "1958-1962",
+        "fait": "De Gaulle fonde la Ve République ; la plupart des colonies africaines deviennent indépendantes et la guerre d'Algérie s'achève."
+      },
+      {
+        "date": "1960",
+        "fait": "Premier essai nucléaire français au Sahara : la France devient une puissance nucléaire indépendante."
+      },
+      {
+        "date": "2011",
+        "fait": "Mayotte devient le 101e département français, après des décennies de revendication de rester dans la France."
+      }
     ],
     "precedent": "L'instabilité gouvernementale actuelle rappelle la IVe République (1946-1958), qui a connu plus de vingt gouvernements en douze ans. La Ve République avait justement été conçue pour l'éviter, en renforçant le président."
   },
@@ -65,29 +145,195 @@
   "quiz": [
     {
       "question": "Grâce à quoi la France possède-t-elle la 2e zone maritime du monde ?",
-      "choix": ["Sa façade méditerranéenne", "Ses territoires d'outre-mer", "Ses accords avec l'Union européenne"],
+      "choix": [
+        "Sa façade méditerranéenne",
+        "Ses territoires d'outre-mer",
+        "Ses accords avec l'Union européenne"
+      ],
       "reponse": 1,
       "explication": "Les outre-mer, répartis sur tous les océans, donnent à la France environ 10 millions de km² de zone économique exclusive."
     },
     {
       "question": "Qui peut renverser le gouvernement en France ?",
-      "choix": ["Le Sénat", "Le Conseil constitutionnel", "L'Assemblée nationale, par une motion de censure"],
+      "choix": [
+        "Le Sénat",
+        "Le Conseil constitutionnel",
+        "L'Assemblée nationale, par une motion de censure"
+      ],
       "reponse": 2,
       "explication": "Le gouvernement est responsable devant l'Assemblée nationale, qui peut le renverser en votant une motion de censure."
     },
     {
       "question": "En quelle année Mayotte est-elle devenue un département ?",
-      "choix": ["1974", "2011", "1975"],
+      "choix": [
+        "1974",
+        "2011",
+        "1975"
+      ],
       "reponse": 1,
       "explication": "En 2011. En 1974, Mayotte avait choisi de rester française lors de la consultation sur l'indépendance des Comores."
     }
   ],
   "sources": [
-    { "nom": "Insee", "titre": "Bilan démographique 2025", "url": "https://www.insee.fr/fr/statistiques/8721209" },
-    { "nom": "Maire info", "titre": "En 2025, pour la première fois depuis 1945, plus de décès que de naissances", "url": "https://www.maire-info.com/d%C3%A9mographie/en-2025-pour-la-premiere-fois-depuis-1945-il-y-a-eu-plus-de-deces-que-de-naissances-en-france-article-30371" },
-    { "nom": "Minute News", "titre": "Liste des Premiers ministres de la Ve République (vérifiée en novembre 2026)", "url": "https://www.minutenews.fr/comprendre/liste-premiers-ministres" },
-    { "nom": "Wikipédia", "titre": "France", "url": "https://fr.wikipedia.org/wiki/France" },
-    { "nom": "Wikipédia", "titre": "Comores (pays) : la question de Mayotte", "url": "https://fr.wikipedia.org/wiki/Comores_(pays)" },
-    { "nom": "SIPRI", "titre": "Transferts internationaux d'armes", "url": "https://www.sipri.org/databases/armstransfers" }
-  ]
+    {
+      "nom": "Insee",
+      "titre": "Bilan démographique 2025",
+      "url": "https://www.insee.fr/fr/statistiques/8721209"
+    },
+    {
+      "nom": "Maire info",
+      "titre": "En 2025, pour la première fois depuis 1945, plus de décès que de naissances",
+      "url": "https://www.maire-info.com/d%C3%A9mographie/en-2025-pour-la-premiere-fois-depuis-1945-il-y-a-eu-plus-de-deces-que-de-naissances-en-france-article-30371"
+    },
+    {
+      "nom": "Minute News",
+      "titre": "Liste des Premiers ministres de la Ve République (vérifiée en novembre 2026)",
+      "url": "https://www.minutenews.fr/comprendre/liste-premiers-ministres"
+    },
+    {
+      "nom": "Wikipédia",
+      "titre": "France",
+      "url": "https://fr.wikipedia.org/wiki/France"
+    },
+    {
+      "nom": "Wikipédia",
+      "titre": "Comores (pays) : la question de Mayotte",
+      "url": "https://fr.wikipedia.org/wiki/Comores_(pays)"
+    },
+    {
+      "nom": "SIPRI",
+      "titre": "Transferts internationaux d'armes",
+      "url": "https://www.sipri.org/databases/armstransfers"
+    },
+    {
+      "nom": "TAAF",
+      "titre": "Terres australes et antarctiques françaises",
+      "url": "https://taaf.fr/"
+    },
+    {
+      "nom": "Wikipédia",
+      "titre": "Zone économique exclusive de la France",
+      "url": "https://fr.wikipedia.org/wiki/Zone_%C3%A9conomique_exclusive_de_la_France"
+    }
+  ],
+  "carte": {
+    "points": [
+      {
+        "nom": "Guadeloupe",
+        "lat": 16.25,
+        "lon": -61.55
+      },
+      {
+        "nom": "Martinique",
+        "lat": 14.64,
+        "lon": -61.02
+      },
+      {
+        "nom": "Saint-Martin et Saint-Barthélemy",
+        "lat": 17.95,
+        "lon": -62.95
+      },
+      {
+        "nom": "Guyane",
+        "lat": 4.0,
+        "lon": -53.0
+      },
+      {
+        "nom": "Saint-Pierre-et-Miquelon",
+        "lat": 46.8,
+        "lon": -56.2
+      },
+      {
+        "nom": "La Réunion",
+        "lat": -21.11,
+        "lon": 55.53
+      },
+      {
+        "nom": "Mayotte",
+        "lat": -12.8,
+        "lon": 45.15
+      },
+      {
+        "nom": "Îles Éparses",
+        "lat": -17.0,
+        "lon": 42.7
+      },
+      {
+        "nom": "Kerguelen, Crozet, Saint-Paul et Amsterdam (TAAF)",
+        "lat": -49.3,
+        "lon": 69.3
+      },
+      {
+        "nom": "Terre Adélie (revendication gelée)",
+        "lat": -68.0,
+        "lon": 139.0
+      },
+      {
+        "nom": "Nouvelle-Calédonie",
+        "lat": -21.3,
+        "lon": 165.5
+      },
+      {
+        "nom": "Wallis-et-Futuna",
+        "lat": -13.3,
+        "lon": -176.2
+      },
+      {
+        "nom": "Polynésie française",
+        "lat": -17.6,
+        "lon": -149.4
+      },
+      {
+        "nom": "Clipperton",
+        "lat": 10.3,
+        "lon": -109.2
+      }
+    ],
+    "zoom": {
+      "titre": "Zoom : la France autour de Madagascar",
+      "bbox": [
+        37,
+        -27,
+        62,
+        -9
+      ],
+      "points": [
+        {
+          "nom": "Mayotte",
+          "lat": -12.8,
+          "lon": 45.15
+        },
+        {
+          "nom": "La Réunion",
+          "lat": -21.11,
+          "lon": 55.53
+        },
+        {
+          "nom": "Glorieuses",
+          "lat": -11.55,
+          "lon": 47.3
+        },
+        {
+          "nom": "Juan de Nova",
+          "lat": -17.05,
+          "lon": 42.72
+        },
+        {
+          "nom": "Europa",
+          "lat": -22.35,
+          "lon": 40.36
+        },
+        {
+          "nom": "Bassas da India",
+          "lat": -21.48,
+          "lon": 39.68
+        },
+        {
+          "nom": "Tromelin",
+          "lat": -15.89,
+          "lon": 54.52
+        }
+      ]
+    }
+  }
 }
