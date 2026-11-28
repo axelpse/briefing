@@ -171,3 +171,24 @@ Chaque matin, une fois le briefing validé et poussé, rédige **une nouvelle le
 
 5. Lance `python3 scripts/valider_lecon.py apprendre/lecons/ID.json` jusqu'à OK, puis commit « Leçon : TITRE » et pousse sur main.
 6. Ajoute le titre de la leçon à ton résumé final.
+
+---
+
+# Le lundi : le pays de la semaine
+
+**Uniquement si on est lundi (heure de Mayotte)**, après le briefing et la leçon, rédige la fiche du pays de la semaine.
+
+1. Choisis le pays : le premier de `a_la_demande` dans `pays/programme.json`, sinon le premier de `ordre` qui n'a pas encore
+   de fichier dans `pays/fiches/`. `pays/pays.json` donne le nom, le drapeau et la capitale de chaque pays.
+2. Rédige `pays/fiches/CODE.json` (code ISO à 2 lettres), environ 10 minutes de lecture, sur le modèle de `pays/fiches/FR.json` :
+   - `identite` : capitale, population (année et source), superficie, langues, monnaie, régime, dirigeants actuels,
+     organisations. **Vérifie les dirigeants actuels par une recherche web du jour**, ils changent.
+   - `sections` : 🗺️ Géographie, 🏛️ Le système politique, 💶 Économie et ressources, 🌐 Place dans le monde, 📍 Et pour Mayotte ?
+     (relations avec la France, l'océan Indien, ou effet concret ; si le lien est faible, dis-le en une phrase).
+   - `chiffres` (4), `racines` (origines, 5 à 8 dates clés, un précédent), `a_retenir` (3), `quiz` (3 questions), `sources`.
+3. Fiabilité : au moins 4 sources de natures différentes (institutions comme la Banque mondiale, l'ONU, la CIA World Factbook,
+   le ministère des Affaires étrangères ; encyclopédies ; grands médias de la liste). Pour les régimes autoritaires et les sujets
+   disputés (frontières, territoires revendiqués), présente les positions de chaque partie.
+4. Ajoute le pays **en tête** de `pays/fiches/index.json` : `{ "id", "nom", "drapeau", "date" }`, puis valide le JSON avec
+   `python3 -c "import json;json.load(open('pays/fiches/CODE.json'))"`.
+5. Commit « Pays de la semaine : NOM » et pousse sur main. Ajoute le pays à ton résumé final.

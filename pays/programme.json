@@ -1,0 +1,5 @@
+{
+  "description": "Ordre des pays de la semaine (un chaque lundi). La tâche du matin prend le premier pays pas encore publié. Axel peut réordonner ou ajouter des pays en tête de « a_la_demande ».",
+  "a_la_demande": [],
+  "ordre": ["FR", "KM", "MG", "CN", "US", "RU", "UA", "IN", "DE", "IR", "IL", "PS", "SA", "TR", "ZA", "MZ", "TZ", "KE", "ET", "EG", "NG", "DZ", "MA", "SN", "CI", "CD", "ML", "BR", "MX", "AR", "CA", "GB", "JP", "KR", "KP", "TW", "ID", "PK", "AE", "QA", "MU", "SC", "AU", "IT", "ES", "PL", "VE", "SY", "IQ", "AF", "SD", "SO", "DJ", "YE", "VN", "PH", "KZ", "RW", "CU", "CL", "CO", "NO", "SE", "GR", "RS", "AM", "AZ", "GE", "BD", "TH", "MM", "LB", "JO", "LY", "TN", "NE", "BF", "TD", "CM", "GA", "AO", "ZW", "UG"]
+}

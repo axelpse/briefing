@@ -184,3 +184,13 @@ nav { display: flex; gap: 16px; }
 a.done { text-align: center; text-decoration: none; margin-bottom: 10px; }
 .done.ghost { background: transparent; color: var(--accent); }
 .controw { display: flex; justify-content: space-between; margin-top: 10px; }
+
+/* Pays de la semaine */
+.country { text-align: center; }
+.cflag { font-size: 64px; line-height: 1.1; }
+.cflag.big { font-size: 80px; text-align: center; }
+.fiche .cflag.big + h1 { text-align: center; }
+.flagico { border: none; font-size: 20px; }
+.ident { display: grid; grid-template-columns: 38% 1fr; gap: 6px 10px; margin: 6px 0 0; font-size: 15.5px; }
+.ident dt { color: var(--muted); }
+.ident dd { margin: 0; }

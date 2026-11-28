@@ -1,0 +1,93 @@
+{
+  "id": "FR",
+  "nom": "France",
+  "drapeau": "🇫🇷",
+  "date": "2026-11-28",
+  "accroche": "Un pays de taille moyenne en Europe, mais présent sur tous les océans grâce à ses outre-mer, doté de l'arme nucléaire et d'un siège permanent au Conseil de sécurité de l'ONU. Mayotte en est le 101e département.",
+  "identite": [
+    { "label": "Capitale", "valeur": "Paris" },
+    { "label": "Population", "valeur": "≈ 68,6 millions d'habitants, outre-mer compris (Insee, 2025)" },
+    { "label": "Superficie", "valeur": "≈ 552 000 km² en métropole, ≈ 640 000 km² avec l'outre-mer" },
+    { "label": "Espace maritime", "valeur": "≈ 10,2 millions de km² : 2e zone économique exclusive au monde" },
+    { "label": "Langue officielle", "valeur": "Français" },
+    { "label": "Monnaie", "valeur": "Euro (depuis 2002)" },
+    { "label": "Régime", "valeur": "République semi-présidentielle (Ve République, 1958)" },
+    { "label": "Président", "valeur": "Emmanuel Macron (depuis 2017, mandat jusqu'en 2027)" },
+    { "label": "Premier ministre", "valeur": "Sébastien Lecornu (depuis septembre 2025)" },
+    { "label": "Organisations", "valeur": "ONU (membre permanent du Conseil de sécurité), UE, OTAN, G7, G20, Francophonie" }
+  ],
+  "sections": [
+    {
+      "titre": "🗺️ Géographie",
+      "texte": "La France métropolitaine est l'« Hexagone » : une façade sur la Manche, l'Atlantique et la Méditerranée, des montagnes (Alpes, Pyrénées, Massif central) et de grands fleuves (Seine, Loire, Rhône, Garonne). C'est le plus grand pays de l'Union européenne par la superficie.\n\nMais la France, c'est aussi l'outre-mer : cinq départements et régions (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte) et des collectivités dans le Pacifique (Nouvelle-Calédonie, Polynésie…) ou l'Atlantique. Grâce à eux, elle possède la deuxième plus grande zone maritime du monde, juste derrière les États-Unis, et elle est présente dans l'océan Indien, le Pacifique, les Caraïbes et près de l'Antarctique."
+    },
+    {
+      "titre": "🏛️ Le système politique",
+      "texte": "La Ve République, fondée en 1958 par le général de Gaulle, donne beaucoup de pouvoir au président, élu au suffrage universel direct depuis 1962. Il nomme le Premier ministre, dirige la diplomatie et les armées, et peut dissoudre l'Assemblée nationale.\n\nLe Premier ministre conduit la politique du gouvernement, qui doit avoir le soutien de l'Assemblée nationale : les députés peuvent le renverser par une motion de censure. Depuis la dissolution de 2024, aucun camp n'a de majorité à l'Assemblée, d'où une instabilité inédite : plusieurs Premiers ministres se sont succédé en peu de temps (Attal, Barnier, Bayrou, puis Lecornu). Le Parlement compte aussi le Sénat, et le Conseil constitutionnel vérifie que les lois respectent la Constitution."
+    },
+    {
+      "titre": "💶 Économie et ressources",
+      "texte": "La France est l'une des dix premières économies mondiales et la deuxième de l'Union européenne après l'Allemagne. Ses points forts : l'aéronautique (Airbus, Safran), le luxe (LVMH, Hermès, Kering), l'agroalimentaire et le vin, le tourisme (premier pays le plus visité au monde), l'armement (deuxième exportateur mondial d'armes sur 2020-2024, selon le SIPRI) et l'énergie nucléaire, qui produit la majorité de son électricité.\n\nSes faiblesses : une industrie qui a beaucoup reculé depuis les années 1980, un commerce extérieur déficitaire et une dette publique élevée, autour de 115 % du PIB. La France n'a presque ni pétrole ni gaz : elle importe ses hydrocarbures et l'uranium de ses centrales (Kazakhstan, Niger, Namibie, Ouzbékistan…)."
+    },
+    {
+      "titre": "🌐 Place dans le monde",
+      "texte": "La France fait partie des cinq membres permanents du Conseil de sécurité de l'ONU, avec un droit de veto, et des neuf puissances qui ont l'arme nucléaire. Elle se veut une « puissance d'équilibre » : alliée des États-Unis dans l'OTAN, mais attachée à son autonomie, une tradition gaullienne.\n\nAvec l'Allemagne, elle est le moteur de l'Union européenne. En Afrique, son influence recule nettement depuis le retrait de ses soldats du Mali, du Burkina Faso et du Niger (2022-2023), sur fond de rejet de la « Françafrique ». Elle garde des bases militaires, notamment à Djibouti et aux Émirats arabes unis, et des forces dans ses outre-mer, dont La Réunion et Mayotte."
+    },
+    {
+      "titre": "📍 Et pour Mayotte ?",
+      "texte": "Mayotte a choisi de rester française lors de la consultation de 1974, quand les trois autres îles des Comores votaient pour l'indépendance. Elle est devenue département en 2011, puis région ultrapériphérique de l'Union européenne en 2014. Cette appartenance reste contestée par les Comores, qui revendiquent l'île, et l'Assemblée générale de l'ONU a condamné à plusieurs reprises la présence française.\n\nC'est le département le plus pauvre de France, et sa position dans le canal du Mozambique en fait un point d'appui stratégique pour la France dans l'océan Indien, près des routes maritimes et des gisements de gaz du Mozambique."
+    }
+  ],
+  "chiffres": [
+    { "valeur": "2e", "legende": "zone maritime du monde (ZEE)" },
+    { "valeur": "≈ 115 %", "legende": "dette publique / PIB (2025)" },
+    { "valeur": "≈ 2/3", "legende": "de l'électricité vient du nucléaire" },
+    { "valeur": "2025", "legende": "plus de décès que de naissances, une première depuis 1945" }
+  ],
+  "racines": {
+    "origines": "La France s'est construite pendant des siècles autour du pouvoir royal installé à Paris, qui a peu à peu unifié des régions très différentes. La Révolution de 1789 en fait une nation de citoyens et lui lègue sa devise « Liberté, Égalité, Fraternité ». Au XIXe siècle, elle bâtit le deuxième empire colonial du monde, dont les outre-mer actuels sont l'héritage.",
+    "dates_cles": [
+      { "date": "1789", "fait": "Révolution française, Déclaration des droits de l'homme" },
+      { "date": "1841", "fait": "Mayotte devient française" },
+      { "date": "1945", "fait": "Victoire alliée ; la France obtient un siège permanent à l'ONU" },
+      { "date": "1957", "fait": "Traité de Rome : la France cofonde la Communauté européenne" },
+      { "date": "1958", "fait": "Naissance de la Ve République" },
+      { "date": "1960", "fait": "Première bombe atomique française ; indépendance de la plupart des colonies africaines" },
+      { "date": "2011", "fait": "Mayotte devient le 101e département" }
+    ],
+    "precedent": "L'instabilité gouvernementale actuelle rappelle la IVe République (1946-1958), qui a connu plus de vingt gouvernements en douze ans. La Ve République avait justement été conçue pour l'éviter, en renforçant le président."
+  },
+  "a_retenir": [
+    "Une puissance moyenne par la taille, mais mondiale par ses outre-mer, sa dissuasion nucléaire et son siège au Conseil de sécurité.",
+    "Un régime semi-présidentiel, aujourd'hui fragilisé par une Assemblée sans majorité.",
+    "Mayotte, département depuis 2011, reste revendiquée par les Comores."
+  ],
+  "quiz": [
+    {
+      "question": "Grâce à quoi la France possède-t-elle la 2e zone maritime du monde ?",
+      "choix": ["Sa façade méditerranéenne", "Ses territoires d'outre-mer", "Ses accords avec l'Union européenne"],
+      "reponse": 1,
+      "explication": "Les outre-mer, répartis sur tous les océans, donnent à la France environ 10 millions de km² de zone économique exclusive."
+    },
+    {
+      "question": "Qui peut renverser le gouvernement en France ?",
+      "choix": ["Le Sénat", "Le Conseil constitutionnel", "L'Assemblée nationale, par une motion de censure"],
+      "reponse": 2,
+      "explication": "Le gouvernement est responsable devant l'Assemblée nationale, qui peut le renverser en votant une motion de censure."
+    },
+    {
+      "question": "En quelle année Mayotte est-elle devenue un département ?",
+      "choix": ["1974", "2011", "1975"],
+      "reponse": 1,
+      "explication": "En 2011. En 1974, Mayotte avait choisi de rester française lors de la consultation sur l'indépendance des Comores."
+    }
+  ],
+  "sources": [
+    { "nom": "Insee", "titre": "Bilan démographique 2025", "url": "https://www.insee.fr/fr/statistiques/8721209" },
+    { "nom": "Maire info", "titre": "En 2025, pour la première fois depuis 1945, plus de décès que de naissances", "url": "https://www.maire-info.com/d%C3%A9mographie/en-2025-pour-la-premiere-fois-depuis-1945-il-y-a-eu-plus-de-deces-que-de-naissances-en-france-article-30371" },
+    { "nom": "Minute News", "titre": "Liste des Premiers ministres de la Ve République (vérifiée en novembre 2026)", "url": "https://www.minutenews.fr/comprendre/liste-premiers-ministres" },
+    { "nom": "Wikipédia", "titre": "France", "url": "https://fr.wikipedia.org/wiki/France" },
+    { "nom": "Wikipédia", "titre": "Comores (pays) : la question de Mayotte", "url": "https://fr.wikipedia.org/wiki/Comores_(pays)" },
+    { "nom": "SIPRI", "titre": "Transferts internationaux d'armes", "url": "https://www.sipri.org/databases/armstransfers" }
+  ]
+}
