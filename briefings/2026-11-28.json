@@ -1,289 +1,642 @@
 {
   "date": "2026-11-28",
-  "titre_du_jour": "La guerre contre l'Iran déborde sur l'Europe et l'Irak, pendant que l'Espagne et Taïwan votent",
+  "titre_du_jour": "Veille de vote décisif en Espagne, Taïwan bouge, et la guerre se joue sur les mers d'Ormuz à la Méditerranée",
   "temps_lecture": 3,
   "essentiel": [
     {
-      "id": "iran-italiens-koweit",
-      "titre": "Deux Italiens tués au Koweït : l'Europe rattrapée par la guerre contre l'Iran",
-      "faits": "Jeudi, deux techniciens italiens d'une entreprise européenne de défense ont été tués par un drone sur un site militaire au Koweït. Rome et Koweït accusent l'Iran, qui dément et parle d'opération « sous faux drapeau ».",
-      "pourquoi": "Les Européens, hors de la coalition américano-israélienne, deviennent des cibles indirectes et sont poussés à durcir le ton face à Téhéran.",
-      "non_confirme": "L'origine exacte du drone : le ministre italien Antonio Tajani admet que des milices alliées à l'Iran pourraient l'avoir lancé.",
-      "comprendre": {
-        "cest_quoi": "Depuis le 28 février 2026, les États-Unis et Israël mènent une guerre contre l'Iran. En riposte, l'Iran et ses alliés frappent les pays du Golfe qui accueillent des forces américaines, comme le Koweït, visé à plusieurs reprises ces dernières semaines. Les pays européens ne font pas partie de la coalition, mais des bases européennes ont servi à des milliers de sorties américaines au printemps, selon le secrétaire général de l'OTAN, Mark Rutte.",
-        "pourquoi_maintenant": "Les techniciens tués entretenaient les antennes d'un système Skyguard, conçu pour abattre drones et missiles. Selon Antonio Tajani, ce sont des éclats d'un drone intercepté qui les ont tués. L'Iran avance aussi une autre piste : une vengeance liée à une attaque ukrainienne contre deux navires russes en Libye dimanche dernier.",
-        "gagnants": [
-          "Les partisans d'une ligne dure en Europe : l'incident appuie leur appel à plus de pression sur Téhéran",
-          "L'Iran, à court terme, s'il parvient à semer le doute sur sa responsabilité"
-        ],
-        "perdants": [
-          "Les salariés civils des industries de défense déployés dans le Golfe",
-          "Le Koweït, exposé aux frappes car il accueille des forces américaines",
-          "Les Européens qui voulaient rester à l'écart du conflit"
-        ],
-        "liens": [
-          {
-            "sujet": "Blocus naval de l'Iran",
-            "explication": "Le même jour, l'armée américaine a désemparé un cargo qui tentait de forcer le blocus des ports iraniens (voir Défense)."
-          },
-          {
-            "sujet": "Irak",
-            "explication": "Téhéran met aussi en garde Bagdad contre le fait de devenir un « outil de Trump », alors que l'Irak s'attaque aux milices pro-iraniennes."
-          }
-        ],
-        "pour_moi": "En France, la guerre pèse surtout via les prix de l'énergie. À Mayotte, où l'électricité est produite avec du fioul importé, toute flambée du pétrole se ressent sur les coûts. Pas d'effet direct de cet incident précis.",
-        "a_retenir": "Une guerre régionale finit toujours par toucher ceux qui pensaient n'être que spectateurs."
-      },
-      "sources": [
+      "id": "espagne-legislatives",
+      "titre": "Espagne : Sánchez joue sa survie face à la droite et à l'extrême droite",
+      "faits": "Plus de 38 millions d'Espagnols votent dimanche lors de législatives anticipées. Les sondages placent le Parti populaire (droite) devant les socialistes de Pedro Sánchez, au pouvoir depuis 2018, et Vox (extrême droite) vers 20 %.",
+      "pourquoi": "Une victoire de la droite alliée à Vox ferait entrer l'extrême droite au gouvernement pour la première fois depuis Franco.",
+      "non_confirme": "L'issue reste ouverte : Sánchez dit pouvoir « défier les sondages » (Reuters, BBC) et la presse espagnole citée par Courrier international reste dubitative ; Libération juge le pacte entre le PP et Vox « fragile ». Chez les jeunes, Vox monterait jusqu'à 30 %, selon RFI.",
+      "regards": [
         {
-          "nom": "Al Jazeera",
-          "titre": "Iran points to Europe's war role after Italians killed in Kuwait strike",
-          "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike"
-        }
-      ]
-    },
-    {
-      "id": "irak-kurdistan-petrole",
-      "titre": "L'Irak reprend la main sur le pétrole kurde, avec le soutien de Trump",
-      "faits": "Le Premier ministre Ali al-Zaidi place sous contrôle fédéral des postes-frontières et des champs pétroliers du Kurdistan, avec l'aval de la Cour suprême. Donald Trump a salué vendredi sa lutte contre la contrebande.",
-      "pourquoi": "Bagdad dit avoir perdu 100 milliards de dollars en contrebande depuis 2008 : l'enjeu est l'argent du pétrole et l'unité du pays.",
-      "non_confirme": "Le chiffre de 100 milliards de dollars : selon Reuters, la méthode de calcul n'est pas claire.",
-      "comprendre": {
-        "cest_quoi": "Le Kurdistan irakien, au nord du pays, est une région autonome depuis les années 1990, avec son propre gouvernement (le GRK) et ses forces armées. Il possède d'importantes réserves de pétrole et en a longtemps exporté une partie sans passer par Bagdad. La Constitution de 2005 n'a jamais clairement tranché qui contrôle cette ressource, d'où des conflits à répétition.",
-        "pourquoi_maintenant": "Le nouveau gouvernement veut aussi désarmer les milices pro-iraniennes, accusées de contrebande, et a ordonné à l'armée de se préparer à entrer à Jurf al-Sakhar, fief du Kataïb Hezbollah. Cette stratégie colle à la « pression maximale » américaine contre l'Iran.",
-        "gagnants": [
-          "Le gouvernement fédéral irakien, s'il récupère les revenus pétroliers",
-          "Les États-Unis, qui affaiblissent les réseaux liés à l'Iran"
-        ],
-        "perdants": [
-          "Le gouvernement kurde, qui dénonce une violation de ses droits constitutionnels",
-          "Les milices pro-iraniennes et leurs circuits de financement"
-        ],
-        "liens": [
-          {
-            "sujet": "Guerre contre l'Iran",
-            "explication": "Couper la contrebande, c'est aussi priver l'Iran et ses alliés d'une source d'argent en pleine guerre."
-          }
-        ],
-        "pour_moi": "Pas d'effet direct en France ou à Mayotte. Mais une crise grave entre Bagdad et Erbil pourrait réduire les exportations de pétrole et peser sur les prix.",
-        "a_retenir": "En Irak, qui contrôle le pétrole contrôle le pouvoir."
-      },
-      "sources": [
-        {
-          "nom": "Al Jazeera",
-          "titre": "Trump backs Iraqi PM's oil smuggling crackdown",
-          "url": "https://www.aljazeera.com/news/2026/11/27/trump-backs-iraqi-pms-oil-smuggling-crackdown"
-        }
-      ]
-    },
-    {
-      "id": "espagne-elections",
-      "titre": "Espagne : Pedro Sánchez joue sa survie aux législatives de dimanche",
-      "faits": "Les Espagnols votent dimanche lors de législatives anticipées. Presque tous les sondages donnaient l'avantage à une coalition droite (PP) – extrême droite (Vox). Pedro Sánchez, au pouvoir depuis huit ans, se dit confiant.",
-      "pourquoi": "Une victoire PP-Vox ferait entrer l'extrême droite au gouvernement de la quatrième économie de la zone euro.",
-      "comprendre": {
-        "cest_quoi": "Le PSOE de Pedro Sánchez est le grand parti socialiste espagnol. Le Parti populaire (PP), dirigé par Alberto Núñez Feijóo, est la droite classique ; Vox, mené par Santiago Abascal, est un parti d'extrême droite. En 2023, le PP était arrivé en tête mais n'avait pas réussi à former un gouvernement, ce qui avait permis à Sánchez de rester en place grâce à des alliances avec la gauche et les partis régionaux.",
-        "pourquoi_maintenant": "Le scrutin est anticipé. La campagne s'est jouée sur le logement, très cher en Espagne, et sur la polarisation : Sánchez accuse le PP et Vox de copier Donald Trump et l'Argentin Javier Milei. Samedi est une « journée de réflexion » sans campagne.",
-        "gagnants": [
-          "Vox, s'il devient indispensable pour gouverner",
-          "Le PP, qui pourrait revenir au pouvoir"
-        ],
-        "perdants": [
-          "Le PSOE et ses alliés de gauche si les sondages se confirment",
-          "Les partis régionalistes basques et catalans, qui perdraient leur poids de faiseurs de roi"
-        ],
-        "liens": [
-          {
-            "sujet": "Gaza",
-            "explication": "L'Espagne de Sánchez est l'un des gouvernements européens les plus critiques envers Israël ; un changement de majorité pourrait modifier cette ligne."
-          }
-        ],
-        "pour_moi": "L'Espagne est un partenaire majeur de la France au sein de l'Union européenne : son orientation pèsera sur les débats européens (migrations, budget, Proche-Orient). Pas d'effet direct à Mayotte.",
-        "a_retenir": "Dimanche, l'Espagne dira si la vague de droite radicale en Europe atteint aussi Madrid."
-      },
-      "sources": [
-        {
-          "nom": "Al Jazeera",
-          "titre": "Spain's Pedro Sanchez bets on left-wing voting surge to defy election polls",
-          "url": "https://www.aljazeera.com/news/2026/11/27/spains-pedro-sanchez-bets-on-left-wing-voting-surge-to-defy-election-polls"
+          "media": "Deutsche Welle (Allemagne)",
+          "angle": "Regarde l'effet sur l'Europe : migration, défense et position sur Gaza pourraient changer à Madrid."
         },
         {
-          "nom": "Al Jazeera",
-          "titre": "Two visions of Spain collide as voters weigh PM Sanchez's record",
-          "url": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record"
+          "media": "Jeune Afrique (Afrique)",
+          "angle": "Souligne que la droite fait campagne contre la supposée complaisance de Sánchez envers le Maroc, puis l'Algérie."
+        },
+        {
+          "media": "France Info (France)",
+          "angle": "Insiste sur le paradoxe : croissance forte, mais loyers et prix qui étranglent les ménages et nourrissent le vote Vox."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "L'Espagne, 4e économie de la zone euro, est gouvernée depuis 2018 par le socialiste Pedro Sánchez, qui s'est maintenu en 2023 grâce à une coalition fragile avec la gauche radicale et des partis régionalistes catalans et basques. Face à lui, le Parti populaire (PP) d'Alberto Núñez Feijóo, la droite classique, et Vox, parti d'extrême droite fondé en 2013, nationaliste et anti-immigration. Le Parlement compte 350 députés : sans majorité nette, tout se joue dans les alliances.",
+        "pourquoi_maintenant": "Le scrutin est anticipé : il n'était prévu qu'à l'été 2027. Sánchez est fragilisé par des affaires politico-judiciaires dans son entourage et par la crise du logement. L'immigration, dont l'arrivée massive de migrants à Ceuta, est devenue un thème central de la campagne.",
+        "gagnants": [
+          "Vox : il pourrait devenir faiseur de rois et entrer au gouvernement",
+          "Le PP : favori, il peut revenir au pouvoir après huit ans",
+          "Les droites radicales européennes : un grand pays de plus basculerait de leur côté"
+        ],
+        "perdants": [
+          "La social-démocratie européenne : un de ses derniers bastions vacille",
+          "Les migrants : la droite promet des expulsions et la fin des régularisations",
+          "Les indépendantistes catalans et basques, qui perdraient leur poids de partenaires de Sánchez"
+        ],
+        "liens": [
+          {
+            "sujet": "Budget européen",
+            "explication": "Un gouvernement espagnol de droite pèserait différemment dans la négociation du budget de l'UE, bloquée cette semaine (voir Économie)."
+          },
+          {
+            "sujet": "Afrique du Nord",
+            "explication": "Les relations avec le Maroc et l'Algérie, clés pour le gaz et les migrations, sont devenues un enjeu de campagne."
+          }
+        ],
+        "pour_moi": "Pour la France, c'est un voisin et un partenaire majeur : un virage à droite à Madrid peut durcir la politique migratoire européenne et peser sur la présidentielle française de 2027. Pas d'effet direct à Mayotte, mais le débat espagnol sur les arrivées de migrants à Ceuta et aux Canaries ressemble à celui qui traverse Mayotte.",
+        "a_retenir": "Dimanche soir, on saura si l'extrême droite entre au pouvoir en Espagne pour la première fois depuis la fin de la dictature."
+      },
+      "sources": [
+        {
+          "nom": "The Guardian",
+          "pays": "Royaume-Uni",
+          "titre": "L'Espagne vote lors d'une élection qui pourrait porter l'extrême droite au pouvoir pour la première fois depuis Franco",
+          "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"
+        },
+        {
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "Élections législatives en Espagne : l'ultime pari de Pedro Sánchez",
+          "url": "https://www.lemonde.fr/international/visuel/2026/11/28/elections-legislatives-en-espagne-l-ultime-pari-de-pedro-sanchez_6816122_3210.html"
+        },
+        {
+          "nom": "Reuters",
+          "pays": "Royaume-Uni",
+          "titre": "Sánchez assure qu'il déjouera les sondages à la fin de la campagne",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWWJleDNqeFIxY19DeHdSdjNfMWJKYkxMMmtnTWJkZzZDYzFidEVrOXZ0Und0eTJldEx1c1llcnp6VmhSRnJWczVGOXNwbUM5RVZPbDNOUmFPaTRzbWp6YnRtTFM1Y3FxREs5WkFKaUZzeUh3d0hhci1rWlB0QlEwbFNxY1h6bEI0Mkp3NG55aXRBc2JzVmstZk5xeE0wMWg5TS1jVnE5T2U4UlBGR3Y3V0hHZzlfM3B3?oc=5"
+        },
+        {
+          "nom": "Deutsche Welle",
+          "pays": "Allemagne",
+          "titre": "L'Espagne vote : qu'est-ce qui pourrait changer pour l'Europe ?",
+          "url": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "nom": "Euronews",
+          "pays": "Europe",
+          "titre": "Élection en Espagne : Vox sera-t-il le faiseur de rois, et le logement fera-t-il la différence ?",
+          "url": "https://www.euronews.com/2026/11/27/spain-general-election-is-vox-set-to-be-the-kingmaker-and-how-crucial-is-the-housing-issue"
+        },
+        {
+          "nom": "RFI",
+          "pays": "France",
+          "titre": "Législatives en Espagne : le vote des jeunes penche de plus en plus à droite",
+          "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261127-l%C3%A9gislatives-en-espagne-le-vote-des-jeunes-de-plus-en-plus-%C3%A0-droite"
+        },
+        {
+          "nom": "Jeune Afrique",
+          "pays": "Afrique",
+          "titre": "Après le Maroc, la relation avec l'Algérie s'invite dans la campagne électorale espagnole",
+          "url": "https://www.jeuneafrique.com/1865887/politique/apres-le-maroc-la-relation-avec-lalgerie-sinvite-dans-la-campagne-electorale-espagnole/"
         }
       ]
     },
     {
       "id": "taiwan-locales",
-      "titre": "Taïwan : l'opposition garde Taipei, sous l'œil de Pékin",
-      "faits": "Chiang Wan-an, du Kuomintang (KMT, opposition), a été réélu maire de Taipei samedi. Le parti du président William Lai (DPP) devait conserver la moitié des grandes villes. La veille, 33 avions et 8 navires chinois ont manœuvré autour de l'île.",
-      "pourquoi": "Ces scrutins lancent la course à la présidentielle de 2028, décisive pour la relation avec la Chine.",
+      "titre": "Taïwan : le parti au pouvoir progresse, mais l'opposition garde Taipei",
+      "faits": "Aux élections locales de samedi, le DPP du président Lai Ching-te gagne au moins 9 des 22 villes et comtés, son meilleur score en dix ans. Le Kuomintang (KMT), favorable au dialogue avec Pékin, garde Taipei mais perd Taichung et Hsinchu, cœur des puces électroniques.",
+      "pourquoi": "C'est un test avant la présidentielle de 2028 : plus de distance ou plus de dialogue avec la Chine ?",
+      "non_confirme": "La lecture diverge : Reuters et The Guardian parlent d'une percée du DPP, Al Jazeera et le South China Morning Post mettent en avant la victoire du KMT à Taipei, où Chiang Wan-an bat Puma Shen. La Chine a envoyé des avions militaires près de l'île pendant le vote, selon The Hindu.",
+      "regards": [
+        {
+          "media": "South China Morning Post (Hong Kong)",
+          "angle": "Détaille chaque ville et voit surtout un coup dur pour les ambitions du KMT en 2028."
+        },
+        {
+          "media": "Le Temps (Suisse)",
+          "angle": "Raconte un vote sous pression chinoise, Pékin accusant Puma Shen d'« activités séparatistes »."
+        }
+      ],
       "comprendre": {
-        "cest_quoi": "Taïwan est une île de 23 millions d'habitants, gouvernée séparément de la Chine depuis 1949. Pékin la considère comme une province et menace de la reprendre par la force si nécessaire. Le KMT défend un dialogue avec la Chine, tandis que le DPP insiste sur l'identité taïwanaise et l'autonomie de l'île.",
-        "pourquoi_maintenant": "Quelque 11 000 postes locaux étaient en jeu. La campagne a porté sur les transports, la garde d'enfants et l'environnement plus que sur la Chine. Mais la présidente du KMT, Cheng Li-wun, a rencontré Xi Jinping en avril, ce qui donne une lecture nationale au vote.",
+        "cest_quoi": "Taïwan, île de 23 millions d'habitants à 180 km des côtes chinoises, se gouverne seule depuis 1949, mais Pékin la considère comme une province à « réunifier », par la force si nécessaire. Deux grands partis s'opposent : le DPP, attaché à l'identité taïwanaise et méfiant envers Pékin, et le KMT, l'ancien parti nationaliste, partisan du dialogue avec la Chine. Taïwan produit l'essentiel des puces électroniques les plus avancées du monde.",
+        "pourquoi_maintenant": "Les élections locales ont lieu tous les quatre ans et servent de baromètre national. Celles-ci tombent à 14 mois de la présidentielle, alors que l'armée chinoise teste de nouvelles tactiques de débarquement sur ses côtes, selon The Hindu.",
         "gagnants": [
-          "Chiang Wan-an, désormais vu comme possible candidat à la présidence",
-          "Le KMT, qui conserve ses bastions du nord"
+          "Le DPP : il double presque le nombre de collectivités qu'il dirige",
+          "Chiang Wan-an : réélu à Taipei, il devient un poids lourd du KMT pour 2028"
         ],
         "perdants": [
-          "Le DPP, qui échoue à reprendre la capitale",
-          "Puma Shen, le candidat du DPP à Taipei"
+          "Le KMT hors de Taipei : il perd des bastions historiques comme Hsinchu et Taichung",
+          "Pékin : le parti qu'il juge « séparatiste » sort renforcé"
         ],
         "liens": [
           {
-            "sujet": "Chine et semi-conducteurs",
-            "explication": "Taïwan produit l'essentiel des puces électroniques les plus avancées du monde : sa stabilité concerne toute l'économie mondiale."
+            "sujet": "Semi-conducteurs",
+            "explication": "Hsinchu abrite les usines de puces dont dépendent les téléphones, les voitures et l'intelligence artificielle du monde entier."
+          },
+          {
+            "sujet": "États-Unis-Chine",
+            "explication": "Taïwan reste le point le plus sensible de la rivalité entre Washington et Pékin."
           }
         ],
-        "pour_moi": "Pas d'effet direct. Mais une crise autour de Taïwan bloquerait une route maritime clé et la production de puces, avec des pénuries jusqu'en Europe.",
-        "a_retenir": "À Taïwan, même une élection municipale est regardée depuis Pékin."
+        "pour_moi": "Pas d'effet immédiat en France ni à Mayotte. Mais une crise autour de Taïwan bloquerait l'approvisionnement mondial en puces et une grande partie du commerce maritime asiatique, ce qui ferait flamber les prix de l'électronique jusque dans l'océan Indien.",
+        "a_retenir": "Taipei reste à l'opposition pro-dialogue, mais le reste de l'île penche vers le parti le plus méfiant envers Pékin."
       },
       "sources": [
         {
-          "nom": "Al Jazeera",
-          "titre": "Taiwan opposition party wins re-election in Taipei mayoral race",
-          "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
+          "nom": "The Guardian",
+          "pays": "Royaume-Uni",
+          "titre": "« Une victoire pour la démocratie » : le parti au pouvoir à Taïwan signe son meilleur résultat en dix ans",
+          "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
+        },
+        {
+          "nom": "RFI",
+          "pays": "France",
+          "titre": "Élections locales à Taïwan : le Kuomintang conserve la mairie de Taipei",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261128-%C3%A9lections-locales-%C3%A0-ta%C3%AFwan-le-kuomintang-conserve-la-mairie-de-taipei"
+        },
+        {
+          "nom": "Reuters",
+          "pays": "Royaume-Uni",
+          "titre": "Le parti au pouvoir progresse aux élections locales à Taïwan, surveillées par la Chine",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5"
+        },
+        {
+          "nom": "Deutsche Welle",
+          "pays": "Allemagne",
+          "titre": "Élection à Taïwan : le DPP gagne du terrain mais perd Taipei",
+          "url": "https://www.dw.com/en/taiwan-election-dpp-gains-ground-but-loses-taipei-race/a-80083086?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "nom": "South China Morning Post",
+          "pays": "Hong Kong",
+          "titre": "Élections à Taïwan : le KMT perd la course clé de Taichung, possible coup dur pour 2028",
+          "url": "https://www.scmp.com/news/china/politics/article/3376143/taiwan-elections-kmts-johnny-chiang-loses-key-taichung-race-possible-2028-blow"
+        },
+        {
+          "nom": "The Hindu",
+          "pays": "Inde",
+          "titre": "Taïwan vote lors d'élections locales, la Chine envoie des avions militaires et attaque un candidat à Taipei",
+          "url": "https://www.thehindu.com/news/international/taiwan-votes-in-key-local-elections-as-china-looks-on/article71753506.ece"
+        },
+        {
+          "nom": "Le Temps",
+          "pays": "Suisse",
+          "titre": "Élections locales à Taïwan : bataille serrée pour la mairie de Taipei sur fond de menace chinoise",
+          "url": "https://www.letemps.ch/monde/asie-oceanie/elections-locales-a-taiwan-bataille-serree-pour-la-mairie-de-taipei-sur-fond-de-menace-chinoise"
         }
       ]
     },
     {
-      "id": "faim-el-nino",
-      "titre": "Faim : l'ONU compte 16 zones à risque, El Niño aggrave la menace",
-      "faits": "La FAO et le Programme alimentaire mondial recensent 16 zones où la faim va s'aggraver d'ici mai 2027, contre 13 en juin. Soudan, Soudan du Sud, Somalie, nord du Nigeria et Yémen sont les plus menacés de famine.",
-      "pourquoi": "Guerres, El Niño et aide humanitaire en chute (de 5,1 à 2 milliards de dollars pour les cinq pays les plus touchés) se cumulent.",
+      "id": "iran-blocus",
+      "titre": "Iran : la marine américaine neutralise un navire qui tentait de forcer le blocus",
+      "faits": "Jeudi, l'armée américaine a tiré sur un navire marchand qui quittait un port iranien et l'a immobilisé dans le golfe d'Oman. Washington applique « strictement » son blocus des ports iraniens ; Téhéran promet de s'y opposer.",
+      "pourquoi": "Le blocus et la fermeture d'Ormuz étranglent l'Iran, mais aussi le marché mondial de l'énergie.",
+      "non_confirme": "Un conseiller du Guide suprême affirme que « ni le détroit d'Ormuz ne sera rouvert, ni le blocus maintenu », selon les médias d'État iraniens cités par The Hindu. Selon le quotidien israélien Haaretz, cité par Courrier international, Benyamin Nétanyahou pousse Donald Trump à relancer la guerre. Le Koweït a convoqué l'ambassadeur d'Iran après la mort de deux techniciens italiens (Deutsche Welle).",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Donne la parole à Téhéran, qui rappelle le rôle des bases européennes dans la guerre."
+        },
+        {
+          "media": "South China Morning Post (Hong Kong)",
+          "angle": "Raconte comment des ingénieurs chinois ont franchi Ormuz pour livrer des plateformes de forage à Abou Dhabi."
+        }
+      ],
       "comprendre": {
-        "cest_quoi": "La FAO est l'agence de l'ONU pour l'alimentation et l'agriculture ; le PAM distribue l'aide alimentaire d'urgence. El Niño est un réchauffement naturel des eaux du Pacifique qui dérègle les pluies sur toute la planète : sécheresses en Afrique australe et de l'Est, inondations en Amérique du Sud.",
-        "pourquoi_maintenant": "L'Organisation météorologique mondiale prévoit un épisode El Niño d'une ampleur exceptionnelle, à l'origine de trois nouveaux points chauds. Dans le même temps, les grands donateurs ont fortement réduit leurs budgets d'aide.",
+        "cest_quoi": "Depuis le 28 février 2026, les États-Unis et Israël sont en guerre contre l'Iran. L'Iran a répondu en bloquant le détroit d'Ormuz, passage de 50 km de large entre l'Iran et Oman par où transitait environ un cinquième du pétrole mondial. Les États-Unis, eux, imposent un blocus naval des ports iraniens pour empêcher Téhéran d'exporter son pétrole.",
+        "pourquoi_maintenant": "Les combats directs ont baissé d'intensité, mais la guerre économique continue : chaque navire qui tente de passer devient un test. En Israël, Nétanyahou est en passe d'être remplacé par une coalition menée par Gadi Eisenkot et chercherait à relancer le conflit, selon Haaretz.",
         "gagnants": [
-          "Aucun réel gagnant ; les pays exportateurs de céréales peuvent profiter de prix plus élevés"
+          "Les pays producteurs hors du Golfe (États-Unis, Norvège, Brésil) : ils vendent leur pétrole plus cher",
+          "Les entreprises chinoises prêtes à travailler malgré le risque, comme Honghua dans le Golfe"
         ],
         "perdants": [
-          "Les populations du Soudan, notamment au Nord-Darfour et au Sud-Kordofan",
-          "La Somalie et le Yémen, pris entre conflits et sécheresse",
-          "L'Afrique australe, frappée par la sécheresse"
+          "La population iranienne : pénuries et répression accrue",
+          "Les compagnies aériennes : le kérosène très cher a fait tomber Norse Atlantic (voir Économie)",
+          "Le Koweït et les monarchies du Golfe, devenus cibles des représailles"
         ],
         "liens": [
           {
-            "sujet": "Yémen",
-            "explication": "Au nord du Yémen, la nourriture est en vente mais devient inabordable (voir Économie)."
+            "sujet": "Europe",
+            "explication": "La mort de deux Italiens au Koweït (briefing de ce matin) montre que l'Europe est rattrapée par le conflit."
           },
           {
-            "sujet": "Climat",
-            "explication": "El Niño s'ajoute au réchauffement climatique et rend les sécheresses plus fréquentes et plus dures."
+            "sujet": "Yémen et mer Rouge",
+            "explication": "Les Houthis alliés de l'Iran continuent de viser l'Arabie saoudite, qui riposte."
           }
         ],
-        "pour_moi": "L'océan Indien est en première ligne : la Somalie et l'Afrique australe sont proches, et El Niño perturbe aussi les pluies à Madagascar et aux Comores. Une aggravation de la faim dans la région peut accroître les départs migratoires vers Mayotte.",
-        "a_retenir": "La faim de 2027 se prépare maintenant, entre guerres, climat et baisse de l'aide."
+        "pour_moi": "En France, le carburant et les billets d'avion restent chers à cause de cette crise. Mayotte, qui importe presque tout par bateau, paie davantage le fret et l'énergie ; les routes maritimes de l'océan Indien occidental sont aussi plus surveillées.",
+        "a_retenir": "La guerre contre l'Iran est devenue une guerre des routes maritimes : qui contrôle Ormuz contrôle une partie du prix de l'énergie mondiale."
       },
       "sources": [
         {
+          "nom": "Reuters",
+          "pays": "Royaume-Uni",
+          "titre": "Les États-Unis immobilisent un navire qui tentait de quitter l'Iran, Téhéran promet de s'opposer au blocus",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzhtZElCdnJJN0hCYkdsQ1lTWHc5UDRtNGE4cF9sWE14dlpacmk2blU5cXJMTHp0MGNaMElaQzdSem91dXNpNVRtd1k4ekZza09jVEpubTh3cjlpbE9CNWdMSU1seV9vNDFEeGQ1aDZBY1J1R0JoNVdlcjJaQnlWcU5Ib3ZISHVmNHA4eklQclI2WDIzR0VtNVp0NEJjaDZfcTlKNHRNbW54bGF2TExrR1NaSFJvLUxRcnc?oc=5"
+        },
+        {
+          "nom": "AP",
+          "pays": "États-Unis",
+          "titre": "Les États-Unis frappent un navire marchand qui tentait de forcer leur blocus des ports iraniens, selon l'armée",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVTZNR0tfZHB4Qm11eFRLSFJNQjZNejlab0p2TVUzdjBwR1Bsby0xbkZXNVdGbGlBSmJVWGRrVFRhaDVmcW9OTllRcHdYa2VOUjczdkdlQmFGZFZsMm9iUlVKcDZsZkZUYVVFLWFucUlzTnhPYUFpNXlESWd0cDJHbjlMVjlpdVhEX21fSGZLZzlmYks4a21YRUpJSnhDYVFNNlR1MVVld3o?oc=5"
+        },
+        {
+          "nom": "Deutsche Welle",
+          "pays": "Allemagne",
+          "titre": "Les États-Unis immobilisent un navire dans le golfe d'Oman dans le cadre du blocus de l'Iran",
+          "url": "https://www.dw.com/en/us-disables-ship-in-gulf-of-oman-under-iran-blockade/a-80082950?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "nom": "The Hindu",
+          "pays": "Inde",
+          "titre": "Les États-Unis immobilisent un navire qui tentait de quitter l'Iran, Téhéran promet de s'opposer au blocus",
+          "url": "https://www.thehindu.com/news/international/us-military-says-it-disabled-commercial-ship-trying-to-run-iran-blockade/article71752214.ece"
+        },
+        {
           "nom": "Al Jazeera",
-          "titre": "Famine expect to rise due to global conflict, El Nino, warns UN",
-          "url": "https://www.aljazeera.com/news/2026/11/27/famine-expect-to-rise-due-to-global-conflict-el-nino-warns-un"
+          "pays": "Qatar",
+          "titre": "L'Iran pointe le rôle de l'Europe dans la guerre après la mort d'Italiens au Koweït",
+          "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss"
+        },
+        {
+          "nom": "Courrier international",
+          "pays": "France",
+          "titre": "Nétanyahou, en passe d'être remplacé, pousse Trump à relancer la guerre contre l'Iran",
+          "url": "https://www.courrierinternational.com/article/analyse-netanyahou-en-passe-d-etre-remplace-pousse-trump-a-relancer-la-guerre-contre-l-iran_290635"
+        },
+        {
+          "nom": "South China Morning Post",
+          "pays": "Hong Kong",
+          "titre": "Des ingénieurs chinois bravent le blocus d'Ormuz pour installer des plateformes de forage à Abou Dhabi",
+          "url": "https://www.scmp.com/news/china/article/3376116/chinese-engineers-defy-hormuz-blockade-install-abu-dhabi-drilling-rigs"
+        }
+      ]
+    },
+    {
+      "id": "gaza-msf",
+      "titre": "Gaza : deux employés de Médecins sans frontières tués par une frappe israélienne",
+      "faits": "Vendredi, une frappe israélienne sur une clinique de Médecins sans frontières (MSF) à Gaza City a tué deux de ses agents de sécurité. MSF dénonce une frappe directe sur un lieu connu de l'armée, qui dit avoir visé des membres du Hamas.",
+      "pourquoi": "Chaque attaque contre des humanitaires réduit l'aide à une population épuisée.",
+      "non_confirme": "Le lien des deux hommes avec le Hamas n'est affirmé que par l'armée israélienne, sans preuve publique ; l'OMS a condamné la frappe (BBC, The Guardian). El País rapporte une intensification des bombardements et des menaces du ministre israélien de la Défense d'expulser un million de Gazaouis.",
+      "regards": [
+        {
+          "media": "El País (Espagne)",
+          "angle": "Replace la frappe dans une hausse des bombardements et des menaces de déplacement massif."
+        },
+        {
+          "media": "Reuters (agence)",
+          "angle": "S'en tient à la condamnation de MSF et à la version de l'armée, sans trancher."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Gaza est une bande de terre de 365 km², où vivent environ deux millions de Palestiniens. Depuis l'attaque du Hamas contre Israël le 7 octobre 2023, l'armée israélienne y mène une guerre qui a détruit la majeure partie du territoire. MSF, ONG médicale française fondée en 1971, y fait partie des derniers acteurs de santé encore actifs. Le droit international humanitaire protège les soignants et les structures médicales.",
+        "pourquoi_maintenant": "La frappe survient alors qu'Israël traverse une crise politique : Nétanyahou pourrait être remplacé par une coalition de Gadi Eisenkot, et des juges ont appelé à abandonner les poursuites pour corruption contre lui (The Guardian). Dans le même temps, la rapporteuse de l'ONU pour les Palestiniens, Francesca Albanese, a été refoulée par le Costa Rica.",
+        "gagnants": [
+          "Le Hamas sur le plan de la communication : chaque victime civile nourrit le rejet d'Israël",
+          "Les partisans d'une ligne dure en Israël, qui affichent leur fermeté"
+        ],
+        "perdants": [
+          "Les civils de Gaza : moins de soins et d'aide",
+          "Les ONG humanitaires, dont les équipes deviennent des cibles",
+          "L'image d'Israël auprès de ses alliés occidentaux"
+        ],
+        "liens": [
+          {
+            "sujet": "Espagne",
+            "explication": "La position sur Gaza est un enjeu des législatives : Sánchez a été l'un des dirigeants européens les plus critiques envers Israël."
+          },
+          {
+            "sujet": "Iran",
+            "explication": "Nétanyahou mise sur la menace iranienne pour rester au pouvoir."
+          }
+        ],
+        "pour_moi": "MSF est une ONG française et compte de nombreux soignants français ; Paris est poussé à réagir. Pas d'effet direct à Mayotte.",
+        "a_retenir": "À Gaza, même les cliniques signalées ne protègent plus les soignants, et chaque camp donne sa version des victimes."
+      },
+      "sources": [
+        {
+          "nom": "The Guardian",
+          "pays": "Royaume-Uni",
+          "titre": "Deux employés de Médecins sans frontières tués par une frappe israélienne à Gaza, selon l'ONG",
+          "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"
+        },
+        {
+          "nom": "RFI",
+          "pays": "France",
+          "titre": "Deux employés de Médecins sans frontières tués par une frappe israélienne à Gaza",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261128-deux-employ%C3%A9s-de-m%C3%A9decins-sans-fronti%C3%A8res-tu%C3%A9s-par-une-frappe-isra%C3%A9lienne-%C3%A0-gaza"
+        },
+        {
+          "nom": "Reuters",
+          "pays": "Royaume-Uni",
+          "titre": "MSF condamne la frappe israélienne qui a tué deux de ses employés devant une clinique de Gaza",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5"
+        },
+        {
+          "nom": "BBC",
+          "pays": "Royaume-Uni",
+          "titre": "Deux employés tués dans une frappe israélienne sur une clinique médicale de Gaza, selon MSF",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "nom": "El País",
+          "pays": "Espagne",
+          "titre": "L'armée israélienne tue deux gardiens dans une attaque contre une clinique de Médecins sans frontières à Gaza",
+          "url": "https://elpais.com/internacional/2026-11-28/el-ejercito-israeli-mata-a-dos-guardas-de-seguridad-en-un-ataque-a-una-clinica-de-medicos-sin-fronteras-en-gaza.html"
+        },
+        {
+          "nom": "The Hindu",
+          "pays": "Inde",
+          "titre": "Une frappe israélienne tue deux employés de Médecins sans frontières à Gaza",
+          "url": "https://www.thehindu.com/news/international/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza/article71754241.ece"
+        },
+        {
+          "nom": "The Guardian",
+          "pays": "Royaume-Uni",
+          "titre": "Une décision capitale approche après l'appel des juges à abandonner les poursuites contre Nétanyahou",
+          "url": "https://www.theguardian.com/world/2026/nov/27/israeli-justice-system-judges-call-drop-netanyahu-charges"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-drones-mediterranee",
+      "titre": "Ukraine : vague record de drones sur la Russie et guerre navale jusqu'en Méditerranée",
+      "faits": "La Russie dit avoir abattu plus de 1 200 drones ukrainiens dans la nuit, dont des centaines visant Moscou ; des frappes russes ont tué au moins 9 personnes en Ukraine. Zelensky affirme que l'attaque contre un navire russe en Libye n'a pas été coordonnée avec ses alliés.",
+      "pourquoi": "En portant la guerre en Méditerranée, l'Ukraine inquiète des alliés comme l'Italie.",
+      "non_confirme": "Le nombre de drones abattus vient du seul ministère russe de la Défense. Selon des sources citées par Reuters, une flottille militaire russe en route vers la Libye a fait demi-tour après le naufrage d'un navire le 22 novembre. Zelensky critique aussi l'« étrange » amitié entre Trump et Poutine (BBC, AP).",
+      "regards": [
+        {
+          "media": "Le Monde (France)",
+          "angle": "Donne la parole au ministre italien de la Défense : faire de la Méditerranée un théâtre de guerre est « inacceptable »."
+        },
+        {
+          "media": "Radio-Canada (Canada)",
+          "angle": "Retient la formule de Zelensky : se dire ami de Poutine, c'est comme se dire ami d'Hitler."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "La Russie a envahi l'Ukraine en février 2022. Faute de pouvoir rivaliser en hommes, l'Ukraine a misé sur les drones, aériens et navals, fabriqués en masse et à bas coût. Ces derniers mois, elle frappe des cargos russes qui transportent des armes, en mer Baltique et jusque dans un port libyen. La Russie, elle, est présente en Libye depuis plusieurs années, notamment via ses anciens groupes Wagner.",
+        "pourquoi_maintenant": "L'hiver approche et la Russie frappe les infrastructures ukrainiennes ; Kiev répond par des attaques massives sur le sol russe. Washington pousse à un accord de paix, et Zelensky reproche aux États-Unis de ne pas faire assez pression sur Moscou.",
+        "gagnants": [
+          "L'industrie ukrainienne des drones, devenue une référence mondiale (un laser développé par une entreprise privée aurait abattu pour la première fois un drone russe à réaction)",
+          "Les pays qui achètent l'expertise ukrainienne pour leurs propres défenses"
+        ],
+        "perdants": [
+          "Les civils des deux pays, sous les frappes",
+          "L'Italie et les pays riverains de la Méditerranée, qui craignent une escalade à leurs portes",
+          "La logistique militaire russe en Afrique, qui passe par la Libye"
+        ],
+        "liens": [
+          {
+            "sujet": "Afrique",
+            "explication": "La Libye sert de base à la présence militaire russe au Sahel, comme au Mali (voir Défense)."
+          },
+          {
+            "sujet": "Russie et Europe",
+            "explication": "L'Estonie ferme sa frontière avec la Russie le 1er décembre (voir À surveiller)."
+          }
+        ],
+        "pour_moi": "La France fait partie des soutiens de l'Ukraine et la sécurité de la Méditerranée la concerne directement. Pas d'effet direct à Mayotte, mais l'élargissement de la guerre aux routes maritimes renchérit le transport et l'assurance des navires.",
+        "a_retenir": "La guerre d'Ukraine sort de ses frontières : elle se joue aussi sur mer et jusqu'en Afrique du Nord."
+      },
+      "sources": [
+        {
+          "nom": "France 24",
+          "pays": "France",
+          "titre": "En direct : la Russie affirme avoir abattu 1 246 drones ukrainiens dans la nuit",
+          "url": "https://www.france24.com/fr/europe/20261128-en-direct-la-russie-annonce-l-interception-de-plus-de-1-200-drones-ukrainiens"
+        },
+        {
+          "nom": "AP",
+          "pays": "États-Unis",
+          "titre": "Au moins 9 morts en Ukraine, la Russie abat un nombre quasi record de drones",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEN2eWpEYnUtZ2NrX1RpUU8xRGc1ckpRQzBhdElncEpiLTNZeGFLeVlwUS10Y2p4eEdKYW5IWXFsQ0c4cHlkckxVM09qVW1tcURfRW9xYmg5b3U4dkpkRmEzZU5KMDVld29ycjM3Rms2aTFqcnVFUDJXM3JsZ0ZxNW5VcXJfQUhPT05mQm13SDNFcWFsdjZZLXFlUkFudEJxN0NScjdmbWxHUFE1bGpOcA?oc=5"
+        },
+        {
+          "nom": "Reuters",
+          "pays": "Royaume-Uni",
+          "titre": "L'attaque ukrainienne contre un navire russe en Libye n'a pas été coordonnée avec les partenaires, selon Zelensky",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdTFCMEFWV3I5ZUdPS0xrdm5rTGFSTG5VZmhDdV9fSjFQeTI5bDFEdEg1RlozZF9xT0RKVTluVlh0bG1HTEgtLUVnSlNFelJfRUZXLW5nWU9PNzlTcTNDb0JTWXp2X3NQVFY1ek42RmJMTUdsWHdyMExFNVNLdzdKOENKRHphNld1WGg3UlE1eThvYTFINHl4czM4UWFnM3R0dUlBSGZOaEN3YjlBMjUwT09jWTdLWFZscUhKUXpBckU0WGFPV2c?oc=5"
+        },
+        {
+          "nom": "Reuters",
+          "pays": "Royaume-Uni",
+          "titre": "Exclusif : une flottille militaire russe en route vers la Libye fait demi-tour après le naufrage d'un navire le 22 novembre",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYmlHdGhKd3RFRUNYajhTdlVqdUdrckt5RmtIZEltNjE0OTVPMDhaSS1DTFlGQTU5Z19LRFpLRmpXdVJkcVpRY19iLU40eXpEWUhYdDNjMXhfRkJqckxleW8tY25rOVJFTzlGeGVaUTlwb1M1NVBXSzQwSG9hX2VQR1JiMVhXYk1mdG01ei1nR1ZmOFY5RWpnejVHRkJSa2RVTHRLeURHS3hCSHJMcGluWG1fQWNjS19wTy1RejVTWE5BMW8?oc=5"
+        },
+        {
+          "nom": "BBC",
+          "pays": "Royaume-Uni",
+          "titre": "Zelensky critique l'« étrange » amitié entre Trump et Poutine dans un entretien à la BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "Pour le ministre de la défense italien, Guido Crosetto, « faire de la Méditerranée un nouveau théâtre de guerre est inacceptable »",
+          "url": "https://www.lemonde.fr/international/article/2026/11/28/pour-le-ministre-de-la-defense-italien-guido-crosetto-faire-de-la-mediterranee-un-nouveau-theatre-de-guerre-est-inacceptable_6816093_3210.html"
+        },
+        {
+          "nom": "Radio-Canada",
+          "pays": "Canada",
+          "titre": "Poutine qualifié d'« ami » par Trump : pour Zelensky, c'est comme se dire ami d'Hitler",
+          "url": "https://ici.radio-canada.ca/article/info/2303395/zelensky-hitler-poutine-trump-ami"
+        },
+        {
+          "nom": "Euronews",
+          "pays": "Europe",
+          "titre": "La Russie dit avoir abattu des centaines de drones, l'Ukraine annonce la première interception d'un drone à réaction par laser",
+          "url": "https://www.euronews.com/2026/11/28/russia-says-it-downed-hundreds-of-drones-as-ukraine-reports-first-laser-interception-of-a-"
+        },
+        {
+          "nom": "Euronews",
+          "pays": "Europe",
+          "titre": "L'Estonie fermera sa frontière avec la Russie « pour sécuriser l'Europe », annonce son ministre des Affaires étrangères",
+          "url": "https://www.euronews.com/2026/11/27/estonia-will-close-border-with-russia-to-secure-europe-foreign-minister-says-during-baku-v"
         }
       ]
     }
   ],
   "economie": [
     {
-      "id": "malouines-petrole",
-      "titre": "Malouines : l'Argentine échoue à bloquer le pétrole britannique",
-      "faits": "Le Tribunal international du droit de la mer a rejeté samedi la demande argentine de suspendre Sea Lion, un projet pétrolier britannique à 220 km des Malouines. Javier Milei promet de continuer le combat.",
-      "pourquoi": "Le pétrole donne une valeur nouvelle à un territoire disputé depuis la guerre de 1982.",
+      "id": "france-sp-recession",
+      "titre": "La France en récession, S&P menace de dégrader sa note",
+      "faits": "S&P maintient la note de la dette française à A+, mais passe sa perspective à « négative », prélude possible à une dégradation. La France est entrée en récession technique.",
+      "pourquoi": "Une note plus basse renchérit les emprunts de l'État, au détriment des services publics.",
+      "non_confirme": "Le ministre de l'Économie y voit « un signal très clair qu'il faut un budget », selon Euronews ; la presse étrangère citée par Courrier international parle d'un « vendredi noir ».",
       "comprendre": {
-        "cest_quoi": "Les Malouines (Falklands en anglais) sont un archipel de l'Atlantique Sud sous souveraineté britannique, revendiqué par l'Argentine. En 1982, une guerre de 74 jours a opposé les deux pays. En 2013, les habitants ont voté pour rester britanniques, un vote que l'Argentine ne reconnaît pas.",
-        "pourquoi_maintenant": "L'Argentine a lancé un arbitrage contre Londres en septembre, au nom d'une résolution de l'ONU qui demande d'éviter toute action unilatérale pendant le différend. Elle demandait des mesures d'urgence ; le tribunal a refusé, mais l'affaire continue sur le fond.",
+        "cest_quoi": "Les agences de notation (S&P, Moody's, Fitch) évaluent la capacité d'un pays à rembourser ses dettes. Plus la note est basse, plus les prêteurs demandent des intérêts élevés. La dette française dépasse 110 % de sa richesse annuelle.",
+        "pourquoi_maintenant": "Le déficit dérape, le budget peine à passer au Parlement à quelques mois de la présidentielle, et l'économie recule.",
         "gagnants": [
-          "Les habitants des Malouines et les compagnies pétrolières du projet"
+          "Les investisseurs, qui touchent des intérêts plus élevés"
         ],
         "perdants": [
-          "L'Argentine, qui perd une manche juridique"
+          "Les finances publiques : la charge de la dette augmente",
+          "Les collectivités et les services publics, menacés par les économies"
         ],
         "liens": [
           {
-            "sujet": "Pétrole",
-            "explication": "Avec la guerre contre l'Iran, les nouveaux gisements hors du Moyen-Orient prennent de la valeur."
+            "sujet": "Budget européen",
+            "explication": "Paris négocie à Bruxelles en position de faiblesse."
           }
         ],
-        "pour_moi": "Pas d'effet direct. Le cas rappelle que les territoires d'outre-mer, comme Mayotte revendiquée par les Comores, peuvent faire l'objet de disputes de souveraineté devant les instances internationales.",
-        "a_retenir": "Aux Malouines, la souveraineté se joue désormais aussi dans les tribunaux et les forages."
+        "pour_moi": "À Mayotte, très dépendante des crédits de l'État pour la reconstruction après le cyclone Chido, toute cure d'austérité peut ralentir les chantiers et les aides.",
+        "a_retenir": "La France n'est pas encore dégradée, mais elle est sous surveillance."
       },
       "sources": [
         {
-          "nom": "Al Jazeera",
-          "titre": "Court rejects Argentina's request to stop UK oil activity near Falklands",
-          "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands"
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "L'agence S&P menace de dégrader encore la note de la France, entrée en récession",
+          "url": "https://www.lemonde.fr/politique/article/2026/11/27/l-agence-s-p-menace-de-degrader-encore-la-note-de-la-france-entree-en-recession_6815934_823448.html"
+        },
+        {
+          "nom": "Reuters",
+          "pays": "Royaume-Uni",
+          "titre": "S&P abaisse la perspective de la France à négative en raison du budget et de la politique",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSHlHVU5tTTJaQ21PUzY4S1VubHVSYk5rMy1rRFJYbWpKTUNLR0ljaGNMTklRLTVGSC1YN3FLeV9BNFRVbmMzM25jckV0MHJ0ME5GMGxheEwtS2lNWWVTc1lGdkloLURKc2FxWEkwZ3plS0ZFV2hqR09DNEpmeGp0QV85alE0c0xINHV1bTZSUko1UklHZk5DYUtsWmptekpxN3JjakVWeFItNjhMYllSMF96QWVzOU1LeW5JcnNNNkhiYXhpSUE?oc=5"
+        },
+        {
+          "nom": "Euronews",
+          "pays": "Europe",
+          "titre": "S&P abaisse à négative la perspective de la note française, le ministre de l'Économie parle d'« avertissement »",
+          "url": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning"
+        },
+        {
+          "nom": "Courrier international",
+          "pays": "France",
+          "titre": "Entrée en récession, la France a vécu un « vendredi noir »",
+          "url": "https://www.courrierinternational.com/article/vu-de-l-etranger-entree-en-recession-la-france-a-vecu-un-vendredi-noir_291096"
         }
       ]
     },
     {
-      "id": "yemen-prix",
-      "titre": "Yémen : la nourriture est en vente, mais hors de prix",
-      "faits": "Dans le nord du Yémen, tenu par les Houthis, les marchés sont approvisionnés mais les familles ne peuvent plus acheter : peu de travail, aide du PAM suspendue, carburant rare.",
-      "pourquoi": "Le pays importe 90 % de sa nourriture : sans revenus ni aide, la famine menace même avec des étals pleins.",
+      "id": "ue-budget-sommet",
+      "titre": "Budget européen : le sommet de Bruxelles tourne court",
+      "faits": "Les dirigeants européens se sont séparés sans accord sur le budget de l'Union pour sept ans, divisés notamment sur le financement de l'Ukraine. Un nouveau sommet est prévu mi-décembre.",
+      "pourquoi": "Aides agricoles, fonds régionaux et soutien à Kiev restent en suspens.",
+      "non_confirme": "El País pointe surtout la mésentente entre Emmanuel Macron et Friedrich Merz ; selon Euronews, l'Allemagne et les pays dits « frugaux » ont quitté la table. Le projet prévoit une taxe de 3 % sur les géants américains du numérique (Deutsche Welle).",
       "sources": [
         {
+          "nom": "Deutsche Welle",
+          "pays": "Allemagne",
+          "titre": "Les divisions s'aggravent entre États membres de l'UE après un sommet budgétaire tendu",
+          "url": "https://www.dw.com/en/divisions-deepen-between-eu-member-states-after-tense-budget-summit/a-80078599?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "nom": "El País",
+          "pays": "Espagne",
+          "titre": "La tension entre la France et l'Allemagne complique l'accord budgétaire dans l'UE",
+          "url": "https://elpais.com/internacional/2026-11-27/la-tension-entre-francia-y-alemania-dificulta-el-acuerdo-presupuestario-en-la-ue.html"
+        },
+        {
+          "nom": "Euronews",
+          "pays": "Europe",
+          "titre": "Et maintenant, quel avenir pour le budget de l'UE après un sommet chaotique et sans conclusion ?",
+          "url": "https://www.euronews.com/2026/11/28/what-now-for-the-eu-budget-after-a-chaotic-inconclusive-summit"
+        }
+      ]
+    },
+    {
+      "id": "aviation-kerosene",
+      "titre": "Le kérosène trop cher fait tomber la compagnie Norse Atlantic",
+      "faits": "La compagnie low cost norvégienne Norse Atlantic a fait faillite, victime de la flambée du kérosène liée à la guerre contre l'Iran.",
+      "pourquoi": "Le carburant est le premier coût des compagnies : les billets d'avion montent.",
+      "sources": [
+        {
+          "nom": "Deutsche Welle",
+          "pays": "Allemagne",
+          "titre": "La compagnie Norse Atlantic dépose le bilan, emportée par le coût du carburant aérien",
+          "url": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-rdf"
+        },
+        {
           "nom": "Al Jazeera",
-          "titre": "Why are families going hungry in northern Yemen even where food is on sale?",
-          "url": "https://www.aljazeera.com/economy/2026/11/27/why-are-families-going-hungry-in-northern-yemen-even-where-food-is-on-sale"
+          "pays": "Qatar",
+          "titre": "Norse Atlantic arrête ses vols : comment la guerre contre l'Iran continue de frapper l'aviation",
+          "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss"
         }
       ]
     }
   ],
   "defense": [
     {
-      "id": "blocus-iran-navire",
-      "titre": "Blocus de l'Iran : un 15e navire désemparé par l'armée américaine",
-      "faits": "Jeudi, l'aviation américaine a désemparé le cargo Pacific Archer dans le golfe d'Oman, parti du port iranien de Bandar Abbas. C'est au moins le 15e navire touché depuis le début du blocus en avril.",
-      "pourquoi": "Chaque tir sur un navire civil accroît le risque d'escalade près du détroit d'Ormuz, artère pétrolière mondiale.",
-      "non_confirme": "Les Gardiens de la révolution affirment qu'un pétrolier a heurté une mine en empruntant une route « non autorisée » dans le détroit d'Ormuz ; ce n'est pas vérifié.",
+      "id": "allemagne-budget-defense",
+      "titre": "L'Allemagne vote son plus gros budget de défense depuis la guerre froide",
+      "faits": "Le Bundestag a adopté le budget 2027. La défense allemande disposera de 139,4 milliards d'euros, fonds spécial compris, plus du double des armées françaises (63,4 milliards).",
+      "pourquoi": "L'Allemagne devient de loin la première armée conventionnelle d'Europe.",
+      "non_confirme": "Opex360 souligne que le ministère allemand peine à dépenser tout l'argent dont il dispose. Le budget fédéral total atteint 556 milliards d'euros, en partie financé par la dette (Deutsche Welle).",
       "sources": [
         {
-          "nom": "Al Jazeera",
-          "titre": "US military says it disabled merchant ship trying to breach Iran blockade",
-          "url": "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade"
+          "nom": "El País",
+          "pays": "Espagne",
+          "titre": "L'Allemagne adopte ses plus grosses dépenses de défense depuis la guerre froide après une dure bataille de Merz avec les sociaux-démocrates",
+          "url": "https://elpais.com/internacional/2026-11-27/alemania-aprueba-el-mayor-presupuesto-de-su-historia-tras-una-dura-batalla-de-merz-con-los-socialdemocratas.html"
+        },
+        {
+          "nom": "Deutsche Welle",
+          "pays": "Allemagne",
+          "titre": "Allemagne : les députés adoptent un budget 2027 lourd en dette",
+          "url": "https://www.dw.com/en/germany-news-lawmakers-approve-debt-laden-2027-budget/live-80071074?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "nom": "Opex360",
+          "pays": "France",
+          "titre": "Le ministère allemand de la Défense peine à dépenser l'intégralité de son budget",
+          "url": "https://www.opex360.com/2026/11/28/le-ministere-allemand-de-la-defense-peine-a-depenser-lintegralite-de-son-budget/"
         }
       ]
     },
     {
-      "id": "pacte-mecque-houthis",
-      "titre": "Le « pacte de La Mecque » condamne les Houthis",
-      "faits": "Le Pakistan, l'Arabie saoudite et la Turquie ont condamné vendredi à Islamabad les attaques houthies, qui ont tué au moins 26 personnes en Arabie saoudite depuis septembre. Aucune mesure concrète n'a été annoncée.",
-      "pourquoi": "Le Pakistan, puissance nucléaire, devient garant de la sécurité saoudienne, sans vouloir intervenir au Yémen.",
+      "id": "russie-sous-marin-perm",
+      "titre": "Poutine met en service un nouveau sous-marin nucléaire",
+      "faits": "Vladimir Poutine a mis en service le sous-marin nucléaire Perm et en annonce cinq autres d'ici 2030.",
+      "pourquoi": "Ces sous-marins garantissent à Moscou une capacité de riposte nucléaire.",
       "sources": [
         {
-          "nom": "Al Jazeera",
-          "titre": "Mecca pact allies condemn 'heinous' Houthi attacks on Saudi Arabia",
-          "url": "https://www.aljazeera.com/news/2026/11/27/mecca-pact-allies-condemn-heinous-houthi-attacks-on-saudi-arabia"
+          "nom": "France Info",
+          "pays": "France",
+          "titre": "Vladimir Poutine inaugure un nouveau sous-marin nucléaire",
+          "url": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-inaugure-un-nouveau-sous-marin-nucleaire_8303691.html#xtor=RSS-3-%5Bmonde%5D"
+        },
+        {
+          "nom": "Euronews",
+          "pays": "Europe",
+          "titre": "Poutine dévoile le plus récent sous-marin nucléaire de la Russie",
+          "url": "https://www.euronews.com/video/2026/11/28/putin-unveils-russias-newest-nuclear-powered-submarine"
+        },
+        {
+          "nom": "The Hindu",
+          "pays": "Inde",
+          "titre": "Poutine dévoile un nouveau sous-marin nucléaire",
+          "url": "https://www.thehindu.com/news/international/putin-unveils-new-nuclear-submarine/article71753555.ece"
         }
       ]
     },
     {
-      "id": "niger-attaque",
-      "titre": "Niger : 13 soldats tués près de la frontière malienne",
-      "faits": "Au moins 13 soldats ont été tués jeudi dans l'attaque d'un camp à Sanam, dans l'ouest du Niger, près du Mali. Deux jours plus tôt, 11 soldats étaient tués à Diffa, dans le sud-est.",
-      "pourquoi": "La junte, qui a rompu avec la France, peine à contenir les jihadistes sur deux fronts.",
-      "non_confirme": "Les auteurs de l'attaque de Sanam n'ont pas été identifiés.",
+      "id": "mali-jnim-tonka",
+      "titre": "Mali : les djihadistes du JNIM assiègent la ville de Tonka",
+      "faits": "Les djihadistes du JNIM, liés à Al-Qaïda, assiègent depuis vendredi Tonka, près de Tombouctou, où sont installés l'armée malienne et des soldats russes de l'Africa Corps.",
+      "pourquoi": "Malgré l'appui russe, la junte ne contrôle pas le nord du Mali.",
       "sources": [
         {
-          "nom": "Al Jazeera",
-          "titre": "At least 13 Niger soldiers killed in Sanam armed attack",
-          "url": "https://www.aljazeera.com/news/2026/11/27/at-least-13-niger-soldiers-killed-in-sanam-armed-attack"
+          "nom": "France 24",
+          "pays": "France",
+          "titre": "Mali : les djihadistes du JNIM imposent un blocus sur la ville de Tonka",
+          "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261127-mali-les-djihadistes-du-jnim-impose-un-blocus-sur-la-ville-de-tonka"
+        },
+        {
+          "nom": "Jeune Afrique",
+          "pays": "Afrique",
+          "titre": "Mali : Alger dénonce l'alliance du FLA avec les jihadistes du Jnim",
+          "url": "https://www.jeuneafrique.com/1866089/politique/mali-alger-denonce-lalliance-du-fla-avec-les-jihadistes-du-jnim/"
         }
-      ]
+      ],
+      "non_confirme": "Jeune Afrique rapporte que l'Algérie dénonce une alliance entre les indépendantistes touareg du FLA et le JNIM."
     }
   ],
   "a_surveiller": [
     {
       "quand": "Dimanche 29 nov.",
-      "evenement": "Résultats des élections législatives en Espagne",
-      "enjeu": "La droite et l'extrême droite auront-elles la majorité ?"
+      "evenement": "Législatives en Espagne, résultats dans la soirée",
+      "enjeu": "L'extrême droite peut entrer au gouvernement pour la première fois depuis Franco."
     },
     {
       "quand": "Mardi 1er déc.",
-      "evenement": "Réunion Bagdad–Kurdistan sous l'égide de la justice irakienne",
-      "enjeu": "Négociation ou escalade sur le pétrole kurde."
+      "evenement": "L'Estonie ferme ses cinq points de passage routiers avec la Russie",
+      "enjeu": "Après des sabotages attribués à Moscou, l'Europe se ferme davantage à la Russie."
     }
   ]
 }
