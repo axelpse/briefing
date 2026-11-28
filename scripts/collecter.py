@@ -23,7 +23,7 @@ FLUX = [
     ("France Info", "France", "fr", "https://www.francetvinfo.fr/monde.rss"),
     ("Libération", "France", "fr", "https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml"),
     ("Courrier international", "France", "fr", "https://www.courrierinternational.com/feed/all/rss.xml"),
-    ("Le Monde diplomatique", "France", "fr", "https://www.monde-diplomatique.fr/recents.xml"),
+    ("Le Monde diplomatique", "France", "fr", "https://www.monde-diplomatique.fr/spip.php?page=backend"),
     ("Mediapart", "France", "fr", "https://www.mediapart.fr/articles/feed"),
     ("RFI", "France", "fr", "https://www.rfi.fr/fr/rss"),
     ("France 24", "France", "fr", "https://www.france24.com/fr/rss"),
@@ -42,7 +42,7 @@ FLUX = [
     ("Süddeutsche Zeitung", "Allemagne", "de", "https://rss.sueddeutsche.de/rss/Politik"),
     ("El País", "Espagne", "es", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada"),
     ("Le Temps", "Suisse", "fr", "https://www.letemps.ch/articles.rss"),
-    ("Le Soir", "Belgique", "fr", "https://www.lesoir.be/rss/81853/cible_principale"),
+    ("RTBF", "Belgique", "fr", "https://rss.rtbf.be/article/rss/highlight_rtbf_info.xml"),
     ("Euronews", "Europe", "en", "https://www.euronews.com/rss"),
     # Amériques
     ("NPR", "États-Unis", "en", "https://feeds.npr.org/1004/rss.xml"),
@@ -53,9 +53,9 @@ FLUX = [
     ("The Hindu", "Inde", "en", "https://www.thehindu.com/news/international/feeder/default.rss"),
     ("South China Morning Post", "Hong Kong", "en", "https://www.scmp.com/rss/91/feed"),
     # Afrique, océan Indien
-    ("Mail & Guardian", "Afrique du Sud", "en", "https://mg.co.za/feed/"),
+    ("The Conversation Afrique", "Afrique", "fr", "https://theconversation.com/fr/topics/afrique-21016/articles.atom"),
     ("Jeune Afrique", "Afrique", "fr", "https://www.jeuneafrique.com/feed/"),
-    ("Mayotte la 1ère", "Mayotte", "fr", "https://la1ere.francetvinfo.fr/mayotte/rss"),
+    ("Le Journal de Mayotte", "Mayotte", "fr", "https://lejournaldemayotte.yt/feed/"),
     ("Clicanoo", "La Réunion", "fr", "https://www.clicanoo.re/rss"),
     # Défense
     ("Defense News", "États-Unis", "en", "https://www.defensenews.com/arc/outboundfeeds/rss/"),

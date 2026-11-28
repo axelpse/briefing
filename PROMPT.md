@@ -30,9 +30,9 @@ de pays différents, est solide ; un fait rapporté par un seul média reste à 
 - **France** : Le Monde, Libération, Mediapart, France Info, Courrier international, Le Monde diplomatique, RFI, France 24, Opex360 (défense).
 - **Agences** : AFP, Reuters, AP. Elles servent de socle factuel.
 - **Étranger** : BBC et The Guardian (Royaume-Uni), Deutsche Welle et Süddeutsche Zeitung (Allemagne), El País (Espagne),
-  Le Temps (Suisse), Le Soir (Belgique), Euronews, NPR (États-Unis), Radio-Canada, Al Jazeera (Qatar), NHK World (Japon),
-  The Hindu (Inde), South China Morning Post (Hong Kong), Mail & Guardian (Afrique du Sud), Jeune Afrique, Defense News.
-- **Proximité** : Mayotte la 1ère, Clicanoo (La Réunion), pour la partie « Et pour moi ? ».
+  Le Temps (Suisse), RTBF (Belgique), Euronews, NPR (États-Unis), Radio-Canada, Al Jazeera (Qatar), NHK World (Japon),
+  The Hindu (Inde), South China Morning Post (Hong Kong), Jeune Afrique, The Conversation Afrique, Defense News.
+- **Proximité** : Le Journal de Mayotte, Clicanoo (La Réunion), pour la partie « Et pour moi ? ».
 - **Contexte des fiches** : ONU, Banque mondiale, FMI, AIEA, SIPRI, IFRI, IRIS.
 
 Les articles en anglais, allemand, espagnol ou japonais sont **traduits en français** : titres de sources compris.
