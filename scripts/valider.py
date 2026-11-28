@@ -11,6 +11,7 @@ for k in ("economie", "defense"):
     if not 2 <= len(d.get(k, [])) <= 3: err.append(f"{k} : 2 ou 3 points")
 if len(d.get("a_surveiller", [])) < 2: err.append("à surveiller : 2 événements")
 ids = set()
+avert, toutes = [], []
 for sec in ("essentiel", "economie", "defense"):
     for it in d.get(sec, []):
         for f in ("id", "titre", "faits", "pourquoi"):
@@ -20,10 +21,23 @@ for sec in ("essentiel", "economie", "defense"):
         if sec == "essentiel" and not it.get("comprendre"): err.append(f"{it.get('id')} : fiche comprendre manquante")
         for s in it.get("sources", []):
             if not str(s.get("url", "")).startswith("https://"): err.append(f"{it.get('id')} : lien invalide")
-        if sec == "essentiel" and not it.get("sources"): err.append(f"{it.get('id')} : aucune source")
+        medias = {x.get("nom") for x in it.get("sources", [])}
+        pays = {x.get("pays") for x in it.get("sources", []) if x.get("pays")}
+        if sec == "essentiel" and len(medias) < 2: err.append(f"{it.get('id')} : au moins 2 médias différents requis")
+        if sec != "essentiel" and not medias: err.append(f"{it.get('id')} : aucune source")
+        mini = 3 if sec == "essentiel" else 2
+        if len(it.get("sources", [])) < mini or len(pays) < 2:
+            avert.append(f"{it.get('id')} : {len(it.get('sources', []))} source(s), {len(pays)} pays (objectif : {mini} sources, 2 pays)")
+        toutes += [x.get("nom") for x in it.get("sources", [])]
 mots = sum(len(str(it.get(f, "")).split()) for sec in ("essentiel", "economie", "defense") for it in d[sec] for f in ("titre", "faits", "pourquoi"))
 mots += sum(len((w.get("evenement", "") + " " + w.get("enjeu", "")).split()) for w in d["a_surveiller"])
 print(f"Mots dans le briefing : {mots}")
+if toutes:
+    from collections import Counter
+    top, n = Counter(toutes).most_common(1)[0]
+    print(f"{len(set(toutes))} médias cités ; le plus cité : {top} ({n}/{len(toutes)})")
+    if n / len(toutes) > 0.4: err.append(f"{top} représente plus de 40 % des sources : diversifie")
+if avert: print("AVERTISSEMENTS :\n- " + "\n- ".join(avert))
 if mots > 800: err.append("briefing trop long (> 800 mots)")
 if err:
     print("ERREURS :\n- " + "\n- ".join(err)); sys.exit(1)

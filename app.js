@@ -33,6 +33,8 @@ function allItems(day) {
   ];
 }
 
+const nbMedias = (item) => new Set((item.sources || []).map((s) => s.nom)).size;
+
 function card(item, date, n) {
   const hasFiche = !!item.comprendre;
   const tag = hasFiche ? "a" : "div";
@@ -43,6 +45,7 @@ function card(item, date, n) {
     <p>${esc(item.faits)}</p>
     ${item.pourquoi ? `<div class="why">🔎 <b>Pourquoi ça compte :</b> ${esc(item.pourquoi)}</div>` : ""}
     ${hasFiche ? `<span class="more">Comprendre →</span>` : ""}
+    ${nbMedias(item) ? `<span class="count">${nbMedias(item)} média${nbMedias(item) > 1 ? "s" : ""} croisé${nbMedias(item) > 1 ? "s" : ""}</span>` : ""}
   </${tag}>`;
 }
 
@@ -117,10 +120,17 @@ async function viewFiche(date, id) {
             .join("")}</ul></section>`
         : ""
     }
+    ${
+      (item.regards || []).length
+        ? `<section class="block"><h2>🌍 Regards croisés</h2><ul>${item.regards
+            .map((r) => `<li><b>${esc(r.media)}</b> : ${esc(r.angle)}</li>`)
+            .join("")}</ul></section>`
+        : ""
+    }
     <section class="block"><h2>📍 Et pour moi ?</h2><p>${esc(c.pour_moi)}</p></section>
     ${c.a_retenir ? `<section class="block"><h2>💡 À retenir</h2><p>${esc(c.a_retenir)}</p></section>` : ""}
     <section class="block sources"><h2>📰 Pour aller plus loin</h2><ul>${(item.sources || [])
-      .map((s) => `<li><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.nom)}${s.titre ? " : " + esc(s.titre) : ""}</a></li>`)
+      .map((s) => `<li><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.nom)}${s.pays ? " (" + esc(s.pays) + ")" : ""}${s.titre ? " : " + esc(s.titre) : ""}</a></li>`)
       .join("")}</ul></section>
   </article>`;
   window.scrollTo(0, 0);

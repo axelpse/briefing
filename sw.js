@@ -1,5 +1,5 @@
 // Service worker : l'app s'ouvre même hors connexion avec le dernier briefing lu.
-const VERSION = "v1";
+const VERSION = "v2";
 const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "icons/icon-192.png"];
 
 self.addEventListener("install", (e) => {
