@@ -25,6 +25,36 @@
       ],
       "comprendre": {
         "cest_quoi": "L'Espagne, 4e économie de la zone euro, est gouvernée depuis 2018 par le socialiste Pedro Sánchez, qui s'est maintenu en 2023 grâce à une coalition fragile avec la gauche radicale et des partis régionalistes catalans et basques. Face à lui, le Parti populaire (PP) d'Alberto Núñez Feijóo, la droite classique, et Vox, parti d'extrême droite fondé en 2013, nationaliste et anti-immigration. Le Parlement compte 350 députés : sans majorité nette, tout se joue dans les alliances.",
+        "racines": {
+          "origines": "L'Espagne a vécu près de quarante ans de dictature sous Francisco Franco, vainqueur de la guerre civile (1936-1939). La transition démocratique s'est faite par consensus, et l'extrême droite est longtemps restée marginale, jusqu'à l'apparition de Vox. Le pays est aussi traversé par des tensions régionales fortes, en Catalogne et au Pays basque, qui pèsent sur chaque coalition.",
+          "dates_cles": [
+            {
+              "date": "1939",
+              "fait": "Fin de la guerre civile, début de la dictature de Franco"
+            },
+            {
+              "date": "1975",
+              "fait": "Mort de Franco, début de la transition démocratique"
+            },
+            {
+              "date": "2013",
+              "fait": "Création de Vox"
+            },
+            {
+              "date": "2018",
+              "fait": "Pedro Sánchez arrive au pouvoir par une motion de censure"
+            },
+            {
+              "date": "2023",
+              "fait": "Sánchez se maintient grâce aux indépendantistes catalans"
+            },
+            {
+              "date": "29 nov. 2026",
+              "fait": "Législatives anticipées"
+            }
+          ],
+          "precedent": "Au Portugal voisin, l'extrême droite Chega est devenue en 2025 la deuxième force du Parlement, sans entrer au gouvernement. En Espagne, la différence est que le PP a déjà gouverné des régions avec Vox : l'alliance nationale serait la suite logique, plus un tabou."
+        },
         "pourquoi_maintenant": "Le scrutin est anticipé : il n'était prévu qu'à l'été 2027. Sánchez est fragilisé par des affaires politico-judiciaires dans son entourage et par la crise du logement. L'immigration, dont l'arrivée massive de migrants à Ceuta, est devenue un thème central de la campagne.",
         "gagnants": [
           "Vox : il pourrait devenir faiseur de rois et entrer au gouvernement",
@@ -112,6 +142,32 @@
       ],
       "comprendre": {
         "cest_quoi": "Taïwan, île de 23 millions d'habitants à 180 km des côtes chinoises, se gouverne seule depuis 1949, mais Pékin la considère comme une province à « réunifier », par la force si nécessaire. Deux grands partis s'opposent : le DPP, attaché à l'identité taïwanaise et méfiant envers Pékin, et le KMT, l'ancien parti nationaliste, partisan du dialogue avec la Chine. Taïwan produit l'essentiel des puces électroniques les plus avancées du monde.",
+        "racines": {
+          "origines": "En 1949, battus par les communistes de Mao dans la guerre civile chinoise, les nationalistes du Kuomintang se replient sur Taïwan et y installent leur gouvernement. Les deux rives revendiquent alors chacune d'être « la » Chine. Taïwan, longtemps dictature du KMT, s'est démocratisée dans les années 1990, et une identité taïwanaise distincte s'est affirmée, portée par le DPP.",
+          "dates_cles": [
+            {
+              "date": "1949",
+              "fait": "Le Kuomintang se replie à Taïwan après sa défaite face à Mao"
+            },
+            {
+              "date": "1971",
+              "fait": "L'ONU reconnaît Pékin à la place de Taipei"
+            },
+            {
+              "date": "1987",
+              "fait": "Fin de la loi martiale à Taïwan"
+            },
+            {
+              "date": "1996",
+              "fait": "Première élection présidentielle au suffrage direct"
+            },
+            {
+              "date": "2024",
+              "fait": "Élection de Lai Ching-te (DPP)"
+            }
+          ],
+          "precedent": "En 2018, le KMT avait largement gagné les élections locales, avant que le DPP ne remporte la présidentielle de 2020. Les scrutins locaux ne prédisent donc pas toujours le national ; cette fois, la dynamique est inverse, à l'avantage du parti au pouvoir."
+        },
         "pourquoi_maintenant": "Les élections locales ont lieu tous les quatre ans et servent de baromètre national. Celles-ci tombent à 14 mois de la présidentielle, alors que l'armée chinoise teste de nouvelles tactiques de débarquement sur ses côtes, selon The Hindu.",
         "gagnants": [
           "Le DPP : il double presque le nombre de collectivités qu'il dirige",
@@ -197,6 +253,32 @@
       ],
       "comprendre": {
         "cest_quoi": "Depuis le 28 février 2026, les États-Unis et Israël sont en guerre contre l'Iran. L'Iran a répondu en bloquant le détroit d'Ormuz, passage de 50 km de large entre l'Iran et Oman par où transitait environ un cinquième du pétrole mondial. Les États-Unis, eux, imposent un blocus naval des ports iraniens pour empêcher Téhéran d'exporter son pétrole.",
+        "racines": {
+          "origines": "Depuis la révolution islamique de 1979 et la prise d'otages de l'ambassade américaine, l'Iran et les États-Unis sont ennemis. Le programme nucléaire iranien, soupçonné de viser la bombe, a entraîné des décennies de sanctions. Le détroit d'Ormuz est l'arme principale de Téhéran : il peut menacer d'y couper une grande partie du pétrole mondial.",
+          "dates_cles": [
+            {
+              "date": "1979",
+              "fait": "Révolution islamique en Iran"
+            },
+            {
+              "date": "1987-1988",
+              "fait": "« Guerre des pétroliers » dans le Golfe, la marine américaine escorte les navires"
+            },
+            {
+              "date": "2015",
+              "fait": "Accord sur le nucléaire iranien"
+            },
+            {
+              "date": "2018",
+              "fait": "Retrait américain de l'accord sous Trump"
+            },
+            {
+              "date": "28 fév. 2026",
+              "fait": "Début de la guerre américano-israélienne contre l'Iran"
+            }
+          ],
+          "precedent": "Pendant la guerre Iran-Irak, en 1987-1988, la « guerre des pétroliers » avait déjà vu la marine américaine affronter l'Iran dans le Golfe. Mais Ormuz n'avait jamais été fermé durablement ; aujourd'hui, le blocage et le blocus durent depuis des mois."
+        },
         "pourquoi_maintenant": "Les combats directs ont baissé d'intensité, mais la guerre économique continue : chaque navire qui tente de passer devient un test. En Israël, Nétanyahou est en passe d'être remplacé par une coalition menée par Gadi Eisenkot et chercherait à relancer le conflit, selon Haaretz.",
         "gagnants": [
           "Les pays producteurs hors du Golfe (États-Unis, Norvège, Brésil) : ils vendent leur pétrole plus cher",
@@ -283,6 +365,32 @@
       ],
       "comprendre": {
         "cest_quoi": "Gaza est une bande de terre de 365 km², où vivent environ deux millions de Palestiniens. Depuis l'attaque du Hamas contre Israël le 7 octobre 2023, l'armée israélienne y mène une guerre qui a détruit la majeure partie du territoire. MSF, ONG médicale française fondée en 1971, y fait partie des derniers acteurs de santé encore actifs. Le droit international humanitaire protège les soignants et les structures médicales.",
+        "racines": {
+          "origines": "Le conflit israélo-palestinien remonte à la création d'Israël en 1948 et à l'exode de centaines de milliers de Palestiniens. Gaza, occupée par Israël en 1967, a été évacuée par ses colons en 2005, puis contrôlée par le Hamas à partir de 2007, sous blocus israélien et égyptien.",
+          "dates_cles": [
+            {
+              "date": "1948",
+              "fait": "Création d'Israël et exode palestinien (Nakba)"
+            },
+            {
+              "date": "1967",
+              "fait": "Israël occupe Gaza et la Cisjordanie"
+            },
+            {
+              "date": "2005",
+              "fait": "Retrait israélien de Gaza"
+            },
+            {
+              "date": "2007",
+              "fait": "Le Hamas prend le contrôle de Gaza"
+            },
+            {
+              "date": "7 oct. 2023",
+              "fait": "Attaque du Hamas, début de la guerre"
+            }
+          ],
+          "precedent": "En 2015, une frappe américaine sur un hôpital de MSF à Kunduz, en Afghanistan, avait tué 42 personnes et provoqué une enquête et des excuses de Washington. À Gaza, les frappes sur des soignants se répètent sans que les enquêtes n'aboutissent."
+        },
         "pourquoi_maintenant": "La frappe survient alors qu'Israël traverse une crise politique : Nétanyahou pourrait être remplacé par une coalition de Gadi Eisenkot, et des juges ont appelé à abandonner les poursuites pour corruption contre lui (The Guardian). Dans le même temps, la rapporteuse de l'ONU pour les Palestiniens, Francesca Albanese, a été refoulée par le Costa Rica.",
         "gagnants": [
           "Le Hamas sur le plan de la communication : chaque victime civile nourrit le rejet d'Israël",
@@ -369,6 +477,32 @@
       ],
       "comprendre": {
         "cest_quoi": "La Russie a envahi l'Ukraine en février 2022. Faute de pouvoir rivaliser en hommes, l'Ukraine a misé sur les drones, aériens et navals, fabriqués en masse et à bas coût. Ces derniers mois, elle frappe des cargos russes qui transportent des armes, en mer Baltique et jusque dans un port libyen. La Russie, elle, est présente en Libye depuis plusieurs années, notamment via ses anciens groupes Wagner.",
+        "racines": {
+          "origines": "L'Ukraine, indépendante depuis 1991 à la chute de l'URSS, est déchirée entre l'attraction européenne et la volonté russe de la garder dans son orbite. Après la révolution de Maïdan, la Russie annexe la Crimée en 2014, puis lance l'invasion de 2022. La mer Noire, puis toutes les routes maritimes russes, sont devenues un front.",
+          "dates_cles": [
+            {
+              "date": "1991",
+              "fait": "Indépendance de l'Ukraine"
+            },
+            {
+              "date": "2014",
+              "fait": "Annexion de la Crimée par la Russie"
+            },
+            {
+              "date": "2022",
+              "fait": "Invasion russe à grande échelle"
+            },
+            {
+              "date": "2022",
+              "fait": "Naufrage du croiseur russe Moskva en mer Noire"
+            },
+            {
+              "date": "22 nov. 2026",
+              "fait": "Un navire russe coulé, la flottille vers la Libye fait demi-tour (selon Reuters)"
+            }
+          ],
+          "precedent": "En 2022, l'Ukraine, presque sans marine, avait coulé le croiseur Moskva et repoussé la flotte russe de la mer Noire. Elle applique désormais la même stratégie de drones bon marché, mais beaucoup plus loin, jusqu'en Méditerranée."
+        },
         "pourquoi_maintenant": "L'hiver approche et la Russie frappe les infrastructures ukrainiennes ; Kiev répond par des attaques massives sur le sol russe. Washington pousse à un accord de paix, et Zelensky reproche aux États-Unis de ne pas faire assez pression sur Moscou.",
         "gagnants": [
           "L'industrie ukrainienne des drones, devenue une référence mondiale (un laser développé par une entreprise privée aurait abattu pour la première fois un drone russe à réaction)",
@@ -625,6 +759,23 @@
         }
       ],
       "non_confirme": "Jeune Afrique rapporte que l'Algérie dénonce une alliance entre les indépendantistes touareg du FLA et le JNIM."
+    }
+  ],
+  "signaux_faibles": [
+    {
+      "id": "aiea-russe",
+      "titre": "AIEA : un haut responsable russe nommé à un poste clé",
+      "faits": "Selon El País, le directeur de l'Agence internationale de l'énergie atomique (AIEA), Rafael Grossi, a nommé le Russe Alexeï Ferapontov à la tête d'un département important de l'agence.",
+      "pourquoi": "L'AIEA surveille la centrale ukrainienne de Zaporijjia et le nucléaire iranien : sa neutralité compte.",
+      "non_confirme": "Seul El País rapporte cette nomination, qu'il présente comme un camouflet pour l'Ukraine et l'UE, alors que Grossi brigue la tête de l'ONU.",
+      "sources": [
+        {
+          "nom": "El País",
+          "pays": "Espagne",
+          "titre": "Le directeur de l'agence nucléaire de l'ONU nomme un haut responsable de Poutine à la tête d'un département clé",
+          "url": "https://elpais.com/internacional/2026-11-28/el-director-de-la-agencia-nuclear-de-la-onu-designa-a-un-alto-cargo-de-putin-para-dirigir-un-departamento-clave-de-la-organizacion.html"
+        }
+      ]
     }
   ],
   "a_surveiller": [
