@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "collecte": "2026-11-28T16:31:58.508201+00:00",
+ "collecte": "2026-11-28T16:33:28.392147+00:00",
  "bilan": [
   {
    "media": "Le Monde",
@@ -34,9 +34,9 @@
   },
   {
    "media": "Le Monde diplomatique",
-   "url": "https://www.monde-diplomatique.fr/recents.xml",
-   "articles": 0,
-   "erreur": "HTTP Error 404: Not Found"
+   "url": "https://www.monde-diplomatique.fr/spip.php?page=backend",
+   "articles": 3,
+   "erreur": null
   },
   {
    "media": "Mediapart",
@@ -129,10 +129,10 @@
    "erreur": null
   },
   {
-   "media": "Le Soir",
-   "url": "https://www.lesoir.be/rss/81853/cible_principale",
-   "articles": 0,
-   "erreur": "HTTP Error 403: Forbidden"
+   "media": "RTBF",
+   "url": "https://rss.rtbf.be/article/rss/highlight_rtbf_info.xml",
+   "articles": 16,
+   "erreur": null
   },
   {
    "media": "Euronews",
@@ -177,8 +177,8 @@
    "erreur": null
   },
   {
-   "media": "Mail & Guardian",
-   "url": "https://mg.co.za/feed/",
+   "media": "The Conversation Afrique",
+   "url": "https://theconversation.com/fr/topics/afrique-21016/articles.atom",
    "articles": 0,
    "erreur": "HTTP Error 404: Not Found"
   },
@@ -189,10 +189,10 @@
    "erreur": null
   },
   {
-   "media": "Mayotte la 1ère",
-   "url": "https://la1ere.francetvinfo.fr/mayotte/rss",
-   "articles": 0,
-   "erreur": "syntax error: line 1, column 0"
+   "media": "Le Journal de Mayotte",
+   "url": "https://lejournaldemayotte.yt/feed/",
+   "articles": 5,
+   "erreur": null
   },
   {
    "media": "Clicanoo",
@@ -1287,6 +1287,33 @@
    "resume": "Les principales actualités de ces dernières heures vues par la presse internationale.",
    "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-note-de-la-france-nvidia-en-chine-macron-contre-le-bresil-et-proces-au-kenya-les-informations-de-la-nuit_290964",
    "date": "2026-11-28T05:50:01+01:00"
+  },
+  {
+   "media": "Le Monde diplomatique",
+   "pays": "France",
+   "langue": "fr",
+   "titre": "Revista de ciencias sociales",
+   "resume": "Un article consacré au cyberactivisme en Amérique latine, notamment au sein des coalitions militantes mobilisées contre les projets extractivistes et les entreprises de destruction socio-environnementale. (Vol. 39, n° 59, juillet-décembre, semestriel, gratuit en ligne. – Montevideo, Uruguay.) - R / Internet , Mouvement de contestation , Amérique latine",
+   "url": "https://www.monde-diplomatique.fr/revues/revistacienciassociales",
+   "date": "2026-11-27T14:31:46+00:00"
+  },
+  {
+   "media": "Le Monde diplomatique",
+   "pays": "France",
+   "langue": "fr",
+   "titre": "L'Envol",
+   "resume": "Le journal de la fédération des œuvres laïques de l'Ardèche revient sur l'inscription de la laïcité dans la Constitution de 1946 à l'occasion du consensus républicain de l'après-guerre. À signaler également un article d'Henri Peña-Ruiz sur les deux sens du mot « culture ». (N° 755, novembre, mensuel, 4 euros. – Privas) - E / Laïcité , Droit , Culture",
+   "url": "https://www.monde-diplomatique.fr/revues/envol",
+   "date": "2026-11-27T14:29:53+00:00"
+  },
+  {
+   "media": "Le Monde diplomatique",
+   "pays": "France",
+   "langue": "fr",
+   "titre": "Kometa",
+   "resume": "La musique peut-elle être un contre-pouvoir ? De l'Iran au Mexique, des zazous à Bob Dylan en passant par un hommage photographique aux free parties, le dossier propose quelques exemples. Mohamed Mbougar Sarr fête la grande auteure brésilienne Clarice Lispector, et c'est toujours nécessaire. (N° 14, octobre, bimestriel, 23 euros. – Paris.) - K / Iran , Mexique , Photographie , Musique , focus_revu",
+   "url": "https://www.monde-diplomatique.fr/revues/kometa",
+   "date": "2026-11-27T13:56:40+00:00"
   },
   {
    "media": "Mediapart",
@@ -2813,15 +2840,6 @@
    "media": "AFP",
    "pays": "International",
    "langue": "fr",
-   "titre": "Australie: les conservateurs remporte l'État de Victoria détenu par les travaillistes depuis 12 ans - tv5monde",
-   "resume": "Australie: les conservateurs remporte l'État de Victoria détenu par les travaillistes depuis 12 ans tv5monde",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbXNycEZyTlRSVTFjamRFVDVYZHBoeFluR0ptdEdhY3JKTUpSOXhJM3V1dDQ1enVNNlBFMmVGLVZDcjU3Wmx0aFlrMDlBMEdsaEhiU1lOdURhN3RZWjlvbFdwV2xidlE2ZjFGLVB0cXc0M003R21KOERCekpqTG45Wk5XV3pFcVBzRDdxTVBzV25icVNiZDZ6TGNiNlB0N3UzSVZDUHpMNU1femJieklVTmk3TkNMdFVuNEtkN2cxdFEzVGVOWllxRHhaUmtsQjBkRk1YaUswNWJTV1Q4ZmxYNl9wUUpzdjZwVjJFaA?oc=5",
-   "date": "2026-11-27T23:02:00+00:00"
-  },
-  {
-   "media": "AFP",
-   "pays": "International",
-   "langue": "fr",
    "titre": "La Corée du Sud surveille les signes d'une éventuelle visite de Kim Jong-un en Chine - Le Figaro",
    "resume": "La Corée du Sud surveille les signes d'une éventuelle visite de Kim Jong-un en Chine Le Figaro",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc3J6RnhzRk5nS3dhbTNkcU1NS1pVTGFyVHZ3REpUTk01TUppUVI2SGVRQmI3TzUwQTdoeWU1cUhkY252Yy1fWmVUTWs5dV91dHhyVmRQcVVyZzl1TVViYWtuMHNXVFYwY1dYZDhmWmo3SHNnN1ZGRFpMY0ZHVzJYTXZjZDN0bXl0TXpHcFJ0aFI2WUQ2a3h6QnZRTFVLcGdsYzhaem1QbFUtVnpxSDVmQzBMMjNJYzFOdWZJRjMzZzF3Q3NrNkRjemlLTQ?oc=5",
@@ -2831,28 +2849,19 @@
    "media": "AFP",
    "pays": "International",
    "langue": "fr",
+   "titre": "Australie: les conservateurs remporte l'État de Victoria détenu par les travaillistes depuis 12 ans - tv5monde",
+   "resume": "Australie: les conservateurs remporte l'État de Victoria détenu par les travaillistes depuis 12 ans tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbXNycEZyTlRSVTFjamRFVDVYZHBoeFluR0ptdEdhY3JKTUpSOXhJM3V1dDQ1enVNNlBFMmVGLVZDcjU3Wmx0aFlrMDlBMEdsaEhiU1lOdURhN3RZWjlvbFdwV2xidlE2ZjFGLVB0cXc0M003R21KOERCekpqTG45Wk5XV3pFcVBzRDdxTVBzV25icVNiZDZ6TGNiNlB0N3UzSVZDUHpMNU1femJieklVTmk3TkNMdFVuNEtkN2cxdFEzVGVOWllxRHhaUmtsQjBkRk1YaUswNWJTV1Q4ZmxYNl9wUUpzdjZwVjJFaA?oc=5",
+   "date": "2026-11-27T23:02:00+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
    "titre": "Espagne : Sanchez joue son va-tout pour déjouer une victoire de l'opposition aux législatives - tv5monde",
    "resume": "Espagne : Sanchez joue son va-tout pour déjouer une victoire de l'opposition aux législatives tv5monde",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMnBqMmY4aUV3cGtpZFo0Uks1RExXdXdHbjIzOEZWZk5DUi1uVGsxVW5iZzBrZ3pQYTdkbm0wVXQwM0xkT3diOVJtcHk3aVZPRW4wWmNnN1pJN2RObklnX0pYU0dEZDhTZHhiSVVwOVEyRUZEbG10dVlQdFVQem9MMzBNNFNXU2dTLUZxOF9SMGpfZGxTNVZqT21jTnRUSlIzWEJpS1dPLVBUd1dMakt3UmxjX2pXLVExQjVGTE13d2wtR2tVMDdYNnJGMFdOWjZhZjFWN2Zlb3c1V0gzTUE?oc=5",
    "date": "2026-11-27T21:42:01+00:00"
-  },
-  {
-   "media": "AFP",
-   "pays": "International",
-   "langue": "fr",
-   "titre": "La rapporteure de l'ONU pour les Palestiniens, refoulée par le Costa Rica, attendue au Mexique - Boursorama",
-   "resume": "La rapporteure de l'ONU pour les Palestiniens, refoulée par le Costa Rica, attendue au Mexique Boursorama",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPc2llX1NqNndjQlJDTXZkQTRWVzZZdUMtQWpwSjFyc2NWZUVzMWl6VE0yOVhmY1N2Vm1zVWljb1BoLTUzamNIem44WkR4dk5uQllUbXBjaTVBeFhFWTJlS2xhWFc4cWVLTG10TzkyWmJYaTdBbDgxZ05sbERzX1hiSDREUzRESm5FeXU0NC1FTUZsX3JSbXZEdS0xXzVOUzVXR1QwZUlSdDRLcGVZRGFLbDdwUXlCTndWV2VqVnBzZGtRWVI3cS1wT0Y2V3psekhyRG9RSmlfVzI3Rm96ajhNVDY3VXdCWGZQMHdrTTYyazZLNFJzc1dDMFFTQmh5LW9FRzlSMFZHdEdVZVVXQXlMQldmMTlXMDjSAZcCQVVfeXFMT3NpZV9TajZ3Y0JSQ012ZEE0Vlc2WXVDLUFqcEoxcnNjVmVFczFpelRNMjlYZmNTdlZtc1VpY29QaC01M2pjSHpuOFpEeHZObkJZVG1wY2k1QXhYRVkyZUtsYVhXOHFlS0xtdE85MlpiWGk3QWw4MWdObGxEc19YYkg0RFM0REpuRXl1NDQtRU1GbF9yUm12RHUtMV81TlM1V0dUMGVJUnQ0S3BlWURhS2w3cFF5Qk53VldlalZwc2RrUVlSN3EtcE9GNld6bHpIckRvUUppX1cyN0Zvemo4TVQ2N1V3QlhmUDB3a002Mms2SzRSc3NXQzBRU0JoeS1vRUc5UjBWR3RHVWVVV0F5TEJXZjE5VzA4?oc=5",
-   "date": "2026-11-28T03:41:21+00:00"
-  },
-  {
-   "media": "AFP",
-   "pays": "International",
-   "langue": "fr",
-   "titre": "Guerre en Ukraine : la Russie annonce l’interception de plus de 1 200 drones ukrainiens - Le Figaro",
-   "resume": "Guerre en Ukraine : la Russie annonce l’interception de plus de 1 200 drones ukrainiens Le Figaro",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOano2UEV2VW5LM1E3R1Y0bUItenNTZHRPX1RUQnpNalBtTWt5X0pXYWZQNENWamZ1TWFyZ3RKaGtFT1RxM1dEUnV5d0M2b1Q1bmFYZ1VoUXFpUlhfUTdDdlhBT0VYaDQ0QldtSkxLSEx6cXhuX3M1blNkUTJhWmlTYW1Xa0VtdHFOQmRYWE1lZHNIU2RNeGFMd18xdmtBUFBOR3FXM2ViYTlMajZiRFE3NTBqMndFNXpRaHhLeUFyNl8xNkZBN2ZSenFmNC1KUzdycTdGWGNUWQ?oc=5",
-   "date": "2026-11-28T05:18:55+00:00"
   },
   {
    "media": "AFP",
@@ -2943,6 +2952,24 @@
    "resume": "Dix élèves tués par une explosion accidentelle près d'une école en Afghanistan TVA Nouvelles",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTFVvb2p5N1BRNzAwbm9EWDdXRDRWYU9PWDBkS181UWlud3hFUGdvVjdYZFpZSzJ4b19JSFNXemM2UkFXOUszU213cjV2blVMRWl6X0sxcU9vTjVGMGFpZktrVkQybGFhNkpodnY5SlhMXzZ3N3dNOTZJa2tUdnRrMnAzSU9BM2FxWmlJZDRxeVFwM0l0Y1BSUEVrYUpxYlU3TW5VVXFHVHFhWGlrVGJyeGZtUFc4dTA?oc=5",
    "date": "2026-11-28T15:18:05+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "La délicate question des études au Royaume-Uni - Lequotidien",
+   "resume": "La délicate question des études au Royaume-Uni Lequotidien",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZzdwRHZqRVU0VUxCTERBRmdEcUlFc3gtV3NMVk5OLW94UjJoRGd0ZGxpY3lRVXE2VEpIa0s5Z2c1T1pXZElwNGtWcDVNQlpBODl4bDE0TXB5dl9sWjlrY1g4SU5oSURWbVVuQ2tlbnBjcTdKeDJ0aXZwVk5sZVFZaTZwSEYwLTctN2JJeGxIRG0?oc=5",
+   "date": "2026-11-27T16:39:30+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "La coalition anti-houthie dit avoir abattu deux missiles visant l'Arabie saoudite - TVA Nouvelles",
+   "resume": "La coalition anti-houthie dit avoir abattu deux missiles visant l'Arabie saoudite TVA Nouvelles",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcDBoQXBqMGtubE1ZZ3l0dFA4My1jTDkzd2lFRGdaRnFUNnM4UTk2amRLYVMyXzhzdTVieVBnUWdNSEpsQk45OHlOOHpCOFo3N25hSHZvaXI4QnlOMWVWWllKVThhRUhuOE55NGYzc2hHV3FJNGJteC1ZOGVTVnZKNmVuQjdTMWlLaS1rQkV3bkZDb0U4QVJIcWhha2dsMjljUVVBcWxEVU9MZ2JMaTJ6UXg2SDBnUVFWYk0w?oc=5",
+   "date": "2026-11-28T12:01:12+00:00"
   },
   {
    "media": "BBC",
@@ -4095,6 +4122,150 @@
    "resume": "CHRONIQUE. La session d’hiver des Chambres fédérales s’ouvre lundi à Berne. Au programme, les bilatérales III, un budget refusé en commission et le financement de l’armée, autant de dossiers explosifs. Sans oublier l’élection, dans une ambiance électrique, du successeur de Guy Parmelin… La session d’hiver, c’est celle que je préfère. A l’extérieur, Berne s’illumine de guirlandes, sent le vin chaud",
    "url": "https://www.letemps.ch/opinions/chroniques/parmelin-bilaterales-et-budget-sous-le-sapin-le-parlement-au-bord-de-la-crise-de-nerfs",
    "date": "2026-11-28T07:05:17+01:00"
+  },
+  {
+   "media": "RTBF",
+   "pays": "Belgique",
+   "langue": "fr",
+   "titre": "Budget fédéral : réaliser 14 milliards d’efforts rapprocherait-il la Belgique des exigences européennes ?",
+   "resume": "Après des mois à marteler l’importance de réduire le déficit budgétaire de 10 milliards d’euros sans y parvenir,...",
+   "url": "https://www.rtbf.be/article/budget-federal-realiser-14-milliards-d-efforts-rapprocherait-il-la-belgique-des-exigences-europeennes-11822187",
+   "date": "2026-11-28T15:16:20+01:00"
+  },
+  {
+   "media": "RTBF",
+   "pays": "Belgique",
+   "langue": "fr",
+   "titre": "Environ 4,4% d'indexation automatique en janvier : comment l'indexation plafonnée s'appliquera à votre salaire ?",
+   "resume": "La prochaine indexation automatique des salaires prévue pour le 1er janvier prochain sera plafonnée pour la première fois...",
+   "url": "https://www.rtbf.be/article/environ-4-4-d-indexation-automatique-en-janvier-comment-l-indexation-plafonnee-s-appliquera-a-votre-salaire-11822159",
+   "date": "2026-11-28T13:12:00+01:00"
+  },
+  {
+   "media": "RTBF",
+   "pays": "Belgique",
+   "langue": "fr",
+   "titre": "Le panda géant Ran Ran a atterri à Brussels Airport, direction Pairi Daiza",
+   "resume": "Ran Ran est arrivée en Belgique. La panda géante, née le 31 mai 2017, a atterri ce samedi 28 novembre vers 12h30 à...",
+   "url": "https://www.rtbf.be/article/le-panda-geant-ran-ran-a-atterri-a-brussels-airport-direction-pairi-daiza-11822560",
+   "date": "2026-11-28T16:38:10+01:00"
+  },
+  {
+   "media": "RTBF",
+   "pays": "Belgique",
+   "langue": "fr",
+   "titre": "Le Pacte social de 1944 : comment des rendez-vous secrets sous l’occupation ont jeté les bases de la sécurité sociale en Belgique",
+   "resume": "En septembre 1944, alors que la Belgique est en passe d’être libérée, le Premier ministre Hubert Pierlot rentre de...",
+   "url": "https://www.rtbf.be/article/le-pacte-social-de-1944-comment-des-rendez-vous-secrets-sous-l-occupation-ont-jete-les-bases-de-la-securite-sociale-en-belgique-11822112",
+   "date": "2026-11-28T07:45:15+01:00"
+  },
+  {
+   "media": "RTBF",
+   "pays": "Belgique",
+   "langue": "fr",
+   "titre": "Vooruit fait tanguer l'Arizona : les partis qui font tomber un gouvernement le paient-ils aux élections qui suivent ?",
+   "resume": "Débrancher un gouvernement, c’est toujours risqué. L’histoire récente de la Belgique démontre que les partis qui ont...",
+   "url": "https://www.rtbf.be/article/vooruit-fait-tanguer-l-arizona-les-partis-qui-font-tomber-un-gouvernement-le-paient-ils-aux-elections-qui-suivent-11822048",
+   "date": "2026-11-28T06:30:00+01:00"
+  },
+  {
+   "media": "RTBF",
+   "pays": "Belgique",
+   "langue": "fr",
+   "titre": "Vox bientôt au pouvoir en Espagne ? La progression de l’extrême droite en Europe depuis 20 ans en cartes et en graphiques",
+   "resume": "La carte parle d’elle-même. En passant de 2000 à 2026 (cliquez sur le bouton ci-dessous), elle devient largement plus...",
+   "url": "https://www.rtbf.be/article/vox-bientot-au-pouvoir-en-espagne-la-progression-de-l-extreme-droite-en-europe-depuis-20-ans-en-cartes-et-en-graphiques-11821716",
+   "date": "2026-11-28T07:34:57+01:00"
+  },
+  {
+   "media": "RTBF",
+   "pays": "Belgique",
+   "langue": "fr",
+   "titre": "Chantier du data center interrompu à Aiseau-Presles : Google se justifie",
+   "resume": "La première réaction était laconique : \"nous nous engageons à entretenir un dialogue ouvert et collaboratif avec le...",
+   "url": "https://www.rtbf.be/article/chantier-du-data-center-interrompu-a-aiseau-presles-google-se-justifie-11822574",
+   "date": "2026-11-28T12:01:13+01:00"
+  },
+  {
+   "media": "RTBF",
+   "pays": "Belgique",
+   "langue": "fr",
+   "titre": "\"Refus. Cause: VIH\": Mike, victime de discrimination, témoigne",
+   "resume": "\"Refus. Cause : VIH.\" Trois mots qui ont profondément marqué Mike, 41 ans, consultant indépendant en architecture....",
+   "url": "https://www.rtbf.be/article/refus-cause-vih-mike-victime-de-discrimination-temoigne-11821486",
+   "date": "2026-11-28T09:00:00+01:00"
+  },
+  {
+   "media": "RTBF",
+   "pays": "Belgique",
+   "langue": "fr",
+   "titre": "Un protocole d'accord social approuvé par les travailleurs d'UPS, les colis bloqués vont être libérés",
+   "resume": "Les travailleurs et la direction de l'entreprise de courrier UPS se sont accordés sur un protocole d'accord social vendredi...",
+   "url": "https://www.rtbf.be/article/un-protocole-d-accord-social-approuve-par-les-travailleurs-d-ups-les-colis-bloques-vont-etre-liberes-11822569",
+   "date": "2026-11-28T10:15:16+01:00"
+  },
+  {
+   "media": "RTBF",
+   "pays": "Belgique",
+   "langue": "fr",
+   "titre": "Élections législatives en Espagne ce dimanche : quels sont les enjeux ?",
+   "resume": "À 48 heures de l'ouverture des bureaux de vote, les sondages ne sont pas favorables au Premier ministre sortant, Pedro...",
+   "url": "https://www.rtbf.be/article/elections-legislatives-en-espagne-ce-dimanche-quels-sont-les-enjeux-11822028",
+   "date": "2026-11-27T11:46:53+01:00"
+  },
+  {
+   "media": "RTBF",
+   "pays": "Belgique",
+   "langue": "fr",
+   "titre": "L’autrice Laure Adler : \"Qui s’étonne que Jordan Bardella ait été et soit encore antisémite ?\"",
+   "resume": "Pascale Claude : Adler, c’est votre vrai nom ? Laure Adler : Non, ce n’est pas mon vrai nom. C’est le nom de mon...",
+   "url": "https://www.rtbf.be/article/l-autrice-laure-adler-qui-s-etonne-que-jordan-bardella-ait-ete-et-soit-encore-antisemite-11822267",
+   "date": "2026-11-28T10:00:00+01:00"
+  },
+  {
+   "media": "RTBF",
+   "pays": "Belgique",
+   "langue": "fr",
+   "titre": "\"Chaque voix compte, et après ?\" : pourquoi DéFI n’est-il pas invité à la RTBF ?",
+   "resume": "Le principe de cette nouvelle émission ? Deux ans après les élections de 2024, des jeunes qui votaient alors pour la...",
+   "url": "https://www.rtbf.be/article/chaque-voix-compte-et-apres-pourquoi-defi-n-est-il-pas-invite-a-la-rtbf-11822042",
+   "date": "2026-11-27T16:39:15+01:00"
+  },
+  {
+   "media": "RTBF",
+   "pays": "Belgique",
+   "langue": "fr",
+   "titre": "Espagne : donner la parole à l’extrême droite ? Une journaliste se questionne sur la neutralité du service public et suscite la polémique",
+   "resume": "\"L’extrême droite a-t-elle sa place à la télévision publique ? Peut-elle être neutre si elle a le devoir de...",
+   "url": "https://www.rtbf.be/article/espagne-donner-la-parole-a-l-extreme-droite-une-journaliste-se-questionne-sur-la-neutralite-du-service-public-et-suscite-la-polemique-11822015",
+   "date": "2026-11-27T15:00:00+01:00"
+  },
+  {
+   "media": "RTBF",
+   "pays": "Belgique",
+   "langue": "fr",
+   "titre": "Pascale Clark à Flavie Flament : \"Du chanteur, de ses proches, vous avez essuyé les contre récits\"",
+   "resume": "Chère Flavie Flament, Il nous faut tous trouver les mots, c’est l’histoire d’une vie n’est-ce pas ? Pour chacun,...",
+   "url": "https://www.rtbf.be/article/pascale-clark-a-flavie-flament-du-chanteur-de-ses-proches-vous-avez-essuye-les-contre-recits-11822253",
+   "date": "2026-11-28T11:00:00+01:00"
+  },
+  {
+   "media": "RTBF",
+   "pays": "Belgique",
+   "langue": "fr",
+   "titre": "10.000 paiements par minute : le Black Friday 2026 a battu le record du nombre de paiements en une journée",
+   "resume": "Le record du nombre de paiements réalisés en Belgique en une seule journée a été battu vendredi, avec un total de 16,7...",
+   "url": "https://www.rtbf.be/article/10-000-paiements-par-minute-le-black-friday-2026-a-battu-le-record-du-nombre-de-paiements-en-une-journee-11822565",
+   "date": "2026-11-28T10:10:15+01:00"
+  },
+  {
+   "media": "RTBF",
+   "pays": "Belgique",
+   "langue": "fr",
+   "titre": "Une étude de la Fondation Roi Baudouin suggère une journée scolaire en maternelle et primaire de 8h30 à 16h30",
+   "resume": "Le processus a été lancé en 2020 et a débouché sur deux études : l’une sur les pratiques de terrain existantes,...",
+   "url": "https://www.rtbf.be/article/une-etude-de-la-fondation-roi-baudouin-suggere-une-journee-scolaire-en-maternelle-et-primaire-de-8h30-a-16h30-11822402",
+   "date": "2026-11-28T09:34:18+01:00"
   },
   {
    "media": "Euronews",
@@ -5499,6 +5670,51 @@
    "resume": "L’Algérie hausse le ton face aux indépendantistes de l’Azawad, dénonçant leur rapprochement avec le Jnim. Le ministre Ahmed Attaf écarte toute reprise de la médiation et s’inquiète de la multiplication des ingérences étrangères.",
    "url": "https://www.jeuneafrique.com/1866089/politique/mali-alger-denonce-lalliance-du-fla-avec-les-jihadistes-du-jnim/",
    "date": "2026-11-27T11:07:26+00:00"
+  },
+  {
+   "media": "Le Journal de Mayotte",
+   "pays": "Mayotte",
+   "langue": "fr",
+   "titre": "Barreau de Mayotte : Me Miandra Ratrimoarivony prend la tête de l'Ordre des avocats",
+   "resume": "Les avocats du barreau de Mayotte ont désigné ce vendredi leur nouveau bâtonnier. Me Miandra Ratrimoarivony l'emporte avec 18 voix, devant Me Jean-Baptiste Kondé (14 voix).",
+   "url": "https://lejournaldemayotte.yt/articles/barreau-de-mayotte-me-miandra-ratrimoarivony-prend-la-tete-de-lordre-des-avocats",
+   "date": "2026-11-27T16:56:00+00:00"
+  },
+  {
+   "media": "Le Journal de Mayotte",
+   "pays": "Mayotte",
+   "langue": "fr",
+   "titre": "Les établissements scolaires de Mayotte rouvrent partiellement ce samedi 28 novembre",
+   "resume": "Suite à la levée des barrages dans la zone centre, les établissements assurant des cours le samedi accueilleront de nouveau les élèves dès le 28 novembre, selon le rectorat.",
+   "url": "https://lejournaldemayotte.yt/articles/les-etablissements-scolaires-de-mayotte-rouvrent-partiellement-ce-samedi-28-novembre",
+   "date": "2026-11-27T14:30:00+00:00"
+  },
+  {
+   "media": "Le Journal de Mayotte",
+   "pays": "Mayotte",
+   "langue": "fr",
+   "titre": "Trois suspects placés en détention après une violente agression à Iloni",
+   "resume": "Un mineur a été gravement blessé lors d’une attaque à Iloni en septembre 2026. Trois personnes, dont deux mineurs, sont désormais en détention provisoire. L’enquête vise à retrouver d’autres impliqués.",
+   "url": "https://lejournaldemayotte.yt/articles/trois-suspects-places-en-detention-apres-une-violente-agression-a-iloni",
+   "date": "2026-11-27T14:14:00+00:00"
+  },
+  {
+   "media": "Le Journal de Mayotte",
+   "pays": "Mayotte",
+   "langue": "fr",
+   "titre": "Plusieurs interpellations lors d’une opération de police à Tsoundzou et Kwalé",
+   "resume": "Trois mineurs et plus de trente étrangers en situation irrégulière ont été arrêtés lors d’une intervention de la Police nationale de Mayotte, appuyée par des renforts, le 27 novembre à Tsoundzou et Kwalé.",
+   "url": "https://lejournaldemayotte.yt/articles/plusieurs-interpellations-lors-dune-operation-de-police-a-tsoundzou-et-kwale",
+   "date": "2026-11-27T14:08:00+00:00"
+  },
+  {
+   "media": "Le Journal de Mayotte",
+   "pays": "Mayotte",
+   "langue": "fr",
+   "titre": "La justice autorise l'utilisation de drones équipés de caméras",
+   "resume": "La justice administrative a confirmé l’autorisation temporaire de drones équipés de caméras dans treize communes de Mayotte, jugeant la mesure adaptée face aux troubles à l’ordre public.",
+   "url": "https://lejournaldemayotte.yt/articles/la-justice-autorise-lutilisation-de-drones-equipes-de-cameras",
+   "date": "2026-11-27T13:31:00+00:00"
   },
   {
    "media": "Clicanoo",
