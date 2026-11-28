@@ -1,68 +1,289 @@
 {
   "date": "2026-11-28",
-  "exemple": true,
-  "titre_du_jour": "Exemple : l'uranium, un métal stratégique sous tension",
+  "titre_du_jour": "La guerre contre l'Iran déborde sur l'Europe et l'Irak, pendant que l'Espagne et Taïwan votent",
   "temps_lecture": 3,
   "essentiel": [
     {
-      "id": "uranium",
-      "titre": "Le prix de l'uranium au plus haut (exemple)",
-      "faits": "Ce sujet est un exemple fictif qui montre la mise en page. Le vrai briefing remplacera ce texte par l'actualité du jour, avec des liens vers les articles.",
-      "pourquoi": "La France, très dépendante du nucléaire, paie plus cher son combustible, alors que le Kazakhstan et le Canada en profitent.",
+      "id": "iran-italiens-koweit",
+      "titre": "Deux Italiens tués au Koweït : l'Europe rattrapée par la guerre contre l'Iran",
+      "faits": "Jeudi, deux techniciens italiens d'une entreprise européenne de défense ont été tués par un drone sur un site militaire au Koweït. Rome et Koweït accusent l'Iran, qui dément et parle d'opération « sous faux drapeau ».",
+      "pourquoi": "Les Européens, hors de la coalition américano-israélienne, deviennent des cibles indirectes et sont poussés à durcir le ton face à Téhéran.",
+      "non_confirme": "L'origine exacte du drone : le ministre italien Antonio Tajani admet que des milices alliées à l'Iran pourraient l'avoir lancé.",
       "comprendre": {
-        "cest_quoi": "L'uranium est un métal radioactif qui sert de combustible aux centrales nucléaires. Une fois enrichi, il produit de la chaleur qui fait tourner des turbines. Les principaux producteurs sont le Kazakhstan, le Canada, la Namibie et l'Australie. Le Niger a longtemps été un fournisseur important de la France.",
-        "pourquoi_maintenant": "Plusieurs pays relancent le nucléaire pour réduire leurs émissions de CO2, ce qui augmente la demande. En parallèle, l'offre se resserre : instabilité au Sahel et dépendance à la Russie pour l'enrichissement.",
+        "cest_quoi": "Depuis le 28 février 2026, les États-Unis et Israël mènent une guerre contre l'Iran. En riposte, l'Iran et ses alliés frappent les pays du Golfe qui accueillent des forces américaines, comme le Koweït, visé à plusieurs reprises ces dernières semaines. Les pays européens ne font pas partie de la coalition, mais des bases européennes ont servi à des milliers de sorties américaines au printemps, selon le secrétaire général de l'OTAN, Mark Rutte.",
+        "pourquoi_maintenant": "Les techniciens tués entretenaient les antennes d'un système Skyguard, conçu pour abattre drones et missiles. Selon Antonio Tajani, ce sont des éclats d'un drone intercepté qui les ont tués. L'Iran avance aussi une autre piste : une vengeance liée à une attaque ukrainienne contre deux navires russes en Libye dimanche dernier.",
         "gagnants": [
-          "Kazakhstan et Canada : ils vendent plus cher",
-          "Les compagnies minières comme Cameco ou Kazatomprom"
+          "Les partisans d'une ligne dure en Europe : l'incident appuie leur appel à plus de pression sur Téhéran",
+          "L'Iran, à court terme, s'il parvient à semer le doute sur sa responsabilité"
         ],
         "perdants": [
-          "Les pays très nucléarisés comme la France, qui paient plus cher",
-          "Les pays producteurs instables, qui perdent des contrats"
+          "Les salariés civils des industries de défense déployés dans le Golfe",
+          "Le Koweït, exposé aux frappes car il accueille des forces américaines",
+          "Les Européens qui voulaient rester à l'écart du conflit"
         ],
         "liens": [
           {
-            "sujet": "Russie",
-            "explication": "Rosatom domine l'enrichissement mondial, ce qui donne à Moscou un levier même sous sanctions."
+            "sujet": "Blocus naval de l'Iran",
+            "explication": "Le même jour, l'armée américaine a désemparé un cargo qui tentait de forcer le blocus des ports iraniens (voir Défense)."
           },
           {
-            "sujet": "Sahel",
-            "explication": "Les coups d'État au Niger ont fragilisé l'approvisionnement français."
+            "sujet": "Irak",
+            "explication": "Téhéran met aussi en garde Bagdad contre le fait de devenir un « outil de Trump », alors que l'Irak s'attaque aux milices pro-iraniennes."
           }
         ],
-        "pour_moi": "En France, le coût du combustible pèse peu sur la facture d'électricité. À Mayotte, l'électricité vient surtout de centrales au fioul : l'effet direct est faible.",
-        "a_retenir": "L'uranium est un enjeu de souveraineté autant que d'énergie."
+        "pour_moi": "En France, la guerre pèse surtout via les prix de l'énergie. À Mayotte, où l'électricité est produite avec du fioul importé, toute flambée du pétrole se ressent sur les coûts. Pas d'effet direct de cet incident précis.",
+        "a_retenir": "Une guerre régionale finit toujours par toucher ceux qui pensaient n'être que spectateurs."
       },
       "sources": [
         {
-          "nom": "Exemple",
-          "titre": "Lien d'exemple",
-          "url": "https://www.lemonde.fr/"
+          "nom": "Al Jazeera",
+          "titre": "Iran points to Europe's war role after Italians killed in Kuwait strike",
+          "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike"
+        }
+      ]
+    },
+    {
+      "id": "irak-kurdistan-petrole",
+      "titre": "L'Irak reprend la main sur le pétrole kurde, avec le soutien de Trump",
+      "faits": "Le Premier ministre Ali al-Zaidi place sous contrôle fédéral des postes-frontières et des champs pétroliers du Kurdistan, avec l'aval de la Cour suprême. Donald Trump a salué vendredi sa lutte contre la contrebande.",
+      "pourquoi": "Bagdad dit avoir perdu 100 milliards de dollars en contrebande depuis 2008 : l'enjeu est l'argent du pétrole et l'unité du pays.",
+      "non_confirme": "Le chiffre de 100 milliards de dollars : selon Reuters, la méthode de calcul n'est pas claire.",
+      "comprendre": {
+        "cest_quoi": "Le Kurdistan irakien, au nord du pays, est une région autonome depuis les années 1990, avec son propre gouvernement (le GRK) et ses forces armées. Il possède d'importantes réserves de pétrole et en a longtemps exporté une partie sans passer par Bagdad. La Constitution de 2005 n'a jamais clairement tranché qui contrôle cette ressource, d'où des conflits à répétition.",
+        "pourquoi_maintenant": "Le nouveau gouvernement veut aussi désarmer les milices pro-iraniennes, accusées de contrebande, et a ordonné à l'armée de se préparer à entrer à Jurf al-Sakhar, fief du Kataïb Hezbollah. Cette stratégie colle à la « pression maximale » américaine contre l'Iran.",
+        "gagnants": [
+          "Le gouvernement fédéral irakien, s'il récupère les revenus pétroliers",
+          "Les États-Unis, qui affaiblissent les réseaux liés à l'Iran"
+        ],
+        "perdants": [
+          "Le gouvernement kurde, qui dénonce une violation de ses droits constitutionnels",
+          "Les milices pro-iraniennes et leurs circuits de financement"
+        ],
+        "liens": [
+          {
+            "sujet": "Guerre contre l'Iran",
+            "explication": "Couper la contrebande, c'est aussi priver l'Iran et ses alliés d'une source d'argent en pleine guerre."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct en France ou à Mayotte. Mais une crise grave entre Bagdad et Erbil pourrait réduire les exportations de pétrole et peser sur les prix.",
+        "a_retenir": "En Irak, qui contrôle le pétrole contrôle le pouvoir."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "titre": "Trump backs Iraqi PM's oil smuggling crackdown",
+          "url": "https://www.aljazeera.com/news/2026/11/27/trump-backs-iraqi-pms-oil-smuggling-crackdown"
+        }
+      ]
+    },
+    {
+      "id": "espagne-elections",
+      "titre": "Espagne : Pedro Sánchez joue sa survie aux législatives de dimanche",
+      "faits": "Les Espagnols votent dimanche lors de législatives anticipées. Presque tous les sondages donnaient l'avantage à une coalition droite (PP) – extrême droite (Vox). Pedro Sánchez, au pouvoir depuis huit ans, se dit confiant.",
+      "pourquoi": "Une victoire PP-Vox ferait entrer l'extrême droite au gouvernement de la quatrième économie de la zone euro.",
+      "comprendre": {
+        "cest_quoi": "Le PSOE de Pedro Sánchez est le grand parti socialiste espagnol. Le Parti populaire (PP), dirigé par Alberto Núñez Feijóo, est la droite classique ; Vox, mené par Santiago Abascal, est un parti d'extrême droite. En 2023, le PP était arrivé en tête mais n'avait pas réussi à former un gouvernement, ce qui avait permis à Sánchez de rester en place grâce à des alliances avec la gauche et les partis régionaux.",
+        "pourquoi_maintenant": "Le scrutin est anticipé. La campagne s'est jouée sur le logement, très cher en Espagne, et sur la polarisation : Sánchez accuse le PP et Vox de copier Donald Trump et l'Argentin Javier Milei. Samedi est une « journée de réflexion » sans campagne.",
+        "gagnants": [
+          "Vox, s'il devient indispensable pour gouverner",
+          "Le PP, qui pourrait revenir au pouvoir"
+        ],
+        "perdants": [
+          "Le PSOE et ses alliés de gauche si les sondages se confirment",
+          "Les partis régionalistes basques et catalans, qui perdraient leur poids de faiseurs de roi"
+        ],
+        "liens": [
+          {
+            "sujet": "Gaza",
+            "explication": "L'Espagne de Sánchez est l'un des gouvernements européens les plus critiques envers Israël ; un changement de majorité pourrait modifier cette ligne."
+          }
+        ],
+        "pour_moi": "L'Espagne est un partenaire majeur de la France au sein de l'Union européenne : son orientation pèsera sur les débats européens (migrations, budget, Proche-Orient). Pas d'effet direct à Mayotte.",
+        "a_retenir": "Dimanche, l'Espagne dira si la vague de droite radicale en Europe atteint aussi Madrid."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "titre": "Spain's Pedro Sanchez bets on left-wing voting surge to defy election polls",
+          "url": "https://www.aljazeera.com/news/2026/11/27/spains-pedro-sanchez-bets-on-left-wing-voting-surge-to-defy-election-polls"
+        },
+        {
+          "nom": "Al Jazeera",
+          "titre": "Two visions of Spain collide as voters weigh PM Sanchez's record",
+          "url": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record"
+        }
+      ]
+    },
+    {
+      "id": "taiwan-locales",
+      "titre": "Taïwan : l'opposition garde Taipei, sous l'œil de Pékin",
+      "faits": "Chiang Wan-an, du Kuomintang (KMT, opposition), a été réélu maire de Taipei samedi. Le parti du président William Lai (DPP) devait conserver la moitié des grandes villes. La veille, 33 avions et 8 navires chinois ont manœuvré autour de l'île.",
+      "pourquoi": "Ces scrutins lancent la course à la présidentielle de 2028, décisive pour la relation avec la Chine.",
+      "comprendre": {
+        "cest_quoi": "Taïwan est une île de 23 millions d'habitants, gouvernée séparément de la Chine depuis 1949. Pékin la considère comme une province et menace de la reprendre par la force si nécessaire. Le KMT défend un dialogue avec la Chine, tandis que le DPP insiste sur l'identité taïwanaise et l'autonomie de l'île.",
+        "pourquoi_maintenant": "Quelque 11 000 postes locaux étaient en jeu. La campagne a porté sur les transports, la garde d'enfants et l'environnement plus que sur la Chine. Mais la présidente du KMT, Cheng Li-wun, a rencontré Xi Jinping en avril, ce qui donne une lecture nationale au vote.",
+        "gagnants": [
+          "Chiang Wan-an, désormais vu comme possible candidat à la présidence",
+          "Le KMT, qui conserve ses bastions du nord"
+        ],
+        "perdants": [
+          "Le DPP, qui échoue à reprendre la capitale",
+          "Puma Shen, le candidat du DPP à Taipei"
+        ],
+        "liens": [
+          {
+            "sujet": "Chine et semi-conducteurs",
+            "explication": "Taïwan produit l'essentiel des puces électroniques les plus avancées du monde : sa stabilité concerne toute l'économie mondiale."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct. Mais une crise autour de Taïwan bloquerait une route maritime clé et la production de puces, avec des pénuries jusqu'en Europe.",
+        "a_retenir": "À Taïwan, même une élection municipale est regardée depuis Pékin."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "titre": "Taiwan opposition party wins re-election in Taipei mayoral race",
+          "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
+        }
+      ]
+    },
+    {
+      "id": "faim-el-nino",
+      "titre": "Faim : l'ONU compte 16 zones à risque, El Niño aggrave la menace",
+      "faits": "La FAO et le Programme alimentaire mondial recensent 16 zones où la faim va s'aggraver d'ici mai 2027, contre 13 en juin. Soudan, Soudan du Sud, Somalie, nord du Nigeria et Yémen sont les plus menacés de famine.",
+      "pourquoi": "Guerres, El Niño et aide humanitaire en chute (de 5,1 à 2 milliards de dollars pour les cinq pays les plus touchés) se cumulent.",
+      "comprendre": {
+        "cest_quoi": "La FAO est l'agence de l'ONU pour l'alimentation et l'agriculture ; le PAM distribue l'aide alimentaire d'urgence. El Niño est un réchauffement naturel des eaux du Pacifique qui dérègle les pluies sur toute la planète : sécheresses en Afrique australe et de l'Est, inondations en Amérique du Sud.",
+        "pourquoi_maintenant": "L'Organisation météorologique mondiale prévoit un épisode El Niño d'une ampleur exceptionnelle, à l'origine de trois nouveaux points chauds. Dans le même temps, les grands donateurs ont fortement réduit leurs budgets d'aide.",
+        "gagnants": [
+          "Aucun réel gagnant ; les pays exportateurs de céréales peuvent profiter de prix plus élevés"
+        ],
+        "perdants": [
+          "Les populations du Soudan, notamment au Nord-Darfour et au Sud-Kordofan",
+          "La Somalie et le Yémen, pris entre conflits et sécheresse",
+          "L'Afrique australe, frappée par la sécheresse"
+        ],
+        "liens": [
+          {
+            "sujet": "Yémen",
+            "explication": "Au nord du Yémen, la nourriture est en vente mais devient inabordable (voir Économie)."
+          },
+          {
+            "sujet": "Climat",
+            "explication": "El Niño s'ajoute au réchauffement climatique et rend les sécheresses plus fréquentes et plus dures."
+          }
+        ],
+        "pour_moi": "L'océan Indien est en première ligne : la Somalie et l'Afrique australe sont proches, et El Niño perturbe aussi les pluies à Madagascar et aux Comores. Une aggravation de la faim dans la région peut accroître les départs migratoires vers Mayotte.",
+        "a_retenir": "La faim de 2027 se prépare maintenant, entre guerres, climat et baisse de l'aide."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "titre": "Famine expect to rise due to global conflict, El Nino, warns UN",
+          "url": "https://www.aljazeera.com/news/2026/11/27/famine-expect-to-rise-due-to-global-conflict-el-nino-warns-un"
         }
       ]
     }
   ],
   "economie": [
     {
-      "id": "eco-exemple",
-      "titre": "Point économie (exemple)",
-      "faits": "Deux ou trois phrases de faits.",
-      "pourquoi": "Une phrase sur l'enjeu concret."
+      "id": "malouines-petrole",
+      "titre": "Malouines : l'Argentine échoue à bloquer le pétrole britannique",
+      "faits": "Le Tribunal international du droit de la mer a rejeté samedi la demande argentine de suspendre Sea Lion, un projet pétrolier britannique à 220 km des Malouines. Javier Milei promet de continuer le combat.",
+      "pourquoi": "Le pétrole donne une valeur nouvelle à un territoire disputé depuis la guerre de 1982.",
+      "comprendre": {
+        "cest_quoi": "Les Malouines (Falklands en anglais) sont un archipel de l'Atlantique Sud sous souveraineté britannique, revendiqué par l'Argentine. En 1982, une guerre de 74 jours a opposé les deux pays. En 2013, les habitants ont voté pour rester britanniques, un vote que l'Argentine ne reconnaît pas.",
+        "pourquoi_maintenant": "L'Argentine a lancé un arbitrage contre Londres en septembre, au nom d'une résolution de l'ONU qui demande d'éviter toute action unilatérale pendant le différend. Elle demandait des mesures d'urgence ; le tribunal a refusé, mais l'affaire continue sur le fond.",
+        "gagnants": [
+          "Les habitants des Malouines et les compagnies pétrolières du projet"
+        ],
+        "perdants": [
+          "L'Argentine, qui perd une manche juridique"
+        ],
+        "liens": [
+          {
+            "sujet": "Pétrole",
+            "explication": "Avec la guerre contre l'Iran, les nouveaux gisements hors du Moyen-Orient prennent de la valeur."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct. Le cas rappelle que les territoires d'outre-mer, comme Mayotte revendiquée par les Comores, peuvent faire l'objet de disputes de souveraineté devant les instances internationales.",
+        "a_retenir": "Aux Malouines, la souveraineté se joue désormais aussi dans les tribunaux et les forages."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "titre": "Court rejects Argentina's request to stop UK oil activity near Falklands",
+          "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands"
+        }
+      ]
+    },
+    {
+      "id": "yemen-prix",
+      "titre": "Yémen : la nourriture est en vente, mais hors de prix",
+      "faits": "Dans le nord du Yémen, tenu par les Houthis, les marchés sont approvisionnés mais les familles ne peuvent plus acheter : peu de travail, aide du PAM suspendue, carburant rare.",
+      "pourquoi": "Le pays importe 90 % de sa nourriture : sans revenus ni aide, la famine menace même avec des étals pleins.",
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "titre": "Why are families going hungry in northern Yemen even where food is on sale?",
+          "url": "https://www.aljazeera.com/economy/2026/11/27/why-are-families-going-hungry-in-northern-yemen-even-where-food-is-on-sale"
+        }
+      ]
     }
   ],
   "defense": [
     {
-      "id": "def-exemple",
-      "titre": "Point défense (exemple)",
-      "faits": "Deux ou trois phrases de faits.",
-      "pourquoi": "Une phrase sur l'enjeu concret."
+      "id": "blocus-iran-navire",
+      "titre": "Blocus de l'Iran : un 15e navire désemparé par l'armée américaine",
+      "faits": "Jeudi, l'aviation américaine a désemparé le cargo Pacific Archer dans le golfe d'Oman, parti du port iranien de Bandar Abbas. C'est au moins le 15e navire touché depuis le début du blocus en avril.",
+      "pourquoi": "Chaque tir sur un navire civil accroît le risque d'escalade près du détroit d'Ormuz, artère pétrolière mondiale.",
+      "non_confirme": "Les Gardiens de la révolution affirment qu'un pétrolier a heurté une mine en empruntant une route « non autorisée » dans le détroit d'Ormuz ; ce n'est pas vérifié.",
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "titre": "US military says it disabled merchant ship trying to breach Iran blockade",
+          "url": "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade"
+        }
+      ]
+    },
+    {
+      "id": "pacte-mecque-houthis",
+      "titre": "Le « pacte de La Mecque » condamne les Houthis",
+      "faits": "Le Pakistan, l'Arabie saoudite et la Turquie ont condamné vendredi à Islamabad les attaques houthies, qui ont tué au moins 26 personnes en Arabie saoudite depuis septembre. Aucune mesure concrète n'a été annoncée.",
+      "pourquoi": "Le Pakistan, puissance nucléaire, devient garant de la sécurité saoudienne, sans vouloir intervenir au Yémen.",
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "titre": "Mecca pact allies condemn 'heinous' Houthi attacks on Saudi Arabia",
+          "url": "https://www.aljazeera.com/news/2026/11/27/mecca-pact-allies-condemn-heinous-houthi-attacks-on-saudi-arabia"
+        }
+      ]
+    },
+    {
+      "id": "niger-attaque",
+      "titre": "Niger : 13 soldats tués près de la frontière malienne",
+      "faits": "Au moins 13 soldats ont été tués jeudi dans l'attaque d'un camp à Sanam, dans l'ouest du Niger, près du Mali. Deux jours plus tôt, 11 soldats étaient tués à Diffa, dans le sud-est.",
+      "pourquoi": "La junte, qui a rompu avec la France, peine à contenir les jihadistes sur deux fronts.",
+      "non_confirme": "Les auteurs de l'attaque de Sanam n'ont pas été identifiés.",
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "titre": "At least 13 Niger soldiers killed in Sanam armed attack",
+          "url": "https://www.aljazeera.com/news/2026/11/27/at-least-13-niger-soldiers-killed-in-sanam-armed-attack"
+        }
+      ]
     }
   ],
   "a_surveiller": [
     {
-      "quand": "Semaine prochaine",
-      "evenement": "Événement à venir (exemple)",
-      "enjeu": "Pourquoi le suivre, en une phrase."
+      "quand": "Dimanche 29 nov.",
+      "evenement": "Résultats des élections législatives en Espagne",
+      "enjeu": "La droite et l'extrême droite auront-elles la majorité ?"
+    },
+    {
+      "quand": "Mardi 1er déc.",
+      "evenement": "Réunion Bagdad–Kurdistan sous l'égide de la justice irakienne",
+      "enjeu": "Négociation ou escalade sur le pétrole kurde."
     }
   ]
 }
