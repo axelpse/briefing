@@ -1,3 +1,4 @@
+[hidden] { display: none !important; }
 :root {
   --bg: #f6f3ee;
   --card: #ffffff;
@@ -162,3 +163,24 @@ nav { display: flex; gap: 16px; }
 .score { font-weight: 700; font-size: 18px; }
 .done { display: block; width: 100%; font: inherit; font-weight: 600; padding: 13px; border-radius: 12px; border: 1px solid var(--accent); background: var(--accent); color: #fff; margin-top: 6px; cursor: pointer; }
 .done.is-done { background: transparent; color: #2e7d4f; border-color: #2e7d4f; }
+
+/* Accueil */
+.tiles { display: grid; gap: 12px; margin-top: 14px; }
+.tile { display: flex; flex-direction: column; gap: 3px; text-decoration: none; background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--accent); border-radius: var(--radius); padding: 15px 16px; }
+.tile:active { transform: scale(0.985); }
+.t-geo { border-left-color: var(--eco); }
+.t-pays { border-left-color: #2e7d4f; }
+.t-arch { border-left-color: var(--muted); }
+.tico { font-size: 26px; line-height: 1; }
+.ttitle { font-weight: 700; font-size: 18px; margin-top: 6px; }
+.tsub { font-size: 15px; }
+.tmeta { font-size: 13.5px; color: var(--muted); margin-top: 4px; }
+.new { font-style: normal; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; background: var(--accent); color: #fff; border-radius: 99px; padding: 2px 7px; vertical-align: 2px; margin-left: 4px; }
+/* Séries de questions */
+.qcard { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 16px; margin: 12px 0; text-align: center; }
+.qtitle { font-size: 22px; margin: 4px 0 0; }
+.bigflag { font-size: 96px; line-height: 1.1; }
+.bigscore { font-family: Georgia, serif; font-size: 54px; font-weight: 700; margin: 10px 0; color: var(--accent); }
+a.done { text-align: center; text-decoration: none; margin-bottom: 10px; }
+.done.ghost { background: transparent; color: var(--accent); }
+.controw { display: flex; justify-content: space-between; margin-top: 10px; }

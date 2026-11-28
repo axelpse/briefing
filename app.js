@@ -72,6 +72,7 @@ async function viewDay(date) {
   const newer = pos > 0 ? idx.dates[pos - 1] : null;
 
   app.innerHTML = `
+    <a class="back" href="#/">← Accueil</a>
     ${d.exemple ? `<div class="banner">Briefing d'exemple pour tester l'app. Les vrais briefings commencent avec la tâche quotidienne de 6 h.</div>` : ""}
     <p class="dateline">${esc(cap(fmtDate(d.date)))}</p>
     <h1>${esc(d.titre_du_jour || "Le briefing du jour")}</h1>
@@ -174,6 +175,7 @@ function racines(r) {
 async function viewArchives() {
   const idx = await getIndex();
   app.innerHTML = `
+    <a class="back" href="#/">← Accueil</a>
     <h1>Archives</h1>
     <p class="meta">${idx.dates.length} briefing${idx.dates.length > 1 ? "s" : ""}</p>
     <ul class="archive-list">
@@ -198,11 +200,12 @@ async function viewParcours() {
   const pct = Math.round((100 * nbLues) / toutes.length);
 
   app.innerHTML = `
-    <p class="dateline">Apprendre</p>
+    <a class="back" href="#/">← Accueil</a>
     <h1>${esc(parcours.titre)}</h1>
     <p class="meta">${esc(parcours.description)}</p>
     <div class="progress"><div style="width:${pct}%"></div></div>
     <p class="meta">${nbLues} leçon${nbLues > 1 ? "s" : ""} lue${nbLues > 1 ? "s" : ""} sur ${toutes.length}</p>
+    ${dues("geo:").length ? `<a class="done" href="#/apprendre/revision">Réviser (${dues("geo:").length} question${dues("geo:").length > 1 ? "s" : ""})</a>` : ""}
     ${
       suivante
         ? `<a class="card next" href="#/apprendre/${suivante.id}"><span class="more">À lire maintenant</span><h3>${esc(suivante.titre)}</h3><p>${esc(suivante.resume)}</p></a>`
@@ -277,6 +280,7 @@ async function viewLecon(id) {
       if (qi in answered) return;
       const bonne = l.quiz[qi].reponse;
       answered[qi] = ci === bonne;
+      noter(`geo:${id}:${qi}`, answered[qi]);
       app.querySelectorAll(`.choice[data-q="${qi}"]`).forEach((x) => {
         x.disabled = true;
         if (+x.dataset.c === bonne) x.classList.add("good");
@@ -309,15 +313,293 @@ async function viewLecon(id) {
   window.scrollTo(0, 0);
 }
 
+/* ---------- Révisions espacées (commun aux pays et à la géopolitique) ---------- */
+
+const SRS_KEY = "briefing-revisions";
+const INTERVALLES = [0, 1, 3, 7, 14, 30, 60]; // jours d'attente selon la « boîte »
+const today = () => new Date().toLocaleDateString("sv-SE"); // AAAA-MM-JJ local
+const addDays = (iso, n) => {
+  const d = new Date(iso + "T12:00:00");
+  d.setDate(d.getDate() + n);
+  return d.toLocaleDateString("sv-SE");
+};
+const srs = () => JSON.parse(localStorage.getItem(SRS_KEY) || "{}");
+const saveSrs = (s) => localStorage.setItem(SRS_KEY, JSON.stringify(s));
+
+function noter(cardId, juste) {
+  const s = srs();
+  const c = s[cardId] || { box: 0, vus: 0, ok: 0, debut: today() };
+  c.vus++;
+  if (juste) {
+    c.ok++;
+    c.box = Math.min(c.box + 1, INTERVALLES.length - 1);
+  } else {
+    c.box = 1;
+  }
+  c.due = addDays(today(), juste ? INTERVALLES[c.box] : 1);
+  s[cardId] = c;
+  saveSrs(s);
+}
+
+const dues = (prefix) => {
+  const s = srs(), t = today();
+  return Object.keys(s).filter((k) => k.startsWith(prefix) && s[k].due <= t);
+};
+
+const shuffle = (a) => {
+  a = [...a];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+};
+
+// Lance une série de questions. q = { id, intitule (HTML), choix: [], bonne: index, explication }
+function lancerSerie(titre, questions, retour) {
+  let i = 0, score = 0;
+  const etape = () => {
+    if (i >= questions.length) {
+      app.innerHTML = `
+        <a class="back" href="${retour}">← Retour</a>
+        <h1>Série terminée</h1>
+        <p class="bigscore">${score} / ${questions.length}</p>
+        <p class="meta">${score === questions.length ? "Parfait ! " : ""}Les questions ratées reviendront demain, les autres un peu plus tard : c'est ce qui ancre la mémoire.</p>
+        <a class="done" href="${retour}">Continuer</a>`;
+      return;
+    }
+    const q = questions[i];
+    app.innerHTML = `
+      <a class="back" href="${retour}">← Arrêter</a>
+      <p class="dateline">${esc(titre)} · ${i + 1}/${questions.length}</p>
+      <div class="progress"><div style="width:${(100 * i) / questions.length}%"></div></div>
+      <div class="qcard">${q.intitule}</div>
+      ${q.choix.map((c, ci) => `<button class="choice" data-c="${ci}">${esc(c)}</button>`).join("")}
+      <p class="expl" hidden></p>
+      <button class="done" id="suivant" hidden>Suivant →</button>`;
+    app.querySelectorAll(".choice").forEach((b) =>
+      b.addEventListener("click", () => {
+        const juste = +b.dataset.c === q.bonne;
+        if (juste) score++;
+        noter(q.id, juste);
+        app.querySelectorAll(".choice").forEach((x) => {
+          x.disabled = true;
+          if (+x.dataset.c === q.bonne) x.classList.add("good");
+          else if (x === b) x.classList.add("bad");
+        });
+        const ex = app.querySelector(".expl");
+        if (q.explication) {
+          ex.textContent = q.explication;
+          ex.hidden = false;
+        }
+        const s = document.getElementById("suivant");
+        s.hidden = false;
+        s.onclick = () => {
+          i++;
+          etape();
+        };
+      })
+    );
+    window.scrollTo(0, 0);
+  };
+  etape();
+}
+
+/* ---------- Pays et capitales ---------- */
+
+// Ordre d'apprentissage : notre région, puis les grandes puissances, puis le reste.
+const PRIORITE = ["KM", "MG", "MU", "SC", "MZ", "TZ", "KE", "ZA", "FR", "US", "CN", "RU", "GB", "DE", "IN", "JP", "BR", "CA", "IT", "ES", "SA", "IR", "IL", "PS", "UA", "TR", "EG", "NG", "ET", "DZ", "MA", "TN", "AU", "MX", "AR", "KR", "KP", "ID", "PK", "QA", "AE", "SN", "CI", "CD", "ML", "NE", "BF", "TD", "SO", "DJ", "YE", "SD"];
+const NOUVEAUX_PAR_JOUR = 6;
+
+async function getPays() {
+  const d = await getJSON("pays/pays.json");
+  const rang = (p) => (PRIORITE.includes(p.id) ? PRIORITE.indexOf(p.id) : 100 + d.pays.indexOf(p));
+  return [...d.pays].sort((a, b) => rang(a) - rang(b));
+}
+
+const statsPays = (pays) => {
+  const s = srs();
+  const vus = pays.filter((p) => s["cap:" + p.id] || s["drap:" + p.id]);
+  const maitrise = pays.filter((p) => (s["cap:" + p.id]?.box || 0) >= 3 && (s["drap:" + p.id]?.box || 0) >= 3);
+  return { vus: vus.length, maitrise: maitrise.length, dues: dues("cap:").length + dues("drap:").length };
+};
+
+function questionPays(p, type, tous) {
+  const memes = tous.filter((x) => x.continent === p.continent && x.id !== p.id);
+  const autres = shuffle(memes.length >= 3 ? memes : tous.filter((x) => x.id !== p.id)).slice(0, 3);
+  if (type === "cap") {
+    const choix = shuffle([p, ...autres]);
+    return {
+      id: "cap:" + p.id,
+      intitule: `<p class="meta">Capitale</p><h2 class="qtitle">${p.drapeau} ${esc(p.nom)}</h2>`,
+      choix: choix.map((x) => x.capitale),
+      bonne: choix.indexOf(p),
+      explication: `${p.nom} (${p.continent}) : capitale ${p.capitale}.${p.note ? " " + p.note : ""}`,
+    };
+  }
+  const choix = shuffle([p, ...autres]);
+  return {
+    id: "drap:" + p.id,
+    intitule: `<p class="meta">À quel pays appartient ce drapeau ?</p><div class="bigflag">${p.drapeau}</div>`,
+    choix: choix.map((x) => x.nom),
+    bonne: choix.indexOf(p),
+    explication: `${p.nom}, capitale ${p.capitale}.${p.note ? " " + p.note : ""}`,
+  };
+}
+
+async function viewPays() {
+  const pays = await getPays();
+  const st = statsPays(pays);
+  const s = srs();
+  const parCont = {};
+  pays.forEach((p) => {
+    const c = (parCont[p.continent] ||= { total: 0, ok: 0 });
+    c.total++;
+    if ((s["cap:" + p.id]?.box || 0) >= 3 && (s["drap:" + p.id]?.box || 0) >= 3) c.ok++;
+  });
+  app.innerHTML = `
+    <a class="back" href="#/">← Accueil</a>
+    <h1>Pays et capitales</h1>
+    <p class="meta">Chaque jour : tes révisions, plus ${NOUVEAUX_PAR_JOUR} nouveaux pays. On commence par notre région et les grandes puissances.</p>
+    <div class="figures">
+      <div class="figure"><b>${st.maitrise}</b><span>pays maîtrisés sur ${pays.length}</span></div>
+      <div class="figure"><b>${st.dues}</b><span>question${st.dues > 1 ? "s" : ""} à réviser aujourd'hui</span></div>
+    </div>
+    <a class="done" href="#/pays/session">Lancer la série du jour</a>
+    <a class="done ghost" href="#/pays/libre">Entraînement libre (20 questions au hasard)</a>
+    <h2 class="section-title">Par continent</h2>
+    ${Object.entries(parCont)
+      .map(([c, v]) => `<div class="controw"><span>${esc(c)}</span><span class="meta">${v.ok}/${v.total}</span></div><div class="progress"><div style="width:${(100 * v.ok) / v.total}%"></div></div>`)
+      .join("")}
+    <p class="footer">Un pays est « maîtrisé » quand tu as réussi sa capitale et son drapeau plusieurs fois, à quelques jours d'intervalle.</p>`;
+  window.scrollTo(0, 0);
+}
+
+async function seriePays(libre) {
+  const pays = await getPays();
+  const s = srs();
+  let qs = [];
+  if (libre) {
+    qs = shuffle(pays).slice(0, 20).map((p) => questionPays(p, Math.random() < 0.5 ? "cap" : "drap", pays));
+  } else {
+    const byId = Object.fromEntries(pays.map((p) => [p.id, p]));
+    const aReviser = [...dues("cap:"), ...dues("drap:")].map((k) => {
+      const [type, id] = k.split(":");
+      return questionPays(byId[id], type, pays);
+    });
+    const dejaNouveaux = pays.filter((p) => s["drap:" + p.id]?.debut === today() || s["cap:" + p.id]?.debut === today()).length;
+    const nouveaux = pays.filter((p) => !s["cap:" + p.id] && !s["drap:" + p.id]).slice(0, Math.max(0, NOUVEAUX_PAR_JOUR - dejaNouveaux));
+    const neufs = nouveaux.flatMap((p) => [questionPays(p, "drap", pays), questionPays(p, "cap", pays)]);
+    qs = [...shuffle(aReviser).slice(0, 30), ...neufs];
+    if (!qs.length) {
+      app.innerHTML = `<a class="back" href="#/pays">← Retour</a><h1>Tout est à jour 🎉</h1><p>Plus rien à réviser aujourd'hui et tes nouveaux pays du jour sont faits. Reviens demain, ou lance un entraînement libre.</p><a class="done" href="#/pays/libre">Entraînement libre</a>`;
+      return;
+    }
+  }
+  lancerSerie(libre ? "Entraînement libre" : "Série du jour", qs, "#/pays");
+}
+
+/* ---------- Révision de la géopolitique ---------- */
+
+async function serieGeo() {
+  const ids = [...new Set(dues("geo:").map((k) => k.split(":")[1]))];
+  const qs = [];
+  for (const id of ids) {
+    try {
+      const l = await getJSON(`apprendre/lecons/${id}.json`);
+      dues(`geo:${id}:`).forEach((k) => {
+        const qi = +k.split(":")[2];
+        const q = l.quiz[qi];
+        if (!q) return;
+        const ordre = shuffle(q.choix.map((c, ci) => ci));
+        qs.push({
+          id: k,
+          intitule: `<p class="meta">${esc(l.titre)}</p><h2 class="qtitle">${esc(q.question)}</h2>`,
+          choix: ordre.map((ci) => q.choix[ci]),
+          bonne: ordre.indexOf(q.reponse),
+          explication: q.explication,
+        });
+      });
+    } catch (e) {}
+  }
+  if (!qs.length) {
+    app.innerHTML = `<a class="back" href="#/apprendre">← Retour</a><h1>Rien à réviser aujourd'hui</h1><p>Les questions des leçons que tu as lues reviendront ici au bon moment.</p>`;
+    return;
+  }
+  lancerSerie("Révisions géopolitique", shuffle(qs), "#/apprendre");
+}
+
+/* ---------- Accueil ---------- */
+
+async function viewHome() {
+  let dernier = null, idx = { dates: [] };
+  try {
+    idx = await getIndex();
+    if (idx.dates[0]) dernier = await getDay(idx.dates[0]);
+  } catch (e) {}
+  let parcours = null;
+  try {
+    parcours = await getJSON("apprendre/parcours.json");
+  } catch (e) {}
+  const p = prog();
+  const total = parcours ? parcours.modules.reduce((n, m) => n + m.lecons.length, 0) : 0;
+  const lues = Object.keys(p.lues).length;
+  const revGeo = dues("geo:").length;
+  let st = { maitrise: 0, dues: 0 }, nbPays = 197;
+  try {
+    const pays = await getPays();
+    nbPays = pays.length;
+    st = statsPays(pays);
+  } catch (e) {}
+  const estDuJour = dernier && dernier.date === today();
+
+  app.innerHTML = `
+    <p class="dateline">${esc(cap(new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" })))}</p>
+    <h1>Bonjour Axel</h1>
+    <div class="tiles">
+      <a class="tile t-brief" href="#/briefing">
+        <span class="tico">📰</span>
+        <span class="ttitle">Le briefing ${estDuJour ? "du jour" : ""}${estDuJour ? ' <em class="new">Nouveau</em>' : ""}</span>
+        <span class="tsub">${dernier ? esc(dernier.titre_du_jour) : "Le premier briefing arrive demain à 6 h."}</span>
+        <span class="tmeta">3 minutes de lecture</span>
+      </a>
+      <a class="tile t-geo" href="#/apprendre">
+        <span class="tico">🧭</span>
+        <span class="ttitle">Apprendre la géopolitique</span>
+        <span class="tsub">Une leçon par jour, des bases aux enjeux de notre région.</span>
+        <span class="tmeta">${lues}/${total} leçons${revGeo ? ` · <b>${revGeo} à réviser</b>` : ""}</span>
+      </a>
+      <a class="tile t-pays" href="#/pays">
+        <span class="tico">🌍</span>
+        <span class="ttitle">Pays et capitales</span>
+        <span class="tsub">Drapeaux et capitales, avec des révisions au bon moment pour retenir.</span>
+        <span class="tmeta">${st.maitrise}/${nbPays} maîtrisés${st.dues ? ` · <b>${st.dues} à réviser</b>` : ""}</span>
+      </a>
+      <a class="tile t-arch" href="#/archives">
+        <span class="tico">🗂️</span>
+        <span class="ttitle">Archives</span>
+        <span class="tsub">Tous les briefings précédents.</span>
+        <span class="tmeta">${idx.dates.length} briefing${idx.dates.length > 1 ? "s" : ""}</span>
+      </a>
+    </div>`;
+  window.scrollTo(0, 0);
+}
+
 async function route() {
   const parts = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
   try {
     if (parts[0] === "archives") return await viewArchives();
+    if (parts[0] === "pays" && parts[1] === "session") return await seriePays(false);
+    if (parts[0] === "pays" && parts[1] === "libre") return await seriePays(true);
+    if (parts[0] === "pays") return await viewPays();
+    if (parts[0] === "apprendre" && parts[1] === "revision") return await serieGeo();
+    if (parts[0] === "briefing" && parts[2]) return await viewFiche(parts[1], parts[2]);
+    if (parts[0] === "briefing") return await viewDay(parts[1]);
     if (parts[0] === "apprendre" && parts[1]) return await viewLecon(parts[1]);
     if (parts[0] === "apprendre") return await viewParcours();
     if (parts[0] === "jour" && parts[2]) return await viewFiche(parts[1], parts[2]);
     if (parts[0] === "jour") return await viewDay(parts[1]);
-    return await viewDay();
+    return await viewHome();
   } catch (e) {
     console.error(e);
     app.innerHTML = `<p class="empty">Impossible de charger le briefing. Vérifie ta connexion puis réessaie.</p>`;
@@ -329,11 +611,11 @@ document.addEventListener("visibilitychange", () => {
   // Au retour sur l'app, recharge l'index pour voir le nouveau briefing du matin.
   if (document.visibilityState === "visible") {
     delete cache["briefings/index.json"];
-    if (!location.hash || location.hash === "#/") route();
+    if (!location.hash || location.hash === "#/" || location.hash === "#/briefing") route();
   }
 });
 route();
 
 if ("serviceWorker" in navigator) {
-  navigator.serviceWorker.register("sw.js").catch(() => {});
+  navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).catch(() => {});
 }

@@ -1,11 +1,8 @@
-// Service worker : l'app s'ouvre même hors connexion avec le dernier briefing lu.
-const VERSION = "v5";
-const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "icons/icon-192.png"];
+// Service worker : l'app s'ouvre même hors connexion avec le dernier contenu lu.
+// Toujours le réseau d'abord (sans cache HTTP), le cache seulement en secours.
+const VERSION = "v6";
 
-self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)));
-  self.skipWaiting();
-});
+self.addEventListener("install", () => self.skipWaiting());
 
 self.addEventListener("activate", (e) => {
   e.waitUntil(
@@ -14,16 +11,18 @@ self.addEventListener("activate", (e) => {
   self.clients.claim();
 });
 
-// Réseau d'abord (pour avoir le briefing du jour), cache en secours.
 self.addEventListener("fetch", (e) => {
-  if (e.request.method !== "GET" || new URL(e.request.url).origin !== location.origin) return;
+  const url = new URL(e.request.url);
+  if (e.request.method !== "GET" || url.origin !== location.origin) return;
   e.respondWith(
-    fetch(e.request)
+    fetch(e.request, { cache: "no-cache" })
       .then((res) => {
-        const copy = res.clone();
-        caches.open(VERSION).then((c) => c.put(e.request, copy));
+        if (res.ok) {
+          const copy = res.clone();
+          caches.open(VERSION).then((c) => c.put(e.request, copy));
+        }
         return res;
       })
-      .catch(() => caches.match(e.request))
+      .catch(() => caches.match(e.request, { ignoreSearch: true }))
   );
 });

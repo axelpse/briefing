@@ -1,0 +1,1406 @@
+{
+"pays": [
+{
+"id": "AF",
+"nom": "Afghanistan",
+"capitale": "Kaboul",
+"continent": "Asie",
+"drapeau": "🇦🇫"
+},
+{
+"id": "ZA",
+"nom": "Afrique du Sud",
+"capitale": "Pretoria",
+"continent": "Afrique",
+"drapeau": "🇿🇦",
+"note": "Trois capitales : Pretoria (gouvernement), Le Cap (Parlement), Bloemfontein (justice)."
+},
+{
+"id": "AL",
+"nom": "Albanie",
+"capitale": "Tirana",
+"continent": "Europe",
+"drapeau": "🇦🇱"
+},
+{
+"id": "DZ",
+"nom": "Algérie",
+"capitale": "Alger",
+"continent": "Afrique",
+"drapeau": "🇩🇿"
+},
+{
+"id": "DE",
+"nom": "Allemagne",
+"capitale": "Berlin",
+"continent": "Europe",
+"drapeau": "🇩🇪"
+},
+{
+"id": "AD",
+"nom": "Andorre",
+"capitale": "Andorre-la-Vieille",
+"continent": "Europe",
+"drapeau": "🇦🇩"
+},
+{
+"id": "AO",
+"nom": "Angola",
+"capitale": "Luanda",
+"continent": "Afrique",
+"drapeau": "🇦🇴"
+},
+{
+"id": "AG",
+"nom": "Antigua-et-Barbuda",
+"capitale": "Saint John's",
+"continent": "Amériques",
+"drapeau": "🇦🇬"
+},
+{
+"id": "SA",
+"nom": "Arabie saoudite",
+"capitale": "Riyad",
+"continent": "Asie",
+"drapeau": "🇸🇦"
+},
+{
+"id": "AR",
+"nom": "Argentine",
+"capitale": "Buenos Aires",
+"continent": "Amériques",
+"drapeau": "🇦🇷"
+},
+{
+"id": "AM",
+"nom": "Arménie",
+"capitale": "Erevan",
+"continent": "Asie",
+"drapeau": "🇦🇲"
+},
+{
+"id": "AU",
+"nom": "Australie",
+"capitale": "Canberra",
+"continent": "Océanie",
+"drapeau": "🇦🇺",
+"note": "Canberra a été choisie comme compromis entre Sydney et Melbourne."
+},
+{
+"id": "AT",
+"nom": "Autriche",
+"capitale": "Vienne",
+"continent": "Europe",
+"drapeau": "🇦🇹"
+},
+{
+"id": "AZ",
+"nom": "Azerbaïdjan",
+"capitale": "Bakou",
+"continent": "Asie",
+"drapeau": "🇦🇿"
+},
+{
+"id": "BS",
+"nom": "Bahamas",
+"capitale": "Nassau",
+"continent": "Amériques",
+"drapeau": "🇧🇸"
+},
+{
+"id": "BH",
+"nom": "Bahreïn",
+"capitale": "Manama",
+"continent": "Asie",
+"drapeau": "🇧🇭"
+},
+{
+"id": "BD",
+"nom": "Bangladesh",
+"capitale": "Dacca",
+"continent": "Asie",
+"drapeau": "🇧🇩"
+},
+{
+"id": "BB",
+"nom": "Barbade",
+"capitale": "Bridgetown",
+"continent": "Amériques",
+"drapeau": "🇧🇧"
+},
+{
+"id": "BE",
+"nom": "Belgique",
+"capitale": "Bruxelles",
+"continent": "Europe",
+"drapeau": "🇧🇪"
+},
+{
+"id": "BZ",
+"nom": "Belize",
+"capitale": "Belmopan",
+"continent": "Amériques",
+"drapeau": "🇧🇿"
+},
+{
+"id": "BJ",
+"nom": "Bénin",
+"capitale": "Porto-Novo",
+"continent": "Afrique",
+"drapeau": "🇧🇯",
+"note": "Porto-Novo est la capitale officielle ; le gouvernement siège surtout à Cotonou."
+},
+{
+"id": "BT",
+"nom": "Bhoutan",
+"capitale": "Thimphou",
+"continent": "Asie",
+"drapeau": "🇧🇹"
+},
+{
+"id": "BY",
+"nom": "Biélorussie",
+"capitale": "Minsk",
+"continent": "Europe",
+"drapeau": "🇧🇾"
+},
+{
+"id": "MM",
+"nom": "Birmanie",
+"capitale": "Naypyidaw",
+"continent": "Asie",
+"drapeau": "🇲🇲",
+"note": "Naypyidaw a remplacé Rangoun (Yangon) en 2005."
+},
+{
+"id": "BO",
+"nom": "Bolivie",
+"capitale": "Sucre",
+"continent": "Amériques",
+"drapeau": "🇧🇴",
+"note": "Sucre est la capitale constitutionnelle ; le gouvernement siège à La Paz."
+},
+{
+"id": "BA",
+"nom": "Bosnie-Herzégovine",
+"capitale": "Sarajevo",
+"continent": "Europe",
+"drapeau": "🇧🇦"
+},
+{
+"id": "BW",
+"nom": "Botswana",
+"capitale": "Gaborone",
+"continent": "Afrique",
+"drapeau": "🇧🇼"
+},
+{
+"id": "BR",
+"nom": "Brésil",
+"capitale": "Brasilia",
+"continent": "Amériques",
+"drapeau": "🇧🇷",
+"note": "Brasilia a été construite pour devenir capitale en 1960, à la place de Rio."
+},
+{
+"id": "BN",
+"nom": "Brunei",
+"capitale": "Bandar Seri Begawan",
+"continent": "Asie",
+"drapeau": "🇧🇳"
+},
+{
+"id": "BG",
+"nom": "Bulgarie",
+"capitale": "Sofia",
+"continent": "Europe",
+"drapeau": "🇧🇬"
+},
+{
+"id": "BF",
+"nom": "Burkina Faso",
+"capitale": "Ouagadougou",
+"continent": "Afrique",
+"drapeau": "🇧🇫"
+},
+{
+"id": "BI",
+"nom": "Burundi",
+"capitale": "Gitega",
+"continent": "Afrique",
+"drapeau": "🇧🇮",
+"note": "Gitega a remplacé Bujumbura comme capitale politique en 2019."
+},
+{
+"id": "KH",
+"nom": "Cambodge",
+"capitale": "Phnom Penh",
+"continent": "Asie",
+"drapeau": "🇰🇭"
+},
+{
+"id": "CM",
+"nom": "Cameroun",
+"capitale": "Yaoundé",
+"continent": "Afrique",
+"drapeau": "🇨🇲"
+},
+{
+"id": "CA",
+"nom": "Canada",
+"capitale": "Ottawa",
+"continent": "Amériques",
+"drapeau": "🇨🇦",
+"note": "Ottawa, et non Toronto ou Montréal."
+},
+{
+"id": "CV",
+"nom": "Cap-Vert",
+"capitale": "Praia",
+"continent": "Afrique",
+"drapeau": "🇨🇻"
+},
+{
+"id": "CF",
+"nom": "Centrafrique",
+"capitale": "Bangui",
+"continent": "Afrique",
+"drapeau": "🇨🇫"
+},
+{
+"id": "CL",
+"nom": "Chili",
+"capitale": "Santiago",
+"continent": "Amériques",
+"drapeau": "🇨🇱"
+},
+{
+"id": "CN",
+"nom": "Chine",
+"capitale": "Pékin",
+"continent": "Asie",
+"drapeau": "🇨🇳"
+},
+{
+"id": "CY",
+"nom": "Chypre",
+"capitale": "Nicosie",
+"continent": "Europe",
+"drapeau": "🇨🇾"
+},
+{
+"id": "CO",
+"nom": "Colombie",
+"capitale": "Bogota",
+"continent": "Amériques",
+"drapeau": "🇨🇴"
+},
+{
+"id": "KM",
+"nom": "Comores",
+"capitale": "Moroni",
+"continent": "Afrique",
+"drapeau": "🇰🇲",
+"note": "Mayotte a voté pour rester française en 1974 ; les Comores la revendiquent toujours."
+},
+{
+"id": "CG",
+"nom": "Congo",
+"capitale": "Brazzaville",
+"continent": "Afrique",
+"drapeau": "🇨🇬"
+},
+{
+"id": "CD",
+"nom": "République démocratique du Congo",
+"capitale": "Kinshasa",
+"continent": "Afrique",
+"drapeau": "🇨🇩"
+},
+{
+"id": "KP",
+"nom": "Corée du Nord",
+"capitale": "Pyongyang",
+"continent": "Asie",
+"drapeau": "🇰🇵"
+},
+{
+"id": "KR",
+"nom": "Corée du Sud",
+"capitale": "Séoul",
+"continent": "Asie",
+"drapeau": "🇰🇷"
+},
+{
+"id": "CR",
+"nom": "Costa Rica",
+"capitale": "San José",
+"continent": "Amériques",
+"drapeau": "🇨🇷"
+},
+{
+"id": "CI",
+"nom": "Côte d'Ivoire",
+"capitale": "Yamoussoukro",
+"continent": "Afrique",
+"drapeau": "🇨🇮",
+"note": "Yamoussoukro est la capitale officielle ; Abidjan reste la capitale économique."
+},
+{
+"id": "HR",
+"nom": "Croatie",
+"capitale": "Zagreb",
+"continent": "Europe",
+"drapeau": "🇭🇷"
+},
+{
+"id": "CU",
+"nom": "Cuba",
+"capitale": "La Havane",
+"continent": "Amériques",
+"drapeau": "🇨🇺"
+},
+{
+"id": "DK",
+"nom": "Danemark",
+"capitale": "Copenhague",
+"continent": "Europe",
+"drapeau": "🇩🇰"
+},
+{
+"id": "DJ",
+"nom": "Djibouti",
+"capitale": "Djibouti",
+"continent": "Afrique",
+"drapeau": "🇩🇯"
+},
+{
+"id": "DM",
+"nom": "Dominique",
+"capitale": "Roseau",
+"continent": "Amériques",
+"drapeau": "🇩🇲"
+},
+{
+"id": "EG",
+"nom": "Égypte",
+"capitale": "Le Caire",
+"continent": "Afrique",
+"drapeau": "🇪🇬"
+},
+{
+"id": "AE",
+"nom": "Émirats arabes unis",
+"capitale": "Abou Dabi",
+"continent": "Asie",
+"drapeau": "🇦🇪"
+},
+{
+"id": "EC",
+"nom": "Équateur",
+"capitale": "Quito",
+"continent": "Amériques",
+"drapeau": "🇪🇨"
+},
+{
+"id": "ER",
+"nom": "Érythrée",
+"capitale": "Asmara",
+"continent": "Afrique",
+"drapeau": "🇪🇷"
+},
+{
+"id": "ES",
+"nom": "Espagne",
+"capitale": "Madrid",
+"continent": "Europe",
+"drapeau": "🇪🇸"
+},
+{
+"id": "EE",
+"nom": "Estonie",
+"capitale": "Tallinn",
+"continent": "Europe",
+"drapeau": "🇪🇪"
+},
+{
+"id": "SZ",
+"nom": "Eswatini",
+"capitale": "Mbabane",
+"continent": "Afrique",
+"drapeau": "🇸🇿"
+},
+{
+"id": "US",
+"nom": "États-Unis",
+"capitale": "Washington",
+"continent": "Amériques",
+"drapeau": "🇺🇸",
+"note": "Washington D.C., et non New York."
+},
+{
+"id": "ET",
+"nom": "Éthiopie",
+"capitale": "Addis-Abeba",
+"continent": "Afrique",
+"drapeau": "🇪🇹"
+},
+{
+"id": "FJ",
+"nom": "Fidji",
+"capitale": "Suva",
+"continent": "Océanie",
+"drapeau": "🇫🇯"
+},
+{
+"id": "FI",
+"nom": "Finlande",
+"capitale": "Helsinki",
+"continent": "Europe",
+"drapeau": "🇫🇮"
+},
+{
+"id": "FR",
+"nom": "France",
+"capitale": "Paris",
+"continent": "Europe",
+"drapeau": "🇫🇷"
+},
+{
+"id": "GA",
+"nom": "Gabon",
+"capitale": "Libreville",
+"continent": "Afrique",
+"drapeau": "🇬🇦"
+},
+{
+"id": "GM",
+"nom": "Gambie",
+"capitale": "Banjul",
+"continent": "Afrique",
+"drapeau": "🇬🇲"
+},
+{
+"id": "GE",
+"nom": "Géorgie",
+"capitale": "Tbilissi",
+"continent": "Asie",
+"drapeau": "🇬🇪"
+},
+{
+"id": "GH",
+"nom": "Ghana",
+"capitale": "Accra",
+"continent": "Afrique",
+"drapeau": "🇬🇭"
+},
+{
+"id": "GR",
+"nom": "Grèce",
+"capitale": "Athènes",
+"continent": "Europe",
+"drapeau": "🇬🇷"
+},
+{
+"id": "GD",
+"nom": "Grenade",
+"capitale": "Saint-Georges",
+"continent": "Amériques",
+"drapeau": "🇬🇩"
+},
+{
+"id": "GT",
+"nom": "Guatemala",
+"capitale": "Guatemala",
+"continent": "Amériques",
+"drapeau": "🇬🇹"
+},
+{
+"id": "GN",
+"nom": "Guinée",
+"capitale": "Conakry",
+"continent": "Afrique",
+"drapeau": "🇬🇳"
+},
+{
+"id": "GW",
+"nom": "Guinée-Bissau",
+"capitale": "Bissau",
+"continent": "Afrique",
+"drapeau": "🇬🇼"
+},
+{
+"id": "GQ",
+"nom": "Guinée équatoriale",
+"capitale": "Malabo",
+"continent": "Afrique",
+"drapeau": "🇬🇶"
+},
+{
+"id": "GY",
+"nom": "Guyana",
+"capitale": "Georgetown",
+"continent": "Amériques",
+"drapeau": "🇬🇾"
+},
+{
+"id": "HT",
+"nom": "Haïti",
+"capitale": "Port-au-Prince",
+"continent": "Amériques",
+"drapeau": "🇭🇹"
+},
+{
+"id": "HN",
+"nom": "Honduras",
+"capitale": "Tegucigalpa",
+"continent": "Amériques",
+"drapeau": "🇭🇳"
+},
+{
+"id": "HU",
+"nom": "Hongrie",
+"capitale": "Budapest",
+"continent": "Europe",
+"drapeau": "🇭🇺"
+},
+{
+"id": "IN",
+"nom": "Inde",
+"capitale": "New Delhi",
+"continent": "Asie",
+"drapeau": "🇮🇳"
+},
+{
+"id": "ID",
+"nom": "Indonésie",
+"capitale": "Jakarta",
+"continent": "Asie",
+"drapeau": "🇮🇩"
+},
+{
+"id": "IQ",
+"nom": "Irak",
+"capitale": "Bagdad",
+"continent": "Asie",
+"drapeau": "🇮🇶"
+},
+{
+"id": "IR",
+"nom": "Iran",
+"capitale": "Téhéran",
+"continent": "Asie",
+"drapeau": "🇮🇷"
+},
+{
+"id": "IE",
+"nom": "Irlande",
+"capitale": "Dublin",
+"continent": "Europe",
+"drapeau": "🇮🇪"
+},
+{
+"id": "IS",
+"nom": "Islande",
+"capitale": "Reykjavik",
+"continent": "Europe",
+"drapeau": "🇮🇸"
+},
+{
+"id": "IL",
+"nom": "Israël",
+"capitale": "Jérusalem",
+"continent": "Asie",
+"drapeau": "🇮🇱",
+"note": "Israël a proclamé Jérusalem capitale, ce que la plupart des pays ne reconnaissent pas : leurs ambassades sont à Tel-Aviv."
+},
+{
+"id": "IT",
+"nom": "Italie",
+"capitale": "Rome",
+"continent": "Europe",
+"drapeau": "🇮🇹"
+},
+{
+"id": "JM",
+"nom": "Jamaïque",
+"capitale": "Kingston",
+"continent": "Amériques",
+"drapeau": "🇯🇲"
+},
+{
+"id": "JP",
+"nom": "Japon",
+"capitale": "Tokyo",
+"continent": "Asie",
+"drapeau": "🇯🇵"
+},
+{
+"id": "JO",
+"nom": "Jordanie",
+"capitale": "Amman",
+"continent": "Asie",
+"drapeau": "🇯🇴"
+},
+{
+"id": "KZ",
+"nom": "Kazakhstan",
+"capitale": "Astana",
+"continent": "Asie",
+"drapeau": "🇰🇿",
+"note": "Astana s'est appelée Nour-Soultan de 2019 à 2022."
+},
+{
+"id": "KE",
+"nom": "Kenya",
+"capitale": "Nairobi",
+"continent": "Afrique",
+"drapeau": "🇰🇪"
+},
+{
+"id": "KG",
+"nom": "Kirghizistan",
+"capitale": "Bichkek",
+"continent": "Asie",
+"drapeau": "🇰🇬"
+},
+{
+"id": "KI",
+"nom": "Kiribati",
+"capitale": "Tarawa-Sud",
+"continent": "Océanie",
+"drapeau": "🇰🇮"
+},
+{
+"id": "XK",
+"nom": "Kosovo",
+"capitale": "Pristina",
+"continent": "Europe",
+"drapeau": "🇽🇰",
+"note": "Indépendance proclamée en 2008, reconnue par une partie des pays seulement (pas par la Serbie)."
+},
+{
+"id": "KW",
+"nom": "Koweït",
+"capitale": "Koweït",
+"continent": "Asie",
+"drapeau": "🇰🇼"
+},
+{
+"id": "LA",
+"nom": "Laos",
+"capitale": "Vientiane",
+"continent": "Asie",
+"drapeau": "🇱🇦"
+},
+{
+"id": "LS",
+"nom": "Lesotho",
+"capitale": "Maseru",
+"continent": "Afrique",
+"drapeau": "🇱🇸"
+},
+{
+"id": "LV",
+"nom": "Lettonie",
+"capitale": "Riga",
+"continent": "Europe",
+"drapeau": "🇱🇻"
+},
+{
+"id": "LB",
+"nom": "Liban",
+"capitale": "Beyrouth",
+"continent": "Asie",
+"drapeau": "🇱🇧"
+},
+{
+"id": "LR",
+"nom": "Liberia",
+"capitale": "Monrovia",
+"continent": "Afrique",
+"drapeau": "🇱🇷"
+},
+{
+"id": "LY",
+"nom": "Libye",
+"capitale": "Tripoli",
+"continent": "Afrique",
+"drapeau": "🇱🇾"
+},
+{
+"id": "LI",
+"nom": "Liechtenstein",
+"capitale": "Vaduz",
+"continent": "Europe",
+"drapeau": "🇱🇮"
+},
+{
+"id": "LT",
+"nom": "Lituanie",
+"capitale": "Vilnius",
+"continent": "Europe",
+"drapeau": "🇱🇹"
+},
+{
+"id": "LU",
+"nom": "Luxembourg",
+"capitale": "Luxembourg",
+"continent": "Europe",
+"drapeau": "🇱🇺"
+},
+{
+"id": "MK",
+"nom": "Macédoine du Nord",
+"capitale": "Skopje",
+"continent": "Europe",
+"drapeau": "🇲🇰"
+},
+{
+"id": "MG",
+"nom": "Madagascar",
+"capitale": "Antananarivo",
+"continent": "Afrique",
+"drapeau": "🇲🇬",
+"note": "Le plus proche grand voisin de Mayotte."
+},
+{
+"id": "MY",
+"nom": "Malaisie",
+"capitale": "Kuala Lumpur",
+"continent": "Asie",
+"drapeau": "🇲🇾"
+},
+{
+"id": "MW",
+"nom": "Malawi",
+"capitale": "Lilongwe",
+"continent": "Afrique",
+"drapeau": "🇲🇼"
+},
+{
+"id": "MV",
+"nom": "Maldives",
+"capitale": "Malé",
+"continent": "Asie",
+"drapeau": "🇲🇻"
+},
+{
+"id": "ML",
+"nom": "Mali",
+"capitale": "Bamako",
+"continent": "Afrique",
+"drapeau": "🇲🇱"
+},
+{
+"id": "MT",
+"nom": "Malte",
+"capitale": "La Valette",
+"continent": "Europe",
+"drapeau": "🇲🇹"
+},
+{
+"id": "MA",
+"nom": "Maroc",
+"capitale": "Rabat",
+"continent": "Afrique",
+"drapeau": "🇲🇦"
+},
+{
+"id": "MH",
+"nom": "Îles Marshall",
+"capitale": "Majuro",
+"continent": "Océanie",
+"drapeau": "🇲🇭"
+},
+{
+"id": "MU",
+"nom": "Maurice",
+"capitale": "Port-Louis",
+"continent": "Afrique",
+"drapeau": "🇲🇺"
+},
+{
+"id": "MR",
+"nom": "Mauritanie",
+"capitale": "Nouakchott",
+"continent": "Afrique",
+"drapeau": "🇲🇷"
+},
+{
+"id": "MX",
+"nom": "Mexique",
+"capitale": "Mexico",
+"continent": "Amériques",
+"drapeau": "🇲🇽"
+},
+{
+"id": "FM",
+"nom": "Micronésie",
+"capitale": "Palikir",
+"continent": "Océanie",
+"drapeau": "🇫🇲"
+},
+{
+"id": "MD",
+"nom": "Moldavie",
+"capitale": "Chișinău",
+"continent": "Europe",
+"drapeau": "🇲🇩"
+},
+{
+"id": "MC",
+"nom": "Monaco",
+"capitale": "Monaco",
+"continent": "Europe",
+"drapeau": "🇲🇨"
+},
+{
+"id": "MN",
+"nom": "Mongolie",
+"capitale": "Oulan-Bator",
+"continent": "Asie",
+"drapeau": "🇲🇳"
+},
+{
+"id": "ME",
+"nom": "Monténégro",
+"capitale": "Podgorica",
+"continent": "Europe",
+"drapeau": "🇲🇪"
+},
+{
+"id": "MZ",
+"nom": "Mozambique",
+"capitale": "Maputo",
+"continent": "Afrique",
+"drapeau": "🇲🇿"
+},
+{
+"id": "NA",
+"nom": "Namibie",
+"capitale": "Windhoek",
+"continent": "Afrique",
+"drapeau": "🇳🇦"
+},
+{
+"id": "NR",
+"nom": "Nauru",
+"capitale": "Yaren",
+"continent": "Océanie",
+"drapeau": "🇳🇷",
+"note": "Nauru n'a pas de capitale officielle ; Yaren abrite le gouvernement."
+},
+{
+"id": "NP",
+"nom": "Népal",
+"capitale": "Katmandou",
+"continent": "Asie",
+"drapeau": "🇳🇵"
+},
+{
+"id": "NI",
+"nom": "Nicaragua",
+"capitale": "Managua",
+"continent": "Amériques",
+"drapeau": "🇳🇮"
+},
+{
+"id": "NE",
+"nom": "Niger",
+"capitale": "Niamey",
+"continent": "Afrique",
+"drapeau": "🇳🇪"
+},
+{
+"id": "NG",
+"nom": "Nigeria",
+"capitale": "Abuja",
+"continent": "Afrique",
+"drapeau": "🇳🇬",
+"note": "Abuja a remplacé Lagos en 1991."
+},
+{
+"id": "NO",
+"nom": "Norvège",
+"capitale": "Oslo",
+"continent": "Europe",
+"drapeau": "🇳🇴"
+},
+{
+"id": "NZ",
+"nom": "Nouvelle-Zélande",
+"capitale": "Wellington",
+"continent": "Océanie",
+"drapeau": "🇳🇿"
+},
+{
+"id": "OM",
+"nom": "Oman",
+"capitale": "Mascate",
+"continent": "Asie",
+"drapeau": "🇴🇲"
+},
+{
+"id": "UG",
+"nom": "Ouganda",
+"capitale": "Kampala",
+"continent": "Afrique",
+"drapeau": "🇺🇬"
+},
+{
+"id": "UZ",
+"nom": "Ouzbékistan",
+"capitale": "Tachkent",
+"continent": "Asie",
+"drapeau": "🇺🇿"
+},
+{
+"id": "PK",
+"nom": "Pakistan",
+"capitale": "Islamabad",
+"continent": "Asie",
+"drapeau": "🇵🇰"
+},
+{
+"id": "PW",
+"nom": "Palaos",
+"capitale": "Ngerulmud",
+"continent": "Océanie",
+"drapeau": "🇵🇼"
+},
+{
+"id": "PS",
+"nom": "Palestine",
+"capitale": "Ramallah",
+"continent": "Asie",
+"drapeau": "🇵🇸",
+"note": "Reconnue comme État par une majorité des membres de l'ONU, dont la France depuis 2025 ; observateur à l'ONU. Ramallah est le siège de l'Autorité palestinienne ; Jérusalem-Est est revendiquée comme capitale."
+},
+{
+"id": "PA",
+"nom": "Panama",
+"capitale": "Panama",
+"continent": "Amériques",
+"drapeau": "🇵🇦"
+},
+{
+"id": "PG",
+"nom": "Papouasie-Nouvelle-Guinée",
+"capitale": "Port Moresby",
+"continent": "Océanie",
+"drapeau": "🇵🇬"
+},
+{
+"id": "PY",
+"nom": "Paraguay",
+"capitale": "Asuncion",
+"continent": "Amériques",
+"drapeau": "🇵🇾"
+},
+{
+"id": "NL",
+"nom": "Pays-Bas",
+"capitale": "Amsterdam",
+"continent": "Europe",
+"drapeau": "🇳🇱",
+"note": "Amsterdam est la capitale, mais le gouvernement siège à La Haye."
+},
+{
+"id": "PE",
+"nom": "Pérou",
+"capitale": "Lima",
+"continent": "Amériques",
+"drapeau": "🇵🇪"
+},
+{
+"id": "PH",
+"nom": "Philippines",
+"capitale": "Manille",
+"continent": "Asie",
+"drapeau": "🇵🇭"
+},
+{
+"id": "PL",
+"nom": "Pologne",
+"capitale": "Varsovie",
+"continent": "Europe",
+"drapeau": "🇵🇱"
+},
+{
+"id": "PT",
+"nom": "Portugal",
+"capitale": "Lisbonne",
+"continent": "Europe",
+"drapeau": "🇵🇹"
+},
+{
+"id": "QA",
+"nom": "Qatar",
+"capitale": "Doha",
+"continent": "Asie",
+"drapeau": "🇶🇦"
+},
+{
+"id": "DO",
+"nom": "République dominicaine",
+"capitale": "Saint-Domingue",
+"continent": "Amériques",
+"drapeau": "🇩🇴"
+},
+{
+"id": "CZ",
+"nom": "Tchéquie",
+"capitale": "Prague",
+"continent": "Europe",
+"drapeau": "🇨🇿"
+},
+{
+"id": "RO",
+"nom": "Roumanie",
+"capitale": "Bucarest",
+"continent": "Europe",
+"drapeau": "🇷🇴"
+},
+{
+"id": "GB",
+"nom": "Royaume-Uni",
+"capitale": "Londres",
+"continent": "Europe",
+"drapeau": "🇬🇧"
+},
+{
+"id": "RU",
+"nom": "Russie",
+"capitale": "Moscou",
+"continent": "Europe",
+"drapeau": "🇷🇺"
+},
+{
+"id": "RW",
+"nom": "Rwanda",
+"capitale": "Kigali",
+"continent": "Afrique",
+"drapeau": "🇷🇼"
+},
+{
+"id": "KN",
+"nom": "Saint-Christophe-et-Niévès",
+"capitale": "Basseterre",
+"continent": "Amériques",
+"drapeau": "🇰🇳"
+},
+{
+"id": "LC",
+"nom": "Sainte-Lucie",
+"capitale": "Castries",
+"continent": "Amériques",
+"drapeau": "🇱🇨"
+},
+{
+"id": "SM",
+"nom": "Saint-Marin",
+"capitale": "Saint-Marin",
+"continent": "Europe",
+"drapeau": "🇸🇲"
+},
+{
+"id": "VA",
+"nom": "Vatican",
+"capitale": "Vatican",
+"continent": "Europe",
+"drapeau": "🇻🇦"
+},
+{
+"id": "VC",
+"nom": "Saint-Vincent-et-les-Grenadines",
+"capitale": "Kingstown",
+"continent": "Amériques",
+"drapeau": "🇻🇨"
+},
+{
+"id": "SB",
+"nom": "Îles Salomon",
+"capitale": "Honiara",
+"continent": "Océanie",
+"drapeau": "🇸🇧"
+},
+{
+"id": "SV",
+"nom": "Salvador",
+"capitale": "San Salvador",
+"continent": "Amériques",
+"drapeau": "🇸🇻"
+},
+{
+"id": "WS",
+"nom": "Samoa",
+"capitale": "Apia",
+"continent": "Océanie",
+"drapeau": "🇼🇸"
+},
+{
+"id": "ST",
+"nom": "Sao Tomé-et-Principe",
+"capitale": "Sao Tomé",
+"continent": "Afrique",
+"drapeau": "🇸🇹"
+},
+{
+"id": "SN",
+"nom": "Sénégal",
+"capitale": "Dakar",
+"continent": "Afrique",
+"drapeau": "🇸🇳"
+},
+{
+"id": "RS",
+"nom": "Serbie",
+"capitale": "Belgrade",
+"continent": "Europe",
+"drapeau": "🇷🇸"
+},
+{
+"id": "SC",
+"nom": "Seychelles",
+"capitale": "Victoria",
+"continent": "Afrique",
+"drapeau": "🇸🇨"
+},
+{
+"id": "SL",
+"nom": "Sierra Leone",
+"capitale": "Freetown",
+"continent": "Afrique",
+"drapeau": "🇸🇱"
+},
+{
+"id": "SG",
+"nom": "Singapour",
+"capitale": "Singapour",
+"continent": "Asie",
+"drapeau": "🇸🇬"
+},
+{
+"id": "SK",
+"nom": "Slovaquie",
+"capitale": "Bratislava",
+"continent": "Europe",
+"drapeau": "🇸🇰"
+},
+{
+"id": "SI",
+"nom": "Slovénie",
+"capitale": "Ljubljana",
+"continent": "Europe",
+"drapeau": "🇸🇮"
+},
+{
+"id": "SO",
+"nom": "Somalie",
+"capitale": "Mogadiscio",
+"continent": "Afrique",
+"drapeau": "🇸🇴"
+},
+{
+"id": "SD",
+"nom": "Soudan",
+"capitale": "Khartoum",
+"continent": "Afrique",
+"drapeau": "🇸🇩"
+},
+{
+"id": "SS",
+"nom": "Soudan du Sud",
+"capitale": "Djouba",
+"continent": "Afrique",
+"drapeau": "🇸🇸"
+},
+{
+"id": "LK",
+"nom": "Sri Lanka",
+"capitale": "Sri Jayawardenepura Kotte",
+"continent": "Asie",
+"drapeau": "🇱🇰",
+"note": "Colombo est la capitale économique et la plus grande ville."
+},
+{
+"id": "SE",
+"nom": "Suède",
+"capitale": "Stockholm",
+"continent": "Europe",
+"drapeau": "🇸🇪"
+},
+{
+"id": "CH",
+"nom": "Suisse",
+"capitale": "Berne",
+"continent": "Europe",
+"drapeau": "🇨🇭"
+},
+{
+"id": "SR",
+"nom": "Suriname",
+"capitale": "Paramaribo",
+"continent": "Amériques",
+"drapeau": "🇸🇷"
+},
+{
+"id": "SY",
+"nom": "Syrie",
+"capitale": "Damas",
+"continent": "Asie",
+"drapeau": "🇸🇾"
+},
+{
+"id": "TJ",
+"nom": "Tadjikistan",
+"capitale": "Douchanbé",
+"continent": "Asie",
+"drapeau": "🇹🇯"
+},
+{
+"id": "TW",
+"nom": "Taïwan",
+"capitale": "Taipei",
+"continent": "Asie",
+"drapeau": "🇹🇼",
+"note": "Gouverné de façon indépendante, mais revendiqué par la Chine ; peu de pays le reconnaissent officiellement."
+},
+{
+"id": "TZ",
+"nom": "Tanzanie",
+"capitale": "Dodoma",
+"continent": "Afrique",
+"drapeau": "🇹🇿",
+"note": "Dodoma est la capitale officielle ; Dar es Salam reste la plus grande ville."
+},
+{
+"id": "TD",
+"nom": "Tchad",
+"capitale": "N'Djamena",
+"continent": "Afrique",
+"drapeau": "🇹🇩"
+},
+{
+"id": "TH",
+"nom": "Thaïlande",
+"capitale": "Bangkok",
+"continent": "Asie",
+"drapeau": "🇹🇭"
+},
+{
+"id": "TL",
+"nom": "Timor oriental",
+"capitale": "Dili",
+"continent": "Asie",
+"drapeau": "🇹🇱"
+},
+{
+"id": "TG",
+"nom": "Togo",
+"capitale": "Lomé",
+"continent": "Afrique",
+"drapeau": "🇹🇬"
+},
+{
+"id": "TO",
+"nom": "Tonga",
+"capitale": "Nuku'alofa",
+"continent": "Océanie",
+"drapeau": "🇹🇴"
+},
+{
+"id": "TT",
+"nom": "Trinité-et-Tobago",
+"capitale": "Port-d'Espagne",
+"continent": "Amériques",
+"drapeau": "🇹🇹"
+},
+{
+"id": "TN",
+"nom": "Tunisie",
+"capitale": "Tunis",
+"continent": "Afrique",
+"drapeau": "🇹🇳"
+},
+{
+"id": "TM",
+"nom": "Turkménistan",
+"capitale": "Achgabat",
+"continent": "Asie",
+"drapeau": "🇹🇲"
+},
+{
+"id": "TR",
+"nom": "Turquie",
+"capitale": "Ankara",
+"continent": "Asie",
+"drapeau": "🇹🇷",
+"note": "Ankara, et non Istanbul, depuis 1923."
+},
+{
+"id": "TV",
+"nom": "Tuvalu",
+"capitale": "Funafuti",
+"continent": "Océanie",
+"drapeau": "🇹🇻"
+},
+{
+"id": "UA",
+"nom": "Ukraine",
+"capitale": "Kyiv",
+"continent": "Europe",
+"drapeau": "🇺🇦"
+},
+{
+"id": "UY",
+"nom": "Uruguay",
+"capitale": "Montevideo",
+"continent": "Amériques",
+"drapeau": "🇺🇾"
+},
+{
+"id": "VU",
+"nom": "Vanuatu",
+"capitale": "Port-Vila",
+"continent": "Océanie",
+"drapeau": "🇻🇺"
+},
+{
+"id": "VE",
+"nom": "Venezuela",
+"capitale": "Caracas",
+"continent": "Amériques",
+"drapeau": "🇻🇪"
+},
+{
+"id": "VN",
+"nom": "Viêt Nam",
+"capitale": "Hanoï",
+"continent": "Asie",
+"drapeau": "🇻🇳"
+},
+{
+"id": "YE",
+"nom": "Yémen",
+"capitale": "Sanaa",
+"continent": "Asie",
+"drapeau": "🇾🇪"
+},
+{
+"id": "ZM",
+"nom": "Zambie",
+"capitale": "Lusaka",
+"continent": "Afrique",
+"drapeau": "🇿🇲"
+},
+{
+"id": "ZW",
+"nom": "Zimbabwe",
+"capitale": "Harare",
+"continent": "Afrique",
+"drapeau": "🇿🇼"
+}
+]
+}
