@@ -191,127 +191,297 @@ const PROG_KEY = "briefing-progression";
 const prog = () => JSON.parse(localStorage.getItem(PROG_KEY) || '{"lues":{},"quiz":{}}');
 const saveProg = (p) => localStorage.setItem(PROG_KEY, JSON.stringify(p));
 
+/* ---------- Jeu : points, niveaux, série de jours, badges ---------- */
+
+const JEU_KEY = "briefing-jeu";
+const NIVEAUX = [
+  [0, "Curieux", "🌱"],
+  [100, "Observateur", "🔭"],
+  [300, "Analyste", "🧠"],
+  [700, "Stratège", "♟️"],
+  [1500, "Diplomate", "🕊️"],
+  [3000, "Géopolitologue", "🌍"],
+];
+const BADGES = {
+  m1: ["🧭", "Les bases acquises"], m2: ["🛢️", "Maître des ressources"], m3: ["🏛️", "Connaisseur des puissances"],
+  m4: ["💶", "Décrypteur de l'argent"], m5: ["🛡️", "Stratège de la défense"], m6: ["🌊", "Expert de l'océan Indien"],
+  serie7: ["🔥", "7 jours d'affilée"], serie30: ["☄️", "30 jours d'affilée"], sansfaute: ["🎯", "Un quiz sans faute"],
+  pays5: ["🧳", "5 pays explorés"], revision50: ["🔁", "50 révisions réussies"],
+};
+const jeu = () => JSON.parse(localStorage.getItem(JEU_KEY) || '{"xp":0,"jours":[],"badges":[],"revok":0,"pays":[]}');
+const saveJeu = (j) => localStorage.setItem(JEU_KEY, JSON.stringify(j));
+
+function niveau(xp) {
+  let i = 0;
+  while (i + 1 < NIVEAUX.length && xp >= NIVEAUX[i + 1][0]) i++;
+  const [min, nom, ico] = NIVEAUX[i];
+  const max = NIVEAUX[i + 1] ? NIVEAUX[i + 1][0] : min;
+  return { nom, ico, min, max, pct: max > min ? Math.round((100 * (xp - min)) / (max - min)) : 100, suivant: NIVEAUX[i + 1]?.[1] };
+}
+
+function serie(j) {
+  const s = new Set(j.jours);
+  let n = 0, d = today();
+  if (!s.has(d)) d = addDays(d, -1); // la série tient jusqu'à minuit
+  while (s.has(d)) {
+    n++;
+    d = addDays(d, -1);
+  }
+  return n;
+}
+
+function gagner(xp, raison, maj) {
+  const j = jeu();
+  const avant = niveau(j.xp).nom;
+  j.xp += xp;
+  if (!j.jours.includes(today())) j.jours = [...j.jours, today()].slice(-400);
+  if (maj) maj(j);
+  const nouveaux = [];
+  const donner = (b) => {
+    if (!j.badges.includes(b)) {
+      j.badges.push(b);
+      nouveaux.push(b);
+    }
+  };
+  const sr = serie(j);
+  if (sr >= 7) donner("serie7");
+  if (sr >= 30) donner("serie30");
+  if ((j.pays || []).length >= 5) donner("pays5");
+  if ((j.revok || 0) >= 50) donner("revision50");
+  (maj && maj.badges ? maj.badges : []).forEach(donner);
+  saveJeu(j);
+  toast(`+${xp} points · ${raison}`);
+  const apres = niveau(j.xp);
+  if (apres.nom !== avant) setTimeout(() => celebrer(`${apres.ico} Nouveau niveau : ${apres.nom} !`), 600);
+  nouveaux.forEach((b, i) => setTimeout(() => celebrer(`${BADGES[b][0]} Badge débloqué : ${BADGES[b][1]}`), 900 + 900 * i));
+  return j;
+}
+
+function donnerBadge(b) {
+  const j = jeu();
+  if (j.badges.includes(b)) return;
+  j.badges.push(b);
+  saveJeu(j);
+  setTimeout(() => celebrer(`${BADGES[b][0]} Badge débloqué : ${BADGES[b][1]}`), 700);
+}
+
+function toast(txt) {
+  const t = document.createElement("div");
+  t.className = "toast";
+  t.textContent = txt;
+  document.body.appendChild(t);
+  setTimeout(() => t.classList.add("show"), 10);
+  setTimeout(() => {
+    t.classList.remove("show");
+    setTimeout(() => t.remove(), 400);
+  }, 2200);
+}
+
+function celebrer(txt) {
+  confettis();
+  const t = document.createElement("div");
+  t.className = "toast big";
+  t.textContent = txt;
+  document.body.appendChild(t);
+  setTimeout(() => t.classList.add("show"), 10);
+  setTimeout(() => {
+    t.classList.remove("show");
+    setTimeout(() => t.remove(), 400);
+  }, 3200);
+}
+
+function confettis() {
+  const couleurs = ["#e0705f", "#ffd678", "#6fb3d2", "#79c99a", "#b3392f"];
+  for (let i = 0; i < 40; i++) {
+    const c = document.createElement("i");
+    c.className = "confetti";
+    c.style.left = Math.random() * 100 + "vw";
+    c.style.background = couleurs[i % couleurs.length];
+    c.style.animationDelay = Math.random() * 0.4 + "s";
+    c.style.transform = `rotate(${Math.random() * 360}deg)`;
+    document.body.appendChild(c);
+    setTimeout(() => c.remove(), 2600);
+  }
+}
+
+function carteJoueur() {
+  const j = jeu();
+  const n = niveau(j.xp);
+  const sr = serie(j);
+  return `<div class="player">
+    <div class="lvl"><span class="lvlico">${n.ico}</span><div><b>${n.nom}</b><small>${j.xp} points${n.suivant ? ` · encore ${n.max - j.xp} pour ${n.suivant}` : ""}</small>
+      <div class="progress"><div style="width:${n.pct}%"></div></div></div></div>
+    <div class="streak ${sr ? "on" : ""}"><span>🔥</span><b>${sr}</b><small>jour${sr > 1 ? "s" : ""}</small></div>
+  </div>
+  ${
+    j.badges.length
+      ? `<div class="badges">${j.badges.map((b) => (BADGES[b] ? `<span title="${esc(BADGES[b][1])}">${BADGES[b][0]}</span>` : "")).join("")}</div>`
+      : ""
+  }`;
+}
+
+/* ---------- Apprendre : le chemin ---------- */
+
 async function viewParcours() {
   const [parcours, dispo] = await Promise.all([getJSON("apprendre/parcours.json"), getJSON("apprendre/lecons/index.json")]);
   const ok = new Set(dispo.lecons);
   const p = prog();
-  const toutes = parcours.modules.flatMap((m) => m.lecons);
-  const nbLues = toutes.filter((l) => p.lues[l.id]).length;
-  const suivante = toutes.find((l) => ok.has(l.id) && !p.lues[l.id]);
-  const pct = Math.round((100 * nbLues) / toutes.length);
-
+  const suivante = parcours.modules.flatMap((m) => m.lecons).find((l) => ok.has(l.id) && !p.lues[l.id]);
+  const rev = dues("geo:").length;
+  let k = 0;
   app.innerHTML = `
     <a class="back" href="#/">← Accueil</a>
-    <h1>${esc(parcours.titre)}</h1>
-    <p class="meta">${esc(parcours.description)}</p>
-    <div class="progress"><div style="width:${pct}%"></div></div>
-    <p class="meta">${nbLues} leçon${nbLues > 1 ? "s" : ""} lue${nbLues > 1 ? "s" : ""} sur ${toutes.length}</p>
-    ${dues("geo:").length ? `<a class="done" href="#/apprendre/revision">Réviser (${dues("geo:").length} question${dues("geo:").length > 1 ? "s" : ""})</a>` : ""}
+    ${carteJoueur()}
     ${
-      suivante
-        ? `<a class="card next" href="#/apprendre/${suivante.id}"><span class="more">À lire maintenant</span><h3>${esc(suivante.titre)}</h3><p>${esc(suivante.resume)}</p></a>`
+      rev
+        ? `<a class="revcard" href="#/apprendre/revision"><span>🔁</span><div><b>${rev} question${rev > 1 ? "s" : ""} à réviser</b><small>Le bon moment pour ancrer ce que tu as appris · +5 points par bonne réponse</small></div><span>›</span></a>`
         : ""
     }
     ${parcours.modules
       .map((m) => {
         const lues = m.lecons.filter((l) => p.lues[l.id]).length;
-        return `<h2 class="section-title">${esc(m.titre)} <span class="mcount">${lues}/${m.lecons.length}</span></h2>
-        <p class="meta mdesc">${esc(m.description)}</p>
-        <ul class="lessons">${m.lecons
-          .map((l) => {
-            const etat = p.lues[l.id] ? "lue" : ok.has(l.id) ? "dispo" : "bientot";
-            const icone = etat === "lue" ? "✓" : etat === "dispo" ? "●" : "○";
-            const score = p.quiz[l.id] ? ` · quiz ${p.quiz[l.id]}` : "";
-            const inner = `<span class="ico ${etat}">${icone}</span><span><b>${esc(l.titre)}</b><br><small>${
-              etat === "bientot" ? "Bientôt disponible" : esc(l.resume) + score
-            }</small></span>`;
-            return `<li>${etat === "bientot" ? `<div class="lesson off">${inner}</div>` : `<a class="lesson" href="#/apprendre/${l.id}">${inner}</a>`}</li>`;
-          })
-          .join("")}</ul>`;
+        return `<section class="unit">
+          <div class="unithead"><div><b>${esc(m.titre)}</b><small>${esc(m.description)}</small></div><span class="mcount">${lues}/${m.lecons.length}</span></div>
+          <div class="path">${m.lecons
+            .map((l) => {
+              const etat = p.lues[l.id] ? "lue" : l === suivante ? "actuelle" : ok.has(l.id) ? "dispo" : "bientot";
+              const pos = ["c", "r", "c", "l"][k++ % 4];
+              const ico = etat === "lue" ? "✓" : etat === "bientot" ? "🔒" : etat === "actuelle" ? "★" : "●";
+              const score = p.quiz[l.id] ? ` · ${p.quiz[l.id]}` : "";
+              const inner = `<span class="node ${etat}">${ico}</span><span class="nodelabel">${esc(l.titre)}<small>${
+                etat === "bientot" ? "Bientôt" : etat === "actuelle" ? "À toi de jouer !" : etat === "lue" ? "Terminée" + score : "Disponible"
+              }</small></span>`;
+              return etat === "bientot"
+                ? `<div class="step ${pos}">${inner}</div>`
+                : `<a class="step ${pos}" href="#/apprendre/${l.id}">${inner}</a>`;
+            })
+            .join("")}</div></section>`;
       })
       .join("")}
-    <p class="footer">Une nouvelle leçon chaque matin avec le briefing. Sources croisées, comme pour l'actualité.</p>`;
-  window.scrollTo(0, 0);
+    <p class="footer">Une nouvelle leçon se débloque chaque matin.</p>`;
+  const cur = app.querySelector(".node.actuelle");
+  if (cur) setTimeout(() => cur.scrollIntoView({ block: "center", behavior: "smooth" }), 150);
+  else window.scrollTo(0, 0);
 }
+
+/* ---------- Apprendre : une leçon en cartes ---------- */
 
 async function viewLecon(id) {
   const [parcours, l] = await Promise.all([getJSON("apprendre/parcours.json"), getJSON(`apprendre/lecons/${id}.json`)]);
-  const toutes = parcours.modules.flatMap((m) => m.lecons.map((x) => ({ ...x, module: m.titre })));
+  const toutes = parcours.modules.flatMap((m) => m.lecons.map((x) => ({ ...x, module: m })));
   const i = toutes.findIndex((x) => x.id === id);
+  const info = toutes[i];
   const suiv = toutes[i + 1];
-  const p = prog();
+  const paras = (t) => String(t || "").split(/\n\n+/).map((x) => `<p>${esc(x)}</p>`).join("");
+
+  const slides = [];
+  slides.push(`<div class="slide intro"><p class="dateline">${esc(info?.module.titre || "")}</p><h1>${esc(l.titre)}</h1><p class="lead">${esc(l.accroche)}</p><p class="meta">⏱️ ${esc(l.temps_lecture || 5)} min · ${l.quiz?.length || 0} questions</p></div>`);
+  (l.sections || []).forEach((s) => slides.push(`<div class="slide"><h2>${esc(s.titre)}</h2>${paras(s.texte)}</div>`));
+  if ((l.chiffres || []).length)
+    slides.push(`<div class="slide"><h2>🔢 En chiffres</h2>${l.chiffres
+      .map((c) => `<div class="fig2"><b>${esc(c.valeur)}</b><div><div>${esc(c.legende)}</div>${c.sens ? `<div class="sens">→ ${esc(c.sens)}</div>` : ""}</div></div>`)
+      .join("")}</div>`);
+  if (l.racines) slides.push(`<div class="slide">${racines(l.racines).replace('class="block roots"', 'class="roots"')}</div>`);
+  if ((l.a_retenir || []).length || l.dans_l_actu)
+    slides.push(`<div class="slide"><h2>💡 À retenir</h2><ul class="keys">${(l.a_retenir || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>${
+      l.dans_l_actu ? `<h2>📰 Dans l'actualité</h2><p>${esc(l.dans_l_actu)}</p>` : ""
+    }</div>`);
+  const nbContenu = slides.length;
+  (l.quiz || []).forEach((q, qi) =>
+    slides.push(`<div class="slide quizslide" data-q="${qi}"><p class="dateline">Question ${qi + 1}/${l.quiz.length}</p><h2>${esc(q.question)}</h2>${q.choix
+      .map((c, ci) => `<button class="choice" data-q="${qi}" data-c="${ci}">${esc(c)}</button>`)
+      .join("")}<div class="feedback" hidden></div></div>`)
+  );
+  slides.push(`<div class="slide fin"><div class="trophy">🏆</div><h1>Leçon terminée !</h1><p class="bigscore" id="finscore"></p><p class="meta" id="finxp"></p>
+    ${suiv ? `<a class="done" href="#/apprendre">Retour au chemin</a>` : ""}
+    <details class="srcs"><summary>📚 Sources</summary><ul>${(l.sources || [])
+      .map((s) => `<li><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.nom)}${s.titre ? " : " + esc(s.titre) : ""}</a></li>`)
+      .join("")}</ul></details></div>`);
 
   app.innerHTML = `
-  <article class="fiche lecon">
-    <a class="back" href="#/apprendre">← Le parcours</a>
-    <p class="dateline">${esc(toutes[i]?.module || "")} · ${esc(l.temps_lecture || 5)} min</p>
-    <h1>${esc(l.titre)}</h1>
-    <p class="lead">${esc(l.accroche)}</p>
-    ${(l.sections || []).map((s) => `<section class="block"><h2>${esc(s.titre)}</h2>${String(s.texte || "").split(/\n\n+/).map((t) => `<p>${esc(t)}</p>`).join("")}</section>`).join("")}
-    ${
-      (l.chiffres || []).length
-        ? `<div class="figures">${l.chiffres.map((c) => `<div class="figure"><b>${esc(c.valeur)}</b><span>${esc(c.legende)}${c.sens ? `<br><i>→ ${esc(c.sens)}</i>` : ""}</span></div>`).join("")}</div>`
-        : ""
-    }
-    ${racines(l.racines)}
-    ${(l.a_retenir || []).length ? `<section class="block"><h2>💡 À retenir</h2><ul>${l.a_retenir.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></section>` : ""}
-    ${l.dans_l_actu ? `<section class="block"><h2>📰 Dans l'actualité</h2><p>${esc(l.dans_l_actu)}</p></section>` : ""}
-    ${
-      (l.quiz || []).length
-        ? `<section class="block quiz"><h2>🧠 Testez-vous</h2>${l.quiz
-            .map(
-              (q, qi) => `<div class="q" data-q="${qi}"><p><b>${qi + 1}. ${esc(q.question)}</b></p>${q.choix
-                .map((c, ci) => `<button class="choice" data-q="${qi}" data-c="${ci}">${esc(c)}</button>`)
-                .join("")}<p class="expl" hidden>${esc(q.explication)}</p></div>`
-            )
-            .join("")}<p class="score" hidden></p></section>`
-        : ""
-    }
-    <section class="block sources"><h2>📚 Sources et pour aller plus loin</h2><ul>${(l.sources || [])
-      .map((s) => `<li><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.nom)}${s.titre ? " : " + esc(s.titre) : ""}</a></li>`)
-      .join("")}</ul></section>
-    <button class="done ${p.lues[id] ? "is-done" : ""}" id="markRead">${p.lues[id] ? "✓ Leçon lue" : "Marquer comme lue"}</button>
-    ${suiv ? `<p class="footer">Leçon suivante : <a href="#/apprendre/${suiv.id}">${esc(suiv.titre)}</a></p>` : ""}
-  </article>`;
+    <div class="lessonbar"><a class="close" href="#/apprendre" aria-label="Fermer">✕</a><div class="segs">${slides
+      .map(() => `<i></i>`)
+      .join("")}</div></div>
+    <div id="stage"></div>
+    <div class="navbtns"><button class="ghostbtn" id="prev">←</button><button class="done" id="next">Continuer</button></div>`;
 
-  const answered = {};
-  app.querySelectorAll(".choice").forEach((b) =>
-    b.addEventListener("click", () => {
-      const qi = +b.dataset.q, ci = +b.dataset.c;
-      if (qi in answered) return;
-      const bonne = l.quiz[qi].reponse;
-      answered[qi] = ci === bonne;
-      noter(`geo:${id}:${qi}`, answered[qi]);
-      app.querySelectorAll(`.choice[data-q="${qi}"]`).forEach((x) => {
-        x.disabled = true;
-        if (+x.dataset.c === bonne) x.classList.add("good");
-        else if (x === b) x.classList.add("bad");
-      });
-      app.querySelector(`.q[data-q="${qi}"] .expl`).hidden = false;
-      if (Object.keys(answered).length === l.quiz.length) {
-        const n = Object.values(answered).filter(Boolean).length;
-        const el = app.querySelector(".score");
-        el.textContent = `Score : ${n}/${l.quiz.length}`;
-        el.hidden = false;
-        const pr = prog();
-        pr.quiz[id] = `${n}/${l.quiz.length}`;
-        pr.lues[id] = true;
-        saveProg(pr);
-        const mr = document.getElementById("markRead");
-        mr.textContent = "✓ Leçon lue";
-        mr.classList.add("is-done");
-      }
-    })
-  );
-  document.getElementById("markRead").addEventListener("click", (e) => {
+  let cur = 0, bons = 0;
+  const repondu = {};
+  const stage = document.getElementById("stage");
+  const next = document.getElementById("next"), prev = document.getElementById("prev");
+
+  function show(n) {
+    cur = n;
+    stage.innerHTML = slides[n];
+    stage.firstElementChild.classList.add("enter");
+    app.querySelectorAll(".segs i").forEach((s, k) => s.classList.toggle("on", k <= n));
+    prev.style.visibility = n > 0 && n < slides.length - 1 ? "visible" : "hidden";
+    const estQuiz = n >= nbContenu && n < slides.length - 1;
+    next.hidden = n === slides.length - 1;
+    next.disabled = estQuiz && !(n - nbContenu in repondu);
+    next.textContent = n === slides.length - 2 ? "Terminer" : estQuiz ? "Continuer" : n === 0 ? "Commencer" : "Continuer";
+    if (estQuiz) brancher(n - nbContenu);
+    if (n === slides.length - 1) terminer();
+    window.scrollTo(0, 0);
+  }
+
+  function brancher(qi) {
+    const q = l.quiz[qi];
+    if (qi in repondu) {
+      marquer(qi, repondu[qi]);
+      return;
+    }
+    stage.querySelectorAll(".choice").forEach((b) =>
+      b.addEventListener("click", () => {
+        if (qi in repondu) return;
+        repondu[qi] = +b.dataset.c;
+        const juste = repondu[qi] === q.reponse;
+        if (juste) bons++;
+        noter(`geo:${id}:${qi}`, juste);
+        marquer(qi, repondu[qi]);
+        next.disabled = false;
+        if (navigator.vibrate) navigator.vibrate(juste ? 30 : [60, 40, 60]);
+      })
+    );
+  }
+
+  function marquer(qi, choix) {
+    const q = l.quiz[qi];
+    const juste = choix === q.reponse;
+    stage.querySelectorAll(".choice").forEach((x) => {
+      x.disabled = true;
+      if (+x.dataset.c === q.reponse) x.classList.add("good");
+      else if (+x.dataset.c === choix) x.classList.add("bad", "shake");
+    });
+    const fb = stage.querySelector(".feedback");
+    fb.className = "feedback " + (juste ? "ok" : "ko");
+    fb.innerHTML = `<b>${juste ? "✓ Bravo !" : "✗ Pas tout à fait"}</b><p>${esc(q.explication)}</p>`;
+    fb.hidden = false;
+  }
+
+  let fini = false;
+  function terminer() {
+    const total = (l.quiz || []).length;
+    document.getElementById("finscore").textContent = total ? `${bons} / ${total}` : "";
+    if (fini) return;
+    fini = true;
     const pr = prog();
-    if (pr.lues[id]) delete pr.lues[id];
-    else pr.lues[id] = true;
+    const deja = !!pr.lues[id];
+    pr.lues[id] = true;
+    if (total) pr.quiz[id] = `${bons}/${total}`;
     saveProg(pr);
-    e.target.textContent = pr.lues[id] ? "✓ Leçon lue" : "Marquer comme lue";
-    e.target.classList.toggle("is-done", !!pr.lues[id]);
-  });
-  window.scrollTo(0, 0);
+    const xp = (deja ? 0 : 20) + bons * 10;
+    document.getElementById("finxp").textContent = xp ? `+${xp} points` : "Leçon révisée";
+    if (xp) gagner(xp, deja ? "quiz" : "leçon terminée");
+    confettis();
+    if (total && bons === total) donnerBadge("sansfaute");
+    const mod = info?.module;
+    if (mod && mod.lecons.every((x) => pr.lues[x.id])) donnerBadge(mod.id);
+  }
+
+  next.addEventListener("click", () => cur < slides.length - 1 && show(cur + 1));
+  prev.addEventListener("click", () => cur > 0 && show(cur - 1));
+  show(0);
 }
 
 /* ---------- Révisions espacées (commun aux pays et à la géopolitique) ---------- */
@@ -383,6 +553,7 @@ function lancerSerie(titre, questions, retour) {
         const juste = +b.dataset.c === q.bonne;
         if (juste) score++;
         noter(q.id, juste);
+        if (juste) gagner(5, "révision", (j) => (j.revok = (j.revok || 0) + 1));
         app.querySelectorAll(".choice").forEach((x) => {
           x.disabled = true;
           if (+x.dataset.c === q.bonne) x.classList.add("good");
@@ -459,8 +630,25 @@ async function viewFichePays(id) {
     <section class="block sources"><h2>📚 Sources</h2><ul>${(f.sources || [])
       .map((s) => `<li><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.nom)}${s.titre ? " : " + esc(s.titre) : ""}</a></li>`)
       .join("")}</ul></section>
+    <button class="done" id="paysLu"></button>
   </article>`;
-  brancherQuiz(f.quiz, (qi) => `pays:${id}:${qi}`);
+  brancherQuiz(f.quiz, (qi) => `pays:${id}:${qi}`, (n) => {
+    if (n) gagner(n * 10, "quiz", () => {});
+    if (n === f.quiz.length) donnerBadge("sansfaute");
+  });
+  const lu = document.getElementById("paysLu");
+  const majLu = () => {
+    const vu = (jeu().pays || []).includes(id);
+    lu.textContent = vu ? "✓ Fiche lue" : "J'ai lu cette fiche (+15 points)";
+    lu.classList.toggle("is-done", vu);
+  };
+  majLu();
+  lu.addEventListener("click", () => {
+    if ((jeu().pays || []).includes(id)) return;
+    gagner(15, "fiche pays", (j) => (j.pays = [...(j.pays || []), id]));
+    confettis();
+    majLu();
+  });
   const sc = app.querySelector(".mapscroll"), on = app.querySelector(".mapscroll .land.on");
   if (sc && on) {
     const b = on.getBoundingClientRect(), c = sc.getBoundingClientRect();
@@ -610,6 +798,7 @@ async function viewHome() {
   app.innerHTML = `
     <p class="dateline">${esc(cap(new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" })))}</p>
     <h1>Bonjour Axel</h1>
+    ${carteJoueur()}
     <div class="tiles">
       <a class="tile t-brief" href="#/briefing">
         <span class="tico">📰</span>

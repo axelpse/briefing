@@ -212,3 +212,79 @@ a.done { text-align: center; text-decoration: none; margin-bottom: 10px; }
 .timeline li { grid-template-columns: 86px 1fr; }
 .mapscroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 10px; }
 .map.wide { width: 1100px; max-width: none; margin: 0; }
+
+/* Jeu */
+.player { display: flex; gap: 10px; margin: 8px 0 10px; }
+.lvl { flex: 1; display: flex; gap: 10px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 12px; }
+.lvl > div { flex: 1; }
+.lvl b { display: block; font-size: 16px; }
+.lvl small { color: var(--muted); font-size: 12.5px; }
+.lvl .progress { margin: 6px 0 0; height: 6px; }
+.lvlico { font-size: 30px; }
+.streak { display: flex; flex-direction: column; align-items: center; justify-content: center; min-width: 70px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 6px; filter: grayscale(1); opacity: .6; }
+.streak.on { filter: none; opacity: 1; border-color: #f0a040; }
+.streak span { font-size: 22px; line-height: 1; }
+.streak b { font-size: 18px; }
+.streak small { font-size: 11px; color: var(--muted); }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.badges span { font-size: 22px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; width: 40px; height: 40px; display: grid; place-items: center; }
+.revcard { display: flex; gap: 12px; align-items: center; text-decoration: none; background: linear-gradient(135deg, #f0a040, var(--accent)); color: #fff; border-radius: var(--radius); padding: 13px 15px; margin-bottom: 14px; }
+.revcard > span { font-size: 24px; }
+.revcard div { flex: 1; }
+.revcard small { display: block; opacity: .9; font-size: 13px; }
+.toast { position: fixed; left: 50%; top: calc(env(safe-area-inset-top) + 64px); transform: translate(-50%, -20px); opacity: 0; background: #1c1d21; color: #fff; font-weight: 700; padding: 9px 16px; border-radius: 999px; z-index: 50; transition: .3s; font-size: 15px; white-space: nowrap; }
+.toast.big { background: linear-gradient(135deg, #f0a040, #b3392f); font-size: 16px; white-space: normal; text-align: center; width: max-content; max-width: 88vw; }
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+.confetti { position: fixed; top: -12px; width: 9px; height: 14px; border-radius: 2px; z-index: 60; animation: tombe 2.2s ease-in forwards; pointer-events: none; }
+@keyframes tombe { to { top: 105vh; transform: rotate(720deg) translateX(40px); } }
+
+/* Chemin */
+.unit { margin-top: 22px; }
+.unithead { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; background: var(--eco); color: #fff; border-radius: var(--radius); padding: 12px 14px; }
+.unithead small { display: block; opacity: .9; font-size: 13.5px; }
+.unithead .mcount { color: #fff; opacity: .9; float: none; }
+.path { position: relative; padding: 14px 0 4px; }
+.path::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; border-left: 3px dashed var(--line); transform: translateX(-50%); }
+.step { position: relative; display: flex; flex-direction: column; align-items: center; text-decoration: none; margin: 0 0 14px; width: 60%; }
+.step.c { margin-left: 20%; }
+.step.r { margin-left: 34%; }
+.step.l { margin-left: 6%; }
+.node { width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; font-size: 24px; font-weight: 800; color: #fff; background: var(--eco); box-shadow: 0 5px 0 color-mix(in srgb, var(--eco) 60%, #000); position: relative; z-index: 1; }
+.node.lue { background: #2e9e5b; box-shadow: 0 5px 0 #1f6e3f; }
+.node.actuelle { background: var(--accent); box-shadow: 0 5px 0 color-mix(in srgb, var(--accent) 60%, #000); width: 76px; height: 76px; font-size: 30px; animation: pulse 1.6s infinite; }
+.node.bientot { background: var(--soft); color: var(--muted); box-shadow: 0 5px 0 var(--line); font-size: 20px; }
+@keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.07); } }
+.nodelabel { margin-top: 9px; text-align: center; font-weight: 650; font-size: 14.5px; line-height: 1.25; background: var(--bg); padding: 0 4px; position: relative; z-index: 1; }
+.nodelabel small { display: block; font-weight: 500; color: var(--muted); font-size: 12.5px; }
+.step:active .node { transform: translateY(4px); box-shadow: none; }
+
+/* Leçon en cartes */
+.lessonbar { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.close { text-decoration: none; color: var(--muted); font-size: 20px; }
+.segs { flex: 1; display: flex; gap: 4px; }
+.segs i { flex: 1; height: 6px; border-radius: 99px; background: var(--line); transition: background .3s; }
+.segs i.on { background: var(--accent); }
+#stage { min-height: 58vh; }
+.slide { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px 18px; }
+.slide h2 { font-size: 20px; margin: 0 0 10px; }
+.slide.intro h1 { font-size: 28px; }
+.slide.enter { animation: entre .28s ease-out; }
+@keyframes entre { from { opacity: 0; transform: translateX(24px); } to { opacity: 1; transform: none; } }
+.keys li { margin-bottom: 8px; font-weight: 550; }
+.navbtns { display: flex; gap: 10px; margin-top: 14px; position: sticky; bottom: calc(env(safe-area-inset-bottom) + 10px); }
+.navbtns .done { flex: 1; margin: 0; }
+.navbtns .done:disabled { opacity: .4; }
+.ghostbtn { font: inherit; font-size: 20px; width: 56px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--ink); }
+.feedback { margin-top: 12px; border-radius: 12px; padding: 11px 13px; }
+.feedback.ok { background: color-mix(in srgb, #2e9e5b 16%, transparent); }
+.feedback.ko { background: color-mix(in srgb, var(--accent) 14%, transparent); }
+.feedback p { margin: 4px 0 0; font-size: 15px; }
+.shake { animation: shake .35s; }
+@keyframes shake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+.slide.fin { text-align: center; }
+.trophy { font-size: 72px; animation: pulse 1.6s infinite; }
+.srcs { text-align: left; margin-top: 14px; font-size: 14.5px; }
+.srcs a { color: var(--accent); }
+.roots h2 { font-size: 20px; }
+.brand { display: flex; align-items: center; gap: 8px; }
+.brandico { width: 28px; height: 28px; border-radius: 7px; }
