@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-28",
+  "exemple": true,
+  "titre_du_jour": "Exemple : l'uranium, un métal stratégique sous tension",
+  "temps_lecture": 3,
+  "essentiel": [
+    {
+      "id": "uranium",
+      "titre": "Le prix de l'uranium au plus haut (exemple)",
+      "faits": "Ce sujet est un exemple fictif qui montre la mise en page. Le vrai briefing remplacera ce texte par l'actualité du jour, avec des liens vers les articles.",
+      "pourquoi": "La France, très dépendante du nucléaire, paie plus cher son combustible, alors que le Kazakhstan et le Canada en profitent.",
+      "comprendre": {
+        "cest_quoi": "L'uranium est un métal radioactif qui sert de combustible aux centrales nucléaires. Une fois enrichi, il produit de la chaleur qui fait tourner des turbines. Les principaux producteurs sont le Kazakhstan, le Canada, la Namibie et l'Australie. Le Niger a longtemps été un fournisseur important de la France.",
+        "pourquoi_maintenant": "Plusieurs pays relancent le nucléaire pour réduire leurs émissions de CO2, ce qui augmente la demande. En parallèle, l'offre se resserre : instabilité au Sahel et dépendance à la Russie pour l'enrichissement.",
+        "gagnants": [
+          "Kazakhstan et Canada : ils vendent plus cher",
+          "Les compagnies minières comme Cameco ou Kazatomprom"
+        ],
+        "perdants": [
+          "Les pays très nucléarisés comme la France, qui paient plus cher",
+          "Les pays producteurs instables, qui perdent des contrats"
+        ],
+        "liens": [
+          {
+            "sujet": "Russie",
+            "explication": "Rosatom domine l'enrichissement mondial, ce qui donne à Moscou un levier même sous sanctions."
+          },
+          {
+            "sujet": "Sahel",
+            "explication": "Les coups d'État au Niger ont fragilisé l'approvisionnement français."
+          }
+        ],
+        "pour_moi": "En France, le coût du combustible pèse peu sur la facture d'électricité. À Mayotte, l'électricité vient surtout de centrales au fioul : l'effet direct est faible.",
+        "a_retenir": "L'uranium est un enjeu de souveraineté autant que d'énergie."
+      },
+      "sources": [
+        {
+          "nom": "Exemple",
+          "titre": "Lien d'exemple",
+          "url": "https://www.lemonde.fr/"
+        }
+      ]
+    }
+  ],
+  "economie": [
+    {
+      "id": "eco-exemple",
+      "titre": "Point économie (exemple)",
+      "faits": "Deux ou trois phrases de faits.",
+      "pourquoi": "Une phrase sur l'enjeu concret."
+    }
+  ],
+  "defense": [
+    {
+      "id": "def-exemple",
+      "titre": "Point défense (exemple)",
+      "faits": "Deux ou trois phrases de faits.",
+      "pourquoi": "Une phrase sur l'enjeu concret."
+    }
+  ],
+  "a_surveiller": [
+    {
+      "quand": "Semaine prochaine",
+      "evenement": "Événement à venir (exemple)",
+      "enjeu": "Pourquoi le suivre, en une phrase."
+    }
+  ]
+}

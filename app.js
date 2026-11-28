@@ -1,0 +1,165 @@
+"use strict";
+
+const app = document.getElementById("app");
+const cache = {};
+
+const esc = (s) =>
+  String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "#");
+
+const fmtDate = (iso) =>
+  new Date(iso + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+
+const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+
+async function getJSON(path) {
+  if (cache[path]) return cache[path];
+  const res = await fetch(path, { cache: "no-cache" });
+  if (!res.ok) throw new Error(res.status + " " + path);
+  const data = await res.json();
+  cache[path] = data;
+  return data;
+}
+
+const getIndex = () => getJSON("briefings/index.json");
+const getDay = (date) => getJSON(`briefings/${date}.json`);
+
+function allItems(day) {
+  return [
+    ...(day.essentiel || []).map((x) => ({ ...x, rubrique: "L'essentiel" })),
+    ...(day.economie || []).map((x) => ({ ...x, rubrique: "Économie" })),
+    ...(day.defense || []).map((x) => ({ ...x, rubrique: "Défense" })),
+  ];
+}
+
+function card(item, date, n) {
+  const hasFiche = !!item.comprendre;
+  const tag = hasFiche ? "a" : "div";
+  const href = hasFiche ? ` href="#/jour/${date}/${encodeURIComponent(item.id)}"` : "";
+  return `
+  <${tag} class="card"${href}>
+    <h3>${n ? `<span class="num">${n}.</span>` : ""}${esc(item.titre)}</h3>
+    <p>${esc(item.faits)}</p>
+    ${item.pourquoi ? `<div class="why">🔎 <b>Pourquoi ça compte :</b> ${esc(item.pourquoi)}</div>` : ""}
+    ${hasFiche ? `<span class="more">Comprendre →</span>` : ""}
+  </${tag}>`;
+}
+
+async function viewDay(date) {
+  const idx = await getIndex();
+  if (!date) date = idx.dates[0];
+  if (!date) {
+    app.innerHTML = `<p class="empty">Aucun briefing pour l'instant. Le premier arrive demain à 6 h.</p>`;
+    return;
+  }
+  const d = await getDay(date);
+  const pos = idx.dates.indexOf(date);
+  const older = idx.dates[pos + 1];
+  const newer = pos > 0 ? idx.dates[pos - 1] : null;
+
+  app.innerHTML = `
+    ${d.exemple ? `<div class="banner">Briefing d'exemple pour tester l'app. Les vrais briefings commencent avec la tâche quotidienne de 6 h.</div>` : ""}
+    <p class="dateline">${esc(cap(fmtDate(d.date)))}</p>
+    <h1>${esc(d.titre_du_jour || "Le briefing du jour")}</h1>
+    <p class="meta">Lecture : ${esc(d.temps_lecture || 3)} min · Géopolitique, économie, défense</p>
+
+    <h2 class="section-title">L'essentiel</h2>
+    ${(d.essentiel || []).map((x, i) => card(x, date, i + 1)).join("")}
+
+    <h2 class="section-title eco">Économie</h2>
+    ${(d.economie || []).map((x) => card(x, date)).join("")}
+
+    <h2 class="section-title def">Défense</h2>
+    ${(d.defense || []).map((x) => card(x, date)).join("")}
+
+    <h2 class="section-title">À surveiller</h2>
+    <ul class="watch">
+      ${(d.a_surveiller || [])
+        .map((w) => `<li><div class="when">${esc(w.quand)}</div><div><b>${esc(w.evenement)}</b></div><div>${esc(w.enjeu)}</div></li>`)
+        .join("")}
+    </ul>
+
+    <p class="footer">
+      ${older ? `<a href="#/jour/${older}">← Veille</a>` : ""}
+      ${older && newer ? " · " : ""}
+      ${newer ? `<a href="#/jour/${newer}">Lendemain →</a>` : ""}
+      <br>Sources : presse française et internationale de référence. Faits et analyse séparés.
+    </p>`;
+  window.scrollTo(0, 0);
+}
+
+async function viewFiche(date, id) {
+  const d = await getDay(date);
+  const item = allItems(d).find((x) => x.id === id);
+  if (!item || !item.comprendre) return viewDay(date);
+  const c = item.comprendre;
+  const list = (arr) => `<ul>${(arr || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
+
+  app.innerHTML = `
+  <article class="fiche">
+    <a class="back" href="#/jour/${date}">← Briefing du ${esc(fmtDate(date))}</a>
+    <p class="dateline">${esc(item.rubrique)} · Comprendre</p>
+    <h1>${esc(item.titre)}</h1>
+    <p class="lead">${esc(item.faits)}</p>
+    ${item.non_confirme ? `<p class="unconfirmed">⚠️ ${esc(item.non_confirme)}</p>` : ""}
+
+    <section class="block"><h2>🧭 C'est quoi ?</h2><p>${esc(c.cest_quoi)}</p></section>
+    <section class="block"><h2>⏱️ Pourquoi maintenant ?</h2><p>${esc(c.pourquoi_maintenant)}</p></section>
+    <div class="duo">
+      <section class="block win"><h2>↗ Qui gagne</h2>${list(c.gagnants)}</section>
+      <section class="block lose"><h2>↘ Qui perd</h2>${list(c.perdants)}</section>
+    </div>
+    ${
+      (c.liens || []).length
+        ? `<section class="block links"><h2>🔗 Les liens</h2><ul>${c.liens
+            .map((l) => `<li><b>${esc(l.sujet)}</b> : ${esc(l.explication)}</li>`)
+            .join("")}</ul></section>`
+        : ""
+    }
+    <section class="block"><h2>📍 Et pour moi ?</h2><p>${esc(c.pour_moi)}</p></section>
+    ${c.a_retenir ? `<section class="block"><h2>💡 À retenir</h2><p>${esc(c.a_retenir)}</p></section>` : ""}
+    <section class="block sources"><h2>📰 Pour aller plus loin</h2><ul>${(item.sources || [])
+      .map((s) => `<li><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.nom)}${s.titre ? " : " + esc(s.titre) : ""}</a></li>`)
+      .join("")}</ul></section>
+  </article>`;
+  window.scrollTo(0, 0);
+}
+
+async function viewArchives() {
+  const idx = await getIndex();
+  app.innerHTML = `
+    <h1>Archives</h1>
+    <p class="meta">${idx.dates.length} briefing${idx.dates.length > 1 ? "s" : ""}</p>
+    <ul class="archive-list">
+      ${idx.dates.map((dt) => `<li><a href="#/jour/${dt}">${esc(cap(fmtDate(dt)))}<span>Lire →</span></a></li>`).join("")}
+    </ul>`;
+  window.scrollTo(0, 0);
+}
+
+async function route() {
+  const parts = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
+  try {
+    if (parts[0] === "archives") return await viewArchives();
+    if (parts[0] === "jour" && parts[2]) return await viewFiche(parts[1], parts[2]);
+    if (parts[0] === "jour") return await viewDay(parts[1]);
+    return await viewDay();
+  } catch (e) {
+    console.error(e);
+    app.innerHTML = `<p class="empty">Impossible de charger le briefing. Vérifie ta connexion puis réessaie.</p>`;
+  }
+}
+
+window.addEventListener("hashchange", route);
+document.addEventListener("visibilitychange", () => {
+  // Au retour sur l'app, recharge l'index pour voir le nouveau briefing du matin.
+  if (document.visibilityState === "visible") {
+    delete cache["briefings/index.json"];
+    if (!location.hash || location.hash === "#/") route();
+  }
+});
+route();
+
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js").catch(() => {});
+}
