@@ -135,3 +135,39 @@ Un fichier JSON `briefings/AAAA-MM-JJ.json` (date de Mayotte) qui respecte exact
 ```
 
 Le compte de 600 mots concerne la vue du briefing (titres, faits, pourquoi, à surveiller). Les fiches « Comprendre » s'ajoutent à part.
+
+---
+
+# Après le briefing : la leçon du jour (onglet « Apprendre »)
+
+Chaque matin, une fois le briefing validé et poussé, rédige **une nouvelle leçon** du parcours.
+
+1. Ouvre `apprendre/parcours.json` et `apprendre/lecons/index.json`.
+   - Si `a_la_demande` contient des leçons, traite d'abord la première (Axel les a demandées).
+   - Sinon, prends la première leçon du parcours, dans l'ordre des modules, qui n'est pas encore dans l'index.
+   - Si tout est écrit, arrête-toi là.
+2. Rédige `apprendre/lecons/ID.json`, environ 5 minutes de lecture (600 à 900 mots), pour quelqu'un d'intelligent qui découvre le sujet.
+   S'appuyer sur les leçons précédentes (vocabulaire déjà vu) et y faire référence quand c'est utile.
+3. Même exigence de fiabilité que le briefing : **au moins 3 sources de médias ou d'institutions différents**
+   (encyclopédies, ONU, Banque mondiale, AIE, USGS, SIPRI, IFRI, IRIS, ouvrages de référence, grands médias de la liste).
+   Les chiffres sont datés (« en 2024 ») et sourcés. Sur un sujet sensible (entreprise, personnalité, affaire judiciaire),
+   distingue soigneusement les faits établis (décisions de justice, chiffres publiés) des accusations, en précisant qui accuse
+   et où en est la procédure ; donne aussi la position de l'entreprise ou de la personne.
+4. Format :
+
+```json
+{
+  "id": "…", "titre": "…", "temps_lecture": 5,
+  "accroche": "une question ou un fait qui donne envie de lire",
+  "sections": [{ "titre": "emoji + titre", "texte": "paragraphes séparés par une ligne vide" }],
+  "chiffres": [{ "valeur": "≈ 30 %", "legende": "… (2024)" }],
+  "racines": { "origines": "…", "dates_cles": [{ "date": "…", "fait": "…" }], "precedent": "…" },
+  "a_retenir": ["3 idées clés"],
+  "dans_l_actu": "lien avec l'actualité récente du briefing",
+  "quiz": [{ "question": "…", "choix": ["…", "…", "…"], "reponse": 0, "explication": "…" }],
+  "sources": [{ "nom": "…", "titre": "…", "url": "https://…" }]
+}
+```
+
+5. Lance `python3 scripts/valider_lecon.py apprendre/lecons/ID.json` jusqu'à OK, puis commit « Leçon : TITRE » et pousse sur main.
+6. Ajoute le titre de la leçon à ton résumé final.

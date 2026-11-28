@@ -135,3 +135,30 @@ h1 {
 .timeline li::before { content: ""; position: absolute; left: -6px; top: 8px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
 .timeline .yr { font-weight: 700; font-variant-numeric: tabular-nums; }
 .precedent { background: var(--soft); border-radius: 10px; padding: 9px 11px; margin-top: 8px; }
+
+/* Apprendre */
+nav { display: flex; gap: 16px; }
+.progress { height: 8px; background: var(--soft); border-radius: 99px; overflow: hidden; margin: 6px 0 4px; }
+.progress div { height: 100%; background: var(--accent); border-radius: 99px; }
+.card.next { border-color: var(--accent); }
+.mcount { float: right; color: var(--muted); font-weight: 600; }
+.mdesc { margin: -4px 0 8px; }
+.lessons { list-style: none; padding: 0; margin: 0; }
+.lesson { display: flex; gap: 12px; align-items: flex-start; text-decoration: none; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 11px 13px; margin-bottom: 8px; }
+.lesson.off { opacity: .55; }
+.lesson small { color: var(--muted); font-size: 14px; }
+.ico { flex: 0 0 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; margin-top: 2px; border: 1.5px solid var(--line); color: var(--muted); }
+.ico.dispo { border-color: var(--accent); color: var(--accent); }
+.ico.lue { background: #2e7d4f; border-color: #2e7d4f; color: #fff; }
+.figures { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
+.figure { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; }
+.figure b { display: block; font-size: 22px; color: var(--accent); font-family: Georgia, serif; }
+.figure span { font-size: 14px; color: var(--muted); }
+.choice { display: block; width: 100%; text-align: left; font: inherit; font-size: 15.5px; color: var(--ink); background: var(--soft); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; margin: 6px 0; cursor: pointer; }
+.choice.good { background: color-mix(in srgb, #2e7d4f 20%, transparent); border-color: #2e7d4f; }
+.choice.bad { background: color-mix(in srgb, var(--accent) 20%, transparent); border-color: var(--accent); }
+.expl { font-size: 14.5px; color: var(--muted); margin-top: 4px; }
+.q { margin-bottom: 14px; }
+.score { font-weight: 700; font-size: 18px; }
+.done { display: block; width: 100%; font: inherit; font-weight: 600; padding: 13px; border-radius: 12px; border: 1px solid var(--accent); background: var(--accent); color: #fff; margin-top: 6px; cursor: pointer; }
+.done.is-done { background: transparent; color: #2e7d4f; border-color: #2e7d4f; }

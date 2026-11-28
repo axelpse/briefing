@@ -182,10 +182,139 @@ async function viewArchives() {
   window.scrollTo(0, 0);
 }
 
+/* ---------- Apprendre ---------- */
+
+const PROG_KEY = "briefing-progression";
+const prog = () => JSON.parse(localStorage.getItem(PROG_KEY) || '{"lues":{},"quiz":{}}');
+const saveProg = (p) => localStorage.setItem(PROG_KEY, JSON.stringify(p));
+
+async function viewParcours() {
+  const [parcours, dispo] = await Promise.all([getJSON("apprendre/parcours.json"), getJSON("apprendre/lecons/index.json")]);
+  const ok = new Set(dispo.lecons);
+  const p = prog();
+  const toutes = parcours.modules.flatMap((m) => m.lecons);
+  const nbLues = toutes.filter((l) => p.lues[l.id]).length;
+  const suivante = toutes.find((l) => ok.has(l.id) && !p.lues[l.id]);
+  const pct = Math.round((100 * nbLues) / toutes.length);
+
+  app.innerHTML = `
+    <p class="dateline">Apprendre</p>
+    <h1>${esc(parcours.titre)}</h1>
+    <p class="meta">${esc(parcours.description)}</p>
+    <div class="progress"><div style="width:${pct}%"></div></div>
+    <p class="meta">${nbLues} leçon${nbLues > 1 ? "s" : ""} lue${nbLues > 1 ? "s" : ""} sur ${toutes.length}</p>
+    ${
+      suivante
+        ? `<a class="card next" href="#/apprendre/${suivante.id}"><span class="more">À lire maintenant</span><h3>${esc(suivante.titre)}</h3><p>${esc(suivante.resume)}</p></a>`
+        : ""
+    }
+    ${parcours.modules
+      .map((m) => {
+        const lues = m.lecons.filter((l) => p.lues[l.id]).length;
+        return `<h2 class="section-title">${esc(m.titre)} <span class="mcount">${lues}/${m.lecons.length}</span></h2>
+        <p class="meta mdesc">${esc(m.description)}</p>
+        <ul class="lessons">${m.lecons
+          .map((l) => {
+            const etat = p.lues[l.id] ? "lue" : ok.has(l.id) ? "dispo" : "bientot";
+            const icone = etat === "lue" ? "✓" : etat === "dispo" ? "●" : "○";
+            const score = p.quiz[l.id] ? ` · quiz ${p.quiz[l.id]}` : "";
+            const inner = `<span class="ico ${etat}">${icone}</span><span><b>${esc(l.titre)}</b><br><small>${
+              etat === "bientot" ? "Bientôt disponible" : esc(l.resume) + score
+            }</small></span>`;
+            return `<li>${etat === "bientot" ? `<div class="lesson off">${inner}</div>` : `<a class="lesson" href="#/apprendre/${l.id}">${inner}</a>`}</li>`;
+          })
+          .join("")}</ul>`;
+      })
+      .join("")}
+    <p class="footer">Une nouvelle leçon chaque matin avec le briefing. Sources croisées, comme pour l'actualité.</p>`;
+  window.scrollTo(0, 0);
+}
+
+async function viewLecon(id) {
+  const [parcours, l] = await Promise.all([getJSON("apprendre/parcours.json"), getJSON(`apprendre/lecons/${id}.json`)]);
+  const toutes = parcours.modules.flatMap((m) => m.lecons.map((x) => ({ ...x, module: m.titre })));
+  const i = toutes.findIndex((x) => x.id === id);
+  const suiv = toutes[i + 1];
+  const p = prog();
+
+  app.innerHTML = `
+  <article class="fiche lecon">
+    <a class="back" href="#/apprendre">← Le parcours</a>
+    <p class="dateline">${esc(toutes[i]?.module || "")} · ${esc(l.temps_lecture || 5)} min</p>
+    <h1>${esc(l.titre)}</h1>
+    <p class="lead">${esc(l.accroche)}</p>
+    ${(l.sections || []).map((s) => `<section class="block"><h2>${esc(s.titre)}</h2>${String(s.texte || "").split(/\n\n+/).map((t) => `<p>${esc(t)}</p>`).join("")}</section>`).join("")}
+    ${
+      (l.chiffres || []).length
+        ? `<div class="figures">${l.chiffres.map((c) => `<div class="figure"><b>${esc(c.valeur)}</b><span>${esc(c.legende)}</span></div>`).join("")}</div>`
+        : ""
+    }
+    ${racines(l.racines)}
+    ${(l.a_retenir || []).length ? `<section class="block"><h2>💡 À retenir</h2><ul>${l.a_retenir.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></section>` : ""}
+    ${l.dans_l_actu ? `<section class="block"><h2>📰 Dans l'actualité</h2><p>${esc(l.dans_l_actu)}</p></section>` : ""}
+    ${
+      (l.quiz || []).length
+        ? `<section class="block quiz"><h2>🧠 Testez-vous</h2>${l.quiz
+            .map(
+              (q, qi) => `<div class="q" data-q="${qi}"><p><b>${qi + 1}. ${esc(q.question)}</b></p>${q.choix
+                .map((c, ci) => `<button class="choice" data-q="${qi}" data-c="${ci}">${esc(c)}</button>`)
+                .join("")}<p class="expl" hidden>${esc(q.explication)}</p></div>`
+            )
+            .join("")}<p class="score" hidden></p></section>`
+        : ""
+    }
+    <section class="block sources"><h2>📚 Sources et pour aller plus loin</h2><ul>${(l.sources || [])
+      .map((s) => `<li><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.nom)}${s.titre ? " : " + esc(s.titre) : ""}</a></li>`)
+      .join("")}</ul></section>
+    <button class="done ${p.lues[id] ? "is-done" : ""}" id="markRead">${p.lues[id] ? "✓ Leçon lue" : "Marquer comme lue"}</button>
+    ${suiv ? `<p class="footer">Leçon suivante : <a href="#/apprendre/${suiv.id}">${esc(suiv.titre)}</a></p>` : ""}
+  </article>`;
+
+  const answered = {};
+  app.querySelectorAll(".choice").forEach((b) =>
+    b.addEventListener("click", () => {
+      const qi = +b.dataset.q, ci = +b.dataset.c;
+      if (qi in answered) return;
+      const bonne = l.quiz[qi].reponse;
+      answered[qi] = ci === bonne;
+      app.querySelectorAll(`.choice[data-q="${qi}"]`).forEach((x) => {
+        x.disabled = true;
+        if (+x.dataset.c === bonne) x.classList.add("good");
+        else if (x === b) x.classList.add("bad");
+      });
+      app.querySelector(`.q[data-q="${qi}"] .expl`).hidden = false;
+      if (Object.keys(answered).length === l.quiz.length) {
+        const n = Object.values(answered).filter(Boolean).length;
+        const el = app.querySelector(".score");
+        el.textContent = `Score : ${n}/${l.quiz.length}`;
+        el.hidden = false;
+        const pr = prog();
+        pr.quiz[id] = `${n}/${l.quiz.length}`;
+        pr.lues[id] = true;
+        saveProg(pr);
+        const mr = document.getElementById("markRead");
+        mr.textContent = "✓ Leçon lue";
+        mr.classList.add("is-done");
+      }
+    })
+  );
+  document.getElementById("markRead").addEventListener("click", (e) => {
+    const pr = prog();
+    if (pr.lues[id]) delete pr.lues[id];
+    else pr.lues[id] = true;
+    saveProg(pr);
+    e.target.textContent = pr.lues[id] ? "✓ Leçon lue" : "Marquer comme lue";
+    e.target.classList.toggle("is-done", !!pr.lues[id]);
+  });
+  window.scrollTo(0, 0);
+}
+
 async function route() {
   const parts = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
   try {
     if (parts[0] === "archives") return await viewArchives();
+    if (parts[0] === "apprendre" && parts[1]) return await viewLecon(parts[1]);
+    if (parts[0] === "apprendre") return await viewParcours();
     if (parts[0] === "jour" && parts[2]) return await viewFiche(parts[1], parts[2]);
     if (parts[0] === "jour") return await viewDay(parts[1]);
     return await viewDay();

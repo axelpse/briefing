@@ -1,0 +1,71 @@
+{
+  "id": "geopolitique-cest-quoi",
+  "titre": "La géopolitique, c'est quoi ?",
+  "temps_lecture": 5,
+  "accroche": "Pourquoi la Russie tient-elle tant à la Crimée ? Pourquoi la Chine construit-elle des îles artificielles ? La géopolitique est la boîte à outils qui permet de répondre à ces questions.",
+  "sections": [
+    {
+      "titre": "🧭 Une définition simple",
+      "texte": "La géopolitique étudie les rivalités de pouvoir sur des territoires. Le géographe Yves Lacoste, qui a popularisé le mot en France, la résume ainsi : des acteurs (États, peuples, groupes armés, entreprises) se disputent un territoire, ses ressources ou ses habitants, chacun avec ses arguments et ses représentations.\n\nUn territoire, ce n'est pas seulement une terre : c'est aussi une mer, un détroit, un sous-sol riche en minerais, une route commerciale, voire un espace numérique."
+    },
+    {
+      "titre": "🔑 Les trois questions à se poser",
+      "texte": "Face à une crise, trois questions suffisent pour commencer à comprendre.\n\nQui ? Quels acteurs sont en présence, et lesquels restent dans l'ombre (alliés, financeurs, entreprises) ?\n\nQuoi ? Quel est l'enjeu concret : une frontière, du pétrole, de l'eau, un accès à la mer, une population, du prestige ?\n\nPourquoi maintenant ? Qu'est-ce qui a changé : une élection, une crise économique, une découverte de gisement, l'affaiblissement d'un voisin ?"
+    },
+    {
+      "titre": "🗺️ Les représentations comptent autant que les faits",
+      "texte": "Chaque acteur a sa vision du territoire, souvent nourrie par l'histoire. Pour Moscou, l'Ukraine fait partie du berceau historique de la Russie ; pour Kyiv, c'est une nation indépendante. Les deux récits s'affrontent, et ils pèsent autant que les chars.\n\nC'est pourquoi il est utile de lire des médias de pays différents : chacun raconte la même actualité depuis ses propres intérêts et sa propre histoire. C'est le rôle du bloc « Regards croisés » dans ton briefing."
+    },
+    {
+      "titre": "📏 Les échelles",
+      "texte": "Un même conflit se lit à plusieurs échelles. Locale : un village privé d'eau par un barrage. Régionale : deux pays qui se partagent un fleuve, comme l'Éthiopie et l'Égypte autour du Nil. Mondiale : les grandes puissances qui soutiennent l'un ou l'autre camp. Changer d'échelle permet souvent de comprendre ce qui paraissait absurde."
+    }
+  ],
+  "chiffres": [
+    { "valeur": "193", "legende": "États membres de l'ONU" },
+    { "valeur": "≈ 80 %", "legende": "du commerce mondial (en volume) transporté par la mer" }
+  ],
+  "racines": {
+    "origines": "Le mot apparaît vers 1900 chez le Suédois Rudolf Kjellén. La géopolitique allemande est ensuite détournée par le régime nazi pour justifier la conquête d'un « espace vital », ce qui rend le mot suspect pendant des décennies. En France, Yves Lacoste le réhabilite dans les années 1970 avec la revue Hérodote, en en faisant un outil d'analyse critique.",
+    "dates_cles": [
+      { "date": "1899", "fait": "Rudolf Kjellén emploie le mot « géopolitique »" },
+      { "date": "1904", "fait": "Halford Mackinder publie sa théorie du « Heartland » (le cœur de l'Eurasie)" },
+      { "date": "1976", "fait": "Yves Lacoste fonde la revue Hérodote et publie « La géographie, ça sert d'abord à faire la guerre »" },
+      { "date": "1990", "fait": "Lancement de l'émission « Le Dessous des cartes » sur Arte" }
+    ],
+    "precedent": "L'idée que la géographie détermine la politique a servi à justifier des guerres. L'approche actuelle est plus prudente : la géographie pose des contraintes, mais ce sont les décisions humaines qui font l'histoire."
+  },
+  "a_retenir": [
+    "La géopolitique, ce sont des rivalités de pouvoir sur des territoires.",
+    "Toujours se demander : qui, quoi, pourquoi maintenant ?",
+    "Les récits et représentations de chaque camp pèsent autant que les faits."
+  ],
+  "dans_l_actu": "Dans ton briefing, la rubrique « Pourquoi ça compte » applique cette grille : elle cherche l'enjeu concret derrière chaque fait.",
+  "quiz": [
+    {
+      "question": "Quel géographe a popularisé la géopolitique en France dans les années 1970 ?",
+      "choix": ["Fernand Braudel", "Yves Lacoste", "Raymond Aron"],
+      "reponse": 1,
+      "explication": "Yves Lacoste, fondateur de la revue Hérodote en 1976."
+    },
+    {
+      "question": "Pourquoi le mot « géopolitique » a-t-il été longtemps mal vu ?",
+      "choix": ["Il venait des États-Unis", "Il avait servi à justifier l'expansion nazie", "Il était réservé aux militaires"],
+      "reponse": 1,
+      "explication": "Les nazis ont utilisé la géopolitique allemande pour justifier la conquête d'un « espace vital »."
+    },
+    {
+      "question": "Face à une crise, quelle question aide à comprendre son déclenchement ?",
+      "choix": ["Qui a raison ?", "Pourquoi maintenant ?", "Qui va gagner ?"],
+      "reponse": 1,
+      "explication": "Chercher ce qui a changé récemment permet de comprendre pourquoi la crise éclate à ce moment-là."
+    }
+  ],
+  "sources": [
+    { "nom": "Wikipédia", "titre": "Géopolitique", "url": "https://fr.wikipedia.org/wiki/G%C3%A9opolitique" },
+    { "nom": "Wikipédia", "titre": "Yves Lacoste", "url": "https://fr.wikipedia.org/wiki/Yves_Lacoste" },
+    { "nom": "Revue Hérodote", "titre": "Revue de géographie et de géopolitique", "url": "https://www.herodote.org/" },
+    { "nom": "IRIS", "titre": "Institut de relations internationales et stratégiques", "url": "https://www.iris-france.org/" },
+    { "nom": "Arte", "titre": "Le Dessous des cartes", "url": "https://www.arte.tv/fr/" }
+  ]
+}
