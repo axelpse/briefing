@@ -30,10 +30,20 @@ function allItems(day) {
     ...(day.essentiel || []).map((x) => ({ ...x, rubrique: "L'essentiel" })),
     ...(day.economie || []).map((x) => ({ ...x, rubrique: "Économie" })),
     ...(day.defense || []).map((x) => ({ ...x, rubrique: "Défense" })),
+    ...(day.signaux_faibles || []).map((x) => ({ ...x, rubrique: "Signaux faibles" })),
   ];
 }
 
 const nbMedias = (item) => new Set((item.sources || []).map((s) => s.nom)).size;
+
+function badge(item) {
+  const n = nbMedias(item);
+  if (!n) return "";
+  if (n === 1) return `<span class="badge b1">⚠️ Source unique, à confirmer</span>`;
+  const pays = new Set((item.sources || []).map((s) => s.pays).filter(Boolean)).size;
+  const cls = n >= 3 ? "b3" : "b2";
+  return `<span class="badge ${cls}">✓ ${n} sources croisées${pays > 1 ? ` · ${pays} pays` : ""}</span>`;
+}
 
 function card(item, date, n) {
   const hasFiche = !!item.comprendre;
@@ -45,7 +55,7 @@ function card(item, date, n) {
     <p>${esc(item.faits)}</p>
     ${item.pourquoi ? `<div class="why">🔎 <b>Pourquoi ça compte :</b> ${esc(item.pourquoi)}</div>` : ""}
     ${hasFiche ? `<span class="more">Comprendre →</span>` : ""}
-    ${nbMedias(item) ? `<span class="count">${nbMedias(item)} média${nbMedias(item) > 1 ? "s" : ""} croisé${nbMedias(item) > 1 ? "s" : ""}</span>` : ""}
+    ${badge(item)}
   </${tag}>`;
 }
 
@@ -76,6 +86,14 @@ async function viewDay(date) {
     <h2 class="section-title def">Défense</h2>
     ${(d.defense || []).map((x) => card(x, date)).join("")}
 
+    ${
+      (d.signaux_faibles || []).length
+        ? `<h2 class="section-title weak">Signaux faibles</h2>
+           <p class="meta">Infos importantes rapportées par une seule source pour l'instant.</p>
+           ${d.signaux_faibles.map((x) => card(x, date)).join("")}`
+        : ""
+    }
+
     <h2 class="section-title">À surveiller</h2>
     <ul class="watch">
       ${(d.a_surveiller || [])
@@ -105,9 +123,11 @@ async function viewFiche(date, id) {
     <p class="dateline">${esc(item.rubrique)} · Comprendre</p>
     <h1>${esc(item.titre)}</h1>
     <p class="lead">${esc(item.faits)}</p>
+    <p>${badge(item)}</p>
     ${item.non_confirme ? `<p class="unconfirmed">⚠️ ${esc(item.non_confirme)}</p>` : ""}
 
     <section class="block"><h2>🧭 C'est quoi ?</h2><p>${esc(c.cest_quoi)}</p></section>
+    ${racines(c.racines)}
     <section class="block"><h2>⏱️ Pourquoi maintenant ?</h2><p>${esc(c.pourquoi_maintenant)}</p></section>
     <div class="duo">
       <section class="block win"><h2>↗ Qui gagne</h2>${list(c.gagnants)}</section>
@@ -134,6 +154,21 @@ async function viewFiche(date, id) {
       .join("")}</ul></section>
   </article>`;
   window.scrollTo(0, 0);
+}
+
+function racines(r) {
+  if (!r) return "";
+  return `<section class="block roots"><h2>📜 Les racines</h2>
+    ${r.origines ? `<p>${esc(r.origines)}</p>` : ""}
+    ${
+      (r.dates_cles || []).length
+        ? `<ol class="timeline">${r.dates_cles
+            .map((x) => `<li><span class="yr">${esc(x.date)}</span><span>${esc(x.fait)}</span></li>`)
+            .join("")}</ol>`
+        : ""
+    }
+    ${r.precedent ? `<p class="precedent"><b>Un précédent :</b> ${esc(r.precedent)}</p>` : ""}
+  </section>`;
 }
 
 async function viewArchives() {

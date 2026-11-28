@@ -49,6 +49,9 @@ Tu peux les citer seulement pour montrer la position officielle d'un gouvernemen
 - **Les faits** (`faits`) ne reprennent que ce qui est **commun** aux sources : le socle sur lequel elles s'accordent.
 - **Ce qui ne figure que dans une source**, ou ce que les sources rapportent différemment (bilan, chiffre, responsabilité),
   va dans `non_confirme`, en nommant qui dit quoi.
+- **Source unique** : une info importante rapportée par un seul média n'est pas écartée. Si elle mérite L'essentiel,
+  garde-la avec `non_confirme` rempli. Sinon, mets-la dans **Signaux faibles** (0 à 2 sujets), section dédiée aux infos
+  à suivre qui ne sont pas encore reprises ailleurs. L'app affiche pour chaque sujet le nombre de sources croisées.
 - **Regards croisés** (`regards`) : quand des médias de pays différents traitent le même fait sous des angles différents,
   montre-le en 2 ou 3 lignes (par exemple : « Al Jazeera insiste sur les victimes civiles ; Reuters sur les marchés pétroliers »).
   C'est une clé pour comprendre la géopolitique : chaque pays voit l'actualité depuis ses intérêts.
@@ -62,7 +65,8 @@ Tu peux les citer seulement pour montrer la position officielle d'un gouvernemen
      Exemple : « Le prix de l'uranium monte : la France, très dépendante du nucléaire, paie plus cher, alors que le Kazakhstan et le Canada en profitent. »
 3. **Économie** : 2 ou 3 points clés, même format.
 4. **Défense** : 2 ou 3 points clés, même format.
-5. **À surveiller** : 2 événements à venir (date ou période, événement, enjeu en une phrase).
+5. **Signaux faibles** (facultatif) : 0 à 2 infos importantes vues dans une seule source, même format.
+6. **À surveiller** : 2 événements à venir (date ou période, événement, enjeu en une phrase).
 
 Règles d'écriture :
 - Français clair, sans jargon. Si un sigle ou un terme technique est nécessaire, explique-le.
@@ -77,6 +81,10 @@ Explique les enjeux comme à quelqu'un d'intelligent qui ne connaît pas le suje
 Exemple avec l'uranium : à quoi ça sert, où on en trouve dans le monde, pourquoi le prix est sous pression, à qui ça profite, à qui ça nuit.
 
 - `cest_quoi` (🧭 C'est quoi ?) : le contexte de base, l'histoire utile, la géographie, les acteurs. 3 à 5 phrases.
+- `racines` (📜 Les racines) : la profondeur historique, pour comprendre d'où vient la situation.
+  - `origines` : 2 à 4 phrases sur l'origine du problème (colonisation, traités, guerres, frontières, ressources, religion…).
+  - `dates_cles` : 3 à 6 repères chronologiques `{ "date": "1948", "fait": "…" }`, du plus ancien au plus récent.
+  - `precedent` : une situation comparable dans l'histoire, ce qui s'était passé alors, et ce qui est différent aujourd'hui.
 - `pourquoi_maintenant` (⏱️ Pourquoi maintenant ?) : les causes de l'événement ou de la tension. 2 à 4 phrases.
 - `gagnants` / `perdants` (Qui gagne, qui perd ?) : 2 à 4 éléments chacun (pays, entreprises, populations), chacun avec la raison en quelques mots.
 - `liens` (🔗 Les liens) : 1 à 3 connexions avec d'autres sujets (énergie, Russie, Chine, Afrique, climat…), en priorité avec les autres sujets du briefing du jour ou des jours précédents.
@@ -104,6 +112,11 @@ Un fichier JSON `briefings/AAAA-MM-JJ.json` (date de Mayotte) qui respecte exact
       "regards": [{ "media": "Al Jazeera (Qatar)", "angle": "…" }],
       "comprendre": {
         "cest_quoi": "…",
+        "racines": {
+          "origines": "…",
+          "dates_cles": [{ "date": "1991", "fait": "…" }],
+          "precedent": "…"
+        },
         "pourquoi_maintenant": "…",
         "gagnants": ["…"],
         "perdants": ["…"],
@@ -116,6 +129,7 @@ Un fichier JSON `briefings/AAAA-MM-JJ.json` (date de Mayotte) qui respecte exact
   ],
   "economie": [ "même format (comprendre facultatif)" ],
   "defense": [ "même format (comprendre facultatif)" ],
+  "signaux_faibles": [ "même format, non_confirme obligatoire (facultatif, 0 à 2)" ],
   "a_surveiller": [{ "quand": "Mardi 1er déc.", "evenement": "…", "enjeu": "…" }]
 }
 ```
