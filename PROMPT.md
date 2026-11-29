@@ -223,7 +223,11 @@ Chaque matin, une fois le briefing validé et poussé, rédige **une nouvelle le
    encore de fichier dans `orthographe/regles/`.
 2. Rédige `orthographe/regles/ID.json` **sur le modèle exact de `orthographe/regles/pp-etre.json`** :
    - `debut` : la date du jour ; `accroche` : la faute typique, sous forme de question.
-   - `regle` : 3 cartes (📌 La règle, 💡 L'astuce pour ne plus se tromper, ⚠️ Les pièges), claires et sans jargon inutile.
+   - `regle` : 4 cartes (📌 La règle, 🔍 Ce qu'on confond souvent, 💡 L'astuce pour ne plus se tromper, ⚠️ Les pièges),
+     claires et sans jargon inutile. La carte 🔍 démonte une **fausse croyance répandue** sur la règle (exemple validé par Axel :
+     beaucoup pensent que « a été » est une forme d'avoir à accorder, alors que c'est le passé composé d'être et que « été »
+     est invariable). Décompose les formes composées mot par mot pour montrer ce qui s'accorde et pourquoi.
+   - Au moins 2 exercices de la semaine portent sur cette confusion.
    - `exemples` : 3 phrases correctes avec le « pourquoi ».
    - `exercices` : 7 jours × 5 phrases, de difficulté croissante (jour 1 découverte, jours 2 à 6 un aspect chacun,
      jour 7 bilan avec des phrases à deux trous). Chaque phrase contient `___` à l'endroit du trou, 2 ou 3 `choix`,
