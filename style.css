@@ -326,3 +326,26 @@ a.done { text-align: center; text-decoration: none; margin-bottom: 10px; }
 .dp { font-size: 13px; color: #3b82c4; }
 .dt { text-align: right; }
 .tmin { color: var(--muted); }
+
+/* Marées */
+.tide { width: 100%; height: auto; display: block; margin: 4px 0 8px; overflow: visible; }
+.tide .tomorrow { fill: var(--soft); }
+.tide .grid { stroke: var(--line); stroke-width: .6; }
+.tide .ax { font-size: 8.5px; fill: var(--muted); text-anchor: middle; font-family: -apple-system, sans-serif; }
+.tide .ax.l { text-anchor: start; font-weight: 600; }
+.tide .ax.r { text-anchor: end; }
+.tide .area { fill: color-mix(in srgb, #3b82c4 18%, transparent); }
+.tide .line { fill: none; stroke: #3b82c4; stroke-width: 2.2; }
+.tide .pm { fill: #3b82c4; }
+.tide .bm { fill: #c77700; }
+.tide .now { stroke: var(--accent); stroke-width: 1.4; stroke-dasharray: 3 2; }
+.tide .nowt { fill: var(--accent); font-weight: 700; }
+.tidenow { font-weight: 600; margin: 0 0 4px; }
+.tides { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.tidecell { text-align: center; border-radius: 10px; padding: 7px 2px; background: var(--soft); }
+.tidecell.pm { border-top: 3px solid #3b82c4; }
+.tidecell.bm { border-top: 3px solid #c77700; }
+.tidecell small { display: block; font-size: 11.5px; color: var(--muted); }
+.tidecell b { font-size: 15px; }
+.meta.small { font-size: 12.5px; }
+.meta.small a { color: var(--accent); }

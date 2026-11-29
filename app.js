@@ -952,6 +952,100 @@ async function getMer(l) {
   }
 }
 
+async function getMaree(l) {
+  try {
+    const r = await fetch(
+      `https://marine-api.open-meteo.com/v1/marine?latitude=${l.lat}&longitude=${l.lon}&timezone=auto&forecast_days=3&hourly=sea_level_height_msl`
+    );
+    if (!r.ok) return null;
+    const d = await r.json();
+    const v = d.hourly && d.hourly.sea_level_height_msl;
+    if (!v || v.filter((x) => x != null).length < 24) return null;
+    return { t: d.hourly.time, v };
+  } catch (e) {
+    return null;
+  }
+}
+
+// Pleines et basses mers : extremums locaux, affinés par interpolation parabolique.
+function extremums(t, v) {
+  const out = [];
+  for (let i = 1; i < v.length - 1; i++) {
+    const a = v[i - 1], b = v[i], c = v[i + 1];
+    if (a == null || b == null || c == null) continue;
+    const haut = b >= a && b > c, bas = b <= a && b < c;
+    if (!haut && !bas) continue;
+    const den = a - 2 * b + c;
+    const dx = den ? (0.5 * (a - c)) / den : 0;
+    const h = b - 0.25 * (a - c) * dx;
+    const ms = new Date(t[i] + ":00").getTime() + dx * 3600e3;
+    out.push({ type: haut ? "PM" : "BM", ms, h });
+  }
+  return out;
+}
+
+const hm = (ms) => {
+  const d = new Date(ms);
+  return `${d.getHours()} h ${String(d.getMinutes()).padStart(2, "0")}`;
+};
+const m1 = (x) => (x >= 0 ? "+" : "−") + Math.abs(x).toFixed(1).replace(".", ",") + " m";
+
+function mareeHtml(mr) {
+  if (!mr) return "";
+  // Aujourd'hui 0 h → demain 24 h
+  const debut = new Date(mr.t[0] + ":00").getTime();
+  const n = Math.min(48, mr.v.length);
+  const pts = [];
+  for (let i = 0; i < n; i++) if (mr.v[i] != null) pts.push([i, mr.v[i]]);
+  const vals = pts.map((p) => p[1]);
+  const lo = Math.min(...vals), hi = Math.max(...vals), pad = (hi - lo) * 0.15 || 0.2;
+  const W = 340, H = 160, X0 = 30, Y0 = 20, PW = W - X0 - 6, PH = H - Y0 - 22;
+  const x = (i) => X0 + (i / (n - 1)) * PW;
+  const y = (h) => Y0 + PH - ((h - (lo - pad)) / (hi - lo + 2 * pad)) * PH;
+  // courbe lissée (Catmull-Rom → Bézier)
+  let d = `M${x(pts[0][0])},${y(pts[0][1])}`;
+  for (let k = 0; k < pts.length - 1; k++) {
+    const p0 = pts[k - 1] || pts[k], p1 = pts[k], p2 = pts[k + 1], p3 = pts[k + 2] || p2;
+    const c1 = [x(p1[0]) + (x(p2[0]) - x(p0[0])) / 6, y(p1[1]) + (y(p2[1]) - y(p0[1])) / 6];
+    const c2 = [x(p2[0]) - (x(p3[0]) - x(p1[0])) / 6, y(p2[1]) - (y(p3[1]) - y(p1[1])) / 6];
+    d += ` C${c1[0].toFixed(1)},${c1[1].toFixed(1)} ${c2[0].toFixed(1)},${c2[1].toFixed(1)} ${x(p2[0]).toFixed(1)},${y(p2[1]).toFixed(1)}`;
+  }
+  const aire = `${d} L${x(pts[pts.length - 1][0])},${Y0 + PH} L${x(pts[0][0])},${Y0 + PH} Z`;
+  const ext = extremums(mr.t.slice(0, n), mr.v.slice(0, n));
+  const now = (Date.now() - debut) / 3600e3;
+  const gx = [0, 6, 12, 18, 24, 30, 36, 42, 48].filter((g) => g < n);
+  const svg = `<svg class="tide" viewBox="0 0 ${W} ${H}" role="img" aria-label="Courbe de marée sur deux jours">
+    <rect x="${X0 + (24 / (n - 1)) * PW}" y="${Y0}" width="${PW - (24 / (n - 1)) * PW}" height="${PH}" class="tomorrow"/>
+    ${gx.map((g) => `<line x1="${x(g)}" x2="${x(g)}" y1="${Y0}" y2="${Y0 + PH}" class="grid"/><text x="${x(g)}" y="${H - 6}" class="ax">${g % 24} h</text>`).join("")}
+    <text x="${X0 + 3}" y="${Y0 + PH - 4}" class="ax l">Aujourd'hui</text><text x="${x(24) + 3}" y="${Y0 + PH - 4}" class="ax l">Demain</text>
+    <text x="${X0 - 4}" y="${y(hi) + 3}" class="ax r">${hi.toFixed(1)}</text><text x="${X0 - 4}" y="${y(lo) + 3}" class="ax r">${lo.toFixed(1)}</text>
+    <path d="${aire}" class="area"/><path d="${d}" class="line"/>
+    ${ext
+      .map((e) => {
+        const i = (e.ms - debut) / 3600e3;
+        return `<circle cx="${x(i)}" cy="${y(e.h)}" r="3.2" class="${e.type === "PM" ? "pm" : "bm"}"/><text x="${x(i)}" y="${e.type === "PM" ? y(e.h) - 7 : y(e.h) + 14}" class="ax">${hm(e.ms).replace(" h ", "h")}</text>`;
+      })
+      .join("")}
+    ${now >= 0 && now <= n - 1 ? `<line x1="${x(now)}" x2="${x(now)}" y1="${Y0}" y2="${Y0 + PH}" class="now"/><text x="${x(now)}" y="${Y0 - 10}" class="ax nowt">maintenant</text>` : ""}
+  </svg>`;
+  const prochains = ext.filter((e) => e.ms > Date.now() - 30 * 60e3).slice(0, 4);
+  const aujourdhui = ext.filter((e) => e.ms < debut + 24 * 3600e3);
+  const pmJ = aujourdhui.filter((e) => e.type === "PM").map((e) => e.h), bmJ = aujourdhui.filter((e) => e.type === "BM").map((e) => e.h);
+  const marnage = pmJ.length && bmJ.length ? Math.max(...pmJ) - Math.min(...bmJ) : null;
+  // tendance actuelle
+  const iNow = Math.floor(now);
+  const monte = mr.v[iNow + 1] != null && mr.v[iNow] != null ? mr.v[iNow + 1] > mr.v[iNow] : null;
+  return `<section class="block"><h2>🌊 Marées</h2>
+    ${monte != null ? `<p class="tidenow">${monte ? "⬆️ La mer monte" : "⬇️ La mer descend"}${prochains[0] ? ` · ${prochains[0].type === "PM" ? "pleine mer" : "basse mer"} à ${hm(prochains[0].ms)}` : ""}</p>` : ""}
+    ${svg}
+    <div class="tides">${prochains
+      .map((e) => `<div class="tidecell ${e.type === "PM" ? "pm" : "bm"}"><small>${e.type === "PM" ? "Pleine mer" : "Basse mer"}</small><b>${hm(e.ms)}</b><small>${m1(e.h)}</small></div>`)
+      .join("")}</div>
+    ${marnage != null ? `<p class="meta">Marnage aujourd'hui : environ ${marnage.toFixed(1).replace(".", ",")} m entre la plus basse et la plus haute mer.</p>` : ""}
+    <p class="meta small">Hauteurs par rapport au niveau moyen de la mer, calculées par un modèle (précision de l'ordre de la dizaine de minutes). Pour la navigation ou la pêche à pied, vérifie l'annuaire officiel du <a href="https://maree.shom.fr/" target="_blank" rel="noopener">SHOM</a>.</p>
+  </section>`;
+}
+
 function localiser() {
   return new Promise((ok) => {
     if (!navigator.geolocation) return ok(null);
@@ -976,9 +1070,9 @@ async function viewMeteo(relocaliser) {
   let l = lieu();
   app.innerHTML = `<a class="back" href="#/">← Accueil</a><p class="loading">Chargement de la météo…</p>`;
   if (l.defaut || relocaliser) l = (await localiser()) || l;
-  let d, mer;
+  let d, mer, mr;
   try {
-    [d, mer] = await Promise.all([getMeteo(l), getMer(l)]);
+    [d, mer, mr] = await Promise.all([getMeteo(l), getMer(l), getMaree(l)]);
   } catch (e) {
     app.innerHTML = `<a class="back" href="#/">← Accueil</a><p class="empty">Météo indisponible pour le moment. Vérifie ta connexion.</p>`;
     return;
@@ -1021,6 +1115,7 @@ async function viewMeteo(relocaliser) {
           : ""
       }
     </div>
+    ${mareeHtml(mr)}
     <section class="block"><h2>📅 Les 7 prochains jours</h2>${jours.join("")}</section>
     <button class="done ghost" id="relocal">📍 Mettre à jour ma position</button>
     <p class="footer">Données Open-Meteo, mises à jour toutes les 15 minutes. Pour les alertes cyclone officielles, consulte Météo-France Mayotte et la préfecture.</p>`;
