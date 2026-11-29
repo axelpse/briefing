@@ -1,0 +1,136 @@
+{
+ "id": "la-puissance",
+ "titre": "La puissance : hard power, soft power",
+ "temps_lecture": 5,
+ "accroche": "Pourquoi des étudiants géorgiens et albanais descendent-ils dans la rue pour l'Union européenne, qui n'a pourtant pas d'armée ? Parce que la puissance ne se mesure pas qu'en chars.",
+ "sections": [
+  {
+   "titre": "💪 C'est quoi, la puissance ?",
+   "texte": "Dans la leçon précédente, on a vu que la géopolitique étudie des rivalités de pouvoir sur des territoires. La puissance, c'est la capacité d'un acteur à obtenir ce qu'il veut des autres : les faire agir, les empêcher d'agir, ou leur donner envie de faire comme lui.\n\nLe politologue français Raymond Aron la définissait comme « la capacité d'imposer sa volonté aux autres ». Mais imposer n'est pas la seule façon d'obtenir. On peut aussi acheter, ou séduire. C'est tout l'intérêt de la distinction entre hard power et soft power."
+  },
+  {
+   "titre": "🪖 Le hard power : contraindre",
+   "texte": "Le hard power (puissance « dure ») repose sur la contrainte et la récompense. Ses deux grands outils sont l'armée et l'argent.\n\nL'armée permet de menacer, de dissuader ou de faire la guerre. C'est la forme la plus visible de la puissance : porte-avions, missiles, arme nucléaire. Selon le SIPRI, l'institut suédois qui suit les dépenses militaires, le monde a consacré environ 2 700 milliards de dollars à la défense en 2024, dont près de 40 % pour les seuls États-Unis.\n\nL'argent permet d'acheter des alliés, d'investir, ou au contraire de punir : sanctions, embargos, droits de douane. Quand les États-Unis coupent l'Iran du système financier mondial, ils exercent un hard power sans tirer un coup de feu. Le rial iranien qui s'effondre dans ton briefing du jour en est la conséquence directe."
+  },
+  {
+   "titre": "🎬 Le soft power : séduire",
+   "texte": "Le mot soft power (puissance « douce ») a été inventé en 1990 par l'Américain Joseph Nye, professeur à Harvard. C'est la capacité d'obtenir ce qu'on veut par l'attraction plutôt que par la contrainte : les autres veulent la même chose que vous, parce qu'ils admirent votre culture, vos valeurs ou votre modèle.\n\nSes sources : la culture (films hollywoodiens, mangas, K-pop, gastronomie française), les valeurs politiques (démocratie, libertés), les universités qui attirent les étudiants du monde entier, la langue, les grandes marques, le sport.\n\nL'Union européenne en est l'exemple parfait : elle n'a pas d'armée commune, mais sa prospérité et ses libertés attirent. Des pays font des réformes difficiles pour la rejoindre, et des citoyens manifestent pour elle, comme en Géorgie ou en Albanie."
+  },
+  {
+   "titre": "⚖️ Les limites de chaque puissance",
+   "texte": "Le hard power coûte cher et peut se retourner contre celui qui l'utilise. Les États-Unis en Irak (2003) ou la Russie en Afghanistan (1979-1989) disposaient d'une force militaire écrasante, et ont pourtant échoué à atteindre leurs buts politiques.\n\nLe soft power, lui, est lent et difficile à piloter : un gouvernement ne contrôle pas Hollywood ni ce que pensent les étrangers. Il peut aussi s'effondrer vite, quand l'image d'un pays est abîmée par une guerre, un scandale ou des violences.\n\nC'est pourquoi Joseph Nye a ensuite parlé de smart power (puissance « intelligente ») : la combinaison habile des deux. La Chine, par exemple, associe une armée en pleine croissance, des prêts massifs aux pays du Sud et des instituts Confucius pour diffuser sa langue."
+  },
+  {
+   "titre": "🔭 Les nouvelles formes de puissance",
+   "texte": "Aujourd'hui, la puissance passe aussi par des canaux moins visibles. La technologie : contrôler les puces électroniques, les satellites ou l'intelligence artificielle donne un avantage stratégique. Le cas de Starlink, le réseau satellitaire d'Elon Musk, montre qu'une entreprise privée peut peser sur une guerre.\n\nLe droit et les normes : l'Union européenne impose ses règles au monde entier parce que ses 450 millions de consommateurs sont un marché incontournable. Binance quitte l'Europe faute d'avoir respecté ces règles : c'est une forme de puissance normative.\n\nEnfin, l'information : récits, réseaux sociaux, propagande. C'est pourquoi l'Ukraine contrôle désormais ce que ses médias disent des frappes russes."
+  }
+ ],
+ "chiffres": [
+  {
+   "valeur": "≈ 2 700 Md$",
+   "legende": "dépenses militaires mondiales en 2024 (SIPRI)",
+   "sens": "C'est environ 2,5 % de toute la richesse produite sur la planète : la sécurité reste l'une des premières priorités des États."
+  },
+  {
+   "valeur": "≈ 37 %",
+   "legende": "part des États-Unis dans ces dépenses en 2024 (SIPRI)",
+   "sens": "Les États-Unis dépensent plus que les neuf pays suivants réunis : c'est la base de leur rôle de « gendarme du monde »."
+  },
+  {
+   "valeur": "1990",
+   "legende": "année où Joseph Nye invente l'expression soft power",
+   "sens": "À la fin de la guerre froide, on comprend que l'URSS a aussi perdu parce que son modèle ne faisait plus rêver."
+  }
+ ],
+ "racines": {
+  "origines": "Penser la puissance est aussi vieux que la politique. Au Ve siècle avant notre ère, l'historien grec Thucydide raconte la guerre entre Athènes et Sparte comme une rivalité de puissance. Au XVIe siècle, Machiavel conseille au prince d'être craint plutôt qu'aimé. L'idée qu'on puisse aussi gouverner par l'attraction s'impose surtout au XXe siècle, avec la diffusion mondiale de la culture américaine.",
+  "dates_cles": [
+   {
+    "date": "Vers -400",
+    "fait": "Thucydide décrit la guerre du Péloponnèse comme une lutte entre puissances rivales."
+   },
+   {
+    "date": "1532",
+    "fait": "Publication du Prince de Machiavel, manuel de la puissance politique."
+   },
+   {
+    "date": "1962",
+    "fait": "Raymond Aron publie Paix et guerre entre les nations."
+   },
+   {
+    "date": "1990",
+    "fait": "Joseph Nye invente le concept de soft power."
+   },
+   {
+    "date": "2004",
+    "fait": "Nye popularise le smart power, combinaison des deux puissances."
+   }
+  ],
+  "precedent": "Pendant la guerre froide, États-Unis et URSS s'affrontaient avec des armes nucléaires, mais aussi avec le jazz, les Jeux olympiques et la conquête spatiale. La chute du mur de Berlin en 1989 s'explique en partie par l'attrait du mode de vie occidental à l'Est."
+ },
+ "a_retenir": [
+  "Le hard power contraint (armée, argent, sanctions), le soft power séduit (culture, valeurs, modèle).",
+  "Aucune des deux ne suffit seule : les puissances les plus efficaces combinent les deux (smart power).",
+  "Aujourd'hui, la technologie, les normes et l'information sont aussi des formes de puissance."
+ ],
+ "dans_l_actu": "Le briefing du jour en est plein : l'effondrement du rial iranien montre l'effet des sanctions (hard power) ; les manifestations pro-européennes en Albanie et en Géorgie montrent l'attraction de l'UE (soft power) ; Starlink en Iran montre la puissance d'une entreprise privée.",
+ "quiz": [
+  {
+   "question": "Qui a inventé l'expression soft power ?",
+   "choix": [
+    "Raymond Aron",
+    "Joseph Nye",
+    "Henry Kissinger"
+   ],
+   "reponse": 1,
+   "explication": "L'Américain Joseph Nye, en 1990, dans son livre Bound to Lead."
+  },
+  {
+   "question": "Des sanctions financières contre un pays relèvent de quelle puissance ?",
+   "choix": [
+    "Le hard power",
+    "Le soft power",
+    "Aucune des deux"
+   ],
+   "reponse": 0,
+   "explication": "Les sanctions contraignent par l'argent : c'est du hard power, même sans arme."
+  },
+  {
+   "question": "Pourquoi l'Union européenne est-elle un bon exemple de soft power ?",
+   "choix": [
+    "Elle a la plus grande armée du monde",
+    "Son modèle attire et pousse des pays à se réformer pour la rejoindre",
+    "Elle contrôle les routes maritimes"
+   ],
+   "reponse": 1,
+   "explication": "Sans armée commune, l'UE attire par sa prospérité et ses libertés : des pays candidats se réforment pour y entrer."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Foreign Policy",
+   "titre": "Soft Power, l'article fondateur de Joseph Nye (1990)",
+   "url": "https://foreignpolicy.com/1990/09/01/soft-power-foreign-policy-magazine-joseph-nye/"
+  },
+  {
+   "nom": "SIPRI",
+   "titre": "Tendances des dépenses militaires mondiales en 2024",
+   "url": "https://www.sipri.org/publications/2025/sipri-fact-sheets/trends-world-military-expenditure-2024"
+  },
+  {
+   "nom": "Encyclopædia Universalis",
+   "titre": "Soft power",
+   "url": "https://www.universalis.fr/encyclopedie/soft-power/"
+  },
+  {
+   "nom": "Belfer Center (Harvard)",
+   "titre": "Qu'est-ce que le soft power ?",
+   "url": "https://www.belfercenter.org/collection/what-soft-power"
+  },
+  {
+   "nom": "Wikipédia",
+   "titre": "Joseph Nye",
+   "url": "https://fr.wikipedia.org/wiki/Joseph_Nye"
+  }
+ ]
+}
