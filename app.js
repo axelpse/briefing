@@ -192,31 +192,18 @@ async function viewFiche(date, id) {
     <p class="meta center" id="suiteArticle"></p>
   </article>`;
   const tous = allItems(d);
-  const suivant = () => {
-    const vus = new Set(lus(date));
-    const k = tous.findIndex((x) => x.id === id);
-    const ordre = [...tous.slice(k + 1), ...tous.slice(0, k)];
-    return ordre.find((x) => !vus.has(x.id) && x.comprendre);
-  };
-  const dejaLu = lus(date).includes(id);
-  const sv = suivant();
-  document.getElementById("suiteArticle").innerHTML = sv
-    ? `Ensuite : ${esc(sv.titre)}`
-    : `C'est le dernier article non lu de ce briefing.`;
   const btn = document.getElementById("finiArticle");
-  if (dejaLu) btn.textContent = sv ? "Article suivant →" : "Retour au briefing";
+  const reste = tous.filter((x) => !lus(date).includes(x.id) && x.id !== id).length;
+  document.getElementById("suiteArticle").textContent = reste ? `Encore ${reste} sujet${reste > 1 ? "s" : ""} à lire dans ce briefing.` : "C'était le dernier sujet de ce briefing.";
+  if (lus(date).includes(id)) btn.textContent = "← Retour au briefing";
   btn.addEventListener("click", () => {
     if (!lus(date).includes(id)) {
       marquerLu(date, id);
       gagner(5, "article lu");
+      if (!tous.some((x) => !lus(date).includes(x.id))) celebrer("🎉 Briefing terminé !");
     }
-    const n = suivant();
-    if (n) location.hash = `#/jour/${date}/${encodeURIComponent(n.id)}`;
-    else {
-      const restants = tous.filter((x) => !lus(date).includes(x.id)).length;
-      if (!restants) celebrer("🎉 Briefing terminé !");
-      location.hash = `#/jour/${date}`;
-    }
+    sessionStorage.removeItem("briefing-scroll-" + date);
+    location.hash = `#/jour/${date}`;
   });
   window.scrollTo(0, 0);
 }
