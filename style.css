@@ -378,3 +378,5 @@ details.rd summary b { flex: 1; font-size: 15px; font-weight: 600; }
 .rdbody p { margin: 0 0 8px; font-size: 16px; }
 .marklu.unread { color: var(--muted); border-color: var(--line); float: none; margin-top: 10px; }
 .rappel { color: var(--accent); font-weight: 700; }
+.t-rheto { border-left-color: #c2843a; }
+.consigne { color: var(--muted); font-size: 14px; margin: 0 0 6px; }

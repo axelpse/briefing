@@ -248,3 +248,27 @@ libre illimité, et l'app glisse automatiquement 2 phrases de rappel des règles
    - Ajoute une ou deux phrases qui **réinvestissent les règles précédentes** dans le bilan de la série 7.
 3. Ajoute la règle **en tête** de `orthographe/regles/index.json` (`id`, `titre`, `debut`), valide le JSON, commit
    « Orthographe : TITRE » et pousse sur main. Ajoute la règle à ton résumé final.
+
+# Le lundi : la technique de rhétorique de la semaine
+
+**Uniquement si on est lundi (heure de Mayotte) et que la technique la plus récente** (`rhetorique/fiches/index.json`,
+première entrée) **a commencé il y a 6 jours ou plus**, rédige la technique de la semaine.
+
+1. Prends le premier élément de `a_la_demande` dans `rhetorique/programme.json`, sinon la première entrée de `techniques`
+   qui n'a pas encore de fichier dans `rhetorique/fiches/`.
+2. Rédige `rhetorique/fiches/ID.json` **sur le modèle exact de `rhetorique/fiches/ethos-pathos-logos.json`** :
+   - `debut` : la date du jour ; `accroche` : une question ou une situation qui donne envie.
+   - `regle` : 4 cartes (📌 C'est quoi ?, 🎤 Exemples célèbres, 🔍 Comment la repérer ?, 🛡️ Comment y répondre ? avec aussi
+     comment l'utiliser soi-même honnêtement). Pour un sophisme, explique pourquoi le raisonnement est faux.
+   - **Citations exactes uniquement** : n'attribue une phrase entre guillemets à une personne réelle que si tu es sûr qu'elle
+     l'a dite (discours connus, archives de l'Assemblée nationale, INA, Vie publique…). Sinon, présente-la comme une idée
+     (« idée défendue par… ») ou invente un exemple sans nom réel. Varie les bords politiques et les pays.
+   - `exemples` : 3 phrases illustrant la technique avec le « pourquoi ».
+   - `exercices` : 7 séries × 5 questions (champ `jour` = numéro de série), toutes débloquées dans l'app : série 1 découverte
+     (reconnaître la technique), séries 2 à 5 variantes et contextes (débats, publicité, réseaux sociaux, diplomatie, Mayotte),
+     série 6 « répondre / contre-attaquer », série 7 bilan qui **réinvestit les techniques précédentes**. Chaque question a
+     `phrase` (citation ou situation, `___` possible pour un trou), une `consigne` facultative courte, 2 ou 3 `choix`, l'index
+     de la bonne `reponse` et une `explication`. Une seule réponse défendable : relis chaque question.
+   - `sources` : 2 ou 3 liens fiables (texte du discours cité, ouvrage de référence, Wikipédia en dernier recours).
+3. Ajoute la technique **en tête** de `rhetorique/fiches/index.json` (`id`, `titre`, `debut`), valide le JSON, commit
+   « Rhétorique : TITRE » et pousse sur main. Ajoute-la à ton résumé final.

@@ -261,7 +261,7 @@ const BADGES = {
   m1: ["🧭", "Les bases acquises"], m2: ["🛢️", "Maître des ressources"], m3: ["🏛️", "Connaisseur des puissances"],
   m4: ["💶", "Décrypteur de l'argent"], m5: ["🛡️", "Stratège de la défense"], m6: ["🌊", "Expert de l'océan Indien"],
   serie7: ["🔥", "7 jours d'affilée"], serie30: ["☄️", "30 jours d'affilée"], sansfaute: ["🎯", "Un quiz sans faute"],
-  pays5: ["🧳", "5 pays explorés"], ortho1: ["✍️", "Toutes les séries d'une règle"], revision50: ["🔁", "50 révisions réussies"],
+  pays5: ["🧳", "5 pays explorés"], ortho1: ["✍️", "Toutes les séries d'une règle"], rheto1: ["🎤", "Toutes les séries d'une technique de rhétorique"], revision50: ["🔁", "50 révisions réussies"],
 };
 const jeu = () => JSON.parse(localStorage.getItem(JEU_KEY) || '{"xp":0,"jours":[],"badges":[],"revok":0,"pays":[]}');
 const saveJeu = (j) => localStorage.setItem(JEU_KEY, JSON.stringify(j));
@@ -992,19 +992,33 @@ async function serieGeo(prefix = "geo", dossier = "apprendre/lecons", retour = "
   lancerSerie("Révisions", shuffle(qs), retour);
 }
 
-/* ---------- Orthographe et grammaire ---------- */
+/* ---------- Modules « règle + séries d'exercices » : orthographe et rhétorique ---------- */
 
-const ORTHO_KEY = "briefing-ortho";
-const orthoEtat = () => JSON.parse(localStorage.getItem(ORTHO_KEY) || '{"fait":{}}');
+const MODULES = {
+  ortho: {
+    id: "ortho", dir: "orthographe/regles", key: "briefing-ortho", titre: "Orthographe et grammaire", ico: "✍️",
+    unite: "règle", enCours: "Règle en cours", vues: "Règles déjà vues", badge: "ortho1",
+    intro: "Une nouvelle règle le lundi, le mercredi et le vendredi. Exercices et entraînement sans limite, et les anciennes règles reviennent en rappel pour bien s'ancrer.",
+  },
+  rheto: {
+    id: "rheto", dir: "rhetorique/fiches", key: "briefing-rheto", titre: "Rhétorique", ico: "🎤",
+    unite: "technique", enCours: "Technique de la semaine", vues: "Techniques déjà vues", badge: "rheto1",
+    intro: "Une technique par semaine, chaque lundi : la reconnaître dans un discours, savoir y répondre, et l'utiliser toi-même. Exercices sans limite, et les anciennes techniques reviennent en rappel.",
+  },
+};
+
 const jourDeRegle = (debut) => Math.floor((new Date(today() + "T12:00:00") - new Date(debut + "T12:00:00")) / 864e5) + 1;
 const trou = (phrase) => esc(phrase).replace(/_{3,}/g, '<span class="blank">______</span>');
+const modEtat = (M) => JSON.parse(localStorage.getItem(M.key) || '{"fait":{}}');
+const orthoEtat = () => modEtat(MODULES.ortho);
+const poolMod = (r) => r.exercices.flatMap((ex) => ex.items.map((it, i) => ({ it, j: ex.jour, i })));
 
-function questionsOrtho(regle, items, prefix, rappel = false) {
+function questionsMod(M, regle, items, rappel = false) {
   return items.map(({ it, j, i }) => {
     const ordre = shuffle(it.choix.map((_, ci) => ci));
     return {
-      id: `${prefix}:${regle.id}:${j}:${i}`,
-      intitule: `<p class="meta">${rappel ? '<span class="rappel">🔁 Rappel</span> ' : ""}${esc(regle.titre)}</p><h2 class="qtitle phrase">${trou(it.phrase)}</h2>`,
+      id: `${M.id}:${regle.id}:${j}:${i}`,
+      intitule: `<p class="meta">${rappel ? '<span class="rappel">🔁 Rappel</span> ' : ""}${esc(regle.titre)}</p>${it.consigne ? `<p class="consigne">${esc(it.consigne)}</p>` : ""}<h2 class="qtitle phrase">${trou(it.phrase)}</h2>`,
       choix: ordre.map((ci) => it.choix[ci]),
       bonne: ordre.indexOf(it.reponse),
       explication: it.explication,
@@ -1012,79 +1026,74 @@ function questionsOrtho(regle, items, prefix, rappel = false) {
   });
 }
 
-const poolOrtho = (r) => r.exercices.flatMap((ex) => ex.items.map((it, i) => ({ it, j: ex.jour, i })));
-
-// Quelques phrases des règles précédentes, glissées en fin de série pour ancrer.
-async function rappelsOrtho(idActuelle, n = 2) {
+// Quelques questions des fiches précédentes, glissées en fin de série pour ancrer.
+async function rappelsMod(M, idActuelle, n = 2) {
   try {
-    const idx = await getJSON("orthographe/regles/index.json");
+    const idx = await getJSON(`${M.dir}/index.json`);
     const anciennes = idx.regles.filter((a) => a.id !== idActuelle).slice(0, 6);
     if (!anciennes.length) return [];
-    const regles = await Promise.all(anciennes.map((a) => getJSON(`orthographe/regles/${a.id}.json`).catch(() => null)));
-    const tous = regles.filter(Boolean).flatMap((r) => poolOrtho(r).map((x) => ({ r, x })));
-    const dus = new Set(dues("ortho:"));
-    const prio = tous.filter(({ r, x }) => dus.has(`ortho:${r.id}:${x.j}:${x.i}`));
+    const regles = await Promise.all(anciennes.map((a) => getJSON(`${M.dir}/${a.id}.json`).catch(() => null)));
+    const tous = regles.filter(Boolean).flatMap((r) => poolMod(r).map((x) => ({ r, x })));
+    const dus = new Set(dues(M.id + ":"));
+    const prio = tous.filter(({ r, x }) => dus.has(`${M.id}:${r.id}:${x.j}:${x.i}`));
     const choix = [...shuffle(prio), ...shuffle(tous.filter((t) => !prio.includes(t)))].slice(0, n);
-    return choix.flatMap(({ r, x }) => questionsOrtho(r, [x], "ortho", true));
+    return choix.flatMap(({ r, x }) => questionsMod(M, r, [x], true));
   } catch (e) {
     return [];
   }
 }
 
-async function viewOrtho() {
-  const idx = await getJSON("orthographe/regles/index.json");
+async function viewMod(M) {
+  let idx = { regles: [] };
+  try { idx = await getJSON(`${M.dir}/index.json`); } catch (e) {}
   const [actuelle, ...anciennes] = idx.regles;
-  const et = orthoEtat();
-  const rev = dues("ortho:").length;
-  let semaine = "";
+  const et = modEtat(M);
+  const rev = dues(M.id + ":").length;
+  let bloc = "";
   if (actuelle) {
-    const r = await getJSON(`orthographe/regles/${actuelle.id}.json`);
+    const r = await getJSON(`${M.dir}/${actuelle.id}.json`);
     const prochaine = r.exercices.find((ex) => !et.fait[`${r.id}:${ex.jour}`]);
-    const vueRegle = Object.keys(et.fait).some((k) => k.startsWith(r.id + ":"));
-    semaine = `
-      <a class="card next" href="#/ortho/regle/${r.id}"><span class="more">Règle en cours</span><h3>${esc(r.titre)}</h3><p>${esc(r.accroche)}</p><span class="more">Revoir la règle →</span></a>
+    const vue = Object.keys(et.fait).some((k) => k.startsWith(r.id + ":"));
+    bloc = `
+      <a class="card next" href="#/${M.id}/regle/${r.id}"><span class="more">${M.enCours}</span><h3>${esc(r.titre)}</h3><p>${esc(r.accroche)}</p><span class="more">${vue ? "Revoir" : "Découvrir"} la ${M.unite} →</span></a>
       <h2 class="section-title">Les séries d'exercices</h2>
-      <p class="meta">Toutes débloquées : enchaîne-les à ton rythme. Chaque série finit par 2 phrases de rappel des règles précédentes.</p>
+      <p class="meta">Toutes débloquées : enchaîne-les à ton rythme.${anciennes.length ? ` Chaque série finit par 2 questions de rappel des ${M.unite}s précédentes.` : ""}</p>
       <div class="days">${r.exercices
         .map((ex) => {
           const fait = et.fait[`${r.id}:${ex.jour}`];
           const etat = fait ? "lue" : ex === prochaine ? "actuelle" : "dispo";
           const inner = `<span class="node ${etat}">${fait ? "✓" : ex.jour}</span><small>${fait ? esc(fait) : "Série " + ex.jour}</small>`;
-          const href = !vueRegle && ex === prochaine ? `#/ortho/regle/${r.id}` : `#/ortho/exercice/${r.id}/${ex.jour}`;
+          const href = !vue && ex === prochaine ? `#/${M.id}/regle/${r.id}` : `#/${M.id}/exercice/${r.id}/${ex.jour}`;
           return `<a class="day" href="${href}">${inner}</a>`;
         })
         .join("")}</div>
-      <a class="revcard" href="#/ortho/entrainement/${r.id}"><span>🎯</span><div><b>Entraînement libre</b><small>10 phrases tirées au hasard, autant de fois que tu veux</small></div><span>›</span></a>`;
+      <a class="revcard" href="#/${M.id}/entrainement/${r.id}"><span>🎯</span><div><b>Entraînement libre</b><small>10 questions tirées au hasard, autant de fois que tu veux</small></div><span>›</span></a>`;
   }
   app.innerHTML = `
     <a class="back" href="#/">← Accueil</a>
-    <h1>Orthographe et grammaire</h1>
-    <p class="meta">Une nouvelle règle le lundi, le mercredi et le vendredi. Exercices et entraînement sans limite, et les anciennes règles reviennent en rappel pour bien s'ancrer.</p>
-    ${
-      rev
-        ? `<a class="revcard" href="#/ortho/revision"><span>🔁</span><div><b>${rev} phrase${rev > 1 ? "s" : ""} à réviser</b><small>Les règles déjà vues reviennent au bon moment</small></div><span>›</span></a>`
-        : ""
-    }
-    ${semaine || `<p class="empty">La prochaine règle arrive bientôt.</p>`}
+    <h1>${M.titre}</h1>
+    <p class="meta">${M.intro}</p>
+    ${rev ? `<a class="revcard" href="#/${M.id}/revision"><span>🔁</span><div><b>${rev} question${rev > 1 ? "s" : ""} à réviser</b><small>Les ${M.unite}s déjà vues reviennent au bon moment</small></div><span>›</span></a>` : ""}
+    ${bloc || `<p class="empty">La première ${M.unite} arrive bientôt.</p>`}
     ${
       anciennes.length
-        ? `<h2 class="section-title">Règles déjà vues</h2><ul class="lessons">${anciennes
-            .map((a) => `<li><a class="lesson" href="#/ortho/regle/${a.id}"><span class="ico lue">✓</span><span><b>${esc(a.titre)}</b><br><small>Vue le ${esc(fmtDate(a.debut))}</small></span></a></li>`)
+        ? `<h2 class="section-title">${M.vues}</h2><ul class="lessons">${anciennes
+            .map((a) => `<li><a class="lesson" href="#/${M.id}/regle/${a.id}"><span class="ico lue">✓</span><span><b>${esc(a.titre)}</b><br><small>Vue le ${esc(fmtDate(a.debut))}</small></span></a></li>`)
             .join("")}</ul>`
         : ""
     }`;
   window.scrollTo(0, 0);
 }
 
-async function viewRegleOrtho(id) {
-  const r = await getJSON(`orthographe/regles/${id}.json`);
+async function viewRegleMod(M, id) {
+  const r = await getJSON(`${M.dir}/${id}.json`);
   const paras = (t) => String(t || "").split(/\n\n+/).map((x) => `<p>${esc(x)}</p>`).join("");
-  const et = orthoEtat();
+  const et = modEtat(M);
   const prochaine = r.exercices.find((ex) => !et.fait[`${r.id}:${ex.jour}`]);
   app.innerHTML = `
   <article class="fiche lecon">
-    <a class="back" href="#/ortho">← Orthographe et grammaire</a>
-    <p class="dateline">Orthographe et grammaire</p>
+    <a class="back" href="#/${M.id}">← ${M.titre}</a>
+    <p class="dateline">${M.titre}</p>
     <h1>${esc(r.titre)}</h1>
     <p class="lead">${esc(r.accroche)}</p>
     ${(r.regle || []).map((s) => `<section class="block"><h2>${esc(s.titre)}</h2>${paras(s.texte)}</section>`).join("")}
@@ -1095,7 +1104,7 @@ async function viewRegleOrtho(id) {
             .join("")}</section>`
         : ""
     }
-    ${prochaine ? `<a class="done" href="#/ortho/exercice/${r.id}/${prochaine.jour}">S'exercer : série ${prochaine.jour}</a>` : `<a class="done" href="#/ortho/entrainement/${r.id}">🎯 Entraînement libre</a>`}
+    ${prochaine ? `<a class="done" href="#/${M.id}/exercice/${r.id}/${prochaine.jour}">S'exercer : série ${prochaine.jour}</a>` : `<a class="done" href="#/${M.id}/entrainement/${r.id}">🎯 Entraînement libre</a>`}
     <details class="srcs"><summary>📚 Pour aller plus loin</summary><ul>${(r.sources || [])
       .map((s) => `<li><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.nom)}${s.titre ? " : " + esc(s.titre) : ""}</a></li>`)
       .join("")}</ul></details>
@@ -1103,49 +1112,58 @@ async function viewRegleOrtho(id) {
   window.scrollTo(0, 0);
 }
 
-async function exerciceOrtho(id, jour) {
-  const r = await getJSON(`orthographe/regles/${id}.json`);
+async function exerciceMod(M, id, jour) {
+  const r = await getJSON(`${M.dir}/${id}.json`);
   const ex = r.exercices.find((e) => e.jour === +jour);
-  if (!ex) return viewOrtho();
-  const qs = [...questionsOrtho(r, ex.items.map((it, i) => ({ it, j: ex.jour, i })), "ortho"), ...(await rappelsOrtho(r.id))];
-  lancerSerie(`Série ${ex.jour} · ${ex.titre}`, qs, "#/ortho", {
+  if (!ex) return viewMod(M);
+  const qs = [...questionsMod(M, r, ex.items.map((it, i) => ({ it, j: ex.jour, i }))), ...(await rappelsMod(M, r.id))];
+  lancerSerie(`Série ${ex.jour} · ${ex.titre}`, qs, `#/${M.id}`, {
     xp: 10,
-    raison: "orthographe",
+    raison: M.titre.toLowerCase(),
     fini: (score) => {
-      const et = orthoEtat();
+      const et = modEtat(M);
       et.fait[`${id}:${jour}`] = `${score}/${qs.length}`;
-      localStorage.setItem(ORTHO_KEY, JSON.stringify(et));
+      localStorage.setItem(M.key, JSON.stringify(et));
       confettis();
       if (score === qs.length) donnerBadge("sansfaute");
-      if (r.exercices.every((e) => et.fait[`${id}:${e.jour}`])) donnerBadge("ortho1");
+      if (r.exercices.every((e) => et.fait[`${id}:${e.jour}`])) donnerBadge(M.badge);
     },
   });
 }
 
-async function entrainementOrtho(id) {
-  const r = await getJSON(`orthographe/regles/${id}.json`);
-  const qs = [...questionsOrtho(r, shuffle(poolOrtho(r)).slice(0, 8), "ortho"), ...(await rappelsOrtho(r.id))];
-  lancerSerie(`Entraînement · ${r.titre}`, qs, "#/ortho", { xp: 5, raison: "entraînement" });
+async function entrainementMod(M, id) {
+  const r = await getJSON(`${M.dir}/${id}.json`);
+  const qs = [...questionsMod(M, r, shuffle(poolMod(r)).slice(0, 8)), ...(await rappelsMod(M, r.id))];
+  lancerSerie(`Entraînement · ${r.titre}`, qs, `#/${M.id}`, { xp: 5, raison: "entraînement" });
 }
 
-async function revisionOrtho() {
-  const ids = [...new Set(dues("ortho:").map((k) => k.split(":")[1]))];
+async function revisionMod(M) {
+  const ids = [...new Set(dues(M.id + ":").map((k) => k.split(":")[1]))];
   const items = [];
   for (const id of ids) {
     try {
-      const r = await getJSON(`orthographe/regles/${id}.json`);
-      dues(`ortho:${id}:`).forEach((k) => {
+      const r = await getJSON(`${M.dir}/${id}.json`);
+      dues(`${M.id}:${id}:`).forEach((k) => {
         const [, , j, i] = k.split(":");
         const ex = r.exercices.find((e) => e.jour === +j);
-        if (ex && ex.items[+i]) items.push(...questionsOrtho(r, [{ it: ex.items[+i], j: +j, i: +i }], "ortho"));
+        if (ex && ex.items[+i]) items.push(...questionsMod(M, r, [{ it: ex.items[+i], j: +j, i: +i }]));
       });
     } catch (e) {}
   }
   if (!items.length) {
-    app.innerHTML = `<a class="back" href="#/ortho">← Retour</a><h1>Rien à réviser aujourd'hui</h1><p>Les phrases déjà travaillées reviendront ici au bon moment.</p>`;
+    app.innerHTML = `<a class="back" href="#/${M.id}">← Retour</a><h1>Rien à réviser aujourd'hui</h1><p>Les questions déjà travaillées reviendront ici au bon moment.</p>`;
     return;
   }
-  lancerSerie("Révisions orthographe", shuffle(items).slice(0, 15), "#/ortho", { xp: 5, raison: "révision" });
+  lancerSerie(`Révisions · ${M.titre}`, shuffle(items).slice(0, 15), `#/${M.id}`, { xp: 5, raison: "révision" });
+}
+
+async function routeMod(parts) {
+  const M = MODULES[parts[0]];
+  if (parts[1] === "regle") return viewRegleMod(M, parts[2]);
+  if (parts[1] === "exercice") return exerciceMod(M, parts[2], parts[3]);
+  if (parts[1] === "entrainement") return entrainementMod(M, parts[2]);
+  if (parts[1] === "revision") return revisionMod(M);
+  return viewMod(M);
 }
 
 /* ---------- Météo (Open-Meteo, gratuit et sans clé) ---------- */
@@ -1447,6 +1465,11 @@ async function viewHome() {
     const fait = orthoEtat().fait;
     orthoAFaire = !Object.keys(fait).some((k) => k.startsWith(regleSem.id + ":"));
   } catch (e) {}
+  let rheto = null, rhetoAFaire = false;
+  try {
+    rheto = (await getJSON("rhetorique/fiches/index.json")).regles[0];
+    rhetoAFaire = !Object.keys(modEtat(MODULES.rheto).fait).some((k) => k.startsWith(rheto.id + ":"));
+  } catch (e) {}
   const estDuJour = dernier && dernier.date === today();
 
   app.innerHTML = `
@@ -1479,6 +1502,12 @@ async function viewHome() {
         <span class="tsub">${regleSem ? "En ce moment : " + esc(regleSem.titre) : "Une nouvelle règle lundi, mercredi et vendredi."}</span>
         <span class="tmeta">Nouvelle règle lun · mer · ven${dues("ortho:").length ? ` · <b>${dues("ortho:").length} à réviser</b>` : ""}</span>
       </a>
+      <a class="tile t-rheto" href="#/rheto">
+        <span class="tico">🎤</span>
+        <span class="ttitle">Rhétorique${rhetoAFaire ? ' <em class="new">À faire</em>' : ""}</span>
+        <span class="tsub">${rheto ? "Cette semaine : " + esc(rheto.titre) : "L'art de convaincre et de repérer les manipulations."}</span>
+        <span class="tmeta">Une technique par semaine${dues("rheto:").length ? ` · <b>${dues("rheto:").length} à réviser</b>` : ""}</span>
+      </a>
       <a class="tile t-arch" href="#/archives">
         <span class="tico">🗂️</span>
         <span class="ttitle">Archives</span>
@@ -1505,11 +1534,7 @@ async function route() {
   try {
     if (parts[0] === "archives") return await viewArchives();
     if (parts[0] === "meteo") return await viewMeteo();
-    if (parts[0] === "ortho" && parts[1] === "regle") return await viewRegleOrtho(parts[2]);
-    if (parts[0] === "ortho" && parts[1] === "exercice") return await exerciceOrtho(parts[2], parts[3]);
-    if (parts[0] === "ortho" && parts[1] === "entrainement") return await entrainementOrtho(parts[2]);
-    if (parts[0] === "ortho" && parts[1] === "revision") return await revisionOrtho();
-    if (parts[0] === "ortho") return await viewOrtho();
+    if (MODULES[parts[0]]) return await routeMod(parts);
     if (parts[0] === "pays" && parts[1] === "revision") return await revisionPays();
     if (parts[0] === "pays" && parts[2] === "jour") return await viewJourPays(parts[1], parts[3]);
     if (parts[0] === "pays" && parts[1]) return await viewFichePays(parts[1]);

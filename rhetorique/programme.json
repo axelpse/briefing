@@ -1,0 +1,102 @@
+{
+  "description": "Une technique de rhétorique par semaine, publiée le lundi avec 7 séries de 5 questions toutes débloquées. La tâche du matin prend la première technique pas encore écrite, sauf demande d'Axel dans a_la_demande.",
+  "a_la_demande": [],
+  "techniques": [
+    {
+      "id": "ethos-pathos-logos",
+      "titre": "Ethos, pathos, logos : les trois leviers pour convaincre"
+    },
+    {
+      "id": "question-rhetorique",
+      "titre": "La question rhétorique"
+    },
+    {
+      "id": "homme-de-paille",
+      "titre": "L'homme de paille : déformer pour mieux réfuter"
+    },
+    {
+      "id": "anaphore",
+      "titre": "L'anaphore : la répétition qui martèle"
+    },
+    {
+      "id": "ad-hominem",
+      "titre": "L'attaque ad hominem"
+    },
+    {
+      "id": "antithese-chiasme",
+      "titre": "Antithèse et chiasme : jouer des contrastes"
+    },
+    {
+      "id": "faux-dilemme",
+      "titre": "Le faux dilemme : « c'est nous ou le chaos »"
+    },
+    {
+      "id": "regle-de-trois",
+      "titre": "La règle de trois et la gradation"
+    },
+    {
+      "id": "pente-glissante",
+      "titre": "La pente glissante"
+    },
+    {
+      "id": "euphemisme-litote",
+      "titre": "Euphémisme et litote : dire moins pour dire autrement"
+    },
+    {
+      "id": "argument-autorite",
+      "titre": "L'argument d'autorité"
+    },
+    {
+      "id": "whataboutisme",
+      "titre": "Le whataboutisme : « et vous, alors ? »"
+    },
+    {
+      "id": "metaphore",
+      "titre": "La métaphore en politique"
+    },
+    {
+      "id": "generalisation-hative",
+      "titre": "La généralisation hâtive"
+    },
+    {
+      "id": "preterition",
+      "titre": "La prétérition : dire en faisant semblant de taire"
+    },
+    {
+      "id": "chiffres-trompeurs",
+      "titre": "Les chiffres trompeurs et le choix des données"
+    },
+    {
+      "id": "elements-de-langage",
+      "titre": "Éléments de langage et langue de bois"
+    },
+    {
+      "id": "storytelling",
+      "titre": "Le storytelling : convaincre par le récit"
+    },
+    {
+      "id": "proces-intention",
+      "titre": "Le procès d'intention"
+    },
+    {
+      "id": "concession",
+      "titre": "La concession : « certes… mais »"
+    },
+    {
+      "id": "pivot",
+      "titre": "L'esquive : répondre à côté de la question"
+    },
+    {
+      "id": "ironie",
+      "titre": "L'ironie"
+    },
+    {
+      "id": "mille-feuille",
+      "titre": "Le mille-feuille argumentatif"
+    },
+    {
+      "id": "plan-discours",
+      "titre": "Construire un discours : exorde, récit, preuves, péroraison"
+    }
+  ]
+}

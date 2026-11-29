@@ -1,0 +1,464 @@
+{
+ "id": "ethos-pathos-logos",
+ "titre": "Ethos, pathos, logos : les trois leviers pour convaincre",
+ "debut": "2026-11-29",
+ "accroche": "Pourquoi un discours vous emporte alors qu'un autre, tout aussi juste, vous laisse froid ? Depuis Aristote, on sait qu'on convainc avec trois leviers : qui parle, ce qu'on fait ressentir, et ce qu'on démontre.",
+ "regle": [
+  {
+   "titre": "📌 C'est quoi ?",
+   "texte": "Il y a 2 300 ans, Aristote distingue trois façons de persuader, qu'on retrouve dans tout discours, débat ou publicité.\n\nL'ethos : la crédibilité de celui qui parle. On me croit parce que je suis compétent, honnête, expérimenté ou proche de vous (« Moi, médecin depuis 30 ans… »).\n\nLe pathos : les émotions du public. On fait ressentir de la peur, de la colère, de la fierté, de la compassion pour emporter l'adhésion.\n\nLe logos : la raison. On démontre avec des faits, des chiffres, des exemples et un raisonnement logique.\n\nUn bon discours mélange les trois. Une manipulation, souvent, en gonfle un pour cacher l'absence des autres."
+  },
+  {
+   "titre": "🎤 Exemples célèbres",
+   "texte": "Ethos : le 18 juin 1940, de Gaulle commence par « Moi, Général de Gaulle, actuellement à Londres… ». Inconnu du grand public, il pose d'abord son autorité de militaire avant d'appeler à la résistance.\n\nPathos : en 2002 à Johannesburg, Jacques Chirac ouvre son discours sur le climat par « Notre maison brûle et nous regardons ailleurs ». Une image qui fait peur et culpabilise, plutôt qu'un chiffre.\n\nLogos : en 1981, pour l'abolition de la peine de mort, Robert Badinter s'appuie sur les faits : dans les pays qui l'ont abolie, la criminalité sanglante n'a pas augmenté. Il démonte l'argument de la dissuasion avant de conclure par l'émotion."
+  },
+  {
+   "titre": "🔍 Comment les repérer ?",
+   "texte": "Pose-toi trois questions en écoutant un discours.\n\nPourquoi devrais-je croire cette personne ? Titres, expérience, « moi qui… », « en tant que… » : c'est l'ethos.\n\nQu'est-ce qu'on veut me faire ressentir ? Mots forts (drame, honte, fierté), histoires individuelles, images choc : c'est le pathos.\n\nQuelles sont les preuves ? Chiffres, sources, liens de cause à effet (« donc », « parce que ») : c'est le logos.\n\nAttention : un chiffre peut être là pour impressionner plus que pour prouver. Demande-toi toujours d'où il vient."
+  },
+  {
+   "titre": "🛡️ Comment y répondre ?",
+   "texte": "Face à un excès de pathos, ramène au logos : « Je comprends l'émotion, mais que disent les chiffres ? »\n\nFace à un ethos sans preuve (« faites-moi confiance, je suis expert »), demande les arguments : la compétence ne remplace pas la démonstration.\n\nFace à un logos froid, rappelle les personnes concernées : derrière un taux de chômage, il y a des vies.\n\nEt pour convaincre toi-même : commence par établir ta légitimité (ethos), démontre (logos), puis termine par ce qui touche (pathos). C'est l'ordre qu'utilisent la plupart des grands discours."
+  }
+ ],
+ "exemples": [
+  {
+   "bon": "« Moi qui ai grandi à Mamoudzou, je sais ce que signifie attendre l'eau au robinet. »",
+   "pourquoi": "Ethos : l'orateur tire sa légitimité de son expérience personnelle."
+  },
+  {
+   "bon": "« Pensez à ces enfants qui vont à l'école le ventre vide. »",
+   "pourquoi": "Pathos : on fait appel à la compassion du public."
+  },
+  {
+   "bon": "« Le prix du riz a augmenté de 30 % en un an, donc les ménages les plus modestes sont les premiers touchés. »",
+   "pourquoi": "Logos : un chiffre et un lien logique (donc)."
+  }
+ ],
+ "exercices": [
+  {
+   "jour": 1,
+   "titre": "Découverte",
+   "items": [
+    {
+     "consigne": "Quel levier domine ?",
+     "phrase": "« Je suis médecin urgentiste depuis vingt ans : croyez-moi, ce virus est dangereux. »",
+     "choix": [
+      "Ethos",
+      "Pathos",
+      "Logos"
+     ],
+     "reponse": 0,
+     "explication": "L'orateur s'appuie sur sa profession et son expérience pour être cru : c'est l'ethos."
+    },
+    {
+     "consigne": "Quel levier domine ?",
+     "phrase": "« Imaginez la douleur de cette mère qui a perdu son fils en mer entre Anjouan et Mayotte. »",
+     "choix": [
+      "Ethos",
+      "Pathos",
+      "Logos"
+     ],
+     "reponse": 1,
+     "explication": "On fait imaginer une douleur pour émouvoir : c'est le pathos."
+    },
+    {
+     "consigne": "Quel levier domine ?",
+     "phrase": "« Les émissions de CO₂ de la Chine ont dépassé celles des États-Unis et de l'Europe réunies, donc aucun accord climatique ne peut se faire sans elle. »",
+     "choix": [
+      "Ethos",
+      "Pathos",
+      "Logos"
+     ],
+     "reponse": 2,
+     "explication": "Un fait chiffré suivi d'une conclusion logique (donc) : c'est le logos."
+    },
+    {
+     "consigne": "Quel levier domine ?",
+     "phrase": "« C'est une honte ! Nos soldats risquent leur vie pendant que vous dormez tranquillement ! »",
+     "choix": [
+      "Ethos",
+      "Pathos",
+      "Logos"
+     ],
+     "reponse": 1,
+     "explication": "Honte, peur pour les soldats, culpabilité : l'orateur cherche à indigner. C'est le pathos."
+    },
+    {
+     "consigne": "Quel levier domine ?",
+     "phrase": "« Trois études indépendantes arrivent au même résultat : ce médicament réduit le risque de 40 %. »",
+     "choix": [
+      "Ethos",
+      "Pathos",
+      "Logos"
+     ],
+     "reponse": 2,
+     "explication": "Des preuves convergentes et un chiffre : c'est le logos."
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "titre": "L'ethos : qui parle ?",
+   "items": [
+    {
+     "consigne": "Quel levier domine ?",
+     "phrase": "« En tant qu'ancien ambassadeur à Moscou, je peux vous dire comment le Kremlin raisonne. »",
+     "choix": [
+      "Ethos",
+      "Pathos",
+      "Logos"
+     ],
+     "reponse": 0,
+     "explication": "« En tant que… » : l'orateur met en avant son expérience pour être cru. Ethos."
+    },
+    {
+     "phrase": "Un candidat qui dit « Je suis l'un des vôtres, fils d'agriculteur, je connais vos difficultés » cherche surtout à…",
+     "choix": [
+      "Prouver ses chiffres",
+      "Se rendre crédible et proche",
+      "Faire peur"
+     ],
+     "reponse": 1,
+     "explication": "Montrer qu'on est « comme vous » est une forme d'ethos : la proximité inspire confiance."
+    },
+    {
+     "phrase": "Pourquoi une publicité de dentifrice montre-t-elle quelqu'un en blouse blanche ?",
+     "choix": [
+      "Pour l'ethos : la blouse évoque l'autorité médicale",
+      "Pour le logos : la blouse est une preuve",
+      "Pour le pathos : la blouse fait peur"
+     ],
+     "reponse": 0,
+     "explication": "La blouse ne prouve rien, elle donne une apparence de compétence : c'est un ethos fabriqué."
+    },
+    {
+     "phrase": "« Faites-moi confiance, je sais ce que je fais. » Quelle est la faiblesse de cet argument ?",
+     "choix": [
+      "Il n'y a aucune preuve, seulement l'autorité de l'orateur",
+      "Il est trop émouvant",
+      "Il contient trop de chiffres"
+     ],
+     "reponse": 0,
+     "explication": "L'ethos seul ne démontre rien : il demande de croire sans preuve."
+    },
+    {
+     "consigne": "Quel levier domine ?",
+     "phrase": "Un orateur reconnaît une erreur passée avant de défendre son projet. Quel levier renforce-t-il ?",
+     "choix": [
+      "Ethos",
+      "Pathos",
+      "Logos"
+     ],
+     "reponse": 0,
+     "explication": "Reconnaître ses torts rend plus honnête et donc plus crédible : c'est un ethos de sincérité."
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "titre": "Le pathos : ce qu'on fait ressentir",
+   "items": [
+    {
+     "consigne": "Quel levier domine ?",
+     "phrase": "« Notre maison brûle et nous regardons ailleurs. » (Jacques Chirac, 2002)",
+     "choix": [
+      "Ethos",
+      "Pathos",
+      "Logos"
+     ],
+     "reponse": 1,
+     "explication": "Une image dramatique qui inquiète et culpabilise, sans aucun chiffre : pathos."
+    },
+    {
+     "phrase": "Une ONG montre la photo d'un enfant seul dans les ruines plutôt que le nombre de victimes. Pourquoi ?",
+     "choix": [
+      "Une histoire individuelle émeut plus qu'une statistique",
+      "La photo est une preuve scientifique",
+      "Pour montrer la compétence de l'ONG"
+     ],
+     "reponse": 0,
+     "explication": "Une personne identifiable touche davantage qu'un chiffre : c'est le ressort du pathos."
+    },
+    {
+     "phrase": "Quel mot est le plus chargé en pathos ?",
+     "choix": [
+      "Une hausse des prix",
+      "Une flambée des prix",
+      "Une évolution des prix"
+     ],
+     "reponse": 1,
+     "explication": "« Flambée » évoque le feu et l'urgence : le mot lui-même fait ressentir quelque chose."
+    },
+    {
+     "phrase": "« Si nous ne faisons rien, nos enfants nous maudiront. » Quelle émotion est sollicitée ?",
+     "choix": [
+      "La fierté",
+      "La peur et la culpabilité",
+      "La joie"
+     ],
+     "reponse": 1,
+     "explication": "On projette un futur menaçant et une faute : peur et culpabilité, deux grands moteurs du pathos."
+    },
+    {
+     "phrase": "Le pathos est-il forcément une manipulation ?",
+     "choix": [
+      "Oui, toujours",
+      "Non, il devient manipulateur quand il remplace les preuves",
+      "Oui, sauf en publicité"
+     ],
+     "reponse": 1,
+     "explication": "L'émotion est légitime pour mobiliser. Elle pose problème quand elle sert à masquer l'absence d'arguments."
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "titre": "Le logos : ce qu'on démontre",
+   "items": [
+    {
+     "consigne": "Quel levier domine ?",
+     "phrase": "« Dans les pays qui ont aboli la peine de mort, la criminalité sanglante n'a pas augmenté : la peine de mort ne dissuade donc pas. » (idée défendue par Robert Badinter, 1981)",
+     "choix": [
+      "Ethos",
+      "Pathos",
+      "Logos"
+     ],
+     "reponse": 2,
+     "explication": "Une observation suivie d'une conclusion logique : c'est le logos."
+    },
+    {
+     "phrase": "Quel mot signale le plus souvent un raisonnement (logos) ?",
+     "choix": [
+      "Hélas",
+      "Donc",
+      "Moi"
+     ],
+     "reponse": 1,
+     "explication": "« Donc », « parce que », « par conséquent » marquent un lien logique."
+    },
+    {
+     "phrase": "« 80 % des Français sont d'accord avec moi. » Que faut-il vérifier pour que ce logos soit solide ?",
+     "choix": [
+      "La source et la méthode du sondage",
+      "Le ton de la voix",
+      "Le nombre de diplômes de l'orateur"
+     ],
+     "reponse": 0,
+     "explication": "Un chiffre n'est une preuve que si sa source et sa méthode sont fiables."
+    },
+    {
+     "phrase": "« Le chômage a baissé depuis que je suis élu, c'est donc grâce à moi. » Quel est le problème ?",
+     "choix": [
+      "Il n'y a pas d'émotion",
+      "Ce qui arrive après n'est pas forcément causé par lui",
+      "Il manque l'ethos"
+     ],
+     "reponse": 1,
+     "explication": "Succession n'est pas causalité : la baisse peut venir de la conjoncture mondiale. Le logos est fragile."
+    },
+    {
+     "phrase": "Quel argument relève du logos ?",
+     "choix": [
+      "« Mayotte importe l'essentiel de sa nourriture, donc une grève des ports entraîne vite des pénuries. »",
+      "« Je suis Mahorais, je sais de quoi je parle. »",
+      "« C'est insupportable de voir les rayons vides ! »"
+     ],
+     "reponse": 0,
+     "explication": "Un fait et sa conséquence logique : c'est du logos. Les deux autres relèvent de l'ethos et du pathos."
+    }
+   ]
+  },
+  {
+   "jour": 5,
+   "titre": "Dans l'actualité et la publicité",
+   "items": [
+    {
+     "consigne": "Quel levier domine ?",
+     "phrase": "Une pub de voiture montre une famille souriante sur une route de montagne au coucher du soleil.",
+     "choix": [
+      "Ethos",
+      "Pathos",
+      "Logos"
+     ],
+     "reponse": 1,
+     "explication": "Aucune information technique : on vend un sentiment de liberté et de bonheur. Pathos."
+    },
+    {
+     "consigne": "Quel levier domine ?",
+     "phrase": "Un ministre : « Ce budget prévoit 2 milliards pour les hôpitaux, soit 10 % de plus que l'an dernier. »",
+     "choix": [
+      "Ethos",
+      "Pathos",
+      "Logos"
+     ],
+     "reponse": 2,
+     "explication": "Des chiffres et une comparaison : logos."
+    },
+    {
+     "consigne": "Quel levier domine ?",
+     "phrase": "Un footballeur célèbre recommande une marque d'assurance.",
+     "choix": [
+      "Ethos",
+      "Pathos",
+      "Logos"
+     ],
+     "reponse": 0,
+     "explication": "Sa célébrité lui prête une autorité qui n'a rien à voir avec l'assurance : c'est un ethos emprunté."
+    },
+    {
+     "consigne": "Quel levier domine ?",
+     "phrase": "« Nos ancêtres se sont battus pour cette terre, nous ne la céderons jamais ! »",
+     "choix": [
+      "Ethos",
+      "Pathos",
+      "Logos"
+     ],
+     "reponse": 1,
+     "explication": "Fierté, mémoire des ancêtres, colère : pathos."
+    },
+    {
+     "phrase": "Un chef d'État commence par « J'ai moi-même servi dans l'armée » avant d'annoncer une intervention militaire. Pourquoi ?",
+     "choix": [
+      "Pour se rendre légitime sur les questions militaires",
+      "Pour donner un chiffre",
+      "Pour faire pleurer"
+     ],
+     "reponse": 0,
+     "explication": "Il établit sa crédibilité avant d'annoncer une décision difficile : ethos."
+    }
+   ]
+  },
+  {
+   "jour": 6,
+   "titre": "Répondre et contre-attaquer",
+   "items": [
+    {
+     "phrase": "Ton interlocuteur : « Pensez aux victimes ! » sans aucun argument. Quelle réponse est la plus efficace ?",
+     "choix": [
+      "« Vous êtes trop émotif. »",
+      "« Je pense aux victimes, justement : quelles mesures les protègent vraiment, chiffres à l'appui ? »",
+      "« Je ne veux pas en parler. »"
+     ],
+     "reponse": 1,
+     "explication": "On reconnaît l'émotion (sans la mépriser) puis on ramène au logos."
+    },
+    {
+     "phrase": "« Je suis économiste, donc j'ai raison. » Quelle réponse ?",
+     "choix": [
+      "« Quels sont vos arguments ? »",
+      "« Moi aussi j'ai fait des études. »",
+      "« Vous êtes arrogant. »"
+     ],
+     "reponse": 0,
+     "explication": "On ne conteste pas l'ethos, on demande ce qu'il cache : la démonstration."
+    },
+    {
+     "phrase": "Un discours très chiffré n'arrive pas à convaincre le public. Que lui manque-t-il sans doute ?",
+     "choix": [
+      "Du logos",
+      "Du pathos ou de l'ethos",
+      "Des chiffres"
+     ],
+     "reponse": 1,
+     "explication": "Les chiffres seuls laissent froid : il faut aussi incarner (ethos) et toucher (pathos)."
+    },
+    {
+     "phrase": "Dans quel ordre la plupart des grands discours utilisent-ils les leviers ?",
+     "choix": [
+      "Pathos, logos, ethos",
+      "Ethos, logos, pathos",
+      "Logos, pathos, ethos"
+     ],
+     "reponse": 1,
+     "explication": "Établir sa légitimité, démontrer, puis finir sur l'émotion qui reste en mémoire."
+    },
+    {
+     "phrase": "Un débatteur attaque la crédibilité de son adversaire plutôt que ses arguments. Quel levier vise-t-il ?",
+     "choix": [
+      "L'ethos de l'adversaire",
+      "Le logos de l'adversaire",
+      "Son propre pathos"
+     ],
+     "reponse": 0,
+     "explication": "Il cherche à détruire l'ethos de l'autre. Utile parfois, mais ça ne réfute pas ses arguments."
+    }
+   ]
+  },
+  {
+   "jour": 7,
+   "titre": "Bilan",
+   "items": [
+    {
+     "consigne": "Quel levier domine ?",
+     "phrase": "« Moi, Général de Gaulle, actuellement à Londres, j'invite les officiers et les soldats français… » (18 juin 1940)",
+     "choix": [
+      "Ethos",
+      "Pathos",
+      "Logos"
+     ],
+     "reponse": 0,
+     "explication": "De Gaulle, alors peu connu, se présente par son grade : il construit son autorité. Ethos."
+    },
+    {
+     "consigne": "Quel levier domine ?",
+     "phrase": "« Chaque année, des milliers de personnes tentent la traversée vers Mayotte en kwassa, et le bras de mer a fait de nombreux morts : il faut donc renforcer le sauvetage en mer. »",
+     "choix": [
+      "Ethos",
+      "Pathos",
+      "Logos"
+     ],
+     "reponse": 2,
+     "explication": "Des faits et une conclusion (donc) : logos, même si le sujet est émouvant."
+    },
+    {
+     "phrase": "Quel discours est le mieux équilibré ?",
+     "choix": [
+      "Uniquement des chiffres pendant 20 minutes",
+      "« Je suis maire depuis 10 ans. Le réseau d'eau perd 30 % de son eau en fuites, donc nous le réparerons. Plus jamais nos enfants ne feront la queue aux bornes fontaines. »",
+      "« C'est un scandale ! Un scandale ! »"
+     ],
+     "reponse": 1,
+     "explication": "Ethos (maire depuis 10 ans), logos (30 %, donc), pathos (nos enfants) : les trois leviers."
+    },
+    {
+     "phrase": "Une publicité affiche « Recommandé par 9 dentistes sur 10 ». Elle combine surtout…",
+     "choix": [
+      "Ethos et logos",
+      "Pathos seul",
+      "Aucun levier"
+     ],
+     "reponse": 0,
+     "explication": "L'autorité des dentistes (ethos) et un chiffre (logos), dont il faudrait vérifier la source."
+    },
+    {
+     "phrase": "Pourquoi un manipulateur force-t-il souvent sur le pathos ?",
+     "choix": [
+      "Parce que l'émotion peut faire oublier qu'il n'y a pas de preuve",
+      "Parce que le pathos est interdit",
+      "Parce que le logos est toujours faux"
+     ],
+     "reponse": 0,
+     "explication": "Une émotion forte court-circuite l'esprit critique : c'est pour ça qu'il faut toujours demander les preuves."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Aristote",
+   "titre": "Rhétorique (livre I)",
+   "url": "https://fr.wikipedia.org/wiki/Rh%C3%A9torique_(Aristote)"
+  },
+  {
+   "nom": "Assemblée nationale",
+   "titre": "Discours de Robert Badinter sur l'abolition de la peine de mort (1981)",
+   "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/robert-badinter-17-septembre-1981"
+  },
+  {
+   "nom": "Fondation Charles de Gaulle",
+   "titre": "L'Appel du 18 juin 1940",
+   "url": "https://www.charles-de-gaulle.org/lhomme/dossiers-thematiques/de-gaulle-et-la-france-libre/lappel-du-18-juin/"
+  }
+ ]
+}
