@@ -221,7 +221,7 @@ Chaque matin, une fois le briefing validé et poussé, rédige **une nouvelle le
 
 1. Prends le premier élément de `a_la_demande` dans `orthographe/programme.json`, sinon la première règle de `regles` qui n'a pas
    encore de fichier dans `orthographe/regles/`.
-2. Rédige `orthographe/regles/ID.json` **sur le modèle exact de `orthographe/regles/e-er-ez.json`** :
+2. Rédige `orthographe/regles/ID.json` **sur le modèle exact de `orthographe/regles/pp-etre.json`** :
    - `debut` : la date du jour ; `accroche` : la faute typique, sous forme de question.
    - `regle` : 3 cartes (📌 La règle, 💡 L'astuce pour ne plus se tromper, ⚠️ Les pièges), claires et sans jargon inutile.
    - `exemples` : 3 phrases correctes avec le « pourquoi ».

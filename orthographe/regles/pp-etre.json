@@ -1,0 +1,445 @@
+{
+ "id": "pp-etre",
+ "titre": "Accord du participe passé avec être",
+ "debut": "2026-11-29",
+ "accroche": "« Les élections se sont tenu » ou « tenues » ? « La loi a été voté » ou « votée » ? Avec être, le participe passé change de forme : voici comment ne plus hésiter.",
+ "regle": [
+  {
+   "titre": "📌 La règle",
+   "texte": "Avec l'auxiliaire être, le participe passé s'accorde en genre et en nombre avec le sujet du verbe, comme un adjectif.\n\nIl est arrivé. Elle est arrivée. Ils sont arrivés. Elles sont arrivées.\n\nC'est vrai aux temps composés (elle est partie, elles étaient venues) et à la voix passive, y compris avec « a été », « sera », « avait été » : la frontière a été fermée, les accords seront signés."
+  },
+  {
+   "titre": "💡 L'astuce",
+   "texte": "Repère « être » (est, sont, était, sera, a été…), puis pose la question : « Qui est-ce qui est… ? ». La réponse est le sujet, et le participe passé prend son genre et son nombre.\n\nLes troupes sont (arrivé ?) → qui est-ce qui est arrivé ? Les troupes, féminin pluriel → arrivées.\n\nPour entendre l'accord, remplace par un verbe dont le féminin s'entend : « pris / prise », « mis / mise », « fait / faite ». La décision a été (prise) → donc votée, annoncée, etc."
+  },
+  {
+   "titre": "⚠️ Les pièges",
+   "texte": "Le sujet est loin ou placé après le verbe : « Sont arrivées hier soir à Moroni les délégations comoriennes » → arrivées.\n\n« Vous » de politesse : on accorde avec la personne réelle. Madame, vous êtes invitée. Messieurs, vous êtes invités.\n\nMasculin + féminin = masculin pluriel : Le président et la ministre sont partis.\n\n« On » : accord au masculin singulier en principe (on est parti), mais quand « on » veut dire « nous », l'accord avec le sens est admis (on est partis, on est arrivées entre amies).\n\nAttention : avec l'auxiliaire avoir, la règle est différente (« elle a voté », pas d'accord avec le sujet). On la verra la semaine prochaine."
+  }
+ ],
+ "exemples": [
+  {
+   "bon": "Les négociations sont restées bloquées.",
+   "pourquoi": "Qui est-ce qui est resté ? Les négociations (féminin pluriel)."
+  },
+  {
+   "bon": "La réforme a été adoptée par le Sénat.",
+   "pourquoi": "Voix passive avec « a été » : accord avec « la réforme »."
+  },
+  {
+   "bon": "Les deux chefs d'État sont venus à Mayotte.",
+   "pourquoi": "Sujet masculin pluriel."
+  }
+ ],
+ "exercices": [
+  {
+   "jour": 1,
+   "titre": "Découverte : accorder avec le sujet",
+   "items": [
+    {
+     "phrase": "Elle est ___ à Moroni hier.",
+     "choix": [
+      "arrivé",
+      "arrivée",
+      "arrivés"
+     ],
+     "reponse": 1,
+     "explication": "Qui est arrivé ? Elle → féminin singulier : arrivée."
+    },
+    {
+     "phrase": "Les ambassadeurs sont ___ ce matin.",
+     "choix": [
+      "parti",
+      "partis",
+      "parties"
+     ],
+     "reponse": 1,
+     "explication": "Qui est-ce qui est parti ? Les ambassadeurs → masculin pluriel : partis."
+    },
+    {
+     "phrase": "La séance est ___.",
+     "choix": [
+      "levé",
+      "levée",
+      "levées"
+     ],
+     "reponse": 1,
+     "explication": "La séance → féminin singulier : levée."
+    },
+    {
+     "phrase": "Les élections étaient ___ pour mars.",
+     "choix": [
+      "prévu",
+      "prévus",
+      "prévues"
+     ],
+     "reponse": 2,
+     "explication": "Les élections → féminin pluriel : prévues."
+    },
+    {
+     "phrase": "Le sommet est ___ à Bruxelles.",
+     "choix": [
+      "organisé",
+      "organisée",
+      "organisés"
+     ],
+     "reponse": 0,
+     "explication": "Le sommet → masculin singulier : organisé."
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "titre": "La voix passive (a été, sera, avait été)",
+   "items": [
+    {
+     "phrase": "La frontière a été ___ dans la nuit.",
+     "choix": [
+      "fermé",
+      "fermée",
+      "fermés"
+     ],
+     "reponse": 1,
+     "explication": "Avec « a été », on accorde avec le sujet : la frontière → fermée."
+    },
+    {
+     "phrase": "Les sanctions seront ___ demain.",
+     "choix": [
+      "levé",
+      "levés",
+      "levées"
+     ],
+     "reponse": 2,
+     "explication": "Les sanctions → féminin pluriel : levées."
+    },
+    {
+     "phrase": "Deux soldats ont été ___.",
+     "choix": [
+      "blessé",
+      "blessés",
+      "blessées"
+     ],
+     "reponse": 1,
+     "explication": "Deux soldats → masculin pluriel : blessés."
+    },
+    {
+     "phrase": "L'aide humanitaire avait été ___.",
+     "choix": [
+      "bloqué",
+      "bloquée",
+      "bloqués"
+     ],
+     "reponse": 1,
+     "explication": "L'aide → féminin singulier : bloquée."
+    },
+    {
+     "phrase": "Les résultats ont été ___ par la commission.",
+     "choix": [
+      "publié",
+      "publiés",
+      "publiées"
+     ],
+     "reponse": 1,
+     "explication": "Les résultats → masculin pluriel : publiés."
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "titre": "Le sujet éloigné ou inversé",
+   "items": [
+    {
+     "phrase": "Les rapports de l'ONU sur la situation au Soudan sont ___ hier.",
+     "choix": [
+      "sorti",
+      "sortis",
+      "sorties"
+     ],
+     "reponse": 1,
+     "explication": "Qui est-ce qui est sorti ? Les rapports (pas « l'ONU » ni « la situation ») → sortis."
+    },
+    {
+     "phrase": "Sont ___ à Mamoudzou les premières aides.",
+     "choix": [
+      "arrivé",
+      "arrivés",
+      "arrivées"
+     ],
+     "reponse": 2,
+     "explication": "Le sujet est après le verbe : les premières aides → arrivées."
+    },
+    {
+     "phrase": "La délégation des pays du Golfe est ___ satisfaite.",
+     "choix": [
+      "reparti",
+      "repartie",
+      "repartis"
+     ],
+     "reponse": 1,
+     "explication": "Le sujet est « la délégation » (pas « les pays ») → repartie."
+    },
+    {
+     "phrase": "Les accords signés à Paris en 2015 sont ___ en vigueur en 2016.",
+     "choix": [
+      "entré",
+      "entrés",
+      "entrées"
+     ],
+     "reponse": 1,
+     "explication": "Les accords → masculin pluriel : entrés."
+    },
+    {
+     "phrase": "Une partie des réserves de pétrole est ___.",
+     "choix": [
+      "épuisé",
+      "épuisée",
+      "épuisées"
+     ],
+     "reponse": 1,
+     "explication": "Le sujet grammatical est « une partie » → épuisée (l'accord avec « réserves » est aussi admis, mais le singulier est le plus sûr)."
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "titre": "Masculin + féminin, « vous » de politesse",
+   "items": [
+    {
+     "phrase": "Le président et la Première ministre sont ___.",
+     "choix": [
+      "venu",
+      "venus",
+      "venues"
+     ],
+     "reponse": 1,
+     "explication": "Masculin + féminin → masculin pluriel : venus."
+    },
+    {
+     "phrase": "Madame, vous êtes ___ à la cérémonie.",
+     "choix": [
+      "invité",
+      "invitée",
+      "invités"
+     ],
+     "reponse": 1,
+     "explication": "« Vous » de politesse adressé à une femme → invitée."
+    },
+    {
+     "phrase": "Mesdames, vous êtes ___.",
+     "choix": [
+      "attendu",
+      "attendus",
+      "attendues"
+     ],
+     "reponse": 2,
+     "explication": "Plusieurs femmes → attendues."
+    },
+    {
+     "phrase": "Ma sœur et mon frère sont ___ à La Réunion.",
+     "choix": [
+      "né",
+      "nés",
+      "nées"
+     ],
+     "reponse": 1,
+     "explication": "Masculin + féminin → nés."
+    },
+    {
+     "phrase": "Monsieur, vous êtes ___.",
+     "choix": [
+      "convoqué",
+      "convoquée",
+      "convoqués"
+     ],
+     "reponse": 0,
+     "explication": "Un seul homme → convoqué."
+    }
+   ]
+  },
+  {
+   "jour": 5,
+   "titre": "Le cas de « on »",
+   "items": [
+    {
+     "phrase": "Hier, on est ___ tôt (on = quelqu'un, on ne sait pas qui).",
+     "choix": [
+      "parti",
+      "partis",
+      "parties"
+     ],
+     "reponse": 0,
+     "explication": "« On » indéfini → masculin singulier : parti."
+    },
+    {
+     "phrase": "Avec mes collègues, on est ___ en réunion (on = nous).",
+     "choix": [
+      "resté",
+      "restés",
+      "restée"
+     ],
+     "reponse": 1,
+     "explication": "« On » = nous, un groupe d'hommes ou mixte → l'accord avec le sens est admis : restés. « Resté » reste aussi accepté."
+    },
+    {
+     "phrase": "Avec ma mère, on est ___ au marché (on = nous, deux femmes).",
+     "choix": [
+      "allé",
+      "allés",
+      "allées"
+     ],
+     "reponse": 2,
+     "explication": "« On » = nous deux, deux femmes → allées (accord avec le sens)."
+    },
+    {
+     "phrase": "On est souvent ___ par les chiffres (sens général).",
+     "choix": [
+      "surpris",
+      "surprise",
+      "surprises"
+     ],
+     "reponse": 0,
+     "explication": "« On » au sens général → masculin singulier : surpris."
+    },
+    {
+     "phrase": "Nous sommes ___ à l'heure.",
+     "choix": [
+      "arrivé",
+      "arrivés",
+      "arrivée"
+     ],
+     "reponse": 1,
+     "explication": "« Nous » (groupe mixte ou d'hommes) → arrivés."
+    }
+   ]
+  },
+  {
+   "jour": 6,
+   "titre": "Être… ou avoir ?",
+   "items": [
+    {
+     "phrase": "Elle a ___ un discours.",
+     "choix": [
+      "prononcé",
+      "prononcée",
+      "prononcés"
+     ],
+     "reponse": 0,
+     "explication": "Auxiliaire avoir, pas « être » : pas d'accord avec le sujet → prononcé."
+    },
+    {
+     "phrase": "Elle est ___ à l'Assemblée.",
+     "choix": [
+      "élu",
+      "élue",
+      "élus"
+     ],
+     "reponse": 1,
+     "explication": "Auxiliaire être → accord avec « elle » : élue."
+    },
+    {
+     "phrase": "Les députées ont ___ contre le texte.",
+     "choix": [
+      "voté",
+      "votée",
+      "votées"
+     ],
+     "reponse": 0,
+     "explication": "Auxiliaire avoir → voté, sans accord avec le sujet."
+    },
+    {
+     "phrase": "Les députées sont ___ contre le texte.",
+     "choix": [
+      "intervenu",
+      "intervenues",
+      "intervenus"
+     ],
+     "reponse": 1,
+     "explication": "Auxiliaire être → intervenues."
+    },
+    {
+     "phrase": "La crise a été ___ par la sécheresse.",
+     "choix": [
+      "aggravé",
+      "aggravée",
+      "aggravés"
+     ],
+     "reponse": 1,
+     "explication": "« A été » = voix passive avec être → accord avec « la crise » : aggravée."
+    }
+   ]
+  },
+  {
+   "jour": 7,
+   "titre": "Bilan de la semaine",
+   "items": [
+    {
+     "phrase": "Les sanctions ont été ___ et les ambassadeurs sont ___.",
+     "choix": [
+      "levées / revenus",
+      "levés / revenues",
+      "levé / revenu"
+     ],
+     "reponse": 0,
+     "explication": "Les sanctions → levées ; les ambassadeurs → revenus."
+    },
+    {
+     "phrase": "Madame la ministre, vous êtes ___ et votre réforme est ___.",
+     "choix": [
+      "attendue / contestée",
+      "attendu / contesté",
+      "attendues / contestées"
+     ],
+     "reponse": 0,
+     "explication": "Vous (une femme) → attendue ; la réforme → contestée."
+    },
+    {
+     "phrase": "La Chine et l'Inde sont ___ à un accord.",
+     "choix": [
+      "parvenu",
+      "parvenues",
+      "parvenus"
+     ],
+     "reponse": 1,
+     "explication": "Deux noms féminins → féminin pluriel : parvenues."
+    },
+    {
+     "phrase": "Sont ___ hier les nouvelles règles, mais elles n'ont pas ___.",
+     "choix": [
+      "publiées / convaincu",
+      "publiés / convaincues",
+      "publiées / convaincues"
+     ],
+     "reponse": 0,
+     "explication": "Sujet inversé « les nouvelles règles » → publiées ; avec avoir → convaincu."
+    },
+    {
+     "phrase": "La mission est ___ , les soldats sont ___.",
+     "choix": [
+      "terminée / rentrés",
+      "terminé / rentré",
+      "terminées / rentrées"
+     ],
+     "reponse": 0,
+     "explication": "La mission → terminée ; les soldats → rentrés."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Académie française",
+   "titre": "Dire, ne pas dire",
+   "url": "https://www.academie-francaise.fr/dire-ne-pas-dire"
+  },
+  {
+   "nom": "Projet Voltaire",
+   "titre": "Ressources orthographe",
+   "url": "https://www.projet-voltaire.fr/"
+  },
+  {
+   "nom": "Bescherelle",
+   "titre": "Grammaire et conjugaison",
+   "url": "https://www.bescherelle.com/"
+  }
+ ]
+}
