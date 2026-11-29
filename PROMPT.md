@@ -211,3 +211,26 @@ Chaque matin, une fois le briefing validé et poussé, rédige **une nouvelle le
 4. Ajoute le pays **en tête** de `pays/fiches/index.json` : `{ "id", "nom", "drapeau", "date" }`, puis valide le JSON avec
    `python3 -c "import json;json.load(open('pays/fiches/CODE.json'))"`.
 5. Commit « Pays de la semaine : NOM » et pousse sur main. Ajoute le pays à ton résumé final.
+
+---
+
+# Le lundi : la règle d'orthographe de la semaine
+
+**Uniquement si on est lundi (heure de Mayotte) et que la règle la plus récente** (`orthographe/regles/index.json`, première entrée)
+**a commencé il y a 6 jours ou plus**, rédige la règle de la semaine.
+
+1. Prends le premier élément de `a_la_demande` dans `orthographe/programme.json`, sinon la première règle de `regles` qui n'a pas
+   encore de fichier dans `orthographe/regles/`.
+2. Rédige `orthographe/regles/ID.json` **sur le modèle exact de `orthographe/regles/e-er-ez.json`** :
+   - `debut` : la date du jour ; `accroche` : la faute typique, sous forme de question.
+   - `regle` : 3 cartes (📌 La règle, 💡 L'astuce pour ne plus se tromper, ⚠️ Les pièges), claires et sans jargon inutile.
+   - `exemples` : 3 phrases correctes avec le « pourquoi ».
+   - `exercices` : 7 jours × 5 phrases, de difficulté croissante (jour 1 découverte, jours 2 à 6 un aspect chacun,
+     jour 7 bilan avec des phrases à deux trous). Chaque phrase contient `___` à l'endroit du trou, 2 ou 3 `choix`,
+     l'index de la bonne `reponse` et une `explication` qui applique l'astuce.
+   - Les phrases parlent autant que possible d'actualité, de géopolitique, d'économie ou de Mayotte, pour faire le lien avec le reste de l'app.
+   - **Relis chaque phrase** : une seule réponse doit être correcte, et la bonne réponse doit l'être sans ambiguïté
+     (en cas de doute, s'appuyer sur l'Académie française, le Bescherelle ou le Projet Voltaire).
+   - Ajoute une ou deux phrases qui **réinvestissent les règles des semaines précédentes** dans le bilan du jour 7.
+3. Ajoute la règle **en tête** de `orthographe/regles/index.json` (`id`, `titre`, `debut`), valide le JSON, commit
+   « Orthographe : TITRE » et pousse sur main. Ajoute la règle à ton résumé final.

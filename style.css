@@ -288,3 +288,14 @@ a.done { text-align: center; text-decoration: none; margin-bottom: 10px; }
 .roots h2 { font-size: 20px; }
 .brand { display: flex; align-items: center; gap: 8px; }
 .brandico { width: 28px; height: 28px; border-radius: 7px; }
+
+/* Orthographe */
+.t-ortho { border-left-color: #8a5cc2; }
+.days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin: 8px 0 18px; }
+.day { display: flex; flex-direction: column; align-items: center; gap: 6px; text-decoration: none; }
+.day .node { width: 42px; height: 42px; font-size: 16px; box-shadow: 0 3px 0 color-mix(in srgb, var(--eco) 60%, #000); }
+.day .node.actuelle { width: 46px; height: 46px; font-size: 18px; }
+.day small { font-size: 11px; color: var(--muted); }
+.blank { display: inline-block; border-bottom: 3px solid var(--accent); min-width: 70px; color: transparent; }
+.qtitle.phrase { font-family: Georgia, serif; font-weight: 500; line-height: 1.4; }
+.ex b { color: #2e9e5b; }
