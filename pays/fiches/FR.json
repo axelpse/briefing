@@ -2,7 +2,7 @@
   "id": "FR",
   "nom": "France",
   "drapeau": "🇫🇷",
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "accroche": "Un pays de taille moyenne en Europe, mais présent sur tous les océans grâce à ses outre-mer, doté de l'arme nucléaire et d'un siège permanent au Conseil de sécurité de l'ONU. Mayotte en est le 101e département.",
   "identite": [
     {
@@ -141,38 +141,6 @@
     "Une puissance moyenne par la taille, mais mondiale par ses outre-mer, sa dissuasion nucléaire et son siège au Conseil de sécurité.",
     "Un régime semi-présidentiel, aujourd'hui fragilisé par une Assemblée sans majorité.",
     "Mayotte, département depuis 2011, reste revendiquée par les Comores."
-  ],
-  "quiz": [
-    {
-      "question": "Grâce à quoi la France possède-t-elle la 2e zone maritime du monde ?",
-      "choix": [
-        "Sa façade méditerranéenne",
-        "Ses territoires d'outre-mer",
-        "Ses accords avec l'Union européenne"
-      ],
-      "reponse": 1,
-      "explication": "Les outre-mer, répartis sur tous les océans, donnent à la France environ 10 millions de km² de zone économique exclusive."
-    },
-    {
-      "question": "Qui peut renverser le gouvernement en France ?",
-      "choix": [
-        "Le Sénat",
-        "Le Conseil constitutionnel",
-        "L'Assemblée nationale, par une motion de censure"
-      ],
-      "reponse": 2,
-      "explication": "Le gouvernement est responsable devant l'Assemblée nationale, qui peut le renverser en votant une motion de censure."
-    },
-    {
-      "question": "En quelle année Mayotte est-elle devenue un département ?",
-      "choix": [
-        "1974",
-        "2011",
-        "1975"
-      ],
-      "reponse": 1,
-      "explication": "En 2011. En 1974, Mayotte avait choisi de rester française lors de la consultation sur l'indépendance des Comores."
-    }
   ],
   "sources": [
     {
@@ -335,5 +303,296 @@
         }
       ]
     }
-  }
+  },
+  "jours": [
+    {
+      "jour": 1,
+      "titre": "Carte d'identité et carte",
+      "contenu": [
+        "accroche",
+        "identite",
+        "carte"
+      ],
+      "quiz": [
+        {
+          "question": "Quelle est la population de la France, outre-mer compris ?",
+          "choix": [
+            "≈ 48 millions",
+            "≈ 68 millions",
+            "≈ 88 millions"
+          ],
+          "reponse": 1,
+          "explication": "Environ 68,6 millions d'habitants selon l'Insee (2025)."
+        },
+        {
+          "question": "Quel est le régime politique de la France ?",
+          "choix": [
+            "Une monarchie parlementaire",
+            "Une république semi-présidentielle",
+            "Une république parlementaire pure"
+          ],
+          "reponse": 1,
+          "explication": "La Ve République (1958) partage le pouvoir exécutif entre un président élu au suffrage direct et un Premier ministre responsable devant l'Assemblée."
+        },
+        {
+          "question": "Laquelle de ces affirmations sur la France est vraie ?",
+          "choix": [
+            "Elle n'est pas membre de l'OTAN",
+            "Elle est membre permanent du Conseil de sécurité de l'ONU",
+            "Elle n'utilise pas l'euro"
+          ],
+          "reponse": 1,
+          "explication": "La France est l'un des cinq membres permanents du Conseil de sécurité, avec un droit de veto."
+        }
+      ]
+    },
+    {
+      "jour": 2,
+      "titre": "Géographie et espace maritime",
+      "contenu": [
+        "section:0",
+        "section:1"
+      ],
+      "quiz": [
+        {
+          "question": "Grâce à quoi la France possède-t-elle la 2e zone maritime du monde ?",
+          "choix": [
+            "Sa façade méditerranéenne",
+            "Ses territoires d'outre-mer",
+            "Ses accords avec l'Union européenne"
+          ],
+          "reponse": 1,
+          "explication": "Les outre-mer, répartis sur tous les océans, donnent à la France environ 10 millions de km² de zone économique exclusive."
+        },
+        {
+          "question": "Que sont les îles Éparses ?",
+          "choix": [
+            "Des îles habitées des Antilles",
+            "De petites îles françaises inhabitées autour de Madagascar",
+            "Des îles du Pacifique"
+          ],
+          "reponse": 1,
+          "explication": "Glorieuses, Juan de Nova, Europa, Bassas da India et Tromelin : inhabitées, mais elles donnent à la France de vastes zones maritimes. Madagascar, les Comores et Maurice en revendiquent certaines."
+        },
+        {
+          "question": "Pourquoi la souveraineté française sur la Terre Adélie n'est-elle pas reconnue ?",
+          "choix": [
+            "Parce que l'Australie l'occupe",
+            "Parce que le traité sur l'Antarctique de 1959 a gelé toutes les revendications",
+            "Parce qu'elle a été vendue"
+          ],
+          "reponse": 1,
+          "explication": "Le traité de 1959 gèle toutes les revendications territoriales en Antarctique."
+        }
+      ]
+    },
+    {
+      "jour": 3,
+      "titre": "L'histoire en dates",
+      "contenu": [
+        "racines"
+      ],
+      "quiz": [
+        {
+          "question": "Quel événement fait de la France une « nation de citoyens » ?",
+          "choix": [
+            "Le traité de Rome",
+            "La Révolution de 1789",
+            "La Ve République"
+          ],
+          "reponse": 1,
+          "explication": "La Révolution de 1789 abolit la monarchie absolue et les privilèges."
+        },
+        {
+          "question": "Depuis quand la France a-t-elle un siège permanent au Conseil de sécurité de l'ONU ?",
+          "choix": [
+            "1945",
+            "1958",
+            "1991"
+          ],
+          "reponse": 0,
+          "explication": "Depuis 1945, comme puissance du camp des vainqueurs."
+        },
+        {
+          "question": "Quelle période de l'histoire française rappelle l'instabilité gouvernementale actuelle ?",
+          "choix": [
+            "Le Second Empire",
+            "La IVe République (1946-1958)",
+            "La monarchie de Juillet"
+          ],
+          "reponse": 1,
+          "explication": "La IVe République a connu plus de vingt gouvernements en douze ans."
+        }
+      ]
+    },
+    {
+      "jour": 4,
+      "titre": "Le système politique",
+      "contenu": [
+        "section:2"
+      ],
+      "quiz": [
+        {
+          "question": "Qui peut renverser le gouvernement en France ?",
+          "choix": [
+            "Le Sénat",
+            "Le Conseil constitutionnel",
+            "L'Assemblée nationale, par une motion de censure"
+          ],
+          "reponse": 2,
+          "explication": "Le gouvernement est responsable devant l'Assemblée nationale, qui peut le renverser en votant une motion de censure."
+        },
+        {
+          "question": "Qui nomme le Premier ministre ?",
+          "choix": [
+            "L'Assemblée nationale",
+            "Le président de la République",
+            "Le Sénat"
+          ],
+          "reponse": 1,
+          "explication": "Le président nomme le Premier ministre, qui doit ensuite avoir le soutien (ou au moins la tolérance) de l'Assemblée."
+        },
+        {
+          "question": "Pourquoi les gouvernements tombent-ils plus souvent depuis 2024 ?",
+          "choix": [
+            "Parce que le président a changé",
+            "Parce qu'aucun camp n'a de majorité à l'Assemblée",
+            "Parce que le Sénat a été supprimé"
+          ],
+          "reponse": 1,
+          "explication": "Depuis la dissolution de 2024, l'Assemblée est divisée en blocs sans majorité, d'où des motions de censure."
+        }
+      ]
+    },
+    {
+      "jour": 5,
+      "titre": "Économie : forces et faiblesses",
+      "contenu": [
+        "section:3",
+        "section:4"
+      ],
+      "quiz": [
+        {
+          "question": "Quelle part de la valeur ajoutée représentent les services en France ?",
+          "choix": [
+            "≈ 40 %",
+            "≈ 60 %",
+            "≈ 79 %"
+          ],
+          "reponse": 2,
+          "explication": "Environ 79 % : commerce, finance, santé, éducation, administration, tourisme…"
+        },
+        {
+          "question": "Quel secteur est le premier poste excédentaire du commerce extérieur français ?",
+          "choix": [
+            "L'automobile",
+            "L'aéronautique",
+            "Le textile"
+          ],
+          "reponse": 1,
+          "explication": "L'aéronautique (Airbus, Safran) rapporte plus qu'elle ne coûte en importations."
+        },
+        {
+          "question": "Quelle est l'une des grandes causes du recul de l'industrie française ?",
+          "choix": [
+            "La fin du nucléaire",
+            "La concurrence des pays à bas salaires et les délocalisations",
+            "L'interdiction des exportations"
+          ],
+          "reponse": 1,
+          "explication": "L'Europe de l'Est puis la Chine ont attiré la production ; les grands groupes français ont beaucoup produit à l'étranger."
+        }
+      ]
+    },
+    {
+      "jour": 6,
+      "titre": "Place dans le monde et lien avec Mayotte",
+      "contenu": [
+        "section:5",
+        "section:6"
+      ],
+      "quiz": [
+        {
+          "question": "De quels pays du Sahel l'armée française s'est-elle retirée en 2022-2023 ?",
+          "choix": [
+            "Sénégal, Côte d'Ivoire, Gabon",
+            "Mali, Burkina Faso, Niger",
+            "Maroc, Algérie, Tunisie"
+          ],
+          "reponse": 1,
+          "explication": "Les juntes au pouvoir au Mali, au Burkina Faso et au Niger ont demandé le départ des soldats français."
+        },
+        {
+          "question": "En quelle année Mayotte est-elle devenue un département ?",
+          "choix": [
+            "1974",
+            "2011",
+            "1975"
+          ],
+          "reponse": 1,
+          "explication": "En 2011. En 1974, Mayotte avait choisi de rester française lors de la consultation sur l'indépendance des Comores."
+        },
+        {
+          "question": "Pourquoi Mayotte est-elle stratégique pour la France ?",
+          "choix": [
+            "Pour ses mines d'or",
+            "Pour sa position dans le canal du Mozambique, près des routes maritimes et du gaz",
+            "Pour son industrie automobile"
+          ],
+          "reponse": 1,
+          "explication": "Mayotte est un point d'appui dans le canal du Mozambique, une route maritime majeure proche de grands gisements de gaz."
+        }
+      ]
+    },
+    {
+      "jour": 7,
+      "titre": "Bilan : chiffres clés et à retenir",
+      "contenu": [
+        "chiffres",
+        "a_retenir"
+      ],
+      "quiz": [
+        {
+          "question": "Que signifie le fait qu'en 2025 il y ait eu plus de décès que de naissances ?",
+          "choix": [
+            "Que la population vieillit, avec moins d'actifs pour financer retraites et santé",
+            "Que l'immigration a cessé",
+            "Que la population a doublé"
+          ],
+          "reponse": 0,
+          "explication": "Une première depuis 1945, signe du vieillissement de la population."
+        },
+        {
+          "question": "Pourquoi une dette publique élevée pose-t-elle problème ?",
+          "choix": [
+            "Elle oblige à payer des intérêts et rend dépendant des prêteurs",
+            "Elle n'a aucun effet",
+            "Elle est interdite par l'ONU"
+          ],
+          "reponse": 0,
+          "explication": "Chaque euro d'intérêts est un euro en moins pour les services publics."
+        },
+        {
+          "question": "Quelle part de l'électricité française vient du nucléaire ?",
+          "choix": [
+            "Environ un tiers",
+            "Environ deux tiers",
+            "Presque 100 %"
+          ],
+          "reponse": 1,
+          "explication": "Environ deux tiers, ce qui la rend peu carbonée mais dépendante de l'uranium importé."
+        },
+        {
+          "question": "Quelle phrase résume le mieux la France ?",
+          "choix": [
+            "Une petite puissance isolée",
+            "Une puissance moyenne par la taille, mondiale par ses outre-mer, sa dissuasion et son siège à l'ONU",
+            "La première économie mondiale"
+          ],
+          "reponse": 1,
+          "explication": "C'est l'idée clé de la fiche."
+        }
+      ]
+    }
+  ]
 }

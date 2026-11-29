@@ -355,3 +355,5 @@ a.done { text-align: center; text-decoration: none; margin-bottom: 10px; }
 .tide .tagbg { fill: var(--accent); }
 .tide .nowt { fill: #fff; font-weight: 700; }
 .tideread { font-size: 16px; margin: 6px 0 2px; min-height: 1.4em; }
+.lesson.today { border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 25%, transparent); }
+.nob h2 { font-size: 20px; margin: 0 0 8px; }

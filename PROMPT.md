@@ -176,7 +176,8 @@ Chaque matin, une fois le briefing validé et poussé, rédige **une nouvelle le
 
 # Le lundi : le pays de la semaine
 
-**Uniquement si on est lundi (heure de Mayotte)**, après le briefing et la leçon, rédige la fiche du pays de la semaine.
+**Uniquement si on est lundi (heure de Mayotte) et que la fiche la plus récente** (`pays/fiches/index.json`, première entrée)
+**a commencé il y a 6 jours ou plus**, rédige la fiche du pays de la semaine (`date` = la date du jour).
 
 1. Choisis le pays : le premier de `a_la_demande` dans `pays/programme.json`, sinon le premier de `ordre` qui n'a pas encore
    de fichier dans `pays/fiches/`. `pays/pays.json` donne le nom, le drapeau et la capitale de chaque pays.
@@ -204,7 +205,13 @@ Chaque matin, une fois le briefing validé et poussé, rédige **une nouvelle le
    - `racines` : `origines`, `en_une_phrase` (l'histoire du pays résumée en une phrase chronologique),
      `dates_cles` (6 à 9 dates, chacune avec **une phrase complète** qui dit ce qui s'est passé et ce que ça a changé),
      `precedent`.
-   - `a_retenir` (3), `quiz` (3 questions), `sources`.
+   - `a_retenir` (3), `sources`.
+   - `jours` : la fiche est découverte **un peu chaque jour pendant 7 jours**. 7 entrées `{ "jour", "titre", "contenu", "quiz" }`
+     sur le modèle de FR.json. `contenu` liste les blocs du jour : `accroche`, `identite`, `carte`, `racines`, `chiffres`,
+     `a_retenir`, ou `section:N` (index dans `sections`). Répartition type : J1 accroche + identité + carte ; J2 géographie ;
+     J3 histoire (racines) ; J4 système politique ; J5 économie ; J6 place dans le monde + Et pour Mayotte ; J7 bilan
+     (chiffres + à retenir). Chaque jour a un `quiz` de 3 questions (4 pour le bilan) portant **uniquement** sur le contenu du
+     jour (le bilan reprend toute la semaine). Pas de champ `quiz` à la racine.
 3. Fiabilité : au moins 4 sources de natures différentes (institutions comme la Banque mondiale, l'ONU, la CIA World Factbook,
    le ministère des Affaires étrangères ; encyclopédies ; grands médias de la liste). Pour les régimes autoritaires et les sujets
    disputés (frontières, territoires revendiqués), présente les positions de chaque partie.
