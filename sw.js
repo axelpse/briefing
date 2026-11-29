@@ -1,6 +1,6 @@
 // Service worker : l'app s'ouvre même hors connexion avec le dernier contenu lu.
 // Toujours le réseau d'abord (sans cache HTTP), le cache seulement en secours.
-const VERSION = "v12";
+const VERSION = "v13";
 
 self.addEventListener("install", () => self.skipWaiting());
 

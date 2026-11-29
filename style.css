@@ -349,3 +349,9 @@ a.done { text-align: center; text-decoration: none; margin-bottom: 10px; }
 .tidecell b { font-size: 15px; }
 .meta.small { font-size: 12.5px; }
 .meta.small a { color: var(--accent); }
+.tide { touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.tide .hit { fill: transparent; cursor: ew-resize; }
+.tide .curdot { fill: var(--accent); stroke: #fff; stroke-width: 2; }
+.tide .tagbg { fill: var(--accent); }
+.tide .nowt { fill: #fff; font-weight: 700; }
+.tideread { font-size: 16px; margin: 6px 0 2px; min-height: 1.4em; }

@@ -1026,8 +1026,10 @@ function mareeHtml(mr) {
         return `<circle cx="${x(i)}" cy="${y(e.h)}" r="3.2" class="${e.type === "PM" ? "pm" : "bm"}"/><text x="${x(i)}" y="${e.type === "PM" ? y(e.h) - 7 : y(e.h) + 14}" class="ax">${hm(e.ms).replace(" h ", "h")}</text>`;
       })
       .join("")}
-    ${now >= 0 && now <= n - 1 ? `<line x1="${x(now)}" x2="${x(now)}" y1="${Y0}" y2="${Y0 + PH}" class="now"/><text x="${x(now)}" y="${Y0 - 10}" class="ax nowt">maintenant</text>` : ""}
+    <g id="tcur"><line y1="${Y0}" y2="${Y0 + PH}" class="now"/><circle r="5" class="curdot"/><rect class="tagbg" rx="4" height="15" y="${Y0 - 19}"/><text y="${Y0 - 8}" class="ax nowt"></text></g>
+    <rect x="${X0}" y="0" width="${PW}" height="${H}" class="hit" id="thit"/>
   </svg>`;
+  window._maree = { mr, n, debut, x, y, X0, PW };
   const prochains = ext.filter((e) => e.ms > Date.now() - 30 * 60e3).slice(0, 4);
   const aujourdhui = ext.filter((e) => e.ms < debut + 24 * 3600e3);
   const pmJ = aujourdhui.filter((e) => e.type === "PM").map((e) => e.h), bmJ = aujourdhui.filter((e) => e.type === "BM").map((e) => e.h);
@@ -1036,14 +1038,60 @@ function mareeHtml(mr) {
   const iNow = Math.floor(now);
   const monte = mr.v[iNow + 1] != null && mr.v[iNow] != null ? mr.v[iNow + 1] > mr.v[iNow] : null;
   return `<section class="block"><h2>🌊 Marées</h2>
-    ${monte != null ? `<p class="tidenow">${monte ? "⬆️ La mer monte" : "⬇️ La mer descend"}${prochains[0] ? ` · ${prochains[0].type === "PM" ? "pleine mer" : "basse mer"} à ${hm(prochains[0].ms)}` : ""}</p>` : ""}
+    ${prochains[0] ? `<p class="tidenow">Prochaine ${prochains[0].type === "PM" ? "pleine mer" : "basse mer"} à ${hm(prochains[0].ms)}</p>` : ""}
+    <p class="tideread" id="tread"></p>
     ${svg}
+    <p class="meta small">👆 Fais glisser ton doigt sur la courbe pour voir la hauteur d'eau à n'importe quelle heure. <a href="#" id="tnow">Revenir à maintenant</a></p>
     <div class="tides">${prochains
       .map((e) => `<div class="tidecell ${e.type === "PM" ? "pm" : "bm"}"><small>${e.type === "PM" ? "Pleine mer" : "Basse mer"}</small><b>${hm(e.ms)}</b><small>${m1(e.h)}</small></div>`)
       .join("")}</div>
     ${marnage != null ? `<p class="meta">Marnage aujourd'hui : environ ${marnage.toFixed(1).replace(".", ",")} m entre la plus basse et la plus haute mer.</p>` : ""}
     <p class="meta small">Hauteurs par rapport au niveau moyen de la mer, calculées par un modèle (précision de l'ordre de la dizaine de minutes). Pour la navigation ou la pêche à pied, vérifie l'annuaire officiel du <a href="https://maree.shom.fr/" target="_blank" rel="noopener">SHOM</a>.</p>
   </section>`;
+}
+
+// Hauteur d'eau à l'instant i (en heures depuis minuit), interpolation de Catmull-Rom
+function hauteurA(v, i) {
+  const k = Math.max(0, Math.min(v.length - 2, Math.floor(i)));
+  const t = i - k;
+  const p0 = v[k - 1] ?? v[k], p1 = v[k], p2 = v[k + 1], p3 = v[k + 2] ?? p2;
+  return 0.5 * (2 * p1 + (-p0 + p2) * t + (2 * p0 - 5 * p1 + 4 * p2 - p3) * t * t + (-p0 + 3 * p1 - 3 * p2 + p3) * t * t * t);
+}
+
+function brancherMaree() {
+  const g = window._maree;
+  const svg = app.querySelector("svg.tide");
+  if (!g || !svg) return;
+  const cur = svg.querySelector("#tcur"), line = cur.querySelector("line"), dot = cur.querySelector("circle");
+  const tag = cur.querySelector("text"), bg = cur.querySelector(".tagbg"), read = document.getElementById("tread");
+  const nowI = () => (Date.now() - g.debut) / 3600e3;
+  function placer(i) {
+    i = Math.max(0, Math.min(g.n - 1, i));
+    const h = hauteurA(g.mr.v, i);
+    const pente = hauteurA(g.mr.v, Math.min(g.n - 1, i + 0.1)) - h;
+    const ms = g.debut + i * 3600e3;
+    const estMaintenant = Math.abs(i - nowI()) < 0.05;
+    const X = g.x(i), Y = g.y(h);
+    line.setAttribute("x1", X); line.setAttribute("x2", X);
+    dot.setAttribute("cx", X); dot.setAttribute("cy", Y);
+    const jour = i >= 24 ? "Demain " : "";
+    tag.textContent = estMaintenant ? "maintenant" : jour + hm(ms).replace(" h ", "h");
+    const w = tag.textContent.length * 5 + 10;
+    const tx = Math.max(g.X0 + w / 2, Math.min(g.X0 + g.PW - w / 2, X));
+    tag.setAttribute("x", tx); bg.setAttribute("x", tx - w / 2); bg.setAttribute("width", w);
+    read.innerHTML = `${estMaintenant ? "Maintenant" : (i >= 24 ? "Demain à " : "À ") + hm(ms)} : <b>${m1(h)}</b> · ${pente > 0.002 ? "⬆️ la mer monte" : pente < -0.002 ? "⬇️ la mer descend" : "↔️ étale"}`;
+  }
+  const versI = (ev) => {
+    const r = svg.getBoundingClientRect();
+    const vbx = ((ev.clientX - r.left) / r.width) * svg.viewBox.baseVal.width;
+    return ((vbx - g.X0) / g.PW) * (g.n - 1);
+  };
+  let actif = false;
+  svg.addEventListener("pointerdown", (e) => { actif = true; svg.setPointerCapture(e.pointerId); placer(versI(e)); });
+  svg.addEventListener("pointermove", (e) => { if (actif) placer(versI(e)); });
+  ["pointerup", "pointercancel"].forEach((t) => svg.addEventListener(t, () => (actif = false)));
+  document.getElementById("tnow").addEventListener("click", (e) => { e.preventDefault(); placer(nowI()); });
+  placer(nowI());
 }
 
 function localiser() {
@@ -1120,6 +1168,7 @@ async function viewMeteo(relocaliser) {
     <button class="done ghost" id="relocal">📍 Mettre à jour ma position</button>
     <p class="footer">Données Open-Meteo, mises à jour toutes les 15 minutes. Pour les alertes cyclone officielles, consulte Météo-France Mayotte et la préfecture.</p>`;
   document.getElementById("relocal").onclick = () => viewMeteo(true);
+  brancherMaree();
   window.scrollTo(0, 0);
 }
 
