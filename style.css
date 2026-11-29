@@ -377,3 +377,4 @@ details.rd summary b { flex: 1; font-size: 15px; font-weight: 600; }
 .rdbody { margin-top: 10px; }
 .rdbody p { margin: 0 0 8px; font-size: 16px; }
 .marklu.unread { color: var(--muted); border-color: var(--line); float: none; margin-top: 10px; }
+.rappel { color: var(--accent); font-weight: 700; }

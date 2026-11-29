@@ -261,7 +261,7 @@ const BADGES = {
   m1: ["🧭", "Les bases acquises"], m2: ["🛢️", "Maître des ressources"], m3: ["🏛️", "Connaisseur des puissances"],
   m4: ["💶", "Décrypteur de l'argent"], m5: ["🛡️", "Stratège de la défense"], m6: ["🌊", "Expert de l'océan Indien"],
   serie7: ["🔥", "7 jours d'affilée"], serie30: ["☄️", "30 jours d'affilée"], sansfaute: ["🎯", "Un quiz sans faute"],
-  pays5: ["🧳", "5 pays explorés"], ortho1: ["✍️", "Une semaine d'orthographe complète"], revision50: ["🔁", "50 révisions réussies"],
+  pays5: ["🧳", "5 pays explorés"], ortho1: ["✍️", "Toutes les séries d'une règle"], revision50: ["🔁", "50 révisions réussies"],
 };
 const jeu = () => JSON.parse(localStorage.getItem(JEU_KEY) || '{"xp":0,"jours":[],"badges":[],"revok":0,"pays":[]}');
 const saveJeu = (j) => localStorage.setItem(JEU_KEY, JSON.stringify(j));
@@ -999,17 +999,36 @@ const orthoEtat = () => JSON.parse(localStorage.getItem(ORTHO_KEY) || '{"fait":{
 const jourDeRegle = (debut) => Math.floor((new Date(today() + "T12:00:00") - new Date(debut + "T12:00:00")) / 864e5) + 1;
 const trou = (phrase) => esc(phrase).replace(/_{3,}/g, '<span class="blank">______</span>');
 
-function questionsOrtho(regle, items, prefix) {
+function questionsOrtho(regle, items, prefix, rappel = false) {
   return items.map(({ it, j, i }) => {
     const ordre = shuffle(it.choix.map((_, ci) => ci));
     return {
       id: `${prefix}:${regle.id}:${j}:${i}`,
-      intitule: `<p class="meta">${esc(regle.titre)}</p><h2 class="qtitle phrase">${trou(it.phrase)}</h2>`,
+      intitule: `<p class="meta">${rappel ? '<span class="rappel">🔁 Rappel</span> ' : ""}${esc(regle.titre)}</p><h2 class="qtitle phrase">${trou(it.phrase)}</h2>`,
       choix: ordre.map((ci) => it.choix[ci]),
       bonne: ordre.indexOf(it.reponse),
       explication: it.explication,
     };
   });
+}
+
+const poolOrtho = (r) => r.exercices.flatMap((ex) => ex.items.map((it, i) => ({ it, j: ex.jour, i })));
+
+// Quelques phrases des règles précédentes, glissées en fin de série pour ancrer.
+async function rappelsOrtho(idActuelle, n = 2) {
+  try {
+    const idx = await getJSON("orthographe/regles/index.json");
+    const anciennes = idx.regles.filter((a) => a.id !== idActuelle).slice(0, 6);
+    if (!anciennes.length) return [];
+    const regles = await Promise.all(anciennes.map((a) => getJSON(`orthographe/regles/${a.id}.json`).catch(() => null)));
+    const tous = regles.filter(Boolean).flatMap((r) => poolOrtho(r).map((x) => ({ r, x })));
+    const dus = new Set(dues("ortho:"));
+    const prio = tous.filter(({ r, x }) => dus.has(`ortho:${r.id}:${x.j}:${x.i}`));
+    const choix = [...shuffle(prio), ...shuffle(tous.filter((t) => !prio.includes(t)))].slice(0, n);
+    return choix.flatMap(({ r, x }) => questionsOrtho(r, [x], "ortho", true));
+  } catch (e) {
+    return [];
+  }
 }
 
 async function viewOrtho() {
@@ -1020,36 +1039,37 @@ async function viewOrtho() {
   let semaine = "";
   if (actuelle) {
     const r = await getJSON(`orthographe/regles/${actuelle.id}.json`);
-    const jr = jourDeRegle(r.debut);
+    const prochaine = r.exercices.find((ex) => !et.fait[`${r.id}:${ex.jour}`]);
+    const vueRegle = Object.keys(et.fait).some((k) => k.startsWith(r.id + ":"));
     semaine = `
-      <a class="card next" href="#/ortho/regle/${r.id}"><span class="more">Règle de la semaine</span><h3>${esc(r.titre)}</h3><p>${esc(r.accroche)}</p><span class="more">Revoir la règle →</span></a>
-      <h2 class="section-title">Un exercice par jour</h2>
+      <a class="card next" href="#/ortho/regle/${r.id}"><span class="more">Règle en cours</span><h3>${esc(r.titre)}</h3><p>${esc(r.accroche)}</p><span class="more">Revoir la règle →</span></a>
+      <h2 class="section-title">Les séries d'exercices</h2>
+      <p class="meta">Toutes débloquées : enchaîne-les à ton rythme. Chaque série finit par 2 phrases de rappel des règles précédentes.</p>
       <div class="days">${r.exercices
         .map((ex) => {
-          const k = `${r.id}:${ex.jour}`;
-          const fait = et.fait[k];
-          const etat = fait ? "lue" : ex.jour === Math.min(jr, 7) ? "actuelle" : ex.jour < jr ? "dispo" : "bientot";
-          const ico = fait ? "✓" : etat === "bientot" ? "🔒" : ex.jour;
-          const inner = `<span class="node ${etat}">${ico}</span><small>${fait ? esc(fait) : "Jour " + ex.jour}</small>`;
-          const href = ex.jour === 1 && !fait ? `#/ortho/regle/${r.id}` : `#/ortho/exercice/${r.id}/${ex.jour}`;
-          return etat === "bientot" ? `<div class="day">${inner}</div>` : `<a class="day" href="${href}">${inner}</a>`;
+          const fait = et.fait[`${r.id}:${ex.jour}`];
+          const etat = fait ? "lue" : ex === prochaine ? "actuelle" : "dispo";
+          const inner = `<span class="node ${etat}">${fait ? "✓" : ex.jour}</span><small>${fait ? esc(fait) : "Série " + ex.jour}</small>`;
+          const href = !vueRegle && ex === prochaine ? `#/ortho/regle/${r.id}` : `#/ortho/exercice/${r.id}/${ex.jour}`;
+          return `<a class="day" href="${href}">${inner}</a>`;
         })
-        .join("")}</div>`;
+        .join("")}</div>
+      <a class="revcard" href="#/ortho/entrainement/${r.id}"><span>🎯</span><div><b>Entraînement libre</b><small>10 phrases tirées au hasard, autant de fois que tu veux</small></div><span>›</span></a>`;
   }
   app.innerHTML = `
     <a class="back" href="#/">← Accueil</a>
     <h1>Orthographe et grammaire</h1>
-    <p class="meta">Une règle par semaine, un exercice de 5 phrases par jour, puis les règles reviennent régulièrement pour bien s'ancrer.</p>
+    <p class="meta">Une nouvelle règle le lundi, le mercredi et le vendredi. Exercices et entraînement sans limite, et les anciennes règles reviennent en rappel pour bien s'ancrer.</p>
     ${
       rev
-        ? `<a class="revcard" href="#/ortho/revision"><span>🔁</span><div><b>${rev} phrase${rev > 1 ? "s" : ""} à réviser</b><small>Les règles des semaines passées reviennent au bon moment</small></div><span>›</span></a>`
+        ? `<a class="revcard" href="#/ortho/revision"><span>🔁</span><div><b>${rev} phrase${rev > 1 ? "s" : ""} à réviser</b><small>Les règles déjà vues reviennent au bon moment</small></div><span>›</span></a>`
         : ""
     }
-    ${semaine || `<p class="empty">La première règle arrive lundi.</p>`}
+    ${semaine || `<p class="empty">La prochaine règle arrive bientôt.</p>`}
     ${
       anciennes.length
         ? `<h2 class="section-title">Règles déjà vues</h2><ul class="lessons">${anciennes
-            .map((a) => `<li><a class="lesson" href="#/ortho/regle/${a.id}"><span class="ico lue">✓</span><span><b>${esc(a.titre)}</b><br><small>Semaine du ${esc(fmtDate(a.debut))}</small></span></a></li>`)
+            .map((a) => `<li><a class="lesson" href="#/ortho/regle/${a.id}"><span class="ico lue">✓</span><span><b>${esc(a.titre)}</b><br><small>Vue le ${esc(fmtDate(a.debut))}</small></span></a></li>`)
             .join("")}</ul>`
         : ""
     }`;
@@ -1059,12 +1079,12 @@ async function viewOrtho() {
 async function viewRegleOrtho(id) {
   const r = await getJSON(`orthographe/regles/${id}.json`);
   const paras = (t) => String(t || "").split(/\n\n+/).map((x) => `<p>${esc(x)}</p>`).join("");
-  const jr = Math.min(jourDeRegle(r.debut), 7);
-  const fait = orthoEtat().fait[`${r.id}:${jr}`];
+  const et = orthoEtat();
+  const prochaine = r.exercices.find((ex) => !et.fait[`${r.id}:${ex.jour}`]);
   app.innerHTML = `
   <article class="fiche lecon">
     <a class="back" href="#/ortho">← Orthographe et grammaire</a>
-    <p class="dateline">Règle de la semaine</p>
+    <p class="dateline">Orthographe et grammaire</p>
     <h1>${esc(r.titre)}</h1>
     <p class="lead">${esc(r.accroche)}</p>
     ${(r.regle || []).map((s) => `<section class="block"><h2>${esc(s.titre)}</h2>${paras(s.texte)}</section>`).join("")}
@@ -1075,7 +1095,7 @@ async function viewRegleOrtho(id) {
             .join("")}</section>`
         : ""
     }
-    ${jourDeRegle(r.debut) <= 8 && !fait ? `<a class="done" href="#/ortho/exercice/${r.id}/${jr}">Faire l'exercice du jour</a>` : ""}
+    ${prochaine ? `<a class="done" href="#/ortho/exercice/${r.id}/${prochaine.jour}">S'exercer : série ${prochaine.jour}</a>` : `<a class="done" href="#/ortho/entrainement/${r.id}">🎯 Entraînement libre</a>`}
     <details class="srcs"><summary>📚 Pour aller plus loin</summary><ul>${(r.sources || [])
       .map((s) => `<li><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.nom)}${s.titre ? " : " + esc(s.titre) : ""}</a></li>`)
       .join("")}</ul></details>
@@ -1087,8 +1107,8 @@ async function exerciceOrtho(id, jour) {
   const r = await getJSON(`orthographe/regles/${id}.json`);
   const ex = r.exercices.find((e) => e.jour === +jour);
   if (!ex) return viewOrtho();
-  const qs = questionsOrtho(r, ex.items.map((it, i) => ({ it, j: ex.jour, i })), "ortho");
-  lancerSerie(`Jour ${ex.jour} · ${ex.titre}`, qs, "#/ortho", {
+  const qs = [...questionsOrtho(r, ex.items.map((it, i) => ({ it, j: ex.jour, i })), "ortho"), ...(await rappelsOrtho(r.id))];
+  lancerSerie(`Série ${ex.jour} · ${ex.titre}`, qs, "#/ortho", {
     xp: 10,
     raison: "orthographe",
     fini: (score) => {
@@ -1100,6 +1120,12 @@ async function exerciceOrtho(id, jour) {
       if (r.exercices.every((e) => et.fait[`${id}:${e.jour}`])) donnerBadge("ortho1");
     },
   });
+}
+
+async function entrainementOrtho(id) {
+  const r = await getJSON(`orthographe/regles/${id}.json`);
+  const qs = [...questionsOrtho(r, shuffle(poolOrtho(r)).slice(0, 8), "ortho"), ...(await rappelsOrtho(r.id))];
+  lancerSerie(`Entraînement · ${r.titre}`, qs, "#/ortho", { xp: 5, raison: "entraînement" });
 }
 
 async function revisionOrtho() {
@@ -1418,8 +1444,8 @@ async function viewHome() {
   let regleSem = null, orthoAFaire = false;
   try {
     regleSem = (await getJSON("orthographe/regles/index.json")).regles[0];
-    const jr = jourDeRegle(regleSem.debut);
-    orthoAFaire = jr <= 7 && !orthoEtat().fait[`${regleSem.id}:${jr}`];
+    const fait = orthoEtat().fait;
+    orthoAFaire = !Object.keys(fait).some((k) => k.startsWith(regleSem.id + ":"));
   } catch (e) {}
   const estDuJour = dernier && dernier.date === today();
 
@@ -1450,8 +1476,8 @@ async function viewHome() {
       <a class="tile t-ortho" href="#/ortho">
         <span class="tico">✍️</span>
         <span class="ttitle">Orthographe et grammaire${orthoAFaire ? ' <em class="new">À faire</em>' : ""}</span>
-        <span class="tsub">${regleSem ? "Cette semaine : " + esc(regleSem.titre) : "Une règle par semaine, un exercice par jour."}</span>
-        <span class="tmeta">5 phrases par jour${dues("ortho:").length ? ` · <b>${dues("ortho:").length} à réviser</b>` : ""}</span>
+        <span class="tsub">${regleSem ? "En ce moment : " + esc(regleSem.titre) : "Une nouvelle règle lundi, mercredi et vendredi."}</span>
+        <span class="tmeta">Nouvelle règle lun · mer · ven${dues("ortho:").length ? ` · <b>${dues("ortho:").length} à réviser</b>` : ""}</span>
       </a>
       <a class="tile t-arch" href="#/archives">
         <span class="tico">🗂️</span>
@@ -1481,6 +1507,7 @@ async function route() {
     if (parts[0] === "meteo") return await viewMeteo();
     if (parts[0] === "ortho" && parts[1] === "regle") return await viewRegleOrtho(parts[2]);
     if (parts[0] === "ortho" && parts[1] === "exercice") return await exerciceOrtho(parts[2], parts[3]);
+    if (parts[0] === "ortho" && parts[1] === "entrainement") return await entrainementOrtho(parts[2]);
     if (parts[0] === "ortho" && parts[1] === "revision") return await revisionOrtho();
     if (parts[0] === "ortho") return await viewOrtho();
     if (parts[0] === "pays" && parts[1] === "revision") return await revisionPays();

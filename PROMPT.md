@@ -221,10 +221,12 @@ Chaque matin, une fois le briefing validé et poussé, rédige **une nouvelle le
 
 ---
 
-# Le lundi : la règle d'orthographe de la semaine
+# Lundi, mercredi et vendredi : une nouvelle règle d'orthographe
 
-**Uniquement si on est lundi (heure de Mayotte) et que la règle la plus récente** (`orthographe/regles/index.json`, première entrée)
-**a commencé il y a 6 jours ou plus**, rédige la règle de la semaine.
+**Uniquement si on est lundi, mercredi ou vendredi (heure de Mayotte) et que la règle la plus récente**
+(`orthographe/regles/index.json`, première entrée) **n'a pas déjà été publiée aujourd'hui**, rédige une nouvelle règle.
+Axel a demandé ce rythme (3 règles par semaine) : tous les exercices sont débloqués d'un coup dans l'app, avec un entraînement
+libre illimité, et l'app glisse automatiquement 2 phrases de rappel des règles précédentes à la fin de chaque série.
 
 1. Prends le premier élément de `a_la_demande` dans `orthographe/programme.json`, sinon la première règle de `regles` qui n'a pas
    encore de fichier dans `orthographe/regles/`.
@@ -234,14 +236,15 @@ Chaque matin, une fois le briefing validé et poussé, rédige **une nouvelle le
      claires et sans jargon inutile. La carte 🔍 démonte une **fausse croyance répandue** sur la règle (exemple validé par Axel :
      beaucoup pensent que « a été » est une forme d'avoir à accorder, alors que c'est le passé composé d'être et que « été »
      est invariable). Décompose les formes composées mot par mot pour montrer ce qui s'accorde et pourquoi.
-   - Au moins 2 exercices de la semaine portent sur cette confusion.
+   - Au moins 2 séries portent sur cette confusion.
    - `exemples` : 3 phrases correctes avec le « pourquoi ».
-   - `exercices` : 7 jours × 5 phrases, de difficulté croissante (jour 1 découverte, jours 2 à 6 un aspect chacun,
-     jour 7 bilan avec des phrases à deux trous). Chaque phrase contient `___` à l'endroit du trou, 2 ou 3 `choix`,
+   - `exercices` : 7 séries × 5 phrases (champ `jour` = numéro de série, 1 à 7), de difficulté croissante (série 1 découverte,
+     séries 2 à 6 un aspect chacun, série 7 bilan avec des phrases à deux trous). Elles servent aussi de réserve pour
+     l'entraînement libre, donc varie bien les phrases. Chaque phrase contient `___` à l'endroit du trou, 2 ou 3 `choix`,
      l'index de la bonne `reponse` et une `explication` qui applique l'astuce.
    - Les phrases parlent autant que possible d'actualité, de géopolitique, d'économie ou de Mayotte, pour faire le lien avec le reste de l'app.
    - **Relis chaque phrase** : une seule réponse doit être correcte, et la bonne réponse doit l'être sans ambiguïté
      (en cas de doute, s'appuyer sur l'Académie française, le Bescherelle ou le Projet Voltaire).
-   - Ajoute une ou deux phrases qui **réinvestissent les règles des semaines précédentes** dans le bilan du jour 7.
+   - Ajoute une ou deux phrases qui **réinvestissent les règles précédentes** dans le bilan de la série 7.
 3. Ajoute la règle **en tête** de `orthographe/regles/index.json` (`id`, `titre`, `debut`), valide le JSON, commit
    « Orthographe : TITRE » et pousse sur main. Ajoute la règle à ton résumé final.

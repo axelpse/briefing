@@ -1,5 +1,5 @@
 {
-  "description": "Une règle par semaine, publiée le lundi avec 7 exercices (un par jour). La tâche du matin prend la première règle pas encore écrite, sauf demande d'Axel dans a_la_demande.",
+  "description": "Une nouvelle règle le lundi, le mercredi et le vendredi, avec 7 séries de 5 phrases toutes débloquées. La tâche du matin prend la première règle pas encore écrite, sauf demande d'Axel dans a_la_demande.",
   "a_la_demande": [],
   "regles": [
     {
