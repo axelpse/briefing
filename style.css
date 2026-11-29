@@ -369,3 +369,11 @@ a.done { text-align: center; text-decoration: none; margin-bottom: 10px; }
 .done-title { color: var(--muted) !important; }
 .marklu { float: right; font: inherit; font-size: 13px; font-weight: 600; color: #2e9e5b; background: transparent; border: 1px solid #2e9e5b; border-radius: 99px; padding: 2px 10px; margin-top: 4px; cursor: pointer; }
 .center { text-align: center; }
+details.card.read { display: block; }
+details.card.read[open] { opacity: 1; }
+details.rd summary { display: flex; align-items: center; gap: 10px; list-style: none; cursor: pointer; }
+details.rd summary::-webkit-details-marker { display: none; }
+details.rd summary b { flex: 1; font-size: 15px; font-weight: 600; }
+.rdbody { margin-top: 10px; }
+.rdbody p { margin: 0 0 8px; font-size: 16px; }
+.marklu.unread { color: var(--muted); border-color: var(--line); float: none; margin-top: 10px; }

@@ -59,8 +59,12 @@ function badge(item) {
 
 function card(item, date, n, lu) {
   const hasFiche = !!item.comprendre;
+  if (lu && hasFiche)
+    return `<a class="card read" href="#/jour/${date}/${encodeURIComponent(item.id)}"><span class="readmark">✓</span><b>${esc(item.titre)}</b><small>${esc(item.rubrique || "")} ›</small></a>`;
   if (lu)
-    return `<${hasFiche ? "a" : "div"} class="card read"${hasFiche ? ` href="#/jour/${date}/${encodeURIComponent(item.id)}"` : ""}><span class="readmark">✓</span><b>${esc(item.titre)}</b><small>${esc(item.rubrique || "")}</small></${hasFiche ? "a" : "div"}>`;
+    return `<details class="card read rd"><summary><span class="readmark">✓</span><b>${esc(item.titre)}</b><small>${esc(item.rubrique || "")} ▾</small></summary>
+      <div class="rdbody"><p>${esc(item.faits)}</p>${item.pourquoi ? `<div class="why">🔎 <b>Pourquoi ça compte :</b> ${esc(item.pourquoi)}</div>` : ""}${badge(item)}
+      <button class="marklu unread" data-id="${esc(item.id)}">↺ Remettre dans le fil</button></div></details>`;
   const tag = hasFiche ? "a" : "div";
   const href = hasFiche ? ` href="#/jour/${date}/${encodeURIComponent(item.id)}"` : "";
   return `
@@ -134,7 +138,7 @@ async function viewDay(date) {
   app.querySelectorAll(".marklu").forEach((b) =>
     b.addEventListener("click", (e) => {
       e.preventDefault();
-      marquerLu(date, b.dataset.id);
+      marquerLu(date, b.dataset.id, !b.classList.contains("unread"));
       const y = window.scrollY;
       viewDay(date).then(() => window.scrollTo(0, y));
     })
