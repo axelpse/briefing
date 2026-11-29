@@ -357,3 +357,15 @@ a.done { text-align: center; text-decoration: none; margin-bottom: 10px; }
 .tideread { font-size: 16px; margin: 6px 0 2px; min-height: 1.4em; }
 .lesson.today { border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 25%, transparent); }
 .nob h2 { font-size: 20px; margin: 0 0 8px; }
+
+/* Lecture des articles */
+.readprog { display: flex; align-items: center; gap: 10px; margin: -6px 0 6px; }
+.readprog .progress { flex: 1; margin: 0; }
+.readprog small { color: var(--muted); font-size: 13px; white-space: nowrap; }
+.card.read { display: flex; align-items: center; gap: 10px; padding: 10px 14px; opacity: .7; }
+.card.read b { font-size: 15px; font-weight: 600; flex: 1; }
+.card.read small { color: var(--muted); font-size: 12px; }
+.readmark { color: #2e9e5b; font-weight: 800; }
+.done-title { color: var(--muted) !important; }
+.marklu { float: right; font: inherit; font-size: 13px; font-weight: 600; color: #2e9e5b; background: transparent; border: 1px solid #2e9e5b; border-radius: 99px; padding: 2px 10px; margin-top: 4px; cursor: pointer; }
+.center { text-align: center; }

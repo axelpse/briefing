@@ -34,6 +34,18 @@ function allItems(day) {
   ];
 }
 
+const LUS_KEY = "briefing-lus";
+const lus = (date) => (JSON.parse(localStorage.getItem(LUS_KEY) || "{}")[date] || []);
+function marquerLu(date, id, lu = true) {
+  const t = JSON.parse(localStorage.getItem(LUS_KEY) || "{}");
+  const set = new Set(t[date] || []);
+  lu ? set.add(id) : set.delete(id);
+  t[date] = [...set];
+  // on ne garde que 60 jours
+  Object.keys(t).sort().slice(0, -60).forEach((k) => delete t[k]);
+  localStorage.setItem(LUS_KEY, JSON.stringify(t));
+}
+
 const nbMedias = (item) => new Set((item.sources || []).map((s) => s.nom)).size;
 
 function badge(item) {
@@ -45,8 +57,10 @@ function badge(item) {
   return `<span class="badge ${cls}">✓ ${n} sources croisées${pays > 1 ? ` · ${pays} pays` : ""}</span>`;
 }
 
-function card(item, date, n) {
+function card(item, date, n, lu) {
   const hasFiche = !!item.comprendre;
+  if (lu)
+    return `<${hasFiche ? "a" : "div"} class="card read"${hasFiche ? ` href="#/jour/${date}/${encodeURIComponent(item.id)}"` : ""}><span class="readmark">✓</span><b>${esc(item.titre)}</b><small>${esc(item.rubrique || "")}</small></${hasFiche ? "a" : "div"}>`;
   const tag = hasFiche ? "a" : "div";
   const href = hasFiche ? ` href="#/jour/${date}/${encodeURIComponent(item.id)}"` : "";
   return `
@@ -54,7 +68,7 @@ function card(item, date, n) {
     <h3>${n ? `<span class="num">${n}.</span>` : ""}${esc(item.titre)}</h3>
     <p>${esc(item.faits)}</p>
     ${item.pourquoi ? `<div class="why">🔎 <b>Pourquoi ça compte :</b> ${esc(item.pourquoi)}</div>` : ""}
-    ${hasFiche ? `<span class="more">Comprendre →</span>` : ""}
+    ${hasFiche ? `<span class="more">Comprendre →</span>` : `<button class="marklu" data-id="${esc(item.id)}">✓ Lu</button>`}
     ${badge(item)}
   </${tag}>`;
 }
@@ -70,6 +84,19 @@ async function viewDay(date) {
   const pos = idx.dates.indexOf(date);
   const older = idx.dates[pos + 1];
   const newer = pos > 0 ? idx.dates[pos - 1] : null;
+  const vus = new Set(lus(date));
+  const tous = allItems(d);
+  const dejaLus = tous.filter((x) => vus.has(x.id));
+  const rubrique = (titre, cls, items, num, intro) => {
+    const reste = (items || []).map((x, i) => [x, i + 1]).filter(([x]) => !vus.has(x.id));
+    if (!reste.length) return "";
+    return `<h2 class="section-title ${cls}">${titre}</h2>${intro ? `<p class="meta">${intro}</p>` : ""}${reste
+      .map(([x, i]) => card({ ...x, rubrique: titre }, date, num ? i : 0))
+      .join("")}`;
+  };
+  const progresLecture = `<div class="readprog"><div class="progress"><div style="width:${tous.length ? (100 * dejaLus.length) / tous.length : 0}%"></div></div><small>${
+    dejaLus.length === tous.length && tous.length ? "🎉 Tout est lu !" : `${dejaLus.length} / ${tous.length} lus`
+  }</small></div>`;
 
   app.innerHTML = `
     <a class="back" href="#/">← Accueil</a>
@@ -78,22 +105,11 @@ async function viewDay(date) {
     <h1>${esc(d.titre_du_jour || "Le briefing du jour")}</h1>
     <p class="meta">Lecture : ${esc(d.temps_lecture || 3)} min · Géopolitique, économie, défense</p>
 
-    <h2 class="section-title">L'essentiel</h2>
-    ${(d.essentiel || []).map((x, i) => card(x, date, i + 1)).join("")}
-
-    <h2 class="section-title eco">Économie</h2>
-    ${(d.economie || []).map((x) => card(x, date)).join("")}
-
-    <h2 class="section-title def">Défense</h2>
-    ${(d.defense || []).map((x) => card(x, date)).join("")}
-
-    ${
-      (d.signaux_faibles || []).length
-        ? `<h2 class="section-title weak">Signaux faibles</h2>
-           <p class="meta">Infos importantes rapportées par une seule source pour l'instant.</p>
-           ${d.signaux_faibles.map((x) => card(x, date)).join("")}`
-        : ""
-    }
+    ${progresLecture}
+    ${rubrique("L'essentiel", "", d.essentiel, true)}
+    ${rubrique("Économie", "eco", d.economie)}
+    ${rubrique("Défense", "def", d.defense)}
+    ${rubrique("Signaux faibles", "weak", d.signaux_faibles, false, "Infos importantes rapportées par une seule source pour l'instant.")}
 
     <h2 class="section-title">À surveiller</h2>
     <ul class="watch">
@@ -102,13 +118,32 @@ async function viewDay(date) {
         .join("")}
     </ul>
 
+    ${
+      dejaLus.length
+        ? `<h2 class="section-title done-title">✓ Déjà lus (${dejaLus.length})</h2>${dejaLus.map((x) => card(x, date, 0, true)).join("")}`
+        : ""
+    }
+
     <p class="footer">
       ${older ? `<a href="#/jour/${older}">← Veille</a>` : ""}
       ${older && newer ? " · " : ""}
       ${newer ? `<a href="#/jour/${newer}">Lendemain →</a>` : ""}
       <br>Sources : presse française et internationale de référence. Faits et analyse séparés.
     </p>`;
-  window.scrollTo(0, 0);
+  app.querySelectorAll("a.card").forEach((a) => a.addEventListener("click", () => sessionStorage.setItem("briefing-scroll-" + date, window.scrollY)));
+  app.querySelectorAll(".marklu").forEach((b) =>
+    b.addEventListener("click", (e) => {
+      e.preventDefault();
+      marquerLu(date, b.dataset.id);
+      const y = window.scrollY;
+      viewDay(date).then(() => window.scrollTo(0, y));
+    })
+  );
+  const ret = sessionStorage.getItem("briefing-scroll-" + date);
+  if (ret != null) {
+    sessionStorage.removeItem("briefing-scroll-" + date);
+    window.scrollTo(0, +ret);
+  } else window.scrollTo(0, 0);
 }
 
 async function viewFiche(date, id) {
@@ -153,7 +188,36 @@ async function viewFiche(date, id) {
     <section class="block sources"><h2>📰 Pour aller plus loin</h2><ul>${(item.sources || [])
       .map((s) => `<li><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.nom)}${s.pays ? " (" + esc(s.pays) + ")" : ""}${s.titre ? " : " + esc(s.titre) : ""}</a></li>`)
       .join("")}</ul></section>
+    <button class="done" id="finiArticle">✓ J'ai terminé l'article</button>
+    <p class="meta center" id="suiteArticle"></p>
   </article>`;
+  const tous = allItems(d);
+  const suivant = () => {
+    const vus = new Set(lus(date));
+    const k = tous.findIndex((x) => x.id === id);
+    const ordre = [...tous.slice(k + 1), ...tous.slice(0, k)];
+    return ordre.find((x) => !vus.has(x.id) && x.comprendre);
+  };
+  const dejaLu = lus(date).includes(id);
+  const sv = suivant();
+  document.getElementById("suiteArticle").innerHTML = sv
+    ? `Ensuite : ${esc(sv.titre)}`
+    : `C'est le dernier article non lu de ce briefing.`;
+  const btn = document.getElementById("finiArticle");
+  if (dejaLu) btn.textContent = sv ? "Article suivant →" : "Retour au briefing";
+  btn.addEventListener("click", () => {
+    if (!lus(date).includes(id)) {
+      marquerLu(date, id);
+      gagner(5, "article lu");
+    }
+    const n = suivant();
+    if (n) location.hash = `#/jour/${date}/${encodeURIComponent(n.id)}`;
+    else {
+      const restants = tous.filter((x) => !lus(date).includes(x.id)).length;
+      if (!restants) celebrer("🎉 Briefing terminé !");
+      location.hash = `#/jour/${date}`;
+    }
+  });
   window.scrollTo(0, 0);
 }
 
