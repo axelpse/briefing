@@ -451,6 +451,11 @@
    "url": "https://fr.wikipedia.org/wiki/Rh%C3%A9torique_(Aristote)"
   },
   {
+   "nom": "Clément Viktorovitch",
+   "titre": "Le Pouvoir rhétorique (Seuil, 2021)",
+   "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9ment_Viktorovitch"
+  },
+  {
    "nom": "Assemblée nationale",
    "titre": "Discours de Robert Badinter sur l'abolition de la peine de mort (1981)",
    "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/robert-badinter-17-septembre-1981"
@@ -459,6 +464,11 @@
    "nom": "Fondation Charles de Gaulle",
    "titre": "L'Appel du 18 juin 1940",
    "url": "https://www.charles-de-gaulle.org/lhomme/dossiers-thematiques/de-gaulle-et-la-france-libre/lappel-du-18-juin/"
+  },
+  {
+   "nom": "Arthur Schopenhauer",
+   "titre": "L'Art d'avoir toujours raison",
+   "url": "https://fr.wikipedia.org/wiki/L%27Art_d%27avoir_toujours_raison"
   }
  ]
 }

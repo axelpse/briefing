@@ -1,10 +1,11 @@
 {
-  "description": "Une technique de rhétorique par semaine, publiée le lundi avec 7 séries de 5 questions toutes débloquées. La tâche du matin prend la première technique pas encore écrite, sauf demande d'Axel dans a_la_demande.",
+  "description": "Une technique de rhétorique par semaine, publiée le lundi avec 7 séries de 5 questions toutes débloquées. La tâche du matin prend la première technique pas encore écrite, sauf demande d'Axel dans a_la_demande. Chaque fiche s'inspire notamment de Viktorovitch et de Schopenhauer (champ inspiration), reformulés avec nos propres mots.",
   "a_la_demande": [],
   "techniques": [
     {
       "id": "ethos-pathos-logos",
-      "titre": "Ethos, pathos, logos : les trois leviers pour convaincre"
+      "titre": "Ethos, pathos, logos : les trois leviers pour convaincre",
+      "inspiration": "Aristote ; Viktorovitch"
     },
     {
       "id": "question-rhetorique",
@@ -12,7 +13,13 @@
     },
     {
       "id": "homme-de-paille",
-      "titre": "L'homme de paille : déformer pour mieux réfuter"
+      "titre": "L'homme de paille : déformer pour mieux réfuter",
+      "inspiration": "Schopenhauer, stratagème 1 (l'extension) ; Viktorovitch"
+    },
+    {
+      "id": "cadrage",
+      "titre": "Le cadrage : choisir les mots qui imposent le débat",
+      "inspiration": "Viktorovitch"
     },
     {
       "id": "anaphore",
@@ -20,11 +27,17 @@
     },
     {
       "id": "ad-hominem",
-      "titre": "L'attaque ad hominem"
+      "titre": "L'attaque ad hominem",
+      "inspiration": "Schopenhauer, ultime stratagème (devenir personnel)"
     },
     {
       "id": "antithese-chiasme",
       "titre": "Antithèse et chiasme : jouer des contrastes"
+    },
+    {
+      "id": "categorie-odieuse",
+      "titre": "Ranger l'idée adverse dans une catégorie détestée",
+      "inspiration": "Schopenhauer, stratagème 32"
     },
     {
       "id": "faux-dilemme",
@@ -39,12 +52,23 @@
       "titre": "La pente glissante"
     },
     {
+      "id": "retorsion",
+      "titre": "La rétorsion : retourner l'argument contre son auteur",
+      "inspiration": "Schopenhauer, stratagème 26"
+    },
+    {
       "id": "euphemisme-litote",
       "titre": "Euphémisme et litote : dire moins pour dire autrement"
     },
     {
       "id": "argument-autorite",
-      "titre": "L'argument d'autorité"
+      "titre": "L'argument d'autorité",
+      "inspiration": "Schopenhauer, stratagème 30"
+    },
+    {
+      "id": "victoire-proclamee",
+      "titre": "Proclamer sa victoire sans l'avoir gagnée",
+      "inspiration": "Schopenhauer, stratagème 14"
     },
     {
       "id": "whataboutisme",
@@ -55,6 +79,11 @@
       "titre": "La métaphore en politique"
     },
     {
+      "id": "theorie-pratique",
+      "titre": "« C'est bien en théorie, mais en pratique… »",
+      "inspiration": "Schopenhauer, stratagème 33"
+    },
+    {
       "id": "generalisation-hative",
       "titre": "La généralisation hâtive"
     },
@@ -63,12 +92,24 @@
       "titre": "La prétérition : dire en faisant semblant de taire"
     },
     {
+      "id": "irriter-adversaire",
+      "titre": "Mettre l'adversaire en colère",
+      "inspiration": "Schopenhauer, stratagème 8"
+    },
+    {
       "id": "chiffres-trompeurs",
-      "titre": "Les chiffres trompeurs et le choix des données"
+      "titre": "Les chiffres trompeurs et le choix des données",
+      "inspiration": "Viktorovitch"
     },
     {
       "id": "elements-de-langage",
-      "titre": "Éléments de langage et langue de bois"
+      "titre": "Éléments de langage et langue de bois",
+      "inspiration": "Viktorovitch"
+    },
+    {
+      "id": "concessions-par-questions",
+      "titre": "Arracher des concessions par petites questions",
+      "inspiration": "Schopenhauer, stratagèmes 4 et 7"
     },
     {
       "id": "storytelling",
@@ -84,7 +125,8 @@
     },
     {
       "id": "pivot",
-      "titre": "L'esquive : répondre à côté de la question"
+      "titre": "L'esquive : répondre à côté de la question",
+      "inspiration": "Schopenhauer, stratagème 29 (la diversion) ; Viktorovitch"
     },
     {
       "id": "ironie",
@@ -98,5 +140,9 @@
       "id": "plan-discours",
       "titre": "Construire un discours : exorde, récit, preuves, péroraison"
     }
+  ],
+  "inspirations": [
+    "Clément Viktorovitch, « Le Pouvoir rhétorique » (Seuil, 2021) : ethos/pathos/logos, cadrage, éléments de langage, arguments fallacieux, comment se défendre.",
+    "Arthur Schopenhauer, « L'Art d'avoir toujours raison » (38 stratagèmes) : les ruses de la controverse, présentées pour savoir les reconnaître et les parer."
   ]
 }

@@ -269,6 +269,10 @@ première entrée) **a commencé il y a 6 jours ou plus**, rédige la technique 
      série 6 « répondre / contre-attaquer », série 7 bilan qui **réinvestit les techniques précédentes**. Chaque question a
      `phrase` (citation ou situation, `___` possible pour un trou), une `consigne` facultative courte, 2 ou 3 `choix`, l'index
      de la bonne `reponse` et une `explication`. Une seule réponse défendable : relis chaque question.
-   - `sources` : 2 ou 3 liens fiables (texte du discours cité, ouvrage de référence, Wikipédia en dernier recours).
+   - **Inspirations demandées par Axel** : « Le Pouvoir rhétorique » de Clément Viktorovitch et « L'Art d'avoir toujours raison »
+     de Schopenhauer (38 stratagèmes). Le champ `inspiration` du programme indique d'où vient la technique : appuie-toi sur
+     ces idées, reformulées avec tes propres mots (jamais de longs passages recopiés), cite le stratagème de Schopenhauer
+     quand il y en a un, et présente toujours les stratagèmes pour savoir les reconnaître et les parer.
+   - `sources` : 2 ou 3 liens fiables, dont l'ouvrage d'inspiration (texte du discours cité, ouvrage de référence, Wikipédia en dernier recours).
 3. Ajoute la technique **en tête** de `rhetorique/fiches/index.json` (`id`, `titre`, `debut`), valide le JSON, commit
    « Rhétorique : TITRE » et pousse sur main. Ajoute-la à ton résumé final.
