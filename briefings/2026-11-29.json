@@ -1,0 +1,775 @@
+{
+  "date": "2026-11-29",
+  "titre_du_jour": "Nétanyahou tend la main à son rival, Riyad visée par les Houthis, et l'Espagne vote aujourd'hui",
+  "temps_lecture": 3,
+  "essentiel": [
+    {
+      "id": "israel-rotation-eisenkot",
+      "titre": "Israël : Nétanyahou propose à Eisenkot de gouverner en alternance",
+      "faits": "Menacé de perdre le pouvoir, Benyamin Nétanyahou propose à Gadi Eisenkot, chargé de former le gouvernement, une coalition d'union avec rotation au poste de Premier ministre, Eisenkot en premier. Les deux hommes se rencontrent ce dimanche.",
+      "pourquoi": "Si Eisenkot réunit une majorité sans lui, Nétanyahou perd le pouvoir : son offre vise surtout à rester dans le jeu.",
+      "non_confirme": "Le Likoud parle de négociations sérieuses ; Radio-Canada rapporte qu'Eisenkot accusait encore vendredi le parti de Nétanyahou de « jouer la montre ». Courrier international, citant la presse israélienne, affirme que Nétanyahou pousse en parallèle Donald Trump à relancer la guerre contre l'Iran.",
+      "regards": [
+        {
+          "media": "The Hindu (Inde)",
+          "angle": "Insiste sur l'arithmétique : la coalition d'Eisenkot ne compte que 36 députés sur les 61 nécessaires."
+        },
+        {
+          "media": "El País (Espagne)",
+          "angle": "Souligne l'urgence : le délai pour former un gouvernement expire dans huit jours."
+        },
+        {
+          "media": "The Guardian (Royaume-Uni)",
+          "angle": "Présente Nétanyahou comme un dirigeant « qui se bat pour sa survie politique »."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Israël est une démocratie parlementaire : la Knesset compte 120 députés et il faut une majorité de 61 pour gouverner. Aucun parti ne l'obtient seul, d'où des coalitions souvent fragiles entre partis de droite, religieux, centristes ou de gauche. Après les législatives d'octobre, sans majorité claire, le président a confié la formation du gouvernement à Gadi Eisenkot, ancien chef d'état-major de l'armée devenu figure du centre. Il a déjà signé avec les Démocrates (gauche) et Israël Beiteinou (droite laïque), soit 36 sièges.",
+        "racines": {
+          "origines": "Le système proportionnel intégral, adopté à la création de l'État, donne un poids énorme aux petits partis, qui font et défont les gouvernements. Nétanyahou a dominé la vie politique depuis les années 1990 grâce à son alliance avec la droite nationaliste et les partis religieux. Sa popularité a été durement entamée par l'attaque du Hamas du 7 octobre 2023 et ses procès pour corruption.",
+          "dates_cles": [
+            {
+              "date": "1984",
+              "fait": "Premier gouvernement de rotation entre Shimon Peres (gauche) et Yitzhak Shamir (droite)."
+            },
+            {
+              "date": "1996",
+              "fait": "Première victoire de Nétanyahou, plus jeune Premier ministre de l'histoire d'Israël."
+            },
+            {
+              "date": "2019-2021",
+              "fait": "Cinq élections en moins de quatre ans, faute de majorité stable."
+            },
+            {
+              "date": "2021",
+              "fait": "Naftali Bennett et Yaïr Lapid écartent Nétanyahou avec une coalition de rotation, qui s'effondre un an plus tard."
+            },
+            {
+              "date": "2023",
+              "fait": "Attaque du Hamas du 7 octobre et guerre à Gaza ; Eisenkot entre brièvement au cabinet de guerre."
+            },
+            {
+              "date": "Octobre 2026",
+              "fait": "Législatives sans majorité ; Eisenkot chargé de former le gouvernement."
+            }
+          ],
+          "precedent": "En 2020, Nétanyahou avait déjà signé une rotation avec Benny Gantz, qui devait lui succéder au bout de 18 mois ; le gouvernement est tombé avant que Gantz ne prenne son tour. Cette fois, il propose de passer en second, ce qui montre qu'il est en position de faiblesse."
+        },
+        "pourquoi_maintenant": "Le délai légal pour former un gouvernement arrive à échéance dans environ une semaine. Eisenkot vient de signer des accords avec deux partis et se rapproche d'une majorité. Pour Nétanyahou, entrer dans la coalition est peut-être la dernière façon d'éviter l'opposition.",
+        "gagnants": [
+          "Gadi Eisenkot : il est en position de force et peut dicter ses conditions",
+          "Les petits partis charnières, très courtisés par les deux camps"
+        ],
+        "perdants": [
+          "Nétanyahou s'il est écarté : il perdrait la protection politique du pouvoir pendant ses procès",
+          "L'extrême droite religieuse, exclue d'un gouvernement Eisenkot"
+        ],
+        "liens": [
+          {
+            "sujet": "Guerre contre l'Iran",
+            "explication": "Un gouvernement Eisenkot pourrait être moins pressé que Nétanyahou de relancer le conflit avec Téhéran, qui pèse déjà sur le Golfe et le Yémen."
+          },
+          {
+            "sujet": "Palestine",
+            "explication": "Huit pays, dont la France, ont demandé samedi des élections palestiniennes début 2027 : l'avenir de Gaza dépendra aussi de qui gouverne Israël."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. En France, la position du futur gouvernement israélien sur Gaza et l'Iran influencera le prix du pétrole et le débat politique, très vif sur ce conflit.",
+        "a_retenir": "En Israël, gouverner demande 61 sièges : celui qui les réunit, et non celui qui arrive premier, devient Premier ministre."
+      },
+      "sources": [
+        {
+          "nom": "France 24",
+          "pays": "France",
+          "titre": "Israël : Netanyahu propose que son rival Eisenkot occupe le poste de Premier ministre en alternance",
+          "url": "https://www.france24.com/fr/moyen-orient/20261128-isra%C3%ABl-benjamin-netanyahu-propose-rival-gadi-eisenkot-occupe-poste-premier-ministre-alternance"
+        },
+        {
+          "nom": "The Guardian",
+          "pays": "Royaume-Uni",
+          "titre": "Eisenkot invite Nétanyahou à négocier après sa proposition de gouvernement d'union",
+          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+        },
+        {
+          "nom": "El País",
+          "pays": "Espagne",
+          "titre": "Nétanyahou propose qu'Eisenkot soit le prochain Premier ministre dans un exécutif tournant",
+          "url": "https://elpais.com/internacional/2026-11-28/netanyahu-propone-que-eisenkot-sea-el-proximo-primer-ministro-en-un-ejecutivo-rotatorio.html"
+        },
+        {
+          "nom": "The Hindu",
+          "pays": "Inde",
+          "titre": "Eisenkot et Nétanyahou se rencontrent le 29 novembre après l'offre de rotation",
+          "url": "https://www.thehindu.com/news/international/eisenkot-netanyahu-to-hold-coalition-talks-on-nov-29-after-rotating-pm-offer/article71755762.ece"
+        },
+        {
+          "nom": "Radio-Canada",
+          "pays": "Canada",
+          "titre": "Israël : Eisenkot accuse le parti de Nétanyahou de jouer la montre dans les négociations",
+          "url": "https://ici.radio-canada.ca/article/info/2303740/israel-eisenkot-accuse-likoud-faire-trainer-negociations"
+        },
+        {
+          "nom": "Courrier international",
+          "pays": "France",
+          "titre": "Nétanyahou, en passe d'être remplacé, pousse Trump à relancer la guerre contre l'Iran",
+          "url": "https://www.courrierinternational.com/article/analyse-netanyahou-en-passe-d-etre-remplace-pousse-trump-a-relancer-la-guerre-contre-l-iran_290635"
+        }
+      ]
+    },
+    {
+      "id": "houthis-riyad",
+      "titre": "Yémen : les Houthis visent Riyad, l'Arabie saoudite intercepte des missiles",
+      "faits": "L'Arabie saoudite dit avoir intercepté des missiles tirés du Yémen. Les Houthis, rebelles soutenus par l'Iran, affirment avoir visé l'aéroport de Riyad et des sites gaziers, alors que l'aviation saoudienne bombarde leurs zones depuis l'été.",
+      "pourquoi": "Des sites énergétiques saoudiens visés, c'est l'énergie mondiale qui tremble, alors qu'Ormuz est déjà sous blocus.",
+      "non_confirme": "Les Houthis revendiquent des frappes sur l'aéroport de Riyad et l'usine de Hawiyah ; Riyad parle seulement d'interceptions, et aucun dégât n'a été confirmé de façon indépendante.",
+      "regards": [
+        {
+          "media": "The Hindu (Inde)",
+          "angle": "Met en avant la réunion de sécurité entre l'Arabie saoudite, le Pakistan et la Turquie qui condamne les Houthis : l'Asie du Sud est directement concernée."
+        },
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Traite le Yémen comme un front de la guerre avec l'Iran, aux côtés d'un pétrolier en feu près d'Ormuz."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Le Yémen, pays le plus pauvre de la péninsule arabique, est déchiré par une guerre civile. Les Houthis, mouvement armé issu de la minorité zaydite (une branche du chiisme), tiennent la capitale Sanaa et le nord-ouest, le plus peuplé. En face, un gouvernement reconnu par l'ONU, soutenu par l'Arabie saoudite. Le pays borde le détroit de Bab el-Mandeb, passage obligé entre la mer Rouge et l'océan Indien.",
+        "racines": {
+          "origines": "Le Yémen n'a été unifié qu'en 1990, entre un Nord et un Sud aux histoires différentes. Les Houthis se sont révoltés dans les années 2000 contre un pouvoir qu'ils jugeaient corrompu et aligné sur Riyad. Leur prise de Sanaa en 2014 a provoqué l'intervention saoudienne, qui y voyait la main de l'Iran, son grand rival régional.",
+          "dates_cles": [
+            {
+              "date": "1990",
+              "fait": "Unification du Yémen du Nord et du Yémen du Sud."
+            },
+            {
+              "date": "2014",
+              "fait": "Les Houthis prennent la capitale Sanaa."
+            },
+            {
+              "date": "2015",
+              "fait": "L'Arabie saoudite lance une coalition militaire contre eux."
+            },
+            {
+              "date": "2019",
+              "fait": "Attaque contre les installations pétrolières saoudiennes d'Abqaïq, qui coupe un temps la moitié de la production du royaume."
+            },
+            {
+              "date": "2022",
+              "fait": "Trêve qui fait taire les combats pendant plusieurs années."
+            },
+            {
+              "date": "Été 2026",
+              "fait": "Reprise de la guerre civile, sur fond de guerre entre l'Iran et les États-Unis."
+            }
+          ],
+          "precedent": "En 2019, l'attaque d'Abqaïq avait fait bondir le prix du pétrole de près de 15 % en une journée. La différence aujourd'hui : le Golfe est déjà en guerre ouverte, avec le blocus américain des ports iraniens."
+        },
+        "pourquoi_maintenant": "La guerre entre l'Iran et les États-Unis a rouvert tous les fronts tenus par les alliés de Téhéran. Les Houthis répondent aux bombardements saoudiens en frappant l'Arabie là où ça fait mal : sa capitale et son énergie.",
+        "gagnants": [
+          "L'Iran : il fait pression sur Riyad sans s'exposer directement",
+          "Les producteurs d'énergie hors du Golfe (États-Unis, Norvège), dont le gaz et le pétrole deviennent plus recherchés"
+        ],
+        "perdants": [
+          "La population yéménite : des millions de personnes souffrent de la faim dans le nord, selon une ONG citée par l'AFP",
+          "L'Arabie saoudite, dont l'image de pays sûr pour les investisseurs est fragilisée",
+          "Les pays importateurs d'énergie, dont l'Europe"
+        ],
+        "liens": [
+          {
+            "sujet": "Piraterie au large de la Somalie",
+            "explication": "L'insécurité gagne tout le golfe d'Aden : un navire émirati a été détourné cette semaine (voir Défense)."
+          },
+          {
+            "sujet": "Iran",
+            "explication": "Le rial iranien s'effondre (voir Signaux faibles) : Téhéran est sous pression, ses alliés aussi."
+          }
+        ],
+        "pour_moi": "Les navires qui relient l'Europe à l'océan Indien passent par Bab el-Mandeb. Plus d'insécurité, c'est des détours par le cap de Bonne-Espérance, du fret plus cher et des produits importés plus chers à Mayotte, aux Comores et à Madagascar.",
+        "a_retenir": "Le Yémen n'est pas une guerre lointaine : il tient l'une des deux portes maritimes du commerce entre l'Europe et l'Asie."
+      },
+      "sources": [
+        {
+          "nom": "Reuters",
+          "pays": "Royaume-Uni (agence)",
+          "titre": "L'Arabie saoudite intercepte des missiles, les Houthis revendiquent des attaques contre l'aéroport de Riyad et des sites énergétiques",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5"
+        },
+        {
+          "nom": "AFP",
+          "pays": "France (agence)",
+          "titre": "La coalition anti-houthie annonce l'interception de missiles visant l'Arabie saoudite",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVEw5SE5fQW9XcmREWWJ3ZGNuUUo5N1BsLXBiZzlMN1A4WnFpWkhkcjc4eTItRG8yckdISms3S0RQNGlYOW5IUU9lY2xpLUtBYXNUTzYzU2xXZ2pQWmxlSTdHQ3p2akFSMHpDanlTcjRDMTlGRzk2blotODJuU1hOa3pVRnBHLTZvVm1yaEptczZyMG43dEt0R0ZkUnNZWmxjel9vMVFBbGFSVWxNcXVYYzBIdGtmRjdLR0NoVVR6YWYxRXhxbXNDNTFScGhQLUpPZmQwOHRvSTRIQQ?oc=5"
+        },
+        {
+          "nom": "The Hindu",
+          "pays": "Inde",
+          "titre": "L'Arabie saoudite et les Houthis échangent des frappes sur leurs capitales",
+          "url": "https://www.thehindu.com/news/international/saudi-arabia-houthis-trade-attacks-on-rival-capitals/article71753601.ece"
+        },
+        {
+          "nom": "The Hindu",
+          "pays": "Inde",
+          "titre": "Les pays de l'alliance de La Mecque condamnent les attaques houthies contre l'Arabie saoudite",
+          "url": "https://www.thehindu.com/news/international/makkah-alliance-countries-review-regional-security-situation-condemn-houthi-attacks-on-saudi-arabia/article71752547.ece"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Guerre avec l'Iran en direct : un pétrolier en feu près d'Ormuz, les combats continuent au Yémen",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss"
+        },
+        {
+          "nom": "AFP",
+          "pays": "France (agence)",
+          "titre": "Des millions de Yéménites souffrent de la faim dans le nord tenu par les Houthis, alerte une ONG",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNXZwZ3h2MER4N25ETkdQeGZkTDRzSG9OejhCUkNFeTlWb1NTZkRibHNkdkRQRnp1RDI1czY2NTBabG5rV2FyMnhZaDBwcGJCY2pfaWVNQmg5cnB2ZDZua211aG9WbVA1QkltWFdNRHBXSUhqckRlUGQ4TGVmdElzT0ZrQnBrVlgwNnJHU2wxM1VtUlZPSE1GMUMyc01BdFdLQzJoamFoeC16SGJ3Q29LakhObllGQm1xcEZWbEFlXzdZMHd5SzVzQThQNkRqMmZDY1ZVX3hsQmZwS3ZuVXd4VWJVYzg1Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "birmanie-frappes-mariage",
+      "titre": "Birmanie : l'armée bombarde un mariage, des dizaines de morts",
+      "faits": "Des frappes de l'armée birmane ont tué des dizaines de civils en quelques jours, dont une vingtaine samedi lors d'un mariage à Moe Bye. Une école et un marché ont aussi été touchés.",
+      "pourquoi": "Une semaine après sa condamnation pour génocide par la justice de l'ONU, la junte ne freine pas.",
+      "non_confirme": "Les bilans varient : environ 20 morts au mariage selon des témoins (AFP, The Hindu) ; au moins 30 dans l'école selon l'opposition (Reuters) ; plus de 60 au total selon l'AFP, au moins 30 selon The Guardian. L'armée n'a pas commenté.",
+      "regards": [
+        {
+          "media": "South China Morning Post (Hong Kong)",
+          "angle": "Analyse les effets diplomatiques du jugement pour génocide, qui gêne aussi l'opposition liée à Aung San Suu Kyi."
+        },
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Énumère les cibles civiles : mariage, école, monastère, marché et camp de déplacés."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "La Birmanie (ou Myanmar), 55 millions d'habitants, est coincée entre l'Inde et la Chine. Depuis le coup d'État de février 2021, l'armée affronte une coalition de milices ethniques et de groupes de résistance issus du mouvement démocratique. L'armée tient les villes mais a perdu de vastes zones rurales et frontalières ; elle compense par l'aviation, que la résistance ne peut pas contrer. Selon l'observatoire ACLED, plus de 100 000 personnes ont été tuées depuis 2021.",
+        "racines": {
+          "origines": "Ancienne colonie britannique, la Birmanie est un pays de plus de 130 groupes ethniques, dominé par la majorité bamar et bouddhiste. Depuis l'indépendance, l'armée se présente comme la garante de l'unité nationale et a gouverné presque sans interruption. Les minorités des périphéries (Shan, Kachin, Karen, Arakanais) se battent depuis des décennies pour leur autonomie.",
+          "dates_cles": [
+            {
+              "date": "1948",
+              "fait": "Indépendance ; les rébellions ethniques commencent presque aussitôt."
+            },
+            {
+              "date": "1962",
+              "fait": "Coup d'État du général Ne Win : début de cinquante ans de dictature militaire."
+            },
+            {
+              "date": "2015",
+              "fait": "Victoire électorale d'Aung San Suu Kyi, début d'une transition partielle."
+            },
+            {
+              "date": "2017",
+              "fait": "Opération militaire contre les Rohingyas ; plus de 700 000 fuient au Bangladesh."
+            },
+            {
+              "date": "2021",
+              "fait": "Nouveau coup d'État et début de la guerre civile actuelle."
+            },
+            {
+              "date": "Novembre 2026",
+              "fait": "La Cour internationale de justice juge que l'État birman a commis un génocide contre les Rohingyas."
+            }
+          ],
+          "precedent": "Le Soudan ou la Syrie ont montré qu'une armée qui tient le ciel peut tenir longtemps face à des rebelles, même isolée. La différence ici : la Chine, voisine et premier partenaire, soutient la junte tout en traitant avec certaines milices de la frontière."
+        },
+        "pourquoi_maintenant": "L'armée cherche à reprendre des zones perdues et à punir les populations accusées de soutenir la résistance. Moe Bye, à la limite des États Shan et Karenni, est une zone disputée où l'armée tient la ville et la résistance les villages.",
+        "gagnants": [
+          "La Chine, qui obtient l'accès aux ressources et à l'océan Indien auprès d'une junte dépendante",
+          "Les trafiquants (drogue, jade, escroqueries en ligne) qui prospèrent dans le chaos"
+        ],
+        "perdants": [
+          "Les civils, premières victimes des bombardements",
+          "Les Rohingyas, toujours apatrides et réfugiés",
+          "L'ASEAN, l'association des pays d'Asie du Sud-Est, impuissante à imposer une paix"
+        ],
+        "liens": [
+          {
+            "sujet": "Justice internationale",
+            "explication": "Comme pour Israël et Gaza, la CIJ juge les États mais ne dispose d'aucune police : l'application de ses décisions dépend des grandes puissances."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct en France ni à Mayotte. La Birmanie illustre toutefois la rivalité sino-indienne dans l'océan Indien, qui touche aussi notre région.",
+        "a_retenir": "En Birmanie, l'armée perd du terrain au sol mais garde le ciel, et ce sont les civils qui le paient."
+      },
+      "sources": [
+        {
+          "nom": "Libération",
+          "pays": "France",
+          "titre": "Birmanie : une frappe aérienne sur un lieu de réception de mariage fait au moins 20 morts",
+          "url": "https://www.liberation.fr/international/asie-pacifique/birmanie-une-frappe-aerienne-sur-un-lieu-de-reception-de-mariage-fait-au-moins-20-morts-20261128_JO2BG3HWP5CJ5GBMNZSFGAIGRE/"
+        },
+        {
+          "nom": "BBC",
+          "pays": "Royaume-Uni",
+          "titre": "Des dizaines de morts dans des frappes de l'armée birmane sur un mariage et une école",
+          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "nom": "The Guardian",
+          "pays": "Royaume-Uni",
+          "titre": "Des frappes de l'armée birmane sur un mariage et un marché font au moins 30 morts",
+          "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens"
+        },
+        {
+          "nom": "Reuters",
+          "pays": "Royaume-Uni (agence)",
+          "titre": "Une frappe de l'armée birmane sur une école de village fait au moins 30 morts, selon l'opposition",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYmRRZW52dkgyQ0k2dlltXzJ3S0FPWHFzYVJfWXFENmpfRlFHYnBBQ3dZbkRqbk1LQVktMjM4SENvdjVNWXVPWG02aXRpOG0zYnlTNHU4U1FuS0VlQmZpYU5INUNLSWVfeURJRzVWOUUzTGc3ZVM4WjBPTTJUY3c5MV9EaE1UWlNDSWpMQXl6MGFQSExDUFJXUGJFQnJlMDFjekFwaHVzTjJlTVNoOE95aXZZbmFucVRRLTFZbGp4dDNUOGFzYnV1NzRXOW9ZRm8?oc=5"
+        },
+        {
+          "nom": "AFP",
+          "pays": "France (agence)",
+          "titre": "Birmanie : plus d'une soixantaine de morts dans des bombardements de l'armée, un mariage touché",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWW4xREJLaTh0T21WbVUxNU9FOFI0Vy1lYVBSR2NsMlpNWFJwblpaTzFWeEhqNnRNcGVGT0tuQjFqMFAxa24za1IwNk5BNFdueVV3TUUydWtsM0JVU1RCNVlmdU95UjhsY0VVcHZ2RXY5VDJGSzEzZGxLSzlPa29KZU1OVnZjSmpyZVVDTjlTR09RWExicDRqWHB3N0FxTEdsdUMza2VNd3lkUkNNUGJkUFlTVzRPdW1CS2JOLVlfQXVjZU43RnMwRmlTYXpURHJlNzFBWUZobTBXWGlyX09qUi1Gc25qMkNCMWc?oc=5"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Des dizaines de morts dans une série de frappes aériennes en Birmanie",
+          "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss"
+        },
+        {
+          "nom": "South China Morning Post",
+          "pays": "Hong Kong",
+          "titre": "Le jugement pour génocide complique la tâche de Suu Kyi et de l'opposition birmane à l'étranger",
+          "url": "https://www.scmp.com/week-asia/politics/article/3376069/genocide-ruling-leaves-suu-kyi-and-myanmars-nug-tougher-pitch-abroad"
+        }
+      ]
+    },
+    {
+      "id": "malouines-petrole-tidm",
+      "titre": "Malouines : la justice internationale ne bloque pas le pétrole britannique",
+      "faits": "Le Tribunal international du droit de la mer refuse de suspendre un projet pétrolier britannico-israélien au large des Malouines, comme le demandait l'Argentine. Buenos Aires promet de continuer.",
+      "pourquoi": "Le pétrole rendrait les Malouines riches et autonomes, éloignant encore un retour à l'Argentine.",
+      "regards": [
+        {
+          "media": "The Guardian (Royaume-Uni)",
+          "angle": "Met en avant Londres, qui demande à l'Argentine de cesser sa « pression économique » sur les îles."
+        },
+        {
+          "media": "Deutsche Welle (Allemagne)",
+          "angle": "Insiste sur la détermination argentine à continuer le combat juridique."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Les Malouines (Falklands en anglais) sont un archipel de l'Atlantique Sud, à environ 500 km des côtes argentines, peuplé d'environ 3 500 habitants presque tous d'origine britannique. C'est un territoire britannique d'outre-mer que l'Argentine revendique sous le nom de Malvinas. Le Tribunal international du droit de la mer, basé à Hambourg, tranche les litiges sur l'usage des mers selon la convention de l'ONU de 1982. Il a ici refusé des « mesures conservatoires », c'est-à-dire un blocage en urgence, sans juger le fond.",
+        "racines": {
+          "origines": "Les îles ont été disputées entre France, Espagne, Royaume-Uni et Provinces-Unies du Río de la Plata (future Argentine). Les Britanniques s'y installent durablement en 1833, en expulsant la petite garnison argentine. Pour l'Argentine, c'est une spoliation coloniale ; pour Londres, ce sont les habitants qui décident, et ils ont voté à 99,8 % pour rester britanniques en 2013.",
+          "dates_cles": [
+            {
+              "date": "1833",
+              "fait": "Le Royaume-Uni prend le contrôle de l'archipel."
+            },
+            {
+              "date": "1965",
+              "fait": "L'ONU invite les deux pays à négocier, sans résultat."
+            },
+            {
+              "date": "1982",
+              "fait": "La junte argentine envahit les îles ; guerre de dix semaines, 649 Argentins et 255 Britanniques tués."
+            },
+            {
+              "date": "2010",
+              "fait": "Découverte d'importants gisements de pétrole au nord de l'archipel."
+            },
+            {
+              "date": "2013",
+              "fait": "Référendum : 99,8 % des habitants votent pour rester britanniques."
+            },
+            {
+              "date": "Septembre 2026",
+              "fait": "L'Argentine saisit le Tribunal du droit de la mer contre le projet pétrolier."
+            }
+          ],
+          "precedent": "En 1982, la junte argentine avait voulu régler la question par les armes et l'avait payé de sa chute. Aujourd'hui, Buenos Aires choisit le droit international, mais ce premier échec montre que le temps joue pour Londres."
+        },
+        "pourquoi_maintenant": "Le projet entre dans sa phase d'exploitation : une fois les plateformes installées, il sera très difficile de revenir en arrière. L'Argentine a donc tenté un blocage en urgence.",
+        "gagnants": [
+          "Les habitants des Malouines, qui pourraient tirer d'énormes revenus du pétrole",
+          "Les compagnies britanniques et israéliennes du projet",
+          "Le Royaume-Uni, conforté juridiquement"
+        ],
+        "perdants": [
+          "L'Argentine, dont la revendication perd du terrain",
+          "Les défenseurs de l'environnement, inquiets pour un écosystème marin riche et fragile"
+        ],
+        "liens": [
+          {
+            "sujet": "Territoires d'outre-mer",
+            "explication": "Comme les Malouines, Mayotte est un territoire européen éloigné revendiqué par un voisin (les Comores), avec une population qui a choisi par référendum de rester rattachée."
+          }
+        ],
+        "pour_moi": "Le parallèle avec Mayotte est direct : les Comores revendiquent l'île à l'ONU, tandis que les Mahorais ont voté pour rester français. Le droit international donne du poids au choix des habitants, mais aussi aux arguments de décolonisation : les deux dossiers se suivent de près.",
+        "a_retenir": "Aux Malouines, chaque baril extrait rend la revendication argentine plus difficile à faire valoir."
+      },
+      "sources": [
+        {
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "Projet pétrolier au large des îles Malouines : le Tribunal international du droit de la mer rejette la demande de blocage de l'Argentine",
+          "url": "https://www.lemonde.fr/international/article/2026/11/28/projet-petrolier-au-large-des-iles-malouines-le-tribunal-international-du-droit-de-la-mer-rejette-la-demande-de-blocage-de-l-argentine_6816110_3210.html"
+        },
+        {
+          "nom": "BBC",
+          "pays": "Royaume-Uni",
+          "titre": "La demande argentine de bloquer le forage pétrolier aux Malouines est rejetée",
+          "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "nom": "The Guardian",
+          "pays": "Royaume-Uni",
+          "titre": "L'Argentine échoue à bloquer le forage pétrolier au large des Malouines",
+          "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal"
+        },
+        {
+          "nom": "Deutsche Welle",
+          "pays": "Allemagne",
+          "titre": "L'Argentine perd sa demande de blocage du projet pétrolier des Malouines et promet de continuer",
+          "url": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "nom": "South China Morning Post",
+          "pays": "Hong Kong",
+          "titre": "Un tribunal international rejette la demande argentine de suspendre le projet pétrolier des Malouines",
+          "url": "https://www.scmp.com/news/world/americas/article/3376158/international-court-rejects-argentinas-bid-halt-falklands-oil-project"
+        }
+      ]
+    },
+    {
+      "id": "albanie-manifestations",
+      "titre": "Albanie : la rue réclame la démission d'Edi Rama, heurts à Tirana",
+      "faits": "À l'appel d'étudiants, des milliers d'Albanais ont réclamé à Tirana la démission du Premier ministre Edi Rama. Gaz lacrymogènes, canons à eau, bâtiments officiels attaqués : 35 blessés, selon le ministère de la Santé.",
+      "pourquoi": "Candidate à l'Union européenne, l'Albanie risque de voir son adhésion ralentie par cette crise.",
+      "non_confirme": "Al Jazeera diffuse les images d'un policier en feu ; les autres médias ne détaillent pas cet épisode. Les raisons précises de la colère étudiante sont peu expliquées dans les dépêches.",
+      "regards": [
+        {
+          "media": "Reuters (agence)",
+          "angle": "Souligne le rôle des étudiants, à la tête du mouvement."
+        },
+        {
+          "media": "Le Monde (France)",
+          "angle": "Met l'accent sur les violences contre les bâtiments officiels et le bilan des blessés."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "L'Albanie, 2,4 millions d'habitants, est un petit pays des Balkans au bord de l'Adriatique, membre de l'OTAN depuis 2009 et candidat officiel à l'Union européenne. Edi Rama, socialiste, ancien maire de Tirana et artiste peintre, la gouverne depuis 2013. Il a remporté un quatrième mandat en 2025 et a fait de l'adhésion européenne sa priorité.",
+        "racines": {
+          "origines": "L'Albanie a vécu jusqu'en 1991 sous l'une des dictatures communistes les plus fermées du monde, celle d'Enver Hoxha. La transition a été brutale : effondrement économique, émigration massive, corruption et poids des réseaux criminels. Depuis, la vie politique est très polarisée entre socialistes et démocrates, et les manifestations violentes sont fréquentes.",
+          "dates_cles": [
+            {
+              "date": "1944-1985",
+              "fait": "Dictature d'Enver Hoxha, qui isole totalement le pays."
+            },
+            {
+              "date": "1991",
+              "fait": "Fin du régime communiste et premières élections pluralistes."
+            },
+            {
+              "date": "1997",
+              "fait": "Faillite de pyramides financières : quasi-guerre civile, environ 2 000 morts."
+            },
+            {
+              "date": "2009",
+              "fait": "Entrée dans l'OTAN."
+            },
+            {
+              "date": "2013",
+              "fait": "Edi Rama devient Premier ministre."
+            },
+            {
+              "date": "2025",
+              "fait": "Rama remporte un quatrième mandat."
+            }
+          ],
+          "precedent": "En 2011, une manifestation contre le gouvernement de Sali Berisha avait fait quatre morts à Tirana. La crise s'était calmée par les urnes, mais sans régler le problème de fond : la défiance envers les dirigeants."
+        },
+        "pourquoi_maintenant": "Le mouvement, porté par les étudiants, dure depuis plusieurs jours et se durcit. Après plus de treize ans au pouvoir, Rama concentre la frustration d'une jeunesse qui émigre massivement faute de perspectives.",
+        "gagnants": [
+          "L'opposition, qui espère profiter de la colère",
+          "Les puissances qui veulent ralentir l'élargissement de l'UE dans les Balkans"
+        ],
+        "perdants": [
+          "Edi Rama, dont l'image de réformateur pro-européen s'abîme",
+          "L'Union européenne, qui comptait sur l'Albanie comme bon élève de l'élargissement"
+        ],
+        "liens": [
+          {
+            "sujet": "Élargissement de l'UE",
+            "explication": "Avec la Géorgie, où des dizaines de milliers de personnes ont aussi manifesté samedi pour l'Europe, l'Albanie montre que la porte européenne reste un enjeu de rue."
+          }
+        ],
+        "pour_moi": "Peu d'effet direct en France ou à Mayotte. Mais l'Albanie est liée à l'Europe par l'émigration, le tourisme et un accord migratoire avec l'Italie : son instabilité concerne l'UE.",
+        "a_retenir": "En Albanie, l'Europe est un horizon partagé, mais la colère vise un pouvoir jugé usé."
+      },
+      "sources": [
+        {
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "En Albanie, des milliers de personnes manifestent contre le pouvoir ; de nouveaux heurts avec la police à Tirana",
+          "url": "https://www.lemonde.fr/international/article/2026/11/28/en-albanie-des-milliers-de-personnes-manifestent-contre-le-pouvoir-de-nouveaux-heurts-avec-la-police-a-tirana_6816115_3210.html"
+        },
+        {
+          "nom": "Reuters",
+          "pays": "Royaume-Uni (agence)",
+          "titre": "Une manifestation étudiante contre le gouvernement tourne à la violence en Albanie",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWR1RkhnZFQ4bkwtc0RrcGR1aE9Vbjd4LW1DMFNYN2RDbk81a3lkZ3lLWnl3d05BV2RLQjAtc1JwOTBoS09iVTA2RG1RR1RFczZVOFcyOFdHaTZsTkhCSW94SnNuQkFpcC1TbEhJMzFma2k0X2dad3FQZ1NaT3BRNkF3Q296Tm96SVU0?oc=5"
+        },
+        {
+          "nom": "AP",
+          "pays": "États-Unis (agence)",
+          "titre": "Heurts dans la capitale albanaise, les manifestants réclament la démission du Premier ministre Edi Rama",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcEhWdmg3Qk02QTJudW5iazY2X21peHNBNG5rTWw5NjJtR29pQVNPVDJ1NVBmOGFkc0hxRmRvVUNVQlFKWWZqLUx3TkFPM1dXczk0b2xWSm9WMmtpQXdBaTFHNklRQVlNa1NacmRJWGF3dmxGTlhpUmdsT3RDdTFVaWJrWGtmdS1pTTZmQ0c1UUJQRkR0RWVVcTVmaw?oc=5"
+        },
+        {
+          "nom": "Deutsche Welle",
+          "pays": "Allemagne",
+          "titre": "Albanie : affrontements lors d'une manifestation antigouvernementale à Tirana",
+          "url": "https://www.dw.com/en/albania-clashes-erupt-at-anti-government-protest-in-tirana/a-80086581?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Un policier en feu lors des manifestations en Albanie",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "economie": [
+    {
+      "id": "faillite-united-fidelity",
+      "titre": "États-Unis : la plus grosse faillite bancaire depuis deux ans",
+      "faits": "Les régulateurs américains ont fermé United Fidelity Bank (Indiana), incapable de rembourser ses déposants. First Citizens reprend ses dépôts.",
+      "pourquoi": "Pas une crise, mais un rappel : les banques régionales américaines restent fragiles.",
+      "sources": [
+        {
+          "nom": "Reuters",
+          "pays": "Royaume-Uni (agence)",
+          "titre": "United Fidelity Bank fermée, plus grosse faillite bancaire américaine en deux ans ; First Citizens rachète les actifs",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaTNrOUM2bGxPN1JCeFAyRWhrUlJoQWN3TThQTERfMGp5ZGRXNTRWR3paSlp0NHludEZZN3ZrV0hSeFYtcUNCQlFTSlFPbWVZYTNSdUpDbzYtUXQ4OXFEdFhxeG80THotOF80X0lPNmlyRGhzVnhBMWMwZkU1WXNKa2VJOV9SZUlHUTh0WEJTdUdWNVl3czFab2h0UWV6dGVyMjNYLVdjOWZDNzZuYlJ6YjE3VF9sODRyQk5ndlJNem5xeW5SM3loRV9pcmFDYm9OUFg4R29MS0pIcTZRcURZajE5UVVQdmpP?oc=5"
+        },
+        {
+          "nom": "AP",
+          "pays": "États-Unis (agence)",
+          "titre": "United Fidelity Bank saisie, plus grosse faillite bancaire américaine depuis 2024",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2pZYW5SNHFKVlA5a2d4Zk43aUlWZjQ3OXN3YTV3bUxLRy1iT3NfYlRVN3dKZkM2aC0yR1lqRVZCTGdsbXpSQ1lvRk92LWRRWTFqM1JkSy0zSmJtZ0dPNGFuQzBYNFdZc3hKeWdISlhCcXdoNDRfbDZaOGxQLXdRUUdSQ2pLdEE?oc=5"
+        },
+        {
+          "nom": "South China Morning Post",
+          "pays": "Hong Kong",
+          "titre": "United Fidelity Bank saisie, plus grosse faillite bancaire américaine depuis 2024",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376157/united-fidelity-bank-seized-biggest-us-bank-failure-2024"
+        }
+      ]
+    },
+    {
+      "id": "binance-quitte-europe",
+      "titre": "Cryptomonnaies : Binance quitte l'Europe et se tourne vers le Bhoutan",
+      "faits": "Sans l'agrément européen désormais obligatoire, Binance, première plateforme mondiale de cryptomonnaies, quittera l'UE le 31 décembre. Elle prépare un centre asiatique au Bhoutan.",
+      "pourquoi": "L'Europe impose ses règles même au géant du secteur, quitte à le voir partir.",
+      "sources": [
+        {
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "Binance, géant mondial des cryptomonnaies, prépare sa sortie de l'Europe, faute de visa des régulateurs",
+          "url": "https://www.lemonde.fr/economie/article/2026/11/28/binance-geant-mondial-des-cryptomonnaies-prepare-sa-sortie-de-l-europe-faute-de-visa-des-regulateurs_6816107_3234.html"
+        },
+        {
+          "nom": "Reuters",
+          "pays": "Royaume-Uni (agence)",
+          "titre": "Binance obtient un accord préliminaire pour établir un centre asiatique au Bhoutan",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWWZxQTQ5dlVzQ3VsckhtaVRSSnlKNHgtYl9Ha0F3N2pLNUNwaV82QzBGdjNHY0dMeEV4UnJUNFUzbGdpaDJvVGFYckw3SnpUZ291VEpCN1FybkFTSDFjNUdNVEozMFFZOWcwQzM1N3VKR0VVaHZHeGtuaGVzMHA0UV9YZ2d3SnlyanlZVk5aaDhFYlk3dzFUTXZ3T0k3UzllQ3YxdkZZOFhNbkhYM2s5Q25xMUU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "openai-apple-proces",
+      "titre": "OpenAI et Apple, partenaires devenus rivaux, s'attaquent en justice",
+      "faits": "OpenAI accuse Apple de lui avoir volé des secrets industriels via un ancien salarié. Apple avait déjà porté plainte contre OpenAI : les deux se disputent les objets connectés.",
+      "pourquoi": "L'intelligence artificielle se joue sur nos appareils : qui contrôle l'appareil contrôle l'utilisateur.",
+      "sources": [
+        {
+          "nom": "BBC",
+          "pays": "Royaume-Uni",
+          "titre": "OpenAI contre-attaque en justice contre Apple pour vol présumé de secrets industriels",
+          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "OpenAI accuse Apple de vol de secrets et de pressions sur ses fournisseurs",
+          "url": "https://www.lemonde.fr/economie/article/2026/11/27/openai-accuse-apple-de-vol-de-secrets-et-de-pressions-sur-ses-fournisseurs_6815936_3234.html"
+        },
+        {
+          "nom": "Euronews",
+          "pays": "Europe",
+          "titre": "OpenAI et Apple s'accusent mutuellement de vol de secrets industriels",
+          "url": "https://www.euronews.com/2026/11/28/openai-and-apple-accuse-each-other-of-committing-trade-secret-theft-openai-countersues"
+        }
+      ]
+    }
+  ],
+  "defense": [
+    {
+      "id": "piraterie-somalie-emirats",
+      "titre": "Océan Indien : un cargo émirati détourné au large de la Somalie",
+      "faits": "Des hommes armés se sont emparés d'un cargo émirati dans le golfe d'Aden. Au moins 16 attaques depuis avril : la piraterie somalienne n'avait pas été aussi active depuis 2013.",
+      "pourquoi": "Une route maritime vitale pour l'Europe et l'océan Indien redevient dangereuse.",
+      "non_confirme": "Les récits divergent : l'AP parle d'un détournement au large de la Somalie, The Hindu de pirates somaliens ayant pris le navire depuis le Yémen ; Reuters, citant l'agence maritime britannique, rapporte que des hommes armés ont quitté un navire au large du Yémen, équipage sain et sauf, sans qu'on sache s'il s'agit du même bateau.",
+      "comprendre": {
+        "cest_quoi": "Entre 2008 et 2012, les pirates somaliens ont attaqué des centaines de navires dans le golfe d'Aden et l'océan Indien, jusqu'aux Seychelles. L'Union européenne a alors lancé l'opération navale Atalanta, à laquelle la France participe, et les armateurs ont embarqué des gardes armés. La piraterie avait presque disparu.",
+        "pourquoi_maintenant": "Les marines occidentales sont mobilisées par la guerre avec l'Iran et le Yémen, et laissent moins de navires pour surveiller la zone. Les pirates profitent de ce vide.",
+        "gagnants": [
+          "Les réseaux criminels somaliens, qui vivent des rançons"
+        ],
+        "perdants": [
+          "Les armateurs et leurs équipages",
+          "Les pays de l'océan Indien, dont l'approvisionnement coûte plus cher"
+        ],
+        "liens": [
+          {
+            "sujet": "Yémen",
+            "explication": "La guerre au Yémen, de l'autre côté du golfe d'Aden, crée une zone d'insécurité continue."
+          }
+        ],
+        "pour_moi": "Mayotte, les Comores et Madagascar dépendent du transport maritime pour presque tout. Plus de piraterie, c'est des assurances et du fret plus chers, donc des prix plus élevés dans les magasins.",
+        "a_retenir": "Quand les marines regardent ailleurs, la piraterie revient."
+      },
+      "sources": [
+        {
+          "nom": "AP",
+          "pays": "États-Unis (agence)",
+          "titre": "Des hommes armés détournent un cargo émirati au large de la Somalie, sur fond de tensions diplomatiques",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMl9sTjJOSms0eXJ2WG9rQzNHRW1kME9JclV6N3gyWF9vcF9mZ1ItYmhEZFRmcXlUWEdpSnJyZmlpb3VmeGd6R3FQbjRxWHpGMEVDakQxZnlnQTBkM0lrdHVvQW51bUJGRElSOFhld2lXS2JzaWJLTFIwa2czZFFlRXRRWDM?oc=5"
+        },
+        {
+          "nom": "The Hindu",
+          "pays": "Inde",
+          "titre": "Des pirates somaliens détournent un navire émirati depuis le Yémen, selon des responsables de la sécurité",
+          "url": "https://www.thehindu.com/news/international/somali-pirates-hijack-uae-ship-from-yemen-say-security-officials/article71755549.ece"
+        },
+        {
+          "nom": "Reuters",
+          "pays": "Royaume-Uni (agence)",
+          "titre": "Des hommes armés quittent un navire au large du Yémen, l'équipage est sain et sauf, selon une agence britannique",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmJza0RDY1R0YmlvRDBuNkxHYkRHc012MDVlS0stTzcwTVZuNGpTZ3dHZFI4UlFXekZlek1VbE1rYTV2OXhJRUdkLWZDa0dUX0NxNWVUb3FCY3dBSlc0T1Y5d0NHdjhmeXVvSTA4Sk1EamlUaTdYMXJoMHRNWm5TQXJTcWYxRi1qTy1mNzk5NkxQNlhyTTlsYzJNVExXNHBoamlfNTVGbXlkbWwwTkZYcFVpOWVRdXJZZEE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-restriction-medias",
+      "titre": "Ukraine : Kiev restreint les informations sur les dégâts des frappes russes",
+      "faits": "Un décret de Volodymyr Zelensky limite la publication de détails sur les dégâts des frappes russes contre les infrastructures. Kiev estime que ces informations aident Moscou à viser.",
+      "pourquoi": "Protéger le pays ou informer : un dilemme pour un candidat à l'UE.",
+      "regards": [
+        {
+          "media": "Süddeutsche Zeitung (Allemagne)",
+          "angle": "Parle sans détour d'une « extension de la censure »."
+        },
+        {
+          "media": "Le Monde (France)",
+          "angle": "Reprend l'argument sécuritaire du gouvernement ukrainien."
+        }
+      ],
+      "sources": [
+        {
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "En direct, guerre en Ukraine : le gouvernement ukrainien veut restreindre les informations sur l'impact des frappes russes",
+          "url": "https://www.lemonde.fr/international/live/2026/11/28/en-direct-guerre-en-ukraine-les-dernieres-informations_6814183_3210.html"
+        },
+        {
+          "nom": "Deutsche Welle",
+          "pays": "Allemagne",
+          "titre": "Sous les frappes russes, l'Ukraine restreint les informations sur leurs effets",
+          "url": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "nom": "Süddeutsche Zeitung",
+          "pays": "Allemagne",
+          "titre": "Guerre en Ukraine : Zelensky étend la censure, plus de reportages sur les dégâts aux infrastructures critiques",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kritik-selenskij-zensur-kiew-klitschko-verletzte-li.3585810"
+        }
+      ]
+    },
+    {
+      "id": "piratage-us-air-force",
+      "titre": "Des pirates informatiques entrés dans le cloud de l'armée de l'air américaine",
+      "faits": "Des pirates ont pénétré le système informatique en nuage de l'US Air Force, sans atteindre ses parties critiques. Au Royaume-Uni, le ministère des retraites a aussi été piraté.",
+      "pourquoi": "Pour une armée moderne, une faille numérique peut coûter autant qu'une défaite.",
+      "non_confirme": "Euronews rapporte que l'armée américaine a d'abord nié tout problème sur sa plateforme. L'auteur de l'attaque n'a pas été identifié.",
+      "sources": [
+        {
+          "nom": "AP",
+          "pays": "États-Unis (agence)",
+          "titre": "Des pirates sont entrés dans le système cloud de l'armée de l'air, sans toucher les parties critiques",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXFOcWQyc1dkZHZHeDd3WHh3TlFkRlc4RjFCdnhfUU8xM2FGR21wcGcwbTRza0F4ZF9PVHhsc3hFa0lMc3FoWlIzY0EzcHlacUEtWVFHcGFnUUJNOFMxb0xSV09ZSnJIdFdYMEdLN2ZQT1lMNXV2d2M0X1VfanFGNF8tSnJtVmRqOFdxUVhBNVg3MFFndlNmWkhmZkM?oc=5"
+        },
+        {
+          "nom": "The Hindu",
+          "pays": "Inde",
+          "titre": "Des pirates dans le système cloud de l'US Air Force, sans atteinte aux parties critiques",
+          "url": "https://www.thehindu.com/news/international/hackers-got-into-us-air-force-cloud-computing-system-but-critical-parts-not-impacted-report/article71755763.ece"
+        },
+        {
+          "nom": "Euronews",
+          "pays": "Europe",
+          "titre": "L'armée américaine a nié tout problème sur sa plateforme informatique après l'annonce d'un piratage",
+          "url": "https://www.euronews.com/2026/11/28/us-military-denied-any-issues-with-computing-platform-after-hack-reported"
+        }
+      ]
+    }
+  ],
+  "signaux_faibles": [
+    {
+      "id": "rial-iranien-record",
+      "titre": "Iran : le rial au plus bas, près de 3 millions pour un dollar",
+      "faits": "La monnaie iranienne frôle les 3 millions de rials pour un dollar, un record, sous l'effet de l'inflation et des sanctions.",
+      "pourquoi": "Une monnaie qui s'effondre appauvrit les Iraniens et peut nourrir la contestation.",
+      "non_confirme": "Information rapportée par Reuters seulement dans notre collecte ; le taux exact varie selon les bureaux de change.",
+      "sources": [
+        {
+          "nom": "Reuters",
+          "pays": "Royaume-Uni (agence)",
+          "titre": "Le rial iranien au plus bas, près de 3 millions pour un dollar, sous l'effet de l'inflation et des sanctions",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "iran-starlink",
+      "titre": "L'Iran aurait utilisé Starlink contre les forces américaines",
+      "faits": "Selon le Washington Post, l'Iran aurait utilisé Starlink, l'internet par satellite d'Elon Musk, lors d'attaques contre les forces américaines.",
+      "pourquoi": "Une technologie privée peut servir les deux camps d'une guerre.",
+      "non_confirme": "Une seule enquête d'origine (Washington Post), reprise par The Hindu et le South China Morning Post. SpaceX et Téhéran n'ont pas confirmé.",
+      "sources": [
+        {
+          "nom": "South China Morning Post",
+          "pays": "Hong Kong",
+          "titre": "L'Iran a utilisé le Starlink de Musk dans des attaques contre les forces américaines, selon un rapport",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says"
+        },
+        {
+          "nom": "The Hindu",
+          "pays": "Inde",
+          "titre": "L'Iran a utilisé Starlink dans des attaques contre les forces américaines, selon un rapport",
+          "url": "https://www.thehindu.com/news/international/iran-used-starlink-in-attacks-on-us-forces-report/article71756732.ece"
+        }
+      ]
+    }
+  ],
+  "a_surveiller": [
+    {
+      "quand": "Aujourd'hui, dim. 29 nov.",
+      "evenement": "Législatives anticipées en Espagne",
+      "enjeu": "Une victoire de la droite avec Vox ferait entrer l'extrême droite au gouvernement pour la première fois depuis Franco."
+    },
+    {
+      "quand": "D'ici le 7 déc. environ",
+      "evenement": "Fin du délai pour former un gouvernement en Israël",
+      "enjeu": "Eisenkot doit réunir 61 députés, avec ou sans Nétanyahou."
+    }
+  ]
+}
