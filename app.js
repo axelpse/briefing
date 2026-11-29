@@ -905,6 +905,129 @@ async function revisionOrtho() {
   lancerSerie("Révisions orthographe", shuffle(items).slice(0, 15), "#/ortho", { xp: 5, raison: "révision" });
 }
 
+/* ---------- Météo (Open-Meteo, gratuit et sans clé) ---------- */
+
+const METEO_KEY = "briefing-lieu";
+const LIEU_DEFAUT = { lat: -12.78, lon: 45.23, nom: "Mamoudzou (Mayotte)", defaut: true };
+const lieu = () => JSON.parse(localStorage.getItem(METEO_KEY) || "null") || LIEU_DEFAUT;
+
+const WMO = {
+  0: ["☀️", "Ciel dégagé"], 1: ["🌤️", "Plutôt dégagé"], 2: ["⛅", "Partiellement nuageux"], 3: ["☁️", "Couvert"],
+  45: ["🌫️", "Brouillard"], 48: ["🌫️", "Brouillard givrant"], 51: ["🌦️", "Bruine légère"], 53: ["🌦️", "Bruine"], 55: ["🌧️", "Bruine forte"],
+  61: ["🌦️", "Pluie faible"], 63: ["🌧️", "Pluie"], 65: ["🌧️", "Forte pluie"], 66: ["🌧️", "Pluie verglaçante"], 67: ["🌧️", "Pluie verglaçante"],
+  71: ["🌨️", "Neige faible"], 73: ["🌨️", "Neige"], 75: ["❄️", "Forte neige"], 77: ["🌨️", "Grains de neige"],
+  80: ["🌦️", "Averses"], 81: ["🌧️", "Averses"], 82: ["⛈️", "Fortes averses"], 85: ["🌨️", "Averses de neige"], 86: ["❄️", "Averses de neige"],
+  95: ["⛈️", "Orage"], 96: ["⛈️", "Orage avec grêle"], 99: ["⛈️", "Orage violent avec grêle"],
+};
+const wmo = (c, jour = 1) => {
+  const [ico, txt] = WMO[c] || ["🌡️", "—"];
+  return [!jour && (c === 0 || c === 1) ? "🌙" : ico, txt];
+};
+const heure = (iso) => iso.slice(11, 16).replace(":", " h ").replace(/^0/, "");
+
+async function getMeteo(l) {
+  const u =
+    `https://api.open-meteo.com/v1/forecast?latitude=${l.lat}&longitude=${l.lon}&timezone=auto&forecast_days=7` +
+    "&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m,wind_gusts_10m,is_day,precipitation" +
+    "&hourly=temperature_2m,weather_code,precipitation_probability,is_day" +
+    "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,uv_index_max,sunrise,sunset,wind_gusts_10m_max";
+  const key = "meteo:" + u;
+  const c = JSON.parse(sessionStorage.getItem(key) || "null");
+  if (c && Date.now() - c.t < 15 * 60e3) return c.d;
+  const r = await fetch(u);
+  if (!r.ok) throw new Error("météo " + r.status);
+  const d = await r.json();
+  sessionStorage.setItem(key, JSON.stringify({ t: Date.now(), d }));
+  return d;
+}
+
+async function getMer(l) {
+  try {
+    const r = await fetch(`https://marine-api.open-meteo.com/v1/marine?latitude=${l.lat}&longitude=${l.lon}&timezone=auto&current=wave_height,sea_surface_temperature`);
+    if (!r.ok) return null;
+    const d = await r.json();
+    return d.current && d.current.wave_height != null ? d.current : null;
+  } catch (e) {
+    return null;
+  }
+}
+
+function localiser() {
+  return new Promise((ok) => {
+    if (!navigator.geolocation) return ok(null);
+    navigator.geolocation.getCurrentPosition(
+      async (p) => {
+        const l = { lat: +p.coords.latitude.toFixed(3), lon: +p.coords.longitude.toFixed(3), nom: "Ma position" };
+        try {
+          const r = await fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${l.lat}&longitude=${l.lon}&localityLanguage=fr`);
+          const g = await r.json();
+          l.nom = [g.city || g.locality, g.principalSubdivision].filter(Boolean).join(", ") || l.nom;
+        } catch (e) {}
+        localStorage.setItem(METEO_KEY, JSON.stringify(l));
+        ok(l);
+      },
+      () => ok(null),
+      { timeout: 10000, maximumAge: 30 * 60e3 }
+    );
+  });
+}
+
+async function viewMeteo(relocaliser) {
+  let l = lieu();
+  app.innerHTML = `<a class="back" href="#/">← Accueil</a><p class="loading">Chargement de la météo…</p>`;
+  if (l.defaut || relocaliser) l = (await localiser()) || l;
+  let d, mer;
+  try {
+    [d, mer] = await Promise.all([getMeteo(l), getMer(l)]);
+  } catch (e) {
+    app.innerHTML = `<a class="back" href="#/">← Accueil</a><p class="empty">Météo indisponible pour le moment. Vérifie ta connexion.</p>`;
+    return;
+  }
+  const c = d.current, j = d.daily, h = d.hourly;
+  const [ico, txt] = wmo(c.weather_code, c.is_day);
+  const maintenant = c.time.slice(0, 13);
+  const i0 = Math.max(0, h.time.findIndex((t) => t.slice(0, 13) === maintenant));
+  const heures = h.time.slice(i0, i0 + 24).map((t, k) => {
+    const i = i0 + k;
+    return `<div class="hr"><small>${k ? t.slice(11, 13) + " h" : "Maint."}</small><span>${wmo(h.weather_code[i], h.is_day[i])[0]}</span><b>${Math.round(h.temperature_2m[i])}°</b>${
+      h.precipitation_probability[i] >= 20 ? `<small class="rain">💧${h.precipitation_probability[i]} %</small>` : `<small>&nbsp;</small>`
+    }</div>`;
+  });
+  const jours = j.time.map((t, i) => {
+    const nom = i === 0 ? "Aujourd'hui" : cap(new Date(t + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "long" }));
+    return `<div class="dayrow"><span class="dn">${nom}</span><span class="di">${wmo(j.weather_code[i])[0]}</span><span class="dp">${
+      j.precipitation_probability_max[i] >= 20 ? "💧" + j.precipitation_probability_max[i] + " %" : ""
+    }</span><span class="dt"><span class="tmin">${Math.round(j.temperature_2m_min[i])}°</span> <b>${Math.round(j.temperature_2m_max[i])}°</b></span></div>`;
+  });
+  const uv = j.uv_index_max[0];
+  const uvTxt = uv >= 11 ? "extrême" : uv >= 8 ? "très fort" : uv >= 6 ? "fort" : uv >= 3 ? "modéré" : "faible";
+  app.innerHTML = `
+    <a class="back" href="#/">← Accueil</a>
+    <section class="wx-now">
+      <p class="wx-place">📍 ${esc(l.nom)}</p>
+      <div class="wx-big"><span>${ico}</span><b>${Math.round(c.temperature_2m)}°</b></div>
+      <p class="wx-txt">${esc(txt)} · ressenti ${Math.round(c.apparent_temperature)}°</p>
+      <p class="meta">Min ${Math.round(j.temperature_2m_min[0])}° · Max ${Math.round(j.temperature_2m_max[0])}°</p>
+    </section>
+    <div class="hours">${heures.join("")}</div>
+    <div class="figures wx">
+      <div class="figure"><b>💨 ${Math.round(c.wind_speed_10m)}</b><span>km/h de vent, rafales ${Math.round(c.wind_gusts_10m)} km/h</span></div>
+      <div class="figure"><b>💧 ${c.relative_humidity_2m} %</b><span>d'humidité · pluie aujourd'hui ${j.precipitation_sum[0]} mm</span></div>
+      <div class="figure"><b>🔆 ${Math.round(uv)}</b><span>indice UV max : ${uvTxt}${uv >= 6 ? ", protège-toi" : ""}</span></div>
+      <div class="figure"><b>🌅 ${heure(j.sunrise[0])}</b><span>lever · coucher ${heure(j.sunset[0])}</span></div>
+      ${
+        mer
+          ? `<div class="figure"><b>🌊 ${mer.wave_height.toFixed(1)} m</b><span>de houle${mer.sea_surface_temperature != null ? ` · mer à ${Math.round(mer.sea_surface_temperature)}°` : ""}</span></div>`
+          : ""
+      }
+    </div>
+    <section class="block"><h2>📅 Les 7 prochains jours</h2>${jours.join("")}</section>
+    <button class="done ghost" id="relocal">📍 Mettre à jour ma position</button>
+    <p class="footer">Données Open-Meteo, mises à jour toutes les 15 minutes. Pour les alertes cyclone officielles, consulte Météo-France Mayotte et la préfecture.</p>`;
+  document.getElementById("relocal").onclick = () => viewMeteo(true);
+  window.scrollTo(0, 0);
+}
+
 /* ---------- Accueil ---------- */
 
 async function viewHome() {
@@ -938,6 +1061,7 @@ async function viewHome() {
     <p class="dateline">${esc(cap(new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" })))}</p>
     <h1>Bonjour Axel</h1>
     ${carteJoueur()}
+    <a class="wx-tile" href="#/meteo" id="wxTile"><span class="wx-ico">🌤️</span><span><b>Météo</b><small>${esc(lieu().nom)}</small></span><span class="wx-t"></span></a>
     <div class="tiles">
       <a class="tile t-brief" href="#/briefing">
         <span class="tico">📰</span>
@@ -971,12 +1095,24 @@ async function viewHome() {
       </a>
     </div>`;
   window.scrollTo(0, 0);
+  try {
+    const l = lieu();
+    const d = await getMeteo(l);
+    const [ico, txt] = wmo(d.current.weather_code, d.current.is_day);
+    const t = document.getElementById("wxTile");
+    if (t) {
+      t.querySelector(".wx-ico").textContent = ico;
+      t.querySelector("small").textContent = `${l.nom} · ${txt}`;
+      t.querySelector(".wx-t").innerHTML = `<b>${Math.round(d.current.temperature_2m)}°</b><small>${Math.round(d.daily.temperature_2m_min[0])}° / ${Math.round(d.daily.temperature_2m_max[0])}°</small>`;
+    }
+  } catch (e) {}
 }
 
 async function route() {
   const parts = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
   try {
     if (parts[0] === "archives") return await viewArchives();
+    if (parts[0] === "meteo") return await viewMeteo();
     if (parts[0] === "ortho" && parts[1] === "regle") return await viewRegleOrtho(parts[2]);
     if (parts[0] === "ortho" && parts[1] === "exercice") return await exerciceOrtho(parts[2], parts[3]);
     if (parts[0] === "ortho" && parts[1] === "revision") return await revisionOrtho();
