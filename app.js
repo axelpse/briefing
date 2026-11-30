@@ -261,7 +261,7 @@ const BADGES = {
   m1: ["🧭", "Les bases acquises"], m2: ["🛢️", "Maître des ressources"], m3: ["🏛️", "Connaisseur des puissances"],
   m4: ["💶", "Décrypteur de l'argent"], m5: ["🛡️", "Stratège de la défense"], m6: ["🌊", "Expert de l'océan Indien"],
   serie7: ["🔥", "7 jours d'affilée"], serie30: ["☄️", "30 jours d'affilée"], sansfaute: ["🎯", "Un quiz sans faute"],
-  pays5: ["🧳", "5 pays explorés"], ortho1: ["✍️", "Toutes les séries d'une règle"], gram1: ["🧩", "Toutes les séries d'une notion de grammaire"], rheto1: ["🎤", "Toutes les séries d'une technique de rhétorique"], revision50: ["🔁", "50 révisions réussies"],
+  pays5: ["🧳", "5 pays explorés"], ortho1: ["✍️", "Toutes les séries d'une règle"], gram1: ["🧩", "Toutes les séries d'une notion de grammaire"], ia1: ["🤖", "Toutes les séries d'une leçon sur l'IA"], rheto1: ["🎤", "Toutes les séries d'une technique de rhétorique"], revision50: ["🔁", "50 révisions réussies"],
 };
 const jeu = () => JSON.parse(localStorage.getItem(JEU_KEY) || '{"xp":0,"jours":[],"badges":[],"revok":0,"pays":[]}');
 const saveJeu = (j) => localStorage.setItem(JEU_KEY, JSON.stringify(j));
@@ -1005,6 +1005,11 @@ const MODULES = {
     unite: "notion", enCours: "Notion en cours", vues: "Notions déjà vues", badge: "gram1",
     intro: "En parallèle de l'orthographe : une nouvelle notion le mardi, le jeudi et le samedi pour reconnaître la nature et la fonction des mots. Exercices sans limite, et les anciennes notions reviennent en rappel.",
   },
+  ia: {
+    id: "ia", dir: "ia/lecons", key: "briefing-ia", titre: "Comprendre l'IA", ico: "🤖",
+    unite: "leçon", enCours: "Leçon en cours", vues: "Leçons déjà vues", badge: "ia1",
+    intro: "Du macro au micro : la techno, les ressources, les acteurs, puis les usages et les subtilités. Une leçon courte le mercredi et le dimanche, exercices sans limite et rappels des leçons précédentes.",
+  },
   rheto: {
     id: "rheto", dir: "rhetorique/fiches", key: "briefing-rheto", titre: "Rhétorique", ico: "🎤",
     unite: "technique", enCours: "Technique de la semaine", vues: "Techniques déjà vues", badge: "rheto1",
@@ -1475,6 +1480,11 @@ async function viewHome() {
     gram = (await getJSON("grammaire/regles/index.json")).regles[0];
     gramAFaire = !Object.keys(modEtat(MODULES.gram).fait).some((k) => k.startsWith(gram.id + ":"));
   } catch (e) {}
+  let ia = null, iaAFaire = false;
+  try {
+    ia = (await getJSON("ia/lecons/index.json")).regles[0];
+    iaAFaire = !Object.keys(modEtat(MODULES.ia).fait).some((k) => k.startsWith(ia.id + ":"));
+  } catch (e) {}
   let rheto = null, rhetoAFaire = false;
   try {
     rheto = (await getJSON("rhetorique/fiches/index.json")).regles[0];
@@ -1523,6 +1533,12 @@ async function viewHome() {
         <span class="ttitle">Rhétorique${rhetoAFaire ? ' <em class="new">À faire</em>' : ""}</span>
         <span class="tsub">${rheto ? "Cette semaine : " + esc(rheto.titre) : "L'art de convaincre et de repérer les manipulations."}</span>
         <span class="tmeta">Une technique par semaine${dues("rheto:").length ? ` · <b>${dues("rheto:").length} à réviser</b>` : ""}</span>
+      </a>
+      <a class="tile t-ia" href="#/ia">
+        <span class="tico">🤖</span>
+        <span class="ttitle">Comprendre l'IA${iaAFaire ? ' <em class="new">À faire</em>' : ""}</span>
+        <span class="tsub">${ia ? "En ce moment : " + esc(ia.titre) : "Comment ça marche, qui la contrôle, comment bien s'en servir."}</span>
+        <span class="tmeta">Mercredi et dimanche${dues("ia:").length ? ` · <b>${dues("ia:").length} à réviser</b>` : ""}</span>
       </a>
       <a class="tile t-arch" href="#/archives">
         <span class="tico">🗂️</span>

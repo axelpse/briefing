@@ -1,0 +1,282 @@
+{
+ "id": "ia-cest-quoi",
+ "titre": "L'IA, c'est quoi ?",
+ "bloc": "Comprendre la techno",
+ "debut": "2026-11-30",
+ "accroche": "Il y a quatre ans jour pour jour, le 30 novembre 2022, sortait ChatGPT. Mais « IA » veut dire beaucoup de choses : le correcteur de ton téléphone, la reconnaissance faciale, un chatbot… Commençons par mettre de l'ordre.",
+ "regle": [
+  {
+   "titre": "📌 C'est quoi ?",
+   "texte": "L'intelligence artificielle (IA), c'est l'ensemble des techniques qui permettent à une machine de faire des tâches qui demandent normalement de l'intelligence humaine : reconnaître un visage, traduire, répondre à une question, jouer aux échecs.\n\nLe terme date de 1956, lors d'une conférence de chercheurs américains à Dartmouth.\n\nL'IA n'est pas un « cerveau » qui pense : ce sont des programmes et des calculs statistiques, souvent très puissants."
+  },
+  {
+   "titre": "🪆 Les poupées russes",
+   "texte": "Imagine des poupées russes, de la plus grande à la plus petite.\n\nL'IA : la grande famille, qui inclut aussi de vieux programmes à règles écrites à la main (« si le joueur fait ça, alors fais ça »).\n\nL'apprentissage automatique (machine learning) : au lieu d'écrire les règles, on montre des milliers d'exemples à la machine et elle trouve les règles toute seule. C'est ainsi que fonctionne le filtre anti-spam de ta messagerie.\n\nL'apprentissage profond (deep learning) : une forme d'apprentissage automatique qui utilise des « réseaux de neurones » à très nombreuses couches. C'est lui qui a tout changé depuis 2012.\n\nL'IA générative : des modèles d'apprentissage profond qui CRÉENT du contenu nouveau (texte, image, son, vidéo). ChatGPT, Claude, Mistral, Gemini ou Midjourney en font partie."
+  },
+  {
+   "titre": "💡 À retenir",
+   "texte": "Deux grandes familles d'usages :\n\nL'IA qui CLASSE ou PRÉDIT : ce mail est-il un spam ? Cette radio montre-t-elle une tumeur ? Quel film vas-tu aimer ? Elle est là depuis longtemps, souvent invisible.\n\nL'IA qui GÉNÈRE : elle produit un texte, une image ou une voix. C'est elle qui fait parler d'elle depuis 2022.\n\nToutes les deux apprennent à partir de données. Pas de données, pas d'IA : c'est pour ça que les données sont devenues une ressource stratégique."
+  },
+  {
+   "titre": "⚠️ Les idées reçues",
+   "texte": "« L'IA comprend ce qu'elle dit. » Non : elle manipule des probabilités sur des mots ou des pixels. Elle peut être très convaincante tout en se trompant.\n\n« L'IA, c'est récent. » Non : la recherche date des années 1950. Ce qui est récent, c'est sa puissance et son accès grand public.\n\n« L'IA, c'est un robot. » Non : la plupart des IA n'ont pas de corps, ce sont des programmes qui tournent dans des centres de données.\n\nOn parle parfois d'« IA générale » : une IA aussi polyvalente qu'un humain. Elle n'existe pas encore, et les experts ne sont d'accord ni sur sa date d'arrivée ni sur sa possibilité."
+  }
+ ],
+ "exemples": [
+  {
+   "bon": "Le filtre anti-spam de ta messagerie",
+   "pourquoi": "Apprentissage automatique qui classe : il a appris à partir de millions de mails marqués spam ou non."
+  },
+  {
+   "bon": "La reconnaissance de ton visage pour déverrouiller ton iPhone",
+   "pourquoi": "Apprentissage profond qui reconnaît une image."
+  },
+  {
+   "bon": "Demander à un chatbot de résumer un article",
+   "pourquoi": "IA générative : elle produit un texte nouveau."
+  }
+ ],
+ "exercices": [
+  {
+   "jour": 1,
+   "titre": "Les définitions",
+   "items": [
+    {
+     "consigne": "Vrai ou faux ?",
+     "phrase": "L'IA est un programme qui pense et comprend comme un humain.",
+     "choix": [
+      "Vrai",
+      "Faux"
+     ],
+     "reponse": 1,
+     "explication": "Non : l'IA repose sur des calculs statistiques. Elle peut imiter la compréhension sans comprendre comme nous."
+    },
+    {
+     "phrase": "Le terme « intelligence artificielle » est apparu…",
+     "choix": [
+      "En 1956",
+      "En 2012",
+      "En 2022"
+     ],
+     "reponse": 0,
+     "explication": "En 1956, lors de la conférence de Dartmouth aux États-Unis."
+    },
+    {
+     "phrase": "ChatGPT a été rendu public en…",
+     "choix": [
+      "Novembre 2022",
+      "Janvier 2020",
+      "Mars 2024"
+     ],
+     "reponse": 0,
+     "explication": "Le 30 novembre 2022 : il y a exactement quatre ans."
+    },
+    {
+     "phrase": "Quelle est la plus grande « poupée russe » ?",
+     "choix": [
+      "L'IA",
+      "L'apprentissage profond",
+      "L'IA générative"
+     ],
+     "reponse": 0,
+     "explication": "L'IA est la grande famille qui contient toutes les autres."
+    },
+    {
+     "consigne": "Vrai ou faux ?",
+     "phrase": "La plupart des IA ont un corps de robot.",
+     "choix": [
+      "Vrai",
+      "Faux"
+     ],
+     "reponse": 1,
+     "explication": "Non : ce sont surtout des programmes qui tournent dans des centres de données."
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "titre": "Les poupées russes",
+   "items": [
+    {
+     "phrase": "Au lieu d'écrire les règles à la main, on montre des milliers d'exemples à la machine. C'est…",
+     "choix": [
+      "L'apprentissage automatique",
+      "Un programme à règles fixes",
+      "Un robot"
+     ],
+     "reponse": 0,
+     "explication": "C'est le principe de l'apprentissage automatique (machine learning)."
+    },
+    {
+     "phrase": "L'apprentissage profond utilise…",
+     "choix": [
+      "Des réseaux de neurones à nombreuses couches",
+      "Un vrai cerveau humain",
+      "Uniquement des règles écrites à la main"
+     ],
+     "reponse": 0,
+     "explication": "Des réseaux de neurones artificiels, inspirés de très loin du cerveau, avec beaucoup de couches."
+    },
+    {
+     "phrase": "Quelle IA CRÉE un contenu nouveau ?",
+     "choix": [
+      "L'IA générative",
+      "Le filtre anti-spam",
+      "Un programme d'échecs des années 1990"
+     ],
+     "reponse": 0,
+     "explication": "L'IA générative produit texte, image, son ou vidéo."
+    },
+    {
+     "consigne": "Vrai ou faux ?",
+     "phrase": "L'IA générative est une forme d'apprentissage profond.",
+     "choix": [
+      "Vrai",
+      "Faux"
+     ],
+     "reponse": 0,
+     "explication": "Oui : c'est la plus petite poupée, à l'intérieur de l'apprentissage profond."
+    },
+    {
+     "phrase": "Un vieux jeu vidéo où l'ennemi suit des règles écrites par les programmeurs, c'est de l'IA ?",
+     "choix": [
+      "Oui, au sens large, mais pas de l'apprentissage automatique",
+      "Non, pas du tout",
+      "Oui, c'est de l'IA générative"
+     ],
+     "reponse": 0,
+     "explication": "C'est de l'IA « à règles », la plus ancienne. Elle n'apprend pas à partir d'exemples."
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "titre": "Classer ou générer ?",
+   "items": [
+    {
+     "consigne": "Quelle famille ?",
+     "phrase": "Une banque détecte une fraude sur ta carte.",
+     "choix": [
+      "IA qui classe ou prédit",
+      "IA qui génère"
+     ],
+     "reponse": 0,
+     "explication": "Elle classe la transaction : normale ou suspecte."
+    },
+    {
+     "consigne": "Quelle famille ?",
+     "phrase": "Un outil crée une image à partir d'une phrase.",
+     "choix": [
+      "IA qui classe ou prédit",
+      "IA qui génère"
+     ],
+     "reponse": 1,
+     "explication": "Il produit une image nouvelle : IA générative."
+    },
+    {
+     "consigne": "Quelle famille ?",
+     "phrase": "Netflix te propose un film.",
+     "choix": [
+      "IA qui classe ou prédit",
+      "IA qui génère"
+     ],
+     "reponse": 0,
+     "explication": "Il prédit ce que tu vas aimer."
+    },
+    {
+     "consigne": "Quelle famille ?",
+     "phrase": "Un chatbot rédige un courrier pour toi.",
+     "choix": [
+      "IA qui classe ou prédit",
+      "IA qui génère"
+     ],
+     "reponse": 1,
+     "explication": "Il produit un texte nouveau."
+    },
+    {
+     "consigne": "Quelle famille ?",
+     "phrase": "Météo-France utilise l'IA pour mieux prévoir la trajectoire d'un cyclone.",
+     "choix": [
+      "IA qui classe ou prédit",
+      "IA qui génère"
+     ],
+     "reponse": 0,
+     "explication": "Elle prédit à partir de données passées."
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "titre": "Bilan et idées reçues",
+   "items": [
+    {
+     "consigne": "Vrai ou faux ?",
+     "phrase": "Sans données, pas d'IA moderne.",
+     "choix": [
+      "Vrai",
+      "Faux"
+     ],
+     "reponse": 0,
+     "explication": "Vrai : l'apprentissage automatique apprend à partir d'exemples. Les données sont devenues une ressource stratégique."
+    },
+    {
+     "consigne": "Vrai ou faux ?",
+     "phrase": "Une IA qui répond avec assurance a forcément raison.",
+     "choix": [
+      "Vrai",
+      "Faux"
+     ],
+     "reponse": 1,
+     "explication": "Faux : elle peut être très convaincante et se tromper complètement. On le verra dans la leçon sur les hallucinations."
+    },
+    {
+     "phrase": "L'« IA générale », aussi polyvalente qu'un humain…",
+     "choix": [
+      "N'existe pas encore",
+      "Existe depuis ChatGPT",
+      "Existe depuis 1956"
+     ],
+     "reponse": 0,
+     "explication": "Elle n'existe pas encore, et son arrivée fait débat chez les experts."
+    },
+    {
+     "phrase": "Le déverrouillage de l'iPhone par le visage repose sur…",
+     "choix": [
+      "L'apprentissage profond",
+      "Un programme à règles écrites à la main",
+      "L'IA générative"
+     ],
+     "reponse": 0,
+     "explication": "Un réseau de neurones reconnaît ton visage."
+    },
+    {
+     "phrase": "Pourquoi l'IA a-t-elle explosé ces dernières années alors qu'elle existe depuis 1956 ?",
+     "choix": [
+      "Plus de données, des puces plus puissantes et de meilleures méthodes",
+      "Parce qu'on a découvert comment fabriquer un cerveau",
+      "Parce qu'Internet a été inventé en 2022"
+     ],
+     "reponse": 0,
+     "explication": "Données massives, puissance de calcul (les puces) et apprentissage profond : c'est la combinaison des trois."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "nom": "CNIL",
+   "titre": "Intelligence artificielle : de quoi parle-t-on ?",
+   "url": "https://www.cnil.fr/fr/intelligence-artificielle/intelligence-artificielle-de-quoi-parle-t-on"
+  },
+  {
+   "nom": "Le Monde",
+   "titre": "Rubrique Intelligence artificielle",
+   "url": "https://www.lemonde.fr/intelligence-artificielle/"
+  },
+  {
+   "nom": "Inria",
+   "titre": "Intelligence artificielle",
+   "url": "https://www.inria.fr/fr/intelligence-artificielle"
+  }
+ ]
+}

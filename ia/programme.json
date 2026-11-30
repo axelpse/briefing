@@ -1,0 +1,156 @@
+{
+  "description": "Parcours IA validé par Axel le 30 novembre 2026 : du macro au micro (techno, ressources, acteurs, usages, subtilités). 2 leçons par semaine, le mercredi et le dimanche. Leçons courtes, une idée chacune, 4 séries de 5 questions.",
+  "a_la_demande": [],
+  "regles": [
+    {
+      "id": "ia-cest-quoi",
+      "titre": "L'IA, c'est quoi ? (IA, apprentissage automatique, IA générative)",
+      "bloc": "Comprendre la techno"
+    },
+    {
+      "id": "ia-histoire",
+      "titre": "De Turing à ChatGPT : une brève histoire",
+      "bloc": "Comprendre la techno"
+    },
+    {
+      "id": "ia-apprendre",
+      "titre": "Comment une machine « apprend » : données, entraînement, modèle",
+      "bloc": "Comprendre la techno"
+    },
+    {
+      "id": "ia-neurones",
+      "titre": "Les réseaux de neurones, expliqués simplement",
+      "bloc": "Comprendre la techno"
+    },
+    {
+      "id": "ia-llm",
+      "titre": "Les grands modèles de langage : prédire le mot suivant",
+      "bloc": "Comprendre la techno"
+    },
+    {
+      "id": "ia-entrainement",
+      "titre": "Comment on entraîne et on « éduque » un modèle",
+      "bloc": "Comprendre la techno"
+    },
+    {
+      "id": "ia-multimodal",
+      "titre": "Images, voix, vidéo : les autres IA génératives",
+      "bloc": "Comprendre la techno"
+    },
+    {
+      "id": "ia-puces",
+      "titre": "Les puces : Nvidia, TSMC et Taïwan",
+      "bloc": "Les ressources"
+    },
+    {
+      "id": "ia-datacenters",
+      "titre": "Les data centers et l'électricité",
+      "bloc": "Les ressources"
+    },
+    {
+      "id": "ia-environnement",
+      "titre": "Eau, métaux : l'empreinte environnementale",
+      "bloc": "Les ressources"
+    },
+    {
+      "id": "ia-donnees",
+      "titre": "Les données : d'où viennent-elles ? (et le droit d'auteur)",
+      "bloc": "Les ressources"
+    },
+    {
+      "id": "ia-couts",
+      "titre": "Combien coûte une IA, et qui paie ?",
+      "bloc": "Les ressources"
+    },
+    {
+      "id": "ia-usa",
+      "titre": "Les géants américains",
+      "bloc": "Les acteurs et la géopolitique"
+    },
+    {
+      "id": "ia-chine",
+      "titre": "La Chine et la guerre des puces",
+      "bloc": "Les acteurs et la géopolitique"
+    },
+    {
+      "id": "ia-europe",
+      "titre": "L'Europe : Mistral et l'AI Act",
+      "bloc": "Les acteurs et la géopolitique"
+    },
+    {
+      "id": "ia-open-ferme",
+      "titre": "Modèles ouverts ou fermés",
+      "bloc": "Les acteurs et la géopolitique"
+    },
+    {
+      "id": "ia-defense",
+      "titre": "IA, défense et renseignement",
+      "bloc": "Les acteurs et la géopolitique"
+    },
+    {
+      "id": "ia-emploi",
+      "titre": "IA et emploi : qui gagne, qui perd ?",
+      "bloc": "Les acteurs et la géopolitique"
+    },
+    {
+      "id": "ia-forces-limites",
+      "titre": "Ce que l'IA fait bien, et ce qu'elle fait mal",
+      "bloc": "Les usages"
+    },
+    {
+      "id": "ia-prompt",
+      "titre": "Bien formuler une demande (le « prompt »)",
+      "bloc": "Les usages"
+    },
+    {
+      "id": "ia-quotidien",
+      "titre": "Résumer, traduire, rédiger au quotidien",
+      "bloc": "Les usages"
+    },
+    {
+      "id": "ia-recherche",
+      "titre": "Chercher une info avec l'IA, et la vérifier",
+      "bloc": "Les usages"
+    },
+    {
+      "id": "ia-agents",
+      "titre": "Les agents : quand l'IA agit à ta place",
+      "bloc": "Les usages"
+    },
+    {
+      "id": "ia-creation",
+      "titre": "Créer des images et des documents",
+      "bloc": "Les usages"
+    },
+    {
+      "id": "ia-hallucinations",
+      "titre": "Les hallucinations : pourquoi l'IA invente",
+      "bloc": "Les subtilités"
+    },
+    {
+      "id": "ia-biais",
+      "titre": "Les biais",
+      "bloc": "Les subtilités"
+    },
+    {
+      "id": "ia-confidentialite",
+      "titre": "Confidentialité : ce qu'il ne faut pas lui confier",
+      "bloc": "Les subtilités"
+    },
+    {
+      "id": "ia-deepfakes",
+      "titre": "Repérer un deepfake ou un texte généré",
+      "bloc": "Les subtilités"
+    },
+    {
+      "id": "ia-contexte",
+      "titre": "Mémoire, contexte, « tokens » : les limites cachées",
+      "bloc": "Les subtilités"
+    },
+    {
+      "id": "ia-esprit-critique",
+      "titre": "Apprendre avec l'IA sans perdre son esprit critique",
+      "bloc": "Les subtilités"
+    }
+  ]
+}

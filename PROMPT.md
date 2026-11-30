@@ -303,3 +303,24 @@ n'a pas déjà été publiée aujourd'hui : mets `debut` à la date du jour dans
    la géopolitique ou Mayotte. Une seule réponse défendable : relis chaque question.
 3. Ajoute la notion **en tête** de `grammaire/regles/index.json` (`id`, `titre`, `debut`), valide le JSON, commit
    « Grammaire : TITRE » et pousse sur main. Ajoute-la à ton résumé final.
+
+# Mercredi et dimanche : la leçon IA
+
+Parcours « Comprendre l'IA » validé par Axel : du macro au micro (techno, ressources, acteurs, usages, subtilités).
+
+**Uniquement si on est mercredi ou dimanche (heure de Mayotte) et que la leçon la plus récente** (`ia/lecons/index.json`,
+première entrée) **n'a pas déjà été publiée aujourd'hui**, rédige la leçon suivante.
+
+1. Prends le premier élément de `a_la_demande` dans `ia/programme.json`, sinon la première entrée de `regles` qui n'est pas
+   encore dans `ia/lecons/index.json`.
+2. Rédige `ia/lecons/ID.json` **sur le modèle exact de `ia/lecons/ia-cest-quoi.json`** : `accroche`, `regle` en 4 cartes
+   courtes (📌 C'est quoi ?, une carte d'explication concrète avec une image parlante, 💡 À retenir, ⚠️ Les idées reçues),
+   3 `exemples` tirés de la vie quotidienne, 4 séries × 5 questions (`consigne` facultative, 2 ou 3 `choix`, `reponse`,
+   `explication`), la dernière série en bilan qui réinvestit les leçons précédentes. **Une seule idée par leçon**, sans jargon
+   non expliqué. Fais le lien avec la géopolitique, l'économie, la France ou Mayotte quand c'est pertinent.
+   - Chiffres et faits : **vérifie-les sur des sources fiables et récentes** (rapports de l'AIE, Stanford AI Index, CNIL,
+     Commission européenne, presse de référence) et date-les (« en 2025 »). Le domaine bouge vite : pas de chiffre de mémoire.
+   - Reste neutre sur les entreprises (y compris Anthropic) : présente les faits, les forces et les critiques de chacune.
+   - `sources` : 2 ou 3 liens fiables.
+3. Ajoute la leçon **en tête** de `ia/lecons/index.json` (`id`, `titre`, `debut`), valide le JSON, commit « IA : TITRE » et
+   pousse sur main. Ajoute-la à ton résumé final.
