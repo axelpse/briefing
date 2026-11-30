@@ -1,5 +1,5 @@
 {
-  "description": "Une nouvelle règle le lundi, le mercredi et le vendredi, avec 7 séries de 5 phrases toutes débloquées. La tâche du matin prend la première règle pas encore écrite, sauf demande d'Axel dans a_la_demande.",
+  "description": "Une nouvelle règle le lundi, le mercredi et le vendredi, avec 7 séries de 5 phrases toutes débloquées. La tâche du matin prend la première règle pas encore écrite, sauf demande d'Axel dans a_la_demande. Les règles de type « grammaire » (bloc demandé par Axel le 30 novembre) apprennent à reconnaître les natures et fonctions des mots : elles servent de base aux règles d'accord qui suivent.",
   "a_la_demande": [],
   "regles": [
     {
@@ -9,6 +9,66 @@
     {
       "id": "pp-avoir",
       "titre": "Accord du participe passé avec avoir"
+    },
+    {
+      "id": "g-natures",
+      "titre": "Les natures de mots : la carte d'identité de chaque mot",
+      "type": "grammaire"
+    },
+    {
+      "id": "g-nom-determinant",
+      "titre": "Le nom et le déterminant",
+      "type": "grammaire"
+    },
+    {
+      "id": "g-adjectif",
+      "titre": "L'adjectif : épithète ou attribut ?",
+      "type": "grammaire"
+    },
+    {
+      "id": "g-verbe",
+      "titre": "Le verbe : infinitif, conjugué, participe, auxiliaire",
+      "type": "grammaire"
+    },
+    {
+      "id": "g-pronoms",
+      "titre": "Les pronoms : qui remplace qui ?",
+      "type": "grammaire"
+    },
+    {
+      "id": "g-invariables",
+      "titre": "Les mots invariables : adverbe, préposition, conjonction",
+      "type": "grammaire"
+    },
+    {
+      "id": "g-groupe-nominal",
+      "titre": "Le groupe nominal et ses expansions",
+      "type": "grammaire"
+    },
+    {
+      "id": "g-sujet",
+      "titre": "Trouver le vrai sujet du verbe",
+      "type": "grammaire"
+    },
+    {
+      "id": "g-cod-coi",
+      "titre": "COD et COI : la clé de l'accord avec avoir",
+      "type": "grammaire"
+    },
+    {
+      "id": "g-attribut",
+      "titre": "L'attribut du sujet",
+      "type": "grammaire"
+    },
+    {
+      "id": "g-complements-circ",
+      "titre": "Les compléments circonstanciels",
+      "type": "grammaire"
+    },
+    {
+      "id": "g-propositions",
+      "titre": "La phrase complexe : principale, subordonnée, relative",
+      "type": "grammaire"
     },
     {
       "id": "pp-pronominaux",

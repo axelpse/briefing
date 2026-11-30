@@ -230,6 +230,12 @@ libre illimité, et l'app glisse automatiquement 2 phrases de rappel des règles
 
 1. Prends le premier élément de `a_la_demande` dans `orthographe/programme.json`, sinon la première règle de `regles` qui n'a pas
    encore de fichier dans `orthographe/regles/`.
+   **Règles de grammaire** (`"type": "grammaire"` dans le programme) : Axel ne sait pas encore bien reconnaître les natures et
+   fonctions des mots. Même format, mais les 4 cartes deviennent 📌 C'est quoi ?, 🔍 Comment le reconnaître (tests concrets :
+   remplacer, déplacer, supprimer, poser la question « qui/quoi ? »), 💡 L'astuce, ⚠️ Les pièges. Les questions demandent
+   d'identifier un mot ou groupe écrit en MAJUSCULES dans la phrase (`consigne` : « Quelle est la nature du mot en majuscules ? »,
+   « Quelle est la fonction du groupe en majuscules ? »…), et montrent à quoi ça sert pour l'orthographe (ex. le COD placé
+   avant pour l'accord avec avoir). Recopie aussi `"type": "grammaire"` dans le fichier de la règle.
 2. Rédige `orthographe/regles/ID.json` **sur le modèle exact de `orthographe/regles/pp-etre.json`** :
    - `debut` : la date du jour ; `accroche` : la faute typique, sous forme de question.
    - `regle` : 4 cartes (📌 La règle, 🔍 Ce qu'on confond souvent, 💡 L'astuce pour ne plus se tromper, ⚠️ Les pièges),
