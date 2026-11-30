@@ -261,7 +261,7 @@ const BADGES = {
   m1: ["🧭", "Les bases acquises"], m2: ["🛢️", "Maître des ressources"], m3: ["🏛️", "Connaisseur des puissances"],
   m4: ["💶", "Décrypteur de l'argent"], m5: ["🛡️", "Stratège de la défense"], m6: ["🌊", "Expert de l'océan Indien"],
   serie7: ["🔥", "7 jours d'affilée"], serie30: ["☄️", "30 jours d'affilée"], sansfaute: ["🎯", "Un quiz sans faute"],
-  pays5: ["🧳", "5 pays explorés"], ortho1: ["✍️", "Toutes les séries d'une règle"], rheto1: ["🎤", "Toutes les séries d'une technique de rhétorique"], revision50: ["🔁", "50 révisions réussies"],
+  pays5: ["🧳", "5 pays explorés"], ortho1: ["✍️", "Toutes les séries d'une règle"], gram1: ["🧩", "Toutes les séries d'une notion de grammaire"], rheto1: ["🎤", "Toutes les séries d'une technique de rhétorique"], revision50: ["🔁", "50 révisions réussies"],
 };
 const jeu = () => JSON.parse(localStorage.getItem(JEU_KEY) || '{"xp":0,"jours":[],"badges":[],"revok":0,"pays":[]}');
 const saveJeu = (j) => localStorage.setItem(JEU_KEY, JSON.stringify(j));
@@ -996,9 +996,14 @@ async function serieGeo(prefix = "geo", dossier = "apprendre/lecons", retour = "
 
 const MODULES = {
   ortho: {
-    id: "ortho", dir: "orthographe/regles", key: "briefing-ortho", titre: "Orthographe et grammaire", ico: "✍️",
+    id: "ortho", dir: "orthographe/regles", key: "briefing-ortho", titre: "Orthographe", ico: "✍️",
     unite: "règle", enCours: "Règle en cours", vues: "Règles déjà vues", badge: "ortho1",
     intro: "Une nouvelle règle le lundi, le mercredi et le vendredi. Exercices et entraînement sans limite, et les anciennes règles reviennent en rappel pour bien s'ancrer.",
+  },
+  gram: {
+    id: "gram", dir: "grammaire/regles", key: "briefing-gram", titre: "Grammaire", ico: "🧩",
+    unite: "notion", enCours: "Notion en cours", vues: "Notions déjà vues", badge: "gram1",
+    intro: "En parallèle de l'orthographe : une nouvelle notion le mardi, le jeudi et le samedi pour reconnaître la nature et la fonction des mots. Exercices sans limite, et les anciennes notions reviennent en rappel.",
   },
   rheto: {
     id: "rheto", dir: "rhetorique/fiches", key: "briefing-rheto", titre: "Rhétorique", ico: "🎤",
@@ -1465,6 +1470,11 @@ async function viewHome() {
     const fait = orthoEtat().fait;
     orthoAFaire = !Object.keys(fait).some((k) => k.startsWith(regleSem.id + ":"));
   } catch (e) {}
+  let gram = null, gramAFaire = false;
+  try {
+    gram = (await getJSON("grammaire/regles/index.json")).regles[0];
+    gramAFaire = !Object.keys(modEtat(MODULES.gram).fait).some((k) => k.startsWith(gram.id + ":"));
+  } catch (e) {}
   let rheto = null, rhetoAFaire = false;
   try {
     rheto = (await getJSON("rhetorique/fiches/index.json")).regles[0];
@@ -1498,9 +1508,15 @@ async function viewHome() {
       </a>
       <a class="tile t-ortho" href="#/ortho">
         <span class="tico">✍️</span>
-        <span class="ttitle">Orthographe et grammaire${orthoAFaire ? ' <em class="new">À faire</em>' : ""}</span>
+        <span class="ttitle">Orthographe${orthoAFaire ? ' <em class="new">À faire</em>' : ""}</span>
         <span class="tsub">${regleSem ? "En ce moment : " + esc(regleSem.titre) : "Une nouvelle règle lundi, mercredi et vendredi."}</span>
         <span class="tmeta">Nouvelle règle lun · mer · ven${dues("ortho:").length ? ` · <b>${dues("ortho:").length} à réviser</b>` : ""}</span>
+      </a>
+      <a class="tile t-gram" href="#/gram">
+        <span class="tico">🧩</span>
+        <span class="ttitle">Grammaire${gramAFaire ? ' <em class="new">À faire</em>' : ""}</span>
+        <span class="tsub">${gram ? "En ce moment : " + esc(gram.titre) : "Reconnaître la nature et la fonction des mots."}</span>
+        <span class="tmeta">Nouvelle notion mar · jeu · sam${dues("gram:").length ? ` · <b>${dues("gram:").length} à réviser</b>` : ""}</span>
       </a>
       <a class="tile t-rheto" href="#/rheto">
         <span class="tico">🎤</span>

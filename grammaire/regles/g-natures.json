@@ -1,0 +1,468 @@
+{
+ "id": "g-natures",
+ "titre": "Les natures de mots : la carte d'identité de chaque mot",
+ "debut": "2026-11-30",
+ "accroche": "Nom, adjectif, pronom, adverbe… Chaque mot a une « nature », comme une carte d'identité qui ne change pas. La connaître, c'est savoir comment il s'accorde, et donc ne plus faire de fautes.",
+ "regle": [
+  {
+   "titre": "📌 C'est quoi ?",
+   "texte": "La nature d'un mot, c'est sa catégorie : ce qu'il est, comme dans le dictionnaire. Elle ne change pas selon la phrase. Il y a 8 grandes natures.\n\nCinq sont variables (elles changent de forme) : le NOM (pays, frontière, Mayotte), le DÉTERMINANT qui l'annonce (le, une, ces, mon, quelques), l'ADJECTIF qui le décrit (grand, économique, fragile), le PRONOM qui le remplace (il, elle, nous, celui-ci, qui), et le VERBE qui dit l'action ou l'état (voter, être, décider).\n\nTrois sont invariables (jamais d'accord) : l'ADVERBE qui précise un verbe, un adjectif ou un autre adverbe (très, vite, hier, ne… pas), la PRÉPOSITION qui relie un mot à un complément (à, de, pour, sans, avec, dans), et la CONJONCTION qui relie des mots ou des phrases (mais, ou, et, donc, or, ni, car ; que, quand, parce que, si)."
+  },
+  {
+   "titre": "🔍 Comment le reconnaître ?",
+   "texte": "Des tests simples, sans jargon.\n\nNOM : tu peux mettre « le », « la » ou « un » devant (la crise, un accord).\n\nADJECTIF : tu peux mettre « très » devant, et il se rapporte à un nom (une crise très grave).\n\nVERBE : il se conjugue. Change le temps : « il vote » → « il votait », « il votera ».\n\nPRONOM : il remplace un nom déjà cité. « Le ministre parle. IL annonce… » → il = le ministre.\n\nADVERBE : tu peux le supprimer ou le déplacer, et il ne s'accorde jamais (« Elles parlent VITE », jamais « vites »).\n\nDÉTERMINANT : il est toujours collé devant un nom (CES pays, LEUR armée)."
+  },
+  {
+   "titre": "💡 L'astuce",
+   "texte": "Un même mot peut changer de nature selon la phrase : c'est son rôle qui compte.\n\n« LE pays » : déterminant (devant un nom). « Je LE vois » : pronom (devant un verbe, il remplace quelque chose).\n\n« Le DÎNER est servi » : nom. « Nous allons DÎNER » : verbe.\n\n« Il parle FORT » : adverbe (invariable). « Un vent FORT » : adjectif (il s'accorde : des vents forts).\n\nRègle d'or : regarde le mot d'à côté. Devant un nom → plutôt déterminant ou adjectif. Devant un verbe conjugué → plutôt pronom."
+  },
+  {
+   "titre": "⚠️ Les pièges et à quoi ça sert",
+   "texte": "« Leur » : déterminant devant un nom (LEURS pays, il s'accorde), pronom devant un verbe (je LEUR parle, jamais de s). Connaître la nature évite la faute.\n\n« Tout » : adjectif ou déterminant (TOUS les pays, il s'accorde) ou adverbe (elles sont TOUT étonnées, souvent invariable).\n\n« Même » : adjectif (les MÊMES erreurs) ou adverbe (MÊME les ministres, invariable).\n\nC'est pour ça que la grammaire sert l'orthographe : avant d'accorder un mot, demande-toi d'abord ce qu'il est."
+  }
+ ],
+ "exemples": [
+  {
+   "bon": "Les DÉPUTÉS ont VOTÉ RAPIDEMENT la loi.",
+   "pourquoi": "députés = nom (on peut dire « les députés »), voté = verbe (participe passé de voter), rapidement = adverbe (invariable, on peut le supprimer)."
+  },
+  {
+   "bon": "Cette RÉFORME FISCALE inquiète LES syndicats.",
+   "pourquoi": "réforme = nom, fiscale = adjectif (« très fiscale » marche mal, mais il décrit le nom et s'accorde avec lui), les = déterminant (devant un nom)."
+  },
+  {
+   "bon": "Le président LEUR a répondu, MAIS ILS restent prudents.",
+   "pourquoi": "leur = pronom (devant un verbe, il remplace « aux syndicats »), mais = conjonction, ils = pronom."
+  }
+ ],
+ "exercices": [
+  {
+   "jour": 1,
+   "titre": "Les quatre grandes natures",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le GOUVERNEMENT a présenté son budget.",
+     "choix": [
+      "Nom",
+      "Verbe",
+      "Adjectif"
+     ],
+     "reponse": 0,
+     "explication": "On peut dire « le gouvernement » : c'est un nom."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le gouvernement a PRÉSENTÉ son budget.",
+     "choix": [
+      "Nom",
+      "Verbe",
+      "Adverbe"
+     ],
+     "reponse": 1,
+     "explication": "« présenté » est le participe passé du verbe présenter (a présenté = passé composé)."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "La situation reste TENDUE à la frontière.",
+     "choix": [
+      "Adjectif",
+      "Nom",
+      "Préposition"
+     ],
+     "reponse": 0,
+     "explication": "« tendue » décrit la situation et s'accorde avec elle (féminin) : c'est un adjectif."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les ministres arrivent. ILS vont signer l'accord.",
+     "choix": [
+      "Déterminant",
+      "Pronom",
+      "Nom"
+     ],
+     "reponse": 1,
+     "explication": "« ils » remplace « les ministres » et se place devant un verbe : pronom."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Mayotte a connu une GRAVE pénurie d'eau.",
+     "choix": [
+      "Adverbe",
+      "Adjectif",
+      "Verbe"
+     ],
+     "reponse": 1,
+     "explication": "« grave » décrit le nom « pénurie » : adjectif. On peut dire « très grave »."
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "titre": "Nom et déterminant",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "CES pays ont signé un traité.",
+     "choix": [
+      "Déterminant",
+      "Pronom",
+      "Adjectif"
+     ],
+     "reponse": 0,
+     "explication": "« ces » est collé devant le nom « pays » : déterminant."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "QUELQUES États ont voté contre.",
+     "choix": [
+      "Adverbe",
+      "Déterminant",
+      "Nom"
+     ],
+     "reponse": 1,
+     "explication": "« quelques » annonce le nom « États » : déterminant (indéfini)."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "La COOPÉRATION entre les deux îles progresse.",
+     "choix": [
+      "Verbe",
+      "Nom",
+      "Adjectif"
+     ],
+     "reponse": 1,
+     "explication": "« la coopération » : on peut mettre « la » devant, c'est un nom."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le président a reçu SON homologue comorien.",
+     "choix": [
+      "Pronom",
+      "Déterminant",
+      "Nom"
+     ],
+     "reponse": 1,
+     "explication": "« son » est devant le nom « homologue » : déterminant (possessif)."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le VOTE aura lieu demain.",
+     "choix": [
+      "Nom",
+      "Verbe"
+     ],
+     "reponse": 0,
+     "explication": "Ici « le vote » : précédé de « le », c'est un nom. Dans « il vote », ce serait un verbe."
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "titre": "Adjectif ou adverbe ?",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les négociations avancent LENTEMENT.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 1,
+     "explication": "« lentement » précise le verbe « avancent » et ne s'accorde pas : adverbe. Les mots en -ment sont souvent des adverbes."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Des négociations LENTES ont commencé.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 0,
+     "explication": "« lentes » décrit le nom « négociations » et s'accorde (féminin pluriel) : adjectif."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Cette décision est TRÈS attendue.",
+     "choix": [
+      "Adverbe",
+      "Adjectif",
+      "Déterminant"
+     ],
+     "reponse": 0,
+     "explication": "« très » précise l'adjectif « attendue » et ne varie jamais : adverbe."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Ils ont parlé FORT pendant le débat.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 1,
+     "explication": "« fort » précise le verbe « parlé » : adverbe, donc invariable (pas « forts »)."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Une armée FORTE protège ses frontières.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 0,
+     "explication": "« forte » décrit le nom « armée » et s'accorde avec lui : adjectif."
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "titre": "Les pronoms",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "La loi a été votée, mais le Conseil constitutionnel LA censure en partie.",
+     "choix": [
+      "Déterminant",
+      "Pronom"
+     ],
+     "reponse": 1,
+     "explication": "« la » est devant un verbe (censure) et remplace « la loi » : pronom."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "LA loi a été votée hier.",
+     "choix": [
+      "Déterminant",
+      "Pronom"
+     ],
+     "reponse": 0,
+     "explication": "« la » est devant le nom « loi » : déterminant."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le maire QUI a été élu prend ses fonctions.",
+     "choix": [
+      "Pronom",
+      "Conjonction",
+      "Adverbe"
+     ],
+     "reponse": 0,
+     "explication": "« qui » remplace « le maire » dans la suite de la phrase : pronom (relatif)."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "J'ai écrit aux élus et je LEUR ai demandé une réponse.",
+     "choix": [
+      "Déterminant",
+      "Pronom"
+     ],
+     "reponse": 1,
+     "explication": "« leur » est devant un verbe (ai demandé) et remplace « aux élus » : pronom, donc jamais de s."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les élus ont présenté LEURS propositions.",
+     "choix": [
+      "Déterminant",
+      "Pronom"
+     ],
+     "reponse": 0,
+     "explication": "« leurs » est devant le nom « propositions » : déterminant, il s'accorde (leurs)."
+    }
+   ]
+  },
+  {
+   "jour": 5,
+   "titre": "Les petits mots invariables",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les ministres se sont réunis À Bruxelles.",
+     "choix": [
+      "Préposition",
+      "Verbe",
+      "Conjonction"
+     ],
+     "reponse": 0,
+     "explication": "« à » relie le verbe à son complément de lieu : préposition (sans accent grave, ce serait le verbe avoir)."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "L'inflation baisse, MAIS les prix restent élevés.",
+     "choix": [
+      "Préposition",
+      "Conjonction",
+      "Adverbe"
+     ],
+     "reponse": 1,
+     "explication": "« mais » relie deux propositions en marquant une opposition : conjonction."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Il est parti SANS prévenir.",
+     "choix": [
+      "Préposition",
+      "Adverbe",
+      "Conjonction"
+     ],
+     "reponse": 0,
+     "explication": "« sans » introduit un complément (prévenir) : préposition."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le sommet a été reporté PARCE QUE le président était malade.",
+     "choix": [
+      "Préposition",
+      "Conjonction"
+     ],
+     "reponse": 1,
+     "explication": "« parce que » introduit une proposition qui donne la cause : conjonction (de subordination)."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le cyclone arrivera DEMAIN sur Mayotte.",
+     "choix": [
+      "Nom",
+      "Adverbe",
+      "Adjectif"
+     ],
+     "reponse": 1,
+     "explication": "« demain » précise le verbe (quand ?) et ne s'accorde pas : adverbe de temps."
+    }
+   ]
+  },
+  {
+   "jour": 6,
+   "titre": "Un mot, plusieurs natures",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Nous allons DÎNER avec l'ambassadeur.",
+     "choix": [
+      "Nom",
+      "Verbe"
+     ],
+     "reponse": 1,
+     "explication": "« dîner » est à l'infinitif après « allons » : verbe. Dans « le dîner », ce serait un nom."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "TOUS les pays membres ont voté.",
+     "choix": [
+      "Adverbe",
+      "Déterminant"
+     ],
+     "reponse": 1,
+     "explication": "« tous » est devant « les pays » et s'accorde : déterminant (ou adjectif indéfini). Il varie : tous, toutes."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "MÊME les observateurs ont été surpris.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 1,
+     "explication": "« même » au sens de « aussi, y compris » est un adverbe : invariable, pas de s."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les deux pays ont fait les MÊMES erreurs.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 0,
+     "explication": "« mêmes » au sens de « identiques » décrit le nom « erreurs » : adjectif, il s'accorde."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Je LE sais depuis hier.",
+     "choix": [
+      "Déterminant",
+      "Pronom"
+     ],
+     "reponse": 1,
+     "explication": "« le » est devant le verbe « sais » : pronom (il remplace une idée). Devant un nom, ce serait un déterminant."
+    }
+   ]
+  },
+  {
+   "jour": 7,
+   "titre": "Bilan",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les autorités ont RAPIDEMENT réagi à la crise.",
+     "choix": [
+      "Adjectif",
+      "Adverbe",
+      "Verbe"
+     ],
+     "reponse": 1,
+     "explication": "« rapidement » précise le verbe « réagi » : adverbe."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les autorités ont rapidement RÉAGI à la crise.",
+     "choix": [
+      "Verbe",
+      "Nom",
+      "Adjectif"
+     ],
+     "reponse": 0,
+     "explication": "« réagi » est le participe passé du verbe réagir (ont réagi)."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "La population, INQUIÈTE, attend des réponses.",
+     "choix": [
+      "Adjectif",
+      "Adverbe",
+      "Nom"
+     ],
+     "reponse": 0,
+     "explication": "« inquiète » décrit « la population » et s'accorde au féminin : adjectif."
+    },
+    {
+     "consigne": "Complète la phrase.",
+     "phrase": "Les élections se sont ___ dans le calme.",
+     "choix": [
+      "tenu",
+      "tenues"
+     ],
+     "reponse": 1,
+     "explication": "Rappel : avec être, le participe s'accorde avec le sujet « les élections » (féminin pluriel) → tenues. Et « tenues » est un verbe (participe passé)."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le Parlement a adopté le texte, DONC il entrera en vigueur.",
+     "choix": [
+      "Adverbe",
+      "Conjonction",
+      "Préposition"
+     ],
+     "reponse": 1,
+     "explication": "« donc » relie deux propositions et marque la conséquence : conjonction de coordination (mais, ou, et, donc, or, ni, car)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Académie française",
+   "titre": "Dire, ne pas dire",
+   "url": "https://www.academie-francaise.fr/dire-ne-pas-dire"
+  },
+  {
+   "nom": "Le Robert",
+   "titre": "Les classes grammaticales",
+   "url": "https://dictionnaire.lerobert.com/guide"
+  },
+  {
+   "nom": "Lumni",
+   "titre": "Les classes grammaticales (vidéo)",
+   "url": "https://www.lumni.fr/"
+  }
+ ]
+}

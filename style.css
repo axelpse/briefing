@@ -380,3 +380,4 @@ details.rd summary b { flex: 1; font-size: 15px; font-weight: 600; }
 .rappel { color: var(--accent); font-weight: 700; }
 .t-rheto { border-left-color: #c2843a; }
 .consigne { color: var(--muted); font-size: 14px; margin: 0 0 6px; }
+.t-gram { border-left-color: #3a8fc2; }

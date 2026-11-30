@@ -1,0 +1,78 @@
+{
+  "description": "Parcours de grammaire, en parallèle de l'orthographe : une nouvelle notion le mardi, le jeudi et le samedi, avec 7 séries de 5 questions toutes débloquées. Objectif : reconnaître la nature et la fonction des mots pour mieux écrire. La tâche du matin prend la première notion pas encore écrite, sauf demande d'Axel dans a_la_demande.",
+  "a_la_demande": [],
+  "regles": [
+    {
+      "id": "g-natures",
+      "titre": "Les natures de mots : la carte d'identité de chaque mot"
+    },
+    {
+      "id": "g-nom-determinant",
+      "titre": "Le nom et le déterminant"
+    },
+    {
+      "id": "g-adjectif",
+      "titre": "L'adjectif : épithète ou attribut ?"
+    },
+    {
+      "id": "g-verbe",
+      "titre": "Le verbe : infinitif, conjugué, participe, auxiliaire"
+    },
+    {
+      "id": "g-pronoms",
+      "titre": "Les pronoms : qui remplace qui ?"
+    },
+    {
+      "id": "g-invariables",
+      "titre": "Les mots invariables : adverbe, préposition, conjonction"
+    },
+    {
+      "id": "g-groupe-nominal",
+      "titre": "Le groupe nominal et ses expansions"
+    },
+    {
+      "id": "g-sujet",
+      "titre": "Trouver le vrai sujet du verbe"
+    },
+    {
+      "id": "g-cod-coi",
+      "titre": "COD et COI : la clé de l'accord avec avoir"
+    },
+    {
+      "id": "g-attribut",
+      "titre": "L'attribut du sujet"
+    },
+    {
+      "id": "g-complements-circ",
+      "titre": "Les compléments circonstanciels"
+    },
+    {
+      "id": "g-propositions",
+      "titre": "La phrase complexe : principale, subordonnée, relative"
+    },
+    {
+      "id": "g-voix-passive",
+      "titre": "Voix active et voix passive"
+    },
+    {
+      "id": "g-modes-temps",
+      "titre": "Modes et temps : indicatif, subjonctif, conditionnel, impératif"
+    },
+    {
+      "id": "g-verbes-pronominaux",
+      "titre": "Les verbes pronominaux : se laver, s'en aller, se souvenir"
+    },
+    {
+      "id": "g-relatives",
+      "titre": "Les pronoms relatifs : qui, que, dont, où, lequel"
+    },
+    {
+      "id": "g-discours-rapporte",
+      "titre": "Discours direct et discours indirect"
+    },
+    {
+      "id": "g-negation",
+      "titre": "La phrase négative : ne… pas, ne… que, ne explétif"
+    }
+  ]
+}

@@ -230,12 +230,6 @@ libre illimité, et l'app glisse automatiquement 2 phrases de rappel des règles
 
 1. Prends le premier élément de `a_la_demande` dans `orthographe/programme.json`, sinon la première règle de `regles` qui n'a pas
    encore de fichier dans `orthographe/regles/`.
-   **Règles de grammaire** (`"type": "grammaire"` dans le programme) : Axel ne sait pas encore bien reconnaître les natures et
-   fonctions des mots. Même format, mais les 4 cartes deviennent 📌 C'est quoi ?, 🔍 Comment le reconnaître (tests concrets :
-   remplacer, déplacer, supprimer, poser la question « qui/quoi ? »), 💡 L'astuce, ⚠️ Les pièges. Les questions demandent
-   d'identifier un mot ou groupe écrit en MAJUSCULES dans la phrase (`consigne` : « Quelle est la nature du mot en majuscules ? »,
-   « Quelle est la fonction du groupe en majuscules ? »…), et montrent à quoi ça sert pour l'orthographe (ex. le COD placé
-   avant pour l'accord avec avoir). Recopie aussi `"type": "grammaire"` dans le fichier de la règle.
 2. Rédige `orthographe/regles/ID.json` **sur le modèle exact de `orthographe/regles/pp-etre.json`** :
    - `debut` : la date du jour ; `accroche` : la faute typique, sous forme de question.
    - `regle` : 4 cartes (📌 La règle, 🔍 Ce qu'on confond souvent, 💡 L'astuce pour ne plus se tromper, ⚠️ Les pièges),
@@ -282,3 +276,24 @@ première entrée) **a commencé il y a 6 jours ou plus**, rédige la technique 
    - `sources` : 2 ou 3 liens fiables, dont l'ouvrage d'inspiration (texte du discours cité, ouvrage de référence, Wikipédia en dernier recours).
 3. Ajoute la technique **en tête** de `rhetorique/fiches/index.json` (`id`, `titre`, `debut`), valide le JSON, commit
    « Rhétorique : TITRE » et pousse sur main. Ajoute-la à ton résumé final.
+
+# Mardi, jeudi et samedi : une nouvelle notion de grammaire
+
+Parcours séparé de l'orthographe, demandé par Axel qui veut soigner son écriture en urgence : il ne sait pas encore bien
+reconnaître la nature et la fonction des mots.
+
+**Uniquement si on est mardi, jeudi ou samedi (heure de Mayotte) et que la notion la plus récente**
+(`grammaire/regles/index.json`, première entrée) **n'a pas déjà été publiée aujourd'hui**, rédige une nouvelle notion.
+
+1. Prends le premier élément de `a_la_demande` dans `grammaire/programme.json`, sinon la première entrée de `regles` qui n'a
+   pas encore de fichier dans `grammaire/regles/`.
+2. Rédige `grammaire/regles/ID.json` **sur le modèle exact de `grammaire/regles/g-natures.json`** (même structure que les règles
+   d'orthographe : `regle` en 4 cartes 📌 C'est quoi ?, 🔍 Comment le reconnaître (tests concrets : remplacer, déplacer,
+   supprimer, poser la question « qui ? quoi ? »), 💡 L'astuce, ⚠️ Les pièges et à quoi ça sert ; 3 `exemples` ; 7 séries × 5
+   questions). Les questions demandent d'identifier un mot ou groupe écrit en MAJUSCULES dans la phrase, avec une `consigne`
+   (« Quelle est la nature du mot en majuscules ? », « Quelle est la fonction du groupe en majuscules ? »…). Montre toujours à
+   quoi ça sert pour écrire juste (ex. le COD placé avant pour l'accord avec avoir, « leur » pronom ou déterminant). La série 7
+   glisse une ou deux questions qui réinvestissent les notions et règles d'orthographe précédentes. Phrases sur l'actualité,
+   la géopolitique ou Mayotte. Une seule réponse défendable : relis chaque question.
+3. Ajoute la notion **en tête** de `grammaire/regles/index.json` (`id`, `titre`, `debut`), valide le JSON, commit
+   « Grammaire : TITRE » et pousse sur main. Ajoute-la à ton résumé final.
