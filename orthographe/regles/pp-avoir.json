@@ -1,0 +1,437 @@
+{
+  "id": "pp-avoir",
+  "titre": "Accord du participe passé avec avoir",
+  "debut": "2026-11-30",
+  "accroche": "« Les lois que le Parlement a voté » ou « votées » ? « Elle a votée » ou « voté » ? Avec avoir, tout dépend de ce qui vient avant le verbe : voici comment ne plus hésiter.",
+  "regle": [
+    {
+      "titre": "📌 La règle",
+      "texte": "Avec l'auxiliaire avoir, le participe passé ne s'accorde jamais avec le sujet.\n\nElle a voté. Ils ont voté. Les ministres ont signé.\n\nIl s'accorde seulement avec le complément d'objet direct (COD), et seulement si ce COD est placé avant le verbe.\n\nLe Parlement a voté les lois → le COD « les lois » est après : pas d'accord, voté.\nLes lois que le Parlement a votées → le COD « que » (mis pour « les lois ») est avant : accord, votées."
+    },
+    {
+      "titre": "🔍 « Avec avoir, on n'accorde jamais » : faux !",
+      "texte": "Beaucoup de gens retiennent deux idées fausses. La première : « avec avoir, on accorde avec le sujet, comme avec être ». Non : « elle a votée » est une faute, on écrit « elle a voté ». La seconde, plus répandue encore : « avec avoir, on n'accorde jamais ». Non plus : on accorde quand le COD est déjà connu au moment où on écrit le participe.\n\nDécomposons « la décision qu'elle a prise » : la décision (le nom) + qu' (pronom relatif, COD, mis pour « la décision ») + elle (sujet) + a (avoir) + prise (participe). Qui a-t-elle pris ? « qu' », c'est-à-dire la décision, placé avant : accord au féminin singulier, prise.\n\nMême chose avec un pronom COD : « Cette réforme, le gouvernement l'a abandonnée. » L', mis pour « cette réforme », est avant le verbe → abandonnée.\n\nLe sujet « elle » ne joue aucun rôle : « la décision qu'il a prise » s'écrit exactement pareil."
+    },
+    {
+      "titre": "💡 L'astuce pour ne plus se tromper",
+      "texte": "1. Trouve le participe et vérifie l'auxiliaire : avoir (a, ont, avait…).\n2. Pose la question « … quoi ? » ou « … qui ? » juste après le participe : « Le Parlement a voté quoi ? »\n3. Si la réponse arrive après le verbe, ou s'il n'y en a pas, on n'accorde pas.\n4. Si la réponse est déjà écrite avant le verbe (que, la, les, l', nous, me…), on accorde avec ce mot.\n\nPour entendre l'accord, remplace par un participe dont le féminin s'entend : pris/prise, fait/faite, mis/mise, écrit/écrite. « Les mesures qu'il a (prises) » s'entend : donc « les mesures qu'il a décidées »."
+    },
+    {
+      "titre": "⚠️ Les pièges",
+      "texte": "Les questions : « Quelles mesures le gouvernement a-t-il prises ? » Le COD « quelles mesures » est placé avant → prises.\n\n« Fait » suivi d'un infinitif reste invariable : « Ces maisons, il les a fait construire. »\n\nLes verbes impersonnels restent invariables : « les efforts qu'il a fallu », « la chaleur qu'il a fait ».\n\nAvec « en », on n'accorde pas en principe : « Des promesses, il en a fait beaucoup. »\n\nAttention à ne pas confondre avec être : « Elle est partie » (accord avec le sujet, voir la règle précédente) mais « Elle a quitté Mayotte » (pas d'accord). Et « a été » appartient au verbe être : « la loi a été votée »."
+    }
+  ],
+  "exemples": [
+    {
+      "bon": "Les sanctions que l'Union européenne a adoptées visent la flotte fantôme russe.",
+      "pourquoi": "Adopté quoi ? « que », mis pour « les sanctions », placé avant : féminin pluriel."
+    },
+    {
+      "bon": "Les électeurs espagnols ont choisi la droite.",
+      "pourquoi": "Le COD « la droite » est après le verbe, et le sujet ne compte pas : pas d'accord."
+    },
+    {
+      "bon": "Cette frontière, l'Estonie l'a fermée.",
+      "pourquoi": "L', mis pour « cette frontière », est placé avant : féminin singulier."
+    }
+  ],
+  "exercices": [
+    {
+      "jour": 1,
+      "titre": "Découverte : jamais d'accord avec le sujet",
+      "items": [
+        {
+          "phrase": "Les Espagnols ont ___ dimanche.",
+          "choix": [
+            "voté",
+            "votés",
+            "votées"
+          ],
+          "reponse": 0,
+          "explication": "Auxiliaire avoir et aucun COD placé avant : on n'accorde pas avec le sujet. Voté."
+        },
+        {
+          "phrase": "La ministre a ___ un discours à Mamoudzou.",
+          "choix": [
+            "prononcé",
+            "prononcée"
+          ],
+          "reponse": 0,
+          "explication": "Prononcé quoi ? Un discours, placé après le verbe : pas d'accord. Le sujet féminin ne compte pas."
+        },
+        {
+          "phrase": "Les juges ont ___ la libération de Rodrigo Duterte.",
+          "choix": [
+            "refusé",
+            "refusés",
+            "refusée"
+          ],
+          "reponse": 0,
+          "explication": "Refusé quoi ? La libération, placée après : pas d'accord."
+        },
+        {
+          "phrase": "Les infirmières ont ___ toute la nuit.",
+          "choix": [
+            "travaillé",
+            "travaillées"
+          ],
+          "reponse": 0,
+          "explication": "Avoir, pas de COD : invariable. On n'accorde jamais avec le sujet."
+        },
+        {
+          "phrase": "L'Arabie saoudite a ___ des missiles.",
+          "choix": [
+            "intercepté",
+            "interceptée",
+            "interceptés"
+          ],
+          "reponse": 0,
+          "explication": "Intercepté quoi ? Des missiles, placés après le verbe : pas d'accord."
+        }
+      ]
+    },
+    {
+      "jour": 2,
+      "titre": "Le COD avant le verbe avec « que »",
+      "items": [
+        {
+          "phrase": "Les lois que le Parlement a ___ entrent en vigueur.",
+          "choix": [
+            "voté",
+            "votés",
+            "votées"
+          ],
+          "reponse": 2,
+          "explication": "Voté quoi ? « que », mis pour « les lois », placé avant : féminin pluriel, votées."
+        },
+        {
+          "phrase": "Le discours que le président a ___ a surpris.",
+          "choix": [
+            "prononcé",
+            "prononcée",
+            "prononcés"
+          ],
+          "reponse": 0,
+          "explication": "« que » = le discours, masculin singulier : prononcé (l'accord ne s'entend pas, mais il existe)."
+        },
+        {
+          "phrase": "Les mesures qu'il a ___ ne suffisent pas.",
+          "choix": [
+            "pris",
+            "prise",
+            "prises"
+          ],
+          "reponse": 2,
+          "explication": "« qu' » = les mesures, placé avant : féminin pluriel, prises. Ici l'accord s'entend."
+        },
+        {
+          "phrase": "La force que les États-Unis ont ___ entre à Gaza.",
+          "choix": [
+            "proposé",
+            "proposée",
+            "proposés"
+          ],
+          "reponse": 1,
+          "explication": "« que » = la force, placé avant : féminin singulier, proposée."
+        },
+        {
+          "phrase": "Les vaccins que l'OMS a ___ sont expérimentaux.",
+          "choix": [
+            "testé",
+            "testés",
+            "testées"
+          ],
+          "reponse": 1,
+          "explication": "« que » = les vaccins, masculin pluriel, placé avant : testés."
+        }
+      ]
+    },
+    {
+      "jour": 3,
+      "titre": "Les pronoms COD : la, les, l', nous, vous",
+      "items": [
+        {
+          "phrase": "Cette réforme, le gouvernement l'a ___.",
+          "choix": [
+            "abandonné",
+            "abandonnée"
+          ],
+          "reponse": 1,
+          "explication": "L' = cette réforme, COD placé avant : féminin singulier, abandonnée."
+        },
+        {
+          "phrase": "Les accords ? Les deux pays les ont ___ hier.",
+          "choix": [
+            "signé",
+            "signés",
+            "signées"
+          ],
+          "reponse": 1,
+          "explication": "Les = les accords, masculin pluriel, placé avant : signés."
+        },
+        {
+          "phrase": "Les journalistes, la police les a ___ au poste-frontière.",
+          "choix": [
+            "arrêté",
+            "arrêtés",
+            "arrêtée"
+          ],
+          "reponse": 1,
+          "explication": "Les = les journalistes (masculin pluriel par défaut), placé avant : arrêtés. Le sujet « la police » ne compte pas."
+        },
+        {
+          "phrase": "Nous, les habitantes de Kahani, le préfet nous a ___.",
+          "choix": [
+            "reçu",
+            "reçus",
+            "reçues"
+          ],
+          "reponse": 2,
+          "explication": "Nous = les habitantes, féminin pluriel, COD placé avant : reçues."
+        },
+        {
+          "phrase": "Cette île, la France l'a toujours ___.",
+          "choix": [
+            "revendiqué",
+            "revendiquée"
+          ],
+          "reponse": 1,
+          "explication": "L' = cette île, COD placé avant : revendiquée."
+        }
+      ]
+    },
+    {
+      "jour": 4,
+      "titre": "La fausse croyance : « avec avoir, jamais d'accord »",
+      "items": [
+        {
+          "phrase": "Elle a ___ la décision hier.",
+          "choix": [
+            "pris",
+            "prise"
+          ],
+          "reponse": 0,
+          "explication": "Le COD « la décision » est après : pas d'accord. Le féminin du sujet ne compte pas."
+        },
+        {
+          "phrase": "La décision qu'elle a ___ hier fait débat.",
+          "choix": [
+            "pris",
+            "prise"
+          ],
+          "reponse": 1,
+          "explication": "Même verbe, mais le COD « qu' » (la décision) est avant : on accorde, prise. Avec avoir, l'accord existe bien."
+        },
+        {
+          "phrase": "Les élections qu'ils ont ___ ont eu lieu.",
+          "choix": [
+            "gagné",
+            "gagnés",
+            "gagnées"
+          ],
+          "reponse": 2,
+          "explication": "« qu' » = les élections, féminin pluriel, placé avant : gagnées. Le sujet masculin « ils » ne joue aucun rôle."
+        },
+        {
+          "phrase": "Ils ont ___ les élections.",
+          "choix": [
+            "gagné",
+            "gagnés",
+            "gagnées"
+          ],
+          "reponse": 0,
+          "explication": "COD « les élections » placé après, et jamais d'accord avec le sujet « ils » : gagné."
+        },
+        {
+          "phrase": "Les promesses que Feijóo a ___ pendant la campagne seront scrutées.",
+          "choix": [
+            "fait",
+            "faits",
+            "faites"
+          ],
+          "reponse": 2,
+          "explication": "« que » = les promesses, placé avant : faites. L'accord s'entend : c'est la preuve qu'il existe."
+        }
+      ]
+    },
+    {
+      "jour": 5,
+      "titre": "Les questions et « combien »",
+      "items": [
+        {
+          "phrase": "Quelles sanctions l'Union a-t-elle ___ ?",
+          "choix": [
+            "décidé",
+            "décidés",
+            "décidées"
+          ],
+          "reponse": 2,
+          "explication": "Le COD « quelles sanctions » est placé avant le verbe : féminin pluriel, décidées."
+        },
+        {
+          "phrase": "Quels pays la Suisse a-t-elle ___ ?",
+          "choix": [
+            "choisi",
+            "choisis",
+            "choisie"
+          ],
+          "reponse": 1,
+          "explication": "COD « quels pays », masculin pluriel, placé avant : choisis."
+        },
+        {
+          "phrase": "Quelle route les pirates ont-ils ___ ?",
+          "choix": [
+            "emprunté",
+            "empruntée",
+            "empruntés"
+          ],
+          "reponse": 1,
+          "explication": "COD « quelle route », placé avant : empruntée."
+        },
+        {
+          "phrase": "Combien de réfugiés le Kenya a-t-il ___ ?",
+          "choix": [
+            "accueilli",
+            "accueillis"
+          ],
+          "reponse": 1,
+          "explication": "Le COD « combien de réfugiés » est placé avant le verbe : masculin pluriel, accueillis."
+        },
+        {
+          "phrase": "Quelle leçon as-tu ___ de cette crise ?",
+          "choix": [
+            "tiré",
+            "tirée",
+            "tirés"
+          ],
+          "reponse": 1,
+          "explication": "COD « quelle leçon », placé avant : tirée."
+        }
+      ]
+    },
+    {
+      "jour": 6,
+      "titre": "Les pièges : fait + infinitif, verbes impersonnels",
+      "items": [
+        {
+          "phrase": "Ces écoles, la mairie les a ___ construire.",
+          "choix": [
+            "fait",
+            "faites"
+          ],
+          "reponse": 0,
+          "explication": "« Fait » suivi d'un infinitif reste toujours invariable."
+        },
+        {
+          "phrase": "Les efforts qu'il a ___ pour reconstruire Mayotte sont immenses.",
+          "choix": [
+            "fallu",
+            "fallus"
+          ],
+          "reponse": 0,
+          "explication": "« Il a fallu » est impersonnel : le participe reste invariable."
+        },
+        {
+          "phrase": "Les fortes chaleurs qu'il a ___ ont aggravé la sécheresse.",
+          "choix": [
+            "fait",
+            "faites"
+          ],
+          "reponse": 0,
+          "explication": "« Il a fait chaud » : verbe impersonnel, invariable, même avec « qu' » placé avant."
+        },
+        {
+          "phrase": "Les soldats, l'armée les a ___ venir en renfort.",
+          "choix": [
+            "fait",
+            "faits"
+          ],
+          "reponse": 0,
+          "explication": "« Fait » + infinitif (venir) : invariable."
+        },
+        {
+          "phrase": "La décision qu'il a ___ annoncer ce matin surprend.",
+          "choix": [
+            "fait",
+            "faite"
+          ],
+          "reponse": 0,
+          "explication": "« Fait » + infinitif (annoncer) : toujours invariable."
+        }
+      ]
+    },
+    {
+      "jour": 7,
+      "titre": "Bilan de la semaine",
+      "items": [
+        {
+          "phrase": "Les mesures qu'ils ont ___ ont été ___ par le Sénat.",
+          "choix": [
+            "proposées / adoptées",
+            "proposé / adoptées",
+            "proposées / adopté"
+          ],
+          "reponse": 0,
+          "explication": "Avoir avec « qu' » (les mesures) avant : proposées. « Ont été » = voix passive avec être : adoptées, accord avec le sujet."
+        },
+        {
+          "phrase": "Elle est ___ à La Haye et elle a ___ ses avocats.",
+          "choix": [
+            "arrivée / rencontré",
+            "arrivée / rencontrée",
+            "arrivé / rencontré"
+          ],
+          "reponse": 0,
+          "explication": "Être → accord avec « elle » : arrivée. Avoir, COD « ses avocats » après : rencontré."
+        },
+        {
+          "phrase": "Cette crise, ils l'avaient ___, mais ils ne l'ont pas ___.",
+          "choix": [
+            "prévue / évitée",
+            "prévu / évité",
+            "prévue / évité"
+          ],
+          "reponse": 0,
+          "explication": "L' (la crise) est le COD des deux verbes, placé avant à chaque fois : prévue, évitée."
+        },
+        {
+          "phrase": "Quelles frontières les puissances coloniales ont-elles ___ ?",
+          "choix": [
+            "tracé",
+            "tracées",
+            "tracés"
+          ],
+          "reponse": 1,
+          "explication": "COD « quelles frontières » placé avant : tracées."
+        },
+        {
+          "phrase": "Les élections ont ___ ___ en novembre.",
+          "choix": [
+            "été / organisées",
+            "étées / organisées",
+            "été / organisé"
+          ],
+          "reponse": 0,
+          "explication": "Rappel de la règle précédente : « été » ne s'accorde jamais, et « organisées » s'accorde avec le sujet (les élections sont organisées)."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Académie française",
+      "titre": "Dire, ne pas dire",
+      "url": "https://www.academie-francaise.fr/dire-ne-pas-dire"
+    },
+    {
+      "nom": "Projet Voltaire",
+      "titre": "Ressources orthographe",
+      "url": "https://www.projet-voltaire.fr/"
+    },
+    {
+      "nom": "Bescherelle",
+      "titre": "Grammaire et conjugaison",
+      "url": "https://www.bescherelle.com/"
+    }
+  ]
+}
