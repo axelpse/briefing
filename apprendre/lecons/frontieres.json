@@ -1,0 +1,154 @@
+{
+  "id": "frontieres",
+  "titre": "Frontières et territoires",
+  "temps_lecture": 5,
+  "accroche": "Pourquoi la frontière entre l'Égypte et la Libye est-elle une ligne droite tracée à la règle, et pourquoi Mayotte est-elle française alors que les Comores la revendiquent ? Parce qu'une frontière n'est jamais naturelle : c'est toujours une décision humaine.",
+  "sections": [
+    {
+      "titre": "🧱 Une frontière, c'est quoi ?",
+      "texte": "Dans la leçon sur la géopolitique, on a vu qu'il s'agit d'étudier des rivalités de pouvoir sur des territoires. La frontière est la ligne qui sépare deux territoires où s'exercent deux souverainetés différentes : de chaque côté, ce ne sont pas les mêmes lois, la même police, la même monnaie, les mêmes impôts.\n\nOn parle souvent de « frontières naturelles » (un fleuve, une chaîne de montagnes), mais c'est un mythe commode : la nature ne décide rien. Les Pyrénées séparent la France de l'Espagne parce que des rois l'ont négocié, pas parce que la montagne l'impose. Et le Rhin a longtemps été une zone de passage avant d'être une frontière.\n\nUne frontière a trois fonctions : elle délimite (où s'arrête mon pouvoir), elle contrôle (qui et quoi peut entrer) et elle identifie (qui fait partie de « nous »). C'est pourquoi elle touche à des sujets aussi sensibles que l'immigration, le commerce ou l'identité nationale."
+    },
+    {
+      "titre": "✏️ Qui a tracé les frontières ?",
+      "texte": "La frontière moderne, une ligne précise entre États souverains, est une invention européenne. Elle s'impose avec les traités de Westphalie en 1648, qui posent le principe que chaque État est maître chez lui.\n\nAu XIXe siècle, les puissances coloniales exportent ce modèle. Lors de la conférence de Berlin (1884-1885), les Européens fixent les règles du partage de l'Afrique, sans aucun Africain autour de la table. Beaucoup de frontières sont alors tracées en lignes droites, le long des méridiens et des parallèles, à travers des territoires que les négociateurs n'avaient souvent jamais vus. Des peuples sont coupés en deux, d'autres rivaux sont réunis dans un même pays.\n\nAu Moyen-Orient, l'accord secret Sykes-Picot de 1916 partage entre la France et le Royaume-Uni les terres de l'Empire ottoman. On en retrouve la trace dans les frontières de la Syrie, de l'Irak ou de la Jordanie."
+    },
+    {
+      "titre": "🤝 Pourquoi l'Afrique a gardé ces frontières",
+      "texte": "À l'indépendance, les nouveaux États africains auraient pu tout redessiner. Ils ont fait le choix inverse. En 1964, au Caire, l'Organisation de l'unité africaine (OUA, ancêtre de l'Union africaine) adopte le principe de l'intangibilité des frontières héritées de la colonisation : on garde les lignes telles qu'elles sont.\n\nLa raison est pragmatique : si chacun avait réclamé les terres de ses ancêtres, le continent aurait plongé dans des guerres sans fin. Les juristes appellent ce principe l'uti possidetis (« comme vous possédez ») : on hérite des limites administratives de l'ancienne colonie.\n\nLe principe a plutôt tenu, mais avec des exceptions : l'Érythrée s'est séparée de l'Éthiopie en 1993, le Soudan du Sud du Soudan en 2011. Et la Cour internationale de justice tranche régulièrement des différends, comme entre le Burkina Faso et le Niger en 2013."
+    },
+    {
+      "titre": "🌊 Les frontières en mer",
+      "texte": "Les frontières ne s'arrêtent pas au rivage. La convention des Nations unies sur le droit de la mer, signée à Montego Bay (Jamaïque) en 1982, découpe les océans en zones.\n\nLa mer territoriale (12 milles marins, environ 22 km) est le prolongement du territoire : l'État y est souverain. Au-delà, la zone économique exclusive (ZEE) s'étend jusqu'à 200 milles (environ 370 km) : l'État y possède seul le droit de pêcher et d'exploiter le pétrole, le gaz ou les minerais.\n\nC'est pourquoi la moindre île compte : elle génère une immense ZEE. Grâce à ses outre-mer, la France possède le deuxième domaine maritime du monde, après les États-Unis. C'est aussi pourquoi les îles Malouines, disputées entre l'Argentine et le Royaume-Uni, valent si cher : leur sous-sol marin contient du pétrole."
+    },
+    {
+      "titre": "🔥 Pourquoi on se bat encore pour les frontières",
+      "texte": "On distingue plusieurs types de conflits. Les conflits de souveraineté : deux États revendiquent le même territoire, comme l'Inde et le Pakistan au Cachemire, ou la Chine qui considère Taïwan comme sienne. Les conflits de ressources : on se dispute un gisement, une zone de pêche, un fleuve. Et les annexions par la force, comme celle de la Crimée par la Russie en 2014, qui violent le principe selon lequel on ne change pas une frontière par la guerre.\n\nLes frontières peuvent aussi se fermer. Après des années d'ouverture en Europe, avec l'espace Schengen, la tendance est au retour des murs et des contrôles : l'Estonie ferme tous ses postes-frontières avec la Russie à partir du 1er décembre 2026.\n\nEt chez nous ? Lors de l'indépendance des Comores en 1975, Mayotte a choisi par référendum de rester française. Les Comores revendiquent toujours l'île, et l'Assemblée générale de l'ONU leur a donné raison dans plusieurs résolutions, la France s'appuyant sur le choix des habitants. C'est un conflit de souveraineté bien vivant, au cœur des débats sur l'immigration entre Anjouan et Mayotte."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "200 milles",
+      "legende": "largeur maximale d'une zone économique exclusive, soit environ 370 km (convention de 1982)",
+      "sens": "Une simple île peut donner à un État des droits exclusifs sur plus de 400 000 km² de mer, avec la pêche et les ressources du sous-sol."
+    },
+    {
+      "valeur": "≈ 10 millions de km²",
+      "legende": "espaces maritimes de la France, 2e domaine maritime du monde (Vie publique)",
+      "sens": "Environ 97 % de ces espaces se trouvent outre-mer : sans Mayotte, La Réunion ou la Polynésie, la France serait une petite puissance maritime."
+    },
+    {
+      "valeur": "1964",
+      "legende": "année où l'OUA adopte l'intangibilité des frontières coloniales (Le Caire)",
+      "sens": "Ce choix a évité de nombreuses guerres en Afrique, au prix de frontières souvent artificielles."
+    }
+  ],
+  "racines": {
+    "origines": "Pendant des siècles, les royaumes avaient des limites floues, des « marches » où le pouvoir s'estompait progressivement. La frontière linéaire précise est née en Europe avec l'État moderne, puis s'est diffusée dans le monde par la colonisation. La décolonisation a ensuite multiplié le nombre d'États : on est passé d'une cinquantaine de pays à la création de l'ONU, en 1945, à 193 membres aujourd'hui.",
+    "dates_cles": [
+      {
+        "date": "1648",
+        "fait": "Les traités de Westphalie posent le principe d'États souverains aux frontières reconnues."
+      },
+      {
+        "date": "1884-1885",
+        "fait": "La conférence de Berlin organise le partage de l'Afrique entre puissances européennes."
+      },
+      {
+        "date": "1916",
+        "fait": "L'accord Sykes-Picot partage le Moyen-Orient entre la France et le Royaume-Uni."
+      },
+      {
+        "date": "1964",
+        "fait": "L'OUA adopte l'intangibilité des frontières héritées de la colonisation."
+      },
+      {
+        "date": "1975",
+        "fait": "Indépendance des Comores ; Mayotte choisit de rester française."
+      },
+      {
+        "date": "1982",
+        "fait": "Signature de la convention de Montego Bay sur le droit de la mer."
+      },
+      {
+        "date": "2014",
+        "fait": "La Russie annexe la Crimée, première annexion par la force en Europe depuis 1945."
+      }
+    ],
+    "precedent": "En 1919, après la Première Guerre mondiale, les vainqueurs ont redessiné la carte de l'Europe au nom du « droit des peuples à disposer d'eux-mêmes ». Mais il était impossible de faire coïncider chaque peuple avec un État : les minorités laissées de l'autre côté des nouvelles frontières, comme les Allemands des Sudètes, ont servi de prétexte à la guerre suivante. Leçon retenue en 1964 par les Africains : mieux vaut des frontières imparfaites que des frontières en mouvement."
+  },
+  "a_retenir": [
+    "Aucune frontière n'est naturelle : toutes sont le fruit de rapports de force, de traités ou de la colonisation.",
+    "L'Afrique a choisi en 1964 de garder ses frontières coloniales pour éviter des guerres sans fin.",
+    "En mer, les îles valent de l'or : elles donnent des zones économiques exclusives immenses, comme celles de la France dans l'océan Indien."
+  ],
+  "dans_l_actu": "Les frontières sont partout dans tes derniers briefings : l'Estonie qui ferme sa frontière avec la Russie le 1er décembre, Taïwan que Pékin veut « réunifier », la force internationale qui entre à Gaza, territoire aux limites disputées depuis 1948, et les Malouines, où la justice internationale vient de refuser de bloquer le pétrole britannique.",
+  "quiz": [
+    {
+      "question": "Pourquoi beaucoup de frontières africaines sont-elles des lignes droites ?",
+      "choix": [
+        "Elles suivent des fleuves rectilignes",
+        "Elles ont été tracées par les puissances coloniales le long de méridiens et de parallèles",
+        "Elles ont été choisies par référendum à l'indépendance"
+      ],
+      "reponse": 1,
+      "explication": "Les Européens, notamment après la conférence de Berlin (1884-1885), ont souvent tracé les limites sur la carte, sans tenir compte des peuples."
+    },
+    {
+      "question": "Que signifie le principe d'intangibilité des frontières adopté par l'OUA en 1964 ?",
+      "choix": [
+        "Les frontières coloniales sont conservées telles quelles",
+        "Chaque peuple peut redessiner ses frontières",
+        "Les frontières sont supprimées entre pays africains"
+      ],
+      "reponse": 0,
+      "explication": "Pour éviter des guerres sans fin, les nouveaux États ont décidé de garder les limites héritées de la colonisation."
+    },
+    {
+      "question": "Jusqu'où s'étend au maximum la zone économique exclusive (ZEE) d'un État ?",
+      "choix": [
+        "12 milles marins",
+        "200 milles marins",
+        "1 000 milles marins"
+      ],
+      "reponse": 1,
+      "explication": "200 milles, soit environ 370 km. Les 12 milles correspondent à la mer territoriale, où l'État est pleinement souverain."
+    },
+    {
+      "question": "Pourquoi la France a-t-elle le deuxième domaine maritime du monde ?",
+      "choix": [
+        "Grâce à ses côtes en métropole",
+        "Grâce à ses territoires d'outre-mer dispersés sur tous les océans",
+        "Grâce à un accord avec l'Union européenne"
+      ],
+      "reponse": 1,
+      "explication": "Chaque île d'outre-mer, comme Mayotte, génère sa propre ZEE : l'essentiel des espaces maritimes français se trouve outre-mer."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Union africaine",
+      "titre": "Résolution AHG/Res. 16(I) sur les différends frontaliers entre États africains (Le Caire, 1964)",
+      "url": "https://www.au.int/web/sites/default/files/decisions/9514-1964_ahg_res_1-24_i_e.pdf"
+    },
+    {
+      "nom": "Ministère de l'Europe et des Affaires étrangères",
+      "titre": "La convention des Nations unies sur le droit de la mer",
+      "url": "https://www.diplomatie.gouv.fr/fr/la-convention-des-nations-unies-sur-le-droit-de-la-mer"
+    },
+    {
+      "nom": "Vie publique",
+      "titre": "Mers et océans : les espaces maritimes en six questions",
+      "url": "https://www.vie-publique.fr/questions-reponses/274664-mers-et-oceans-les-espaces-maritimes-en-six-questions"
+    },
+    {
+      "nom": "Cour internationale de justice",
+      "titre": "Différend frontalier (Burkina Faso/Niger), arrêt du 16 avril 2013",
+      "url": "https://api.icj-cij.org/sites/default/files/case-related/149/149-20130416-JUD-01-03-FR.pdf"
+    },
+    {
+      "nom": "Euronews",
+      "titre": "L'Estonie va fermer sa frontière avec la Russie après une nouvelle tentative de sabotage",
+      "url": "https://fr.euronews.com/2026/11/16/lestonie-va-fermer-sa-frontiere-avec-la-russie-apres-une-nouvelle-tentative-de-sabotage"
+    }
+  ]
+}
