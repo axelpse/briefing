@@ -1,0 +1,279 @@
+{
+ "id": "g-nom-determinant",
+ "titre": "Les natures 1/6 : le nom et le déterminant",
+ "accroche": "Chaque mot a une « nature », comme une carte d'identité. On commence par le duo le plus simple : le nom, et le petit mot qui l'annonce.",
+ "regle": [
+  {
+   "titre": "📌 C'est quoi ?",
+   "texte": "Le NOM désigne une personne, un lieu, une chose ou une idée : ministre, Mayotte, frontière, liberté.\n\nLe DÉTERMINANT est le petit mot placé juste avant le nom pour l'annoncer : le, la, les, un, une, des, ce, cette, ces, mon, sa, leurs, quelques, plusieurs, chaque…\n\nIls vont ensemble : le déterminant prend le genre et le nombre du nom (LA frontière, LES frontières)."
+  },
+  {
+   "titre": "🔍 Comment le reconnaître ?",
+   "texte": "NOM : essaie de mettre « le », « la » ou « un » devant. « un accord », « la crise » : ça marche, c'est un nom.\n\nDÉTERMINANT : il est toujours collé devant un nom (parfois avec un adjectif entre les deux : « ces GRANDS pays »). Si tu l'enlèves, la phrase sonne bizarre : « pays ont voté »."
+  },
+  {
+   "titre": "💡 L'astuce",
+   "texte": "Les noms propres (Mayotte, Macron, l'ONU) prennent une majuscule. Les noms communs (pays, île, président) n'en prennent pas.\n\nUn nom peut aussi être une idée qu'on ne touche pas : la paix, la colère, l'inflation."
+  },
+  {
+   "titre": "⚠️ À quoi ça sert pour écrire ?",
+   "texte": "Le déterminant te dit si le nom est au pluriel : « CES pays », « LEURS armées », « QUELQUES États ». C'est lui qui t'avertit de mettre le s.\n\nAttention : « le », « la », « les » et « leur » peuvent aussi être autre chose (on le verra dans la leçon sur les pronoms). Ils sont déterminants seulement quand ils sont devant un nom."
+  }
+ ],
+ "exemples": [
+  {
+   "bon": "CES ÎLES attendent une RÉPONSE.",
+   "pourquoi": "ces = déterminant, îles et réponse = noms (on peut dire « les îles », « une réponse »)."
+  },
+  {
+   "bon": "Le PRÉSIDENT a reçu SON HOMOLOGUE.",
+   "pourquoi": "président et homologue = noms ; le et son = déterminants."
+  },
+  {
+   "bon": "QUELQUES PAYS ont voté contre.",
+   "pourquoi": "quelques = déterminant pluriel, donc pays au pluriel."
+  }
+ ],
+ "exercices": [
+  {
+   "jour": 1,
+   "titre": "Repérer le nom",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le GOUVERNEMENT a présenté son budget.",
+     "choix": [
+      "Nom",
+      "Déterminant"
+     ],
+     "reponse": 0,
+     "explication": "On peut dire « le gouvernement » : c'est un nom."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "La COOPÉRATION entre les deux îles progresse.",
+     "choix": [
+      "Nom",
+      "Déterminant"
+     ],
+     "reponse": 0,
+     "explication": "« la coopération » : c'est un nom (une idée)."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "La PAIX reste fragile.",
+     "choix": [
+      "Nom",
+      "Déterminant"
+     ],
+     "reponse": 0,
+     "explication": "La paix est une idée, mais on peut dire « la paix » : c'est un nom."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le cyclone a touché MAYOTTE.",
+     "choix": [
+      "Nom",
+      "Déterminant"
+     ],
+     "reponse": 0,
+     "explication": "Mayotte est un nom propre (majuscule)."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le VOTE aura lieu demain.",
+     "choix": [
+      "Nom",
+      "Déterminant"
+     ],
+     "reponse": 0,
+     "explication": "Ici « le vote » : précédé de « le », c'est un nom."
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "titre": "Repérer le déterminant",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "CES pays ont signé un traité.",
+     "choix": [
+      "Nom",
+      "Déterminant"
+     ],
+     "reponse": 1,
+     "explication": "« ces » est collé devant le nom « pays » : déterminant."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "QUELQUES États ont voté contre.",
+     "choix": [
+      "Nom",
+      "Déterminant"
+     ],
+     "reponse": 1,
+     "explication": "« quelques » annonce le nom « États » : déterminant."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le président a reçu SON homologue comorien.",
+     "choix": [
+      "Nom",
+      "Déterminant"
+     ],
+     "reponse": 1,
+     "explication": "« son » est devant le nom « homologue » : déterminant."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "CHAQUE député a voté.",
+     "choix": [
+      "Nom",
+      "Déterminant"
+     ],
+     "reponse": 1,
+     "explication": "« chaque » annonce le nom « député » : déterminant."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les élus ont présenté LEURS propositions.",
+     "choix": [
+      "Nom",
+      "Déterminant"
+     ],
+     "reponse": 1,
+     "explication": "« leurs » est devant le nom « propositions » : déterminant, d'où le s."
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "titre": "Les deux ensemble",
+   "items": [
+    {
+     "consigne": "Compte bien.",
+     "phrase": "Combien de noms dans : « Les pêcheurs de Mayotte attendent des aides. » ?",
+     "choix": [
+      "2",
+      "3",
+      "4"
+     ],
+     "reponse": 1,
+     "explication": "pêcheurs, Mayotte, aides : 3 noms."
+    },
+    {
+     "consigne": "Compte bien.",
+     "phrase": "Combien de déterminants dans : « Les pêcheurs de Mayotte attendent des aides. » ?",
+     "choix": [
+      "1",
+      "2",
+      "3"
+     ],
+     "reponse": 1,
+     "explication": "les et des : 2 déterminants."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "___ pays membres ont voté.",
+     "choix": [
+      "Ce",
+      "Ces"
+     ],
+     "reponse": 1,
+     "explication": "« pays » est ici au pluriel (ont voté) : le déterminant pluriel est « ces »."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "Les deux îles ont signé ___ accord.",
+     "choix": [
+      "un",
+      "une"
+     ],
+     "reponse": 0,
+     "explication": "« accord » est masculin : un accord."
+    },
+    {
+     "consigne": "Réfléchis.",
+     "phrase": "Dans « plusieurs FRONTIÈRES », pourquoi frontières prend-il un s ?",
+     "choix": [
+      "Parce que « plusieurs » est un déterminant pluriel",
+      "Parce que c'est un nom propre"
+     ],
+     "reponse": 0,
+     "explication": "Le déterminant pluriel « plusieurs » t'avertit : le nom se met au pluriel."
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "titre": "Bilan",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "LA crise de l'eau dure depuis des mois.",
+     "choix": [
+      "Nom",
+      "Déterminant"
+     ],
+     "reponse": 1,
+     "explication": "« la » est devant le nom « crise » : déterminant."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "La crise de l'EAU dure depuis des mois.",
+     "choix": [
+      "Nom",
+      "Déterminant"
+     ],
+     "reponse": 0,
+     "explication": "« l'eau » : c'est un nom."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "NOTRE île manque de médecins.",
+     "choix": [
+      "Nom",
+      "Déterminant"
+     ],
+     "reponse": 1,
+     "explication": "« notre » annonce le nom « île » : déterminant (possessif)."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "Les ___ ont été reportées.",
+     "choix": [
+      "élection",
+      "élections"
+     ],
+     "reponse": 1,
+     "explication": "« les » est pluriel, donc élections. Et reportées s'accorde avec le sujet féminin pluriel (rappel : participe passé avec être)."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "L'INFLATION ralentit en Europe.",
+     "choix": [
+      "Nom",
+      "Déterminant"
+     ],
+     "reponse": 0,
+     "explication": "« l'inflation » : on peut dire « une inflation », c'est un nom."
+    }
+   ]
+  }
+ ],
+ "type": "grammaire",
+ "sources": [
+  {
+   "nom": "Le Robert",
+   "titre": "Guide de grammaire",
+   "url": "https://dictionnaire.lerobert.com/guide"
+  },
+  {
+   "nom": "Académie française",
+   "titre": "Dire, ne pas dire",
+   "url": "https://www.academie-francaise.fr/dire-ne-pas-dire"
+  }
+ ],
+ "debut": "2026-11-30"
+}

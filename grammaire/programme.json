@@ -1,14 +1,36 @@
 {
-  "description": "Parcours de grammaire, en parallèle de l'orthographe : une nouvelle notion le mardi, le jeudi et le samedi, avec 7 séries de 5 questions toutes débloquées. Objectif : reconnaître la nature et la fonction des mots pour mieux écrire. La tâche du matin prend la première notion pas encore écrite, sauf demande d'Axel dans a_la_demande.",
+  "description": "Parcours de grammaire, en parallèle de l'orthographe : une nouvelle notion le mardi, le jeudi et le samedi, avec 7 séries de 5 questions toutes débloquées. Objectif : reconnaître la nature et la fonction des mots pour mieux écrire. La tâche du matin prend la première notion pas encore écrite, sauf demande d'Axel dans a_la_demande. Le 30 novembre, Axel a demandé de découper la première leçon (les natures de mots) en leçons plus courtes : ce sont les 6 entrées « pre_redigee », déjà écrites, publiées une par jour du lundi au samedi.",
   "a_la_demande": [],
   "regles": [
     {
-      "id": "g-natures",
-      "titre": "Les natures de mots : la carte d'identité de chaque mot"
+      "id": "g-nom-determinant",
+      "titre": "Les natures 1/6 : le nom et le déterminant",
+      "pre_redigee": true
     },
     {
-      "id": "g-nom-determinant",
-      "titre": "Le nom et le déterminant"
+      "id": "g-verbe-nature",
+      "titre": "Les natures 2/6 : le verbe",
+      "pre_redigee": true
+    },
+    {
+      "id": "g-adjectif-adverbe",
+      "titre": "Les natures 3/6 : l'adjectif et l'adverbe",
+      "pre_redigee": true
+    },
+    {
+      "id": "g-pronom-nature",
+      "titre": "Les natures 4/6 : le pronom",
+      "pre_redigee": true
+    },
+    {
+      "id": "g-liaison",
+      "titre": "Les natures 5/6 : préposition et conjonction",
+      "pre_redigee": true
+    },
+    {
+      "id": "g-natures-bilan",
+      "titre": "Les natures 6/6 : un mot, plusieurs natures",
+      "pre_redigee": true
     },
     {
       "id": "g-adjectif",
@@ -21,10 +43,6 @@
     {
       "id": "g-pronoms",
       "titre": "Les pronoms : qui remplace qui ?"
-    },
-    {
-      "id": "g-invariables",
-      "titre": "Les mots invariables : adverbe, préposition, conjonction"
     },
     {
       "id": "g-groupe-nominal",

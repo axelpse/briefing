@@ -1,0 +1,282 @@
+{
+ "id": "g-natures-bilan",
+ "titre": "Les natures 6/6 : un mot, plusieurs natures",
+ "accroche": "Tu connais maintenant les 8 natures. Dernier défi : certains mots changent de nature selon leur place. Le secret ? Regarder le voisin.",
+ "regle": [
+  {
+   "titre": "📌 Les 8 natures en un coup d'œil",
+   "texte": "Variables (elles s'accordent) : le NOM, le DÉTERMINANT, l'ADJECTIF, le PRONOM, le VERBE.\n\nInvariables (jamais d'accord) : l'ADVERBE, la PRÉPOSITION, la CONJONCTION."
+  },
+  {
+   "titre": "🔍 La méthode en 3 questions",
+   "texte": "1. Ça se conjugue quand je change le temps ? → verbe.\n\n2. Je peux mettre « le » ou « un » devant ? → nom.\n\n3. Sinon, regarde le voisin : devant un nom → déterminant ou adjectif ; devant un verbe → pronom ; il décrit un nom → adjectif ; il précise un verbe ou un adjectif → adverbe ; il relie → préposition ou conjonction."
+  },
+  {
+   "titre": "💡 Les mots caméléons",
+   "texte": "« le / la / les / leur » : déterminant devant un nom, pronom devant un verbe.\n\n« fort, cher, bas » : adjectif quand ils décrivent un nom (des vents forts), adverbe quand ils précisent un verbe (parler fort).\n\n« dîner, vote, marche » : nom avec un déterminant (le vote), verbe quand ils se conjuguent (ils votent).\n\n« même » : adjectif s'il veut dire « identique » (les mêmes erreurs), adverbe s'il veut dire « aussi » (même les ministres)."
+  },
+  {
+   "titre": "⚠️ À quoi ça sert pour écrire ?",
+   "texte": "Avant d'accorder un mot, demande-toi ce qu'il est. Adjectif ou déterminant → il s'accorde. Adverbe ou pronom « leur » → jamais de s.\n\nC'est la base de toutes les règles d'orthographe que tu vas voir ensuite."
+  }
+ ],
+ "exemples": [
+  {
+   "bon": "MÊME les ministres ont fait les MÊMES erreurs.",
+   "pourquoi": "Le premier même = adverbe (aussi), invariable. Le second = adjectif (identiques), accordé."
+  },
+  {
+   "bon": "Je LEUR ai donné LEURS documents.",
+   "pourquoi": "leur devant un verbe = pronom ; leurs devant un nom = déterminant."
+  },
+  {
+   "bon": "Le VOTE a eu lieu : ils VOTENT pour la première fois.",
+   "pourquoi": "le vote = nom ; votent = verbe."
+  }
+ ],
+ "exercices": [
+  {
+   "jour": 1,
+   "titre": "Les mots caméléons",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "TOUS les pays membres ont voté.",
+     "choix": [
+      "Adverbe",
+      "Déterminant"
+     ],
+     "reponse": 1,
+     "explication": "« tous » est devant « les pays » et s'accorde : déterminant."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "MÊME les observateurs ont été surpris.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 1,
+     "explication": "« même » = « aussi » : adverbe, invariable."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les deux pays ont fait les MÊMES erreurs.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 0,
+     "explication": "« mêmes » = « identiques », il décrit erreurs : adjectif."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Ils parlent BAS pour ne pas être entendus.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 1,
+     "explication": "« bas » précise le verbe : adverbe, invariable."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les salaires BAS freinent la consommation.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 0,
+     "explication": "« bas » décrit salaires : adjectif."
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "titre": "Les 8 natures mélangées",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les autorités ont RAPIDEMENT réagi à la crise.",
+     "choix": [
+      "Adjectif",
+      "Adverbe",
+      "Verbe"
+     ],
+     "reponse": 1,
+     "explication": "« rapidement » précise le verbe : adverbe."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les autorités ont rapidement RÉAGI à la crise.",
+     "choix": [
+      "Verbe",
+      "Nom",
+      "Adjectif"
+     ],
+     "reponse": 0,
+     "explication": "« réagi » : participe passé du verbe réagir."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les autorités ont rapidement réagi À la crise.",
+     "choix": [
+      "Préposition",
+      "Verbe",
+      "Conjonction"
+     ],
+     "reponse": 0,
+     "explication": "« à » relie réagi à la crise : préposition."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "La population, INQUIÈTE, attend des réponses.",
+     "choix": [
+      "Adjectif",
+      "Adverbe",
+      "Nom"
+     ],
+     "reponse": 0,
+     "explication": "« inquiète » décrit la population : adjectif."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le Parlement a adopté le texte, DONC il entrera en vigueur.",
+     "choix": [
+      "Adverbe",
+      "Conjonction",
+      "Préposition"
+     ],
+     "reponse": 1,
+     "explication": "« donc » : conjonction de coordination."
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "titre": "Pour écrire juste",
+   "items": [
+    {
+     "consigne": "Complète.",
+     "phrase": "Les élus ont reçu ___ convocations.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 1,
+     "explication": "Devant un nom pluriel : déterminant, leurs."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "On ___ a envoyé les convocations.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 0,
+     "explication": "Devant un verbe : pronom, leur."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "Ces produits coûtent ___.",
+     "choix": [
+      "cher",
+      "chers"
+     ],
+     "reponse": 0,
+     "explication": "« coûter cher » : adverbe, invariable."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "___ les délégations sont arrivées.",
+     "choix": [
+      "Toute",
+      "Toutes"
+     ],
+     "reponse": 1,
+     "explication": "Devant « les délégations » (féminin pluriel) : déterminant accordé, toutes."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "Les élections se sont ___ dans le calme.",
+     "choix": [
+      "tenu",
+      "tenues"
+     ],
+     "reponse": 1,
+     "explication": "Rappel : avec être, le participe passé s'accorde avec le sujet (les élections) : tenues."
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "titre": "Bilan final",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le DÎNER officiel est reporté.",
+     "choix": [
+      "Nom",
+      "Verbe"
+     ],
+     "reponse": 0,
+     "explication": "« le dîner » : nom."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les ministres vont DÎNER ensemble.",
+     "choix": [
+      "Nom",
+      "Verbe"
+     ],
+     "reponse": 1,
+     "explication": "Après « vont » : verbe à l'infinitif."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Je LE sais depuis hier.",
+     "choix": [
+      "Déterminant",
+      "Pronom"
+     ],
+     "reponse": 1,
+     "explication": "Devant un verbe : pronom."
+    },
+    {
+     "consigne": "Compte bien.",
+     "phrase": "Combien de mots invariables dans : « Il parle souvent avec eux, mais rarement. » ?",
+     "choix": [
+      "2",
+      "3",
+      "4"
+     ],
+     "reponse": 2,
+     "explication": "souvent, avec, mais, rarement : 4 mots invariables (2 adverbes, 1 préposition, 1 conjonction)."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le préfet a décidé de FERMER les écoles.",
+     "choix": [
+      "Verbe à l'infinitif",
+      "Nom"
+     ],
+     "reponse": 0,
+     "explication": "Après « de », forme du dictionnaire : verbe à l'infinitif."
+    }
+   ]
+  }
+ ],
+ "type": "grammaire",
+ "sources": [
+  {
+   "nom": "Le Robert",
+   "titre": "Guide de grammaire",
+   "url": "https://dictionnaire.lerobert.com/guide"
+  },
+  {
+   "nom": "Académie française",
+   "titre": "Dire, ne pas dire",
+   "url": "https://www.academie-francaise.fr/dire-ne-pas-dire"
+  }
+ ]
+}

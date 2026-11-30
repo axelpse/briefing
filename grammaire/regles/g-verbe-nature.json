@@ -1,0 +1,277 @@
+{
+ "id": "g-verbe-nature",
+ "titre": "Les natures 2/6 : le verbe",
+ "accroche": "Le verbe est le cœur de la phrase : il dit ce qui se passe. Et il a un super-pouvoir qu'aucun autre mot n'a : il se conjugue.",
+ "regle": [
+  {
+   "titre": "📌 C'est quoi ?",
+   "texte": "Le VERBE exprime une action (voter, signer, partir) ou un état (être, sembler, rester, devenir).\n\nDans une phrase, il y a presque toujours au moins un verbe conjugué : « Le ministre ANNONCE une réforme. »"
+  },
+  {
+   "titre": "🔍 Comment le reconnaître ?",
+   "texte": "Le test magique : change le temps de la phrase. Le mot qui change, c'est le verbe.\n\n« Le ministre annonce » → « Le ministre annonçait » → « Le ministre annoncera ». C'est « annonce » qui bouge : c'est le verbe.\n\nAutre test : mets « ne… pas » autour. « Le ministre N'annonce PAS. » Le mot coincé au milieu est le verbe."
+  },
+  {
+   "titre": "💡 L'astuce",
+   "texte": "Le verbe n'est pas toujours conjugué. Il peut être :\n\nà l'infinitif (sa forme du dictionnaire) : voter, prendre, partir. « Il veut VOTER. »\n\nau participe passé : voté, pris, parti. « Il a VOTÉ. »\n\nDans « a voté », il y a deux morceaux : « a » (l'auxiliaire avoir) et « voté » (le participe). Les deux forment le verbe au passé composé."
+  },
+  {
+   "titre": "⚠️ À quoi ça sert pour écrire ?",
+   "texte": "Repérer le verbe, c'est la première étape pour l'accorder avec son sujet (ils VOTENT) et pour choisir entre -er et -é : « il va VOTER » (infinitif) ou « il a VOTÉ » (participe). L'astuce : remplace par « prendre » / « pris ». Il va prendre → voter. Il a pris → voté."
+  }
+ ],
+ "exemples": [
+  {
+   "bon": "Les députés VOTERONT demain.",
+   "pourquoi": "Si on dit « votaient », c'est ce mot qui change : verbe."
+  },
+  {
+   "bon": "Le président VEUT RENCONTRER son homologue.",
+   "pourquoi": "veut = verbe conjugué ; rencontrer = verbe à l'infinitif."
+  },
+  {
+   "bon": "La loi a été ADOPTÉE.",
+   "pourquoi": "adoptée = participe passé du verbe adopter."
+  }
+ ],
+ "exercices": [
+  {
+   "jour": 1,
+   "titre": "Repérer le verbe conjugué",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le ministre ANNONCE une réforme.",
+     "choix": [
+      "Verbe",
+      "Nom"
+     ],
+     "reponse": 0,
+     "explication": "« annonçait », « annoncera » : le mot change avec le temps, c'est un verbe."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le ministre fait une ANNONCE.",
+     "choix": [
+      "Verbe",
+      "Nom"
+     ],
+     "reponse": 1,
+     "explication": "« une annonce » : précédé d'un déterminant, c'est un nom."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les prix AUGMENTENT à Mayotte.",
+     "choix": [
+      "Verbe",
+      "Nom"
+     ],
+     "reponse": 0,
+     "explication": "« Les prix n'augmentent pas » : le mot coincé dans ne… pas est le verbe."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "La situation RESTE tendue.",
+     "choix": [
+      "Verbe",
+      "Nom"
+     ],
+     "reponse": 0,
+     "explication": "« rester » est un verbe d'état : la situation restait, restera."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le PORT de Longoni est bloqué.",
+     "choix": [
+      "Verbe",
+      "Nom"
+     ],
+     "reponse": 1,
+     "explication": "« le port » : c'est un nom."
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "titre": "Infinitif et participe",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le gouvernement veut RÉDUIRE la dette.",
+     "choix": [
+      "Verbe à l'infinitif",
+      "Nom"
+     ],
+     "reponse": 0,
+     "explication": "« réduire » est la forme du dictionnaire : verbe à l'infinitif."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le Sénat a ADOPTÉ le texte.",
+     "choix": [
+      "Verbe (participe passé)",
+      "Adjectif"
+     ],
+     "reponse": 0,
+     "explication": "« a adopté » = passé composé ; « adopté » est le participe passé du verbe adopter."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "Il va ___ la loi.",
+     "choix": [
+      "signer",
+      "signé"
+     ],
+     "reponse": 0,
+     "explication": "« Il va prendre la loi » → infinitif : signer."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "Il a ___ la loi.",
+     "choix": [
+      "signer",
+      "signé"
+     ],
+     "reponse": 1,
+     "explication": "« Il a pris la loi » → participe passé : signé."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "Les pays doivent ___ leurs émissions.",
+     "choix": [
+      "réduire",
+      "réduit"
+     ],
+     "reponse": 0,
+     "explication": "Après « doivent », le verbe est à l'infinitif : réduire."
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "titre": "Un mot, verbe ou nom ?",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Nous allons DÎNER avec l'ambassadeur.",
+     "choix": [
+      "Verbe",
+      "Nom"
+     ],
+     "reponse": 0,
+     "explication": "« dîner » après « allons » : verbe à l'infinitif."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le DÎNER officiel a lieu ce soir.",
+     "choix": [
+      "Verbe",
+      "Nom"
+     ],
+     "reponse": 1,
+     "explication": "« le dîner » : précédé d'un déterminant, c'est un nom."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les syndicats MARCHENT contre la réforme.",
+     "choix": [
+      "Verbe",
+      "Nom"
+     ],
+     "reponse": 0,
+     "explication": "« marchaient » : le mot change avec le temps, verbe."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "La MARCHE a réuni des milliers de personnes.",
+     "choix": [
+      "Verbe",
+      "Nom"
+     ],
+     "reponse": 1,
+     "explication": "« la marche » : nom."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les électeurs VOTENT dimanche.",
+     "choix": [
+      "Verbe",
+      "Nom"
+     ],
+     "reponse": 0,
+     "explication": "« votaient », « voteront » : verbe."
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "titre": "Bilan",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les Comores ONT signé un accord.",
+     "choix": [
+      "Verbe (auxiliaire avoir)",
+      "Nom"
+     ],
+     "reponse": 0,
+     "explication": "« ont » est l'auxiliaire avoir, la première partie du verbe au passé composé « ont signé »."
+    },
+    {
+     "consigne": "Compte bien.",
+     "phrase": "Combien de verbes conjugués dans : « Le cyclone approche et les habitants se protègent. » ?",
+     "choix": [
+      "1",
+      "2",
+      "3"
+     ],
+     "reponse": 1,
+     "explication": "approche et protègent : 2 verbes conjugués."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "Les élus ont ___ une motion.",
+     "choix": [
+      "voter",
+      "voté"
+     ],
+     "reponse": 1,
+     "explication": "« ont pris » → participe : voté."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le préfet a DÉCIDÉ de fermer les écoles.",
+     "choix": [
+      "Verbe",
+      "Adjectif"
+     ],
+     "reponse": 0,
+     "explication": "« a décidé » : participe passé du verbe décider."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le préfet a décidé de FERMER les écoles.",
+     "choix": [
+      "Verbe à l'infinitif",
+      "Nom"
+     ],
+     "reponse": 0,
+     "explication": "Après « de », forme du dictionnaire : verbe à l'infinitif."
+    }
+   ]
+  }
+ ],
+ "type": "grammaire",
+ "sources": [
+  {
+   "nom": "Le Robert",
+   "titre": "Guide de grammaire",
+   "url": "https://dictionnaire.lerobert.com/guide"
+  },
+  {
+   "nom": "Académie française",
+   "titre": "Dire, ne pas dire",
+   "url": "https://www.academie-francaise.fr/dire-ne-pas-dire"
+  }
+ ]
+}

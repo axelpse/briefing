@@ -1,0 +1,276 @@
+{
+ "id": "g-adjectif-adverbe",
+ "titre": "Les natures 3/6 : l'adjectif et l'adverbe",
+ "accroche": "Deux mots qui ajoutent des précisions, mais qu'on confond souvent. Le premier s'accorde, le second jamais : savoir les distinguer évite beaucoup de fautes.",
+ "regle": [
+  {
+   "titre": "📌 C'est quoi ?",
+   "texte": "L'ADJECTIF décrit un NOM : une crise GRAVE, des négociations LENTES, une île FRAGILE. Il s'accorde avec ce nom.\n\nL'ADVERBE précise un VERBE, un adjectif ou un autre adverbe : elles avancent LENTEMENT, TRÈS grave, BEAUCOUP trop. Il ne s'accorde JAMAIS."
+  },
+  {
+   "titre": "🔍 Comment le reconnaître ?",
+   "texte": "ADJECTIF : demande-toi « il décrit quel nom ? ». Tu peux souvent mettre « très » devant (très grave).\n\nADVERBE : tu peux souvent le supprimer ou le déplacer sans casser la phrase. Beaucoup finissent en -ment (rapidement, lentement), mais pas tous : très, trop, bien, mal, vite, hier, demain, souvent, toujours, ne… pas."
+  },
+  {
+   "titre": "💡 L'astuce",
+   "texte": "Mets la phrase au féminin pluriel. Si le mot change, c'est un adjectif. S'il ne bouge pas, c'est un adverbe.\n\n« Un vent FORT » → « des tempêtes FORTES » : adjectif.\n\n« Il parle FORT » → « Elles parlent FORT » : adverbe, invariable."
+  },
+  {
+   "titre": "⚠️ À quoi ça sert pour écrire ?",
+   "texte": "On n'accorde jamais un adverbe : « elles sont TRÈS inquiètes » (pas « très » au pluriel), « ils parlent BAS ».\n\nOn accorde toujours un adjectif avec son nom, même s'il est loin : « La population, très INQUIÈTE, attend. »"
+  }
+ ],
+ "exemples": [
+  {
+   "bon": "Des négociations LENTES et difficiles.",
+   "pourquoi": "lentes décrit négociations : adjectif accordé au féminin pluriel."
+  },
+  {
+   "bon": "Les négociations avancent LENTEMENT.",
+   "pourquoi": "lentement précise le verbe avancent : adverbe, invariable."
+  },
+  {
+   "bon": "Une décision TRÈS attendue.",
+   "pourquoi": "très précise l'adjectif attendue : adverbe."
+  }
+ ],
+ "exercices": [
+  {
+   "jour": 1,
+   "titre": "L'adjectif",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Mayotte a connu une GRAVE pénurie d'eau.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 0,
+     "explication": "« grave » décrit le nom pénurie : adjectif."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Des négociations LENTES ont commencé.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 0,
+     "explication": "« lentes » décrit négociations et s'accorde : adjectif."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "La situation reste TENDUE.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 0,
+     "explication": "« tendue » décrit la situation et s'accorde au féminin : adjectif."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les mesures ÉCONOMIQUES ont été votées.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 0,
+     "explication": "« économiques » décrit les mesures et prend le s : adjectif."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "Des pluies ___ ont touché l'île.",
+     "choix": [
+      "violente",
+      "violentes"
+     ],
+     "reponse": 1,
+     "explication": "L'adjectif s'accorde avec « pluies », féminin pluriel : violentes."
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "titre": "L'adverbe",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les négociations avancent LENTEMENT.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 1,
+     "explication": "« lentement » précise le verbe avancent : adverbe."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Cette décision est TRÈS attendue.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 1,
+     "explication": "« très » précise l'adjectif attendue : adverbe."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le cyclone arrivera DEMAIN.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 1,
+     "explication": "« demain » dit quand : adverbe de temps, invariable."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les élus ont SOUVENT critiqué ce projet.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 1,
+     "explication": "« souvent » précise le verbe et peut être supprimé : adverbe."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le préfet ne viendra PAS.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 1,
+     "explication": "« ne… pas » est un adverbe de négation."
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "titre": "Le test du féminin pluriel",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Ils ont parlé FORT pendant le débat.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 1,
+     "explication": "« Elles ont parlé fort » : le mot ne bouge pas, adverbe."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Une armée FORTE protège ses frontières.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 0,
+     "explication": "« forte » décrit armée et s'accorde : adjectif."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "Elles sont ___ inquiètes.",
+     "choix": [
+      "très",
+      "trés"
+     ],
+     "reponse": 0,
+     "explication": "« très » s'écrit avec un accent grave, et c'est un adverbe : invariable."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Ces produits coûtent CHER.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 1,
+     "explication": "« coûter cher » : cher précise le verbe, il reste invariable (pas « chers »)."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Ces produits CHERS se vendent mal.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 0,
+     "explication": "Ici « chers » décrit produits et s'accorde : adjectif."
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "titre": "Bilan",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "La population, INQUIÈTE, attend des réponses.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 0,
+     "explication": "« inquiète » décrit la population : adjectif féminin."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les autorités ont RAPIDEMENT réagi.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 1,
+     "explication": "« rapidement » précise le verbe réagi : adverbe."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "Les secours sont arrivés ___.",
+     "choix": [
+      "vite",
+      "vites"
+     ],
+     "reponse": 0,
+     "explication": "« vite » est un adverbe : invariable."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "Les ___ réformes ont été adoptées.",
+     "choix": [
+      "nouveau",
+      "nouvelles"
+     ],
+     "reponse": 1,
+     "explication": "Adjectif accordé avec réformes, féminin pluriel : nouvelles."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le Parlement a TROP attendu.",
+     "choix": [
+      "Adjectif",
+      "Adverbe"
+     ],
+     "reponse": 1,
+     "explication": "« trop » précise le verbe : adverbe."
+    }
+   ]
+  }
+ ],
+ "type": "grammaire",
+ "sources": [
+  {
+   "nom": "Le Robert",
+   "titre": "Guide de grammaire",
+   "url": "https://dictionnaire.lerobert.com/guide"
+  },
+  {
+   "nom": "Académie française",
+   "titre": "Dire, ne pas dire",
+   "url": "https://www.academie-francaise.fr/dire-ne-pas-dire"
+  }
+ ]
+}

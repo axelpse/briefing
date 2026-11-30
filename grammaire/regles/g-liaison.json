@@ -1,0 +1,276 @@
+{
+ "id": "g-liaison",
+ "titre": "Les natures 5/6 : préposition et conjonction",
+ "accroche": "À, de, pour, mais, donc, parce que… Ces petits mots invisibles tiennent toute la phrase. Bonne nouvelle : ils ne s'accordent jamais.",
+ "regle": [
+  {
+   "titre": "📌 C'est quoi ?",
+   "texte": "La PRÉPOSITION relie un mot à son complément : à, de, dans, par, pour, sans, avec, sur, sous, vers, chez, entre, contre, depuis, pendant… « Il part POUR Moroni. »\n\nLa CONJONCTION relie deux mots ou deux morceaux de phrase.\n\nDe coordination : mais, ou, et, donc, or, ni, car (la phrase-astuce : « Mais où est donc Ornicar ? »).\n\nDe subordination : que, quand, comme, si, parce que, puisque, lorsque, bien que…"
+  },
+  {
+   "titre": "🔍 Comment le reconnaître ?",
+   "texte": "PRÉPOSITION : elle est suivie d'un nom, d'un pronom ou d'un infinitif (pour LA PAIX, sans PRÉVENIR, avec EUX).\n\nCONJONCTION : elle est suivie d'un morceau de phrase avec son propre verbe conjugué (parce que le président ÉTAIT malade), ou elle relie deux éléments de même nature (Mayotte ET La Réunion)."
+  },
+  {
+   "titre": "💡 L'astuce",
+   "texte": "Pour « Mais où est donc Ornicar ? » : attention, le « où » de la phrase-astuce est en fait « ou » sans accent (le choix : ceci OU cela). Le « où » avec accent indique un lieu ou un moment.\n\nPour « a » ou « à » : si tu peux remplacer par « avait », c'est le verbe avoir (a). Sinon, c'est la préposition (à). « Il a voté » → il avait voté. « Il va à Paris » → impossible : à."
+  },
+  {
+   "titre": "⚠️ À quoi ça sert pour écrire ?",
+   "texte": "Ces mots sont invariables : jamais de s, jamais d'accord.\n\nIls servent surtout à bien choisir entre les homophones : a/à, ou/où, et/est. Et à bien placer les virgules : on en met souvent une avant « mais », « car » et « donc »."
+  }
+ ],
+ "exemples": [
+  {
+   "bon": "Les ministres se sont réunis À Bruxelles.",
+   "pourquoi": "à relie le verbe au lieu : préposition."
+  },
+  {
+   "bon": "L'inflation baisse, MAIS les prix restent élevés.",
+   "pourquoi": "mais relie deux morceaux de phrase en les opposant : conjonction."
+  },
+  {
+   "bon": "Le sommet est reporté PARCE QUE le président est malade.",
+   "pourquoi": "parce que introduit la cause, avec un verbe conjugué : conjonction."
+  }
+ ],
+ "exercices": [
+  {
+   "jour": 1,
+   "titre": "La préposition",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les ministres se sont réunis À Bruxelles.",
+     "choix": [
+      "Préposition",
+      "Conjonction"
+     ],
+     "reponse": 0,
+     "explication": "« à » relie le verbe à un lieu : préposition."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Il est parti SANS prévenir.",
+     "choix": [
+      "Préposition",
+      "Conjonction"
+     ],
+     "reponse": 0,
+     "explication": "« sans » est suivi d'un infinitif : préposition."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Les négociations ont duré PENDANT trois jours.",
+     "choix": [
+      "Préposition",
+      "Conjonction"
+     ],
+     "reponse": 0,
+     "explication": "« pendant » est suivi d'un nom : préposition."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Un accord ENTRE les deux pays.",
+     "choix": [
+      "Préposition",
+      "Conjonction"
+     ],
+     "reponse": 0,
+     "explication": "« entre » relie accord à son complément : préposition."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "Il travaille ___ Mamoudzou depuis dix ans.",
+     "choix": [
+      "a",
+      "à"
+     ],
+     "reponse": 1,
+     "explication": "On ne peut pas dire « avait Mamoudzou » : c'est la préposition à."
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "titre": "La conjonction",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "L'inflation baisse, MAIS les prix restent élevés.",
+     "choix": [
+      "Préposition",
+      "Conjonction"
+     ],
+     "reponse": 1,
+     "explication": "« mais » relie deux morceaux de phrase : conjonction."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le Parlement a adopté le texte, DONC il entrera en vigueur.",
+     "choix": [
+      "Préposition",
+      "Conjonction"
+     ],
+     "reponse": 1,
+     "explication": "« donc » : conjonction de coordination (mais, ou, et, donc, or, ni, car)."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Mayotte ET La Réunion sont des départements.",
+     "choix": [
+      "Préposition",
+      "Conjonction"
+     ],
+     "reponse": 1,
+     "explication": "« et » relie deux noms : conjonction."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Le sommet a été reporté PARCE QUE le président était malade.",
+     "choix": [
+      "Préposition",
+      "Conjonction"
+     ],
+     "reponse": 1,
+     "explication": "« parce que » est suivi d'un verbe conjugué (était) : conjonction."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "QUAND le cyclone arrivera, les écoles fermeront.",
+     "choix": [
+      "Préposition",
+      "Conjonction"
+     ],
+     "reponse": 1,
+     "explication": "« quand » introduit un morceau de phrase avec un verbe conjugué : conjonction."
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "titre": "Les homophones",
+   "items": [
+    {
+     "consigne": "Complète.",
+     "phrase": "Le président ___ signé l'accord.",
+     "choix": [
+      "a",
+      "à"
+     ],
+     "reponse": 0,
+     "explication": "« Le président avait signé » : verbe avoir, donc « a »."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "Voulez-vous la paix ___ la guerre ?",
+     "choix": [
+      "ou",
+      "où"
+     ],
+     "reponse": 0,
+     "explication": "Un choix (ou bien) : « ou » sans accent."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "La ville ___ le sommet aura lieu.",
+     "choix": [
+      "ou",
+      "où"
+     ],
+     "reponse": 1,
+     "explication": "Un lieu : « où » avec accent."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "La crise ___ grave.",
+     "choix": [
+      "et",
+      "est"
+     ],
+     "reponse": 1,
+     "explication": "« La crise était grave » : verbe être, donc « est »."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "Les Comores ___ Madagascar.",
+     "choix": [
+      "et",
+      "est"
+     ],
+     "reponse": 0,
+     "explication": "On ajoute un élément (et puis) : conjonction « et »."
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "titre": "Bilan",
+   "items": [
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Il a voté CONTRE la réforme.",
+     "choix": [
+      "Préposition",
+      "Conjonction"
+     ],
+     "reponse": 0,
+     "explication": "« contre » est suivi d'un nom : préposition."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Il a voté contre la réforme, CAR elle était injuste.",
+     "choix": [
+      "Préposition",
+      "Conjonction"
+     ],
+     "reponse": 1,
+     "explication": "« car » relie deux morceaux de phrase : conjonction."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "Je pense QUE l'accord sera signé.",
+     "choix": [
+      "Préposition",
+      "Conjonction"
+     ],
+     "reponse": 1,
+     "explication": "« que » introduit un morceau de phrase avec un verbe conjugué : conjonction."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "Les secours sont arrivés ___ temps.",
+     "choix": [
+      "a",
+      "à"
+     ],
+     "reponse": 1,
+     "explication": "« avait temps » ne marche pas : préposition à."
+    },
+    {
+     "consigne": "Quelle est la nature du mot en majuscules ?",
+     "phrase": "AVEC ses voisins, l'île a signé une charte.",
+     "choix": [
+      "Préposition",
+      "Conjonction"
+     ],
+     "reponse": 0,
+     "explication": "« avec » est suivi d'un nom : préposition."
+    }
+   ]
+  }
+ ],
+ "type": "grammaire",
+ "sources": [
+  {
+   "nom": "Le Robert",
+   "titre": "Guide de grammaire",
+   "url": "https://dictionnaire.lerobert.com/guide"
+  },
+  {
+   "nom": "Académie française",
+   "titre": "Dire, ne pas dire",
+   "url": "https://www.academie-francaise.fr/dire-ne-pas-dire"
+  }
+ ]
+}

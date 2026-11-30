@@ -282,15 +282,21 @@ première entrée) **a commencé il y a 6 jours ou plus**, rédige la technique 
 Parcours séparé de l'orthographe, demandé par Axel qui veut soigner son écriture en urgence : il ne sait pas encore bien
 reconnaître la nature et la fonction des mots.
 
-**Uniquement si on est mardi, jeudi ou samedi (heure de Mayotte) et que la notion la plus récente**
+**Leçons déjà rédigées** : si la prochaine entrée du programme porte `"pre_redigee": true`, son fichier existe déjà dans
+`grammaire/regles/`. Publie-la **chaque jour sauf le dimanche** (même hors mardi, jeudi, samedi) si la notion la plus récente
+n'a pas déjà été publiée aujourd'hui : mets `debut` à la date du jour dans le fichier, ajoute-la en tête de l'index, commit
+« Grammaire : TITRE », pousse. Ne la réécris pas.
+
+**Sinon, uniquement si on est mardi, jeudi ou samedi (heure de Mayotte) et que la notion la plus récente**
 (`grammaire/regles/index.json`, première entrée) **n'a pas déjà été publiée aujourd'hui**, rédige une nouvelle notion.
 
-1. Prends le premier élément de `a_la_demande` dans `grammaire/programme.json`, sinon la première entrée de `regles` qui n'a
-   pas encore de fichier dans `grammaire/regles/`.
-2. Rédige `grammaire/regles/ID.json` **sur le modèle exact de `grammaire/regles/g-natures.json`** (même structure que les règles
+1. Prends le premier élément de `a_la_demande` dans `grammaire/programme.json`, sinon la première entrée de `regles` qui n'est
+   pas encore dans `grammaire/regles/index.json`. Les leçons doivent rester courtes et simples (Axel l'a demandé) : une seule
+   idée par notion ; si une notion du programme est trop vaste, découpe-la en plusieurs (ajoute les suivantes au programme).
+2. Rédige `grammaire/regles/ID.json` **sur le modèle exact de `grammaire/regles/g-nom-determinant.json`** (même structure que les règles
    d'orthographe : `regle` en 4 cartes 📌 C'est quoi ?, 🔍 Comment le reconnaître (tests concrets : remplacer, déplacer,
    supprimer, poser la question « qui ? quoi ? »), 💡 L'astuce, ⚠️ Les pièges et à quoi ça sert ; 3 `exemples` ; 7 séries × 5
-   questions). Les questions demandent d'identifier un mot ou groupe écrit en MAJUSCULES dans la phrase, avec une `consigne`
+   questions, ou 4 séries × 5 pour une notion simple). Les questions demandent d'identifier un mot ou groupe écrit en MAJUSCULES dans la phrase, avec une `consigne`
    (« Quelle est la nature du mot en majuscules ? », « Quelle est la fonction du groupe en majuscules ? »…). Montre toujours à
    quoi ça sert pour écrire juste (ex. le COD placé avant pour l'accord avec avoir, « leur » pronom ou déterminant). La série 7
    glisse une ou deux questions qui réinvestissent les notions et règles d'orthographe précédentes. Phrases sur l'actualité,
