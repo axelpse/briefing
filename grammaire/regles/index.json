@@ -1,6 +1,11 @@
 {
   "regles": [
     {
+      "id": "g-verbe-nature",
+      "titre": "Les natures 2/6 : le verbe",
+      "debut": "2026-12-01"
+    },
+    {
       "id": "g-nom-determinant",
       "titre": "Les natures 1/6 : le nom et le déterminant",
       "debut": "2026-11-30"
