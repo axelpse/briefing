@@ -1,0 +1,625 @@
+{
+  "date": "2026-12-01",
+  "titre_du_jour": "Zelensky propose de geler le front, Sarkozy condamné en appel, l'Estonie ferme sa porte à la Russie",
+  "temps_lecture": 3,
+  "essentiel": [
+    {
+      "id": "ukraine-cessez-le-feu-ligne-de-front",
+      "titre": "Ukraine : Zelensky prêt à geler la guerre sur la ligne de front, Moscou refuse toute pause",
+      "faits": "Dans un entretien à Al Jazeera, Volodymyr Zelensky s'est dit prêt à un cessez-le-feu le long de la ligne de front actuelle, sans jamais reconnaître les territoires occupés comme russes. Donald Trump y a vu un « progrès ». Quelques heures plus tard, la Russie frappait des sites énergétiques ukrainiens.",
+      "pourquoi": "Kiev accepte de fait de laisser près d'un cinquième de son territoire sous contrôle russe pour arrêter les combats, mais tout dépend désormais de Moscou.",
+      "non_confirme": "Selon HNGN, le ministre russe des Affaires étrangères Sergueï Lavrov écrit dans le quotidien Vedomosti que la Russie ne suspendra pas son « opération militaire » pendant les négociations, sans citer directement l'offre de Zelensky. Les bilans de drones tirés ce week-end varient fortement selon Moscou et Kiev.",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "A obtenu l'entretien : Zelensky y explique que Poutine « ne veut pas quitter » l'Ukraine, d'où l'idée de s'arrêter là où l'on se trouve."
+        },
+        {
+          "media": "RFE/RL (États-Unis)",
+          "angle": "Insiste sur le risque, selon des experts américains, qu'un cessez-le-feu sans surveillance laisse la Russie se réarmer."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Depuis l'invasion de février 2022, la Russie occupe environ 19 % de l'Ukraine : la Crimée, annexée dès 2014, et une large partie du Donbass et du sud. La ligne de front mesure plus de 1 000 km. Des négociations à trois (Ukraine, Russie, États-Unis) ont eu lieu ce mois-ci à Abou Dhabi : elles ont abouti à un échange de prisonniers, mais pas à une trêve.",
+        "racines": {
+          "origines": "L'Ukraine, indépendante depuis 1991, est tiraillée entre l'Europe et la Russie, qui la considère comme faisant partie de sa sphère d'influence. En 2014, après la révolution de Maïdan, Moscou annexe la Crimée et soutient des séparatistes dans le Donbass. En 2022, elle lance une invasion à grande échelle.",
+          "dates_cles": [
+            {
+              "date": "1991",
+              "fait": "Indépendance de l'Ukraine à la chute de l'URSS."
+            },
+            {
+              "date": "2014",
+              "fait": "Annexion de la Crimée et début de la guerre dans le Donbass."
+            },
+            {
+              "date": "2015",
+              "fait": "Accords de Minsk : un cessez-le-feu jamais vraiment respecté."
+            },
+            {
+              "date": "24 février 2022",
+              "fait": "Invasion russe à grande échelle."
+            },
+            {
+              "date": "Novembre 2026",
+              "fait": "Pourparlers à trois à Abou Dhabi ; Zelensky propose un gel sur la ligne de front."
+            }
+          ],
+          "precedent": "La guerre de Corée s'est arrêtée en 1953 par un armistice sur la ligne de front, sans traité de paix : la frontière entre les deux Corées n'a jamais été reconnue officiellement, mais elle tient depuis plus de 70 ans. La différence : la Russie revendique des régions qu'elle n'occupe pas entièrement."
+        },
+        "pourquoi_maintenant": "Kiev subit une pression militaire forte : plus de 1 960 drones et 1 600 bombes guidées russes en une semaine selon Zelensky, et des livraisons d'intercepteurs Patriot en attente. L'administration Trump pousse à un accord avant la fin de l'année, et Moscou espère un nouveau cycle de pourparlers d'ici là.",
+        "gagnants": [
+          "La Russie, si le gel lui laisse ses conquêtes",
+          "Les Ukrainiens du front et des villes bombardées, si les armes se taisent"
+        ],
+        "perdants": [
+          "Les Ukrainiens des territoires occupés, qui resteraient sous contrôle russe",
+          "Les pays baltes et la Pologne, si une Russie non sanctionnée se réarme"
+        ],
+        "liens": [
+          {
+            "sujet": "Estonie",
+            "explication": "La fermeture de la frontière estonienne montre que la confrontation avec la Russie déborde largement l'Ukraine."
+          },
+          {
+            "sujet": "Corée du Nord",
+            "explication": "Pyongyang a fourni des soldats et des obus à la Russie ; Kim Jong-un arrive en Chine au même moment."
+          }
+        ],
+        "pour_moi": "Un cessez-le-feu ferait baisser la pression sur les prix de l'énergie et des céréales, dont la hausse a pesé sur le coût de la vie en France comme à Mayotte depuis 2022. Mais rien n'est acquis tant que Moscou refuse.",
+        "a_retenir": "Kiev propose de geler le conflit sans céder en droit ses territoires : c'est désormais au Kremlin de répondre."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Zelensky dit que l'Ukraine respecte la souveraineté de la Libye après des frappes contre des navires russes (entretien)",
+          "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit"
+        },
+        {
+          "nom": "RFE/RL",
+          "pays": "États-Unis",
+          "titre": "La Russie frappe des sites énergétiques ukrainiens après que Trump a qualifié de « progrès » la proposition de cessez-le-feu de Zelensky",
+          "url": "https://www.rferl.org/a/trump-russia-zelenskyy-ceasefire-putin-frontline/33908215.html"
+        },
+        {
+          "nom": "Kyiv Post",
+          "pays": "Ukraine",
+          "titre": "Trump voit un « progrès » dans l'offre de Zelensky de geler les combats le long de la ligne de contact",
+          "url": "https://www.kyivpost.com/post/91610"
+        },
+        {
+          "nom": "HNGN",
+          "pays": "États-Unis",
+          "titre": "Lavrov exclut une pause dans les combats après l'offre de trêve de Zelensky",
+          "url": "https://www.hngn.com/articles/273991/20261130/zelensky-backs-front-line-ceasefire-542-drones-target-moscow.htm"
+        }
+      ]
+    },
+    {
+      "id": "sarkozy-appel-libye",
+      "titre": "France : Nicolas Sarkozy condamné en appel à cinq ans de prison ferme",
+      "faits": "La cour d'appel de Paris a confirmé lundi la culpabilité de l'ex-président pour association de malfaiteurs dans l'affaire du financement libyen de sa campagne de 2007, et sa peine de cinq ans de prison ferme. Elle n'a pas ordonné son incarcération immédiate. Sarkozy, qui se dit innocent, se pourvoit en cassation.",
+      "pourquoi": "C'est la première fois qu'un ancien président de la République voit une peine de prison ferme confirmée en appel, pour un pacte présumé avec la dictature de Kadhafi.",
+      "non_confirme": "Les médias divergent sur le volet corruption : selon ABC (Australie), la cour l'a écarté au nom de l'immunité présidentielle, alors qu'Al Jazeera le présente comme encore à trancher. Le moment d'un éventuel retour en prison dépend de la Cour de cassation.",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Rappelle que la Libye de Kadhafi est au cœur du dossier et que Sarkozy a ensuite soutenu l'intervention militaire de 2011 qui a renversé le dictateur."
+        },
+        {
+          "media": "ABC News (Australie)",
+          "angle": "Insiste sur le marchandage présumé : l'aide pour lever un mandat d'arrêt visant Abdallah Senoussi, condamné pour l'attentat du DC-10 d'UTA en 1989."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "La justice accuse l'entourage de Nicolas Sarkozy d'avoir sollicité, à partir de 2005, des fonds du régime libyen de Mouammar Kadhafi pour financer la campagne présidentielle de 2007. L'« association de malfaiteurs » punit le fait de préparer ensemble un délit, même si l'argent n'est pas prouvé dans le détail. Ses proches Claude Guéant et Brice Hortefeux sont aussi condamnés. Condamné une première fois en 2025, Sarkozy avait passé 20 jours à la prison de la Santé avant d'être libéré dans l'attente de l'appel.",
+        "racines": {
+          "origines": "Kadhafi, au pouvoir en Libye de 1969 à 2011, avait été isolé pour son soutien au terrorisme, dont l'attentat contre le DC-10 d'UTA (170 morts, dont 54 Français) en 1989. Au milieu des années 2000, il revient en grâce auprès des Occidentaux en renonçant aux armes de destruction massive. Les accusations de financement surgissent en 2011, au moment où la France mène la guerre qui le renverse.",
+          "dates_cles": [
+            {
+              "date": "1989",
+              "fait": "Attentat contre le DC-10 d'UTA au-dessus du Niger, attribué aux services libyens."
+            },
+            {
+              "date": "2005",
+              "fait": "Visite à Tripoli de Sarkozy, alors ministre de l'Intérieur : début du pacte présumé selon l'accusation."
+            },
+            {
+              "date": "2007",
+              "fait": "Sarkozy élu président ; Kadhafi reçu à Paris en grande pompe en décembre."
+            },
+            {
+              "date": "2011",
+              "fait": "Intervention militaire en Libye, menée par la France et le Royaume-Uni ; mort de Kadhafi."
+            },
+            {
+              "date": "2012",
+              "fait": "Mediapart publie un document libyen évoquant un financement de 50 millions d'euros."
+            },
+            {
+              "date": "2025",
+              "fait": "Première condamnation à cinq ans de prison ; 20 jours de détention à la Santé."
+            }
+          ],
+          "precedent": "Jacques Chirac avait été condamné en 2011 à deux ans de prison avec sursis pour les emplois fictifs de la Ville de Paris, sans jamais aller en prison. La différence aujourd'hui : une peine ferme, et un dossier qui touche à un État étranger et à la politique étrangère de la France."
+        },
+        "pourquoi_maintenant": "C'est l'aboutissement d'une enquête ouverte en 2013 et d'un procès en appel tenu cette année. La cour devait dire si la première condamnation tenait : elle l'a confirmée sur l'essentiel.",
+        "gagnants": [
+          "La justice française, qui montre qu'un ancien président n'est pas au-dessus des lois",
+          "Les familles des victimes du DC-10 d'UTA, parties au procès"
+        ],
+        "perdants": [
+          "Nicolas Sarkozy, qui reste influent à droite",
+          "L'image de la France en Afrique et dans le monde arabe, ternie par le soupçon d'un pacte avec une dictature"
+        ],
+        "liens": [
+          {
+            "sujet": "Libye",
+            "explication": "Le pays reste divisé depuis 2011, avec une forte présence russe et turque : l'héritage de la guerre de 2011 pèse encore."
+          },
+          {
+            "sujet": "Espagne",
+            "explication": "Comme en Espagne la veille, la droite française se recompose avant la présidentielle de 2027, et l'image de Sarkozy compte dans ce débat."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. En France, la décision relance le débat sur la confiance dans les responsables politiques, à quelques mois de la présidentielle de 2027.",
+        "a_retenir": "Condamnation confirmée, mais pas d'incarcération immédiate : le dernier mot revient à la Cour de cassation."
+      },
+      "sources": [
+        {
+          "nom": "France Info",
+          "pays": "France",
+          "titre": "Nicolas Sarkozy condamné en appel à cinq ans de prison ferme pour association de malfaiteurs dans l'affaire du financement libyen",
+          "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-ferme-pour-association-de-malfaiteurs-dans-l-affaire-des-soupcons-de-financement-libyen_8306859.html"
+        },
+        {
+          "nom": "France 24",
+          "pays": "France",
+          "titre": "Financement libyen : Sarkozy, Hortefeux et Guéant coupables d'association de malfaiteurs",
+          "url": "https://www.france24.com/fr/france/20261130-financement-libyen-cour-appel-rend-decision-nicolas-sarkozy-joue-sa-liberte-justice-france-presidentielle-prison-kadhafi"
+        },
+        {
+          "nom": "Al Jazeera (avec AFP et Reuters)",
+          "pays": "Qatar",
+          "titre": "La cour d'appel française confirme la peine de 5 ans de Sarkozy dans l'affaire des fonds libyens",
+          "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case"
+        },
+        {
+          "nom": "ABC News",
+          "pays": "Australie",
+          "titre": "L'ancien président français Sarkozy perd en appel dans l'affaire du complot libyen",
+          "url": "https://www.abc.net.au/news/2026-12-01/sarkozy-appeal-criminal-appeal-france/107444974"
+        }
+      ]
+    },
+    {
+      "id": "estonie-ferme-frontiere-russie",
+      "titre": "Estonie : la frontière avec la Russie est fermée",
+      "faits": "Depuis lundi soir, l'Estonie a fermé pour au moins six mois ses quatre postes-frontières routiers avec la Russie ; seul le fret ferroviaire passe. Tallinn invoque une tentative d'incendie d'une usine de drones militaires, attribuée au renseignement militaire russe (GRU). Moscou dément.",
+      "pourquoi": "Une frontière de l'UE et de l'OTAN se ferme aux voyageurs : la « guerre de l'ombre » russe est prise très au sérieux.",
+      "non_confirme": "L'implication du GRU est affirmée par le gouvernement estonien, et démentie par Moscou. Selon la VOA, le ministre des Affaires étrangères Margus Tsahkna doit discuter avec la Lettonie d'une fermeture de sa propre frontière : rien n'est décidé.",
+      "regards": [
+        {
+          "media": "Euronews (Europe)",
+          "angle": "Raconte les familles séparées : une Estonienne explique que c'est peut-être la dernière fois qu'elle voit sa mère, restée en Russie."
+        },
+        {
+          "media": "Radio-Canada (Canada)",
+          "angle": "Souligne le coup porté aux relations bilatérales et à la ville de Narva, très majoritairement russophone."
+        },
+        {
+          "media": "Voice of America (États-Unis)",
+          "angle": "Donne la parole au chef de la diplomatie estonienne, qui parle d'attaques de sabotage et de « terreur » en série."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "L'Estonie, 1,3 million d'habitants, est le plus petit des trois pays baltes, membre de l'UE et de l'OTAN depuis 2004. Elle partage environ 300 km de frontière avec la Russie, en partie le long de la rivière Narva. Près d'un quart de sa population est russophone, surtout dans le nord-est. Depuis 2022, les passages sont tombés de plus de 4 millions par an à environ 760 000 en 2026.",
+        "racines": {
+          "origines": "L'Estonie a été intégrée à l'Empire russe au XVIIIe siècle, indépendante en 1918, puis annexée par l'URSS en 1940 à la suite du pacte germano-soviétique. Des dizaines de milliers d'Estoniens ont été déportés et des Russes installés pour travailler dans l'industrie. Redevenue indépendante en 1991, elle voit la Russie comme sa principale menace.",
+          "dates_cles": [
+            {
+              "date": "1918",
+              "fait": "Indépendance de l'Estonie après l'effondrement de l'Empire russe."
+            },
+            {
+              "date": "1940",
+              "fait": "Annexion par l'URSS, suivie de déportations massives."
+            },
+            {
+              "date": "1991",
+              "fait": "Retour à l'indépendance à la chute de l'URSS."
+            },
+            {
+              "date": "2004",
+              "fait": "Entrée dans l'OTAN et dans l'Union européenne."
+            },
+            {
+              "date": "2007",
+              "fait": "Cyberattaque massive attribuée à la Russie après le déplacement d'un monument soviétique à Tallinn."
+            },
+            {
+              "date": "1er déc. 2026",
+              "fait": "Fermeture totale de la frontière routière avec la Russie."
+            }
+          ],
+          "precedent": "Fin 2023, la Finlande avait fermé toute sa frontière terrestre avec la Russie, accusée d'y pousser des migrants pour la déstabiliser. Elle ne l'a jamais rouverte. La différence : l'Estonie réagit à un sabotage visant son industrie de défense, ce qui touche directement à sa sécurité militaire."
+        },
+        "pourquoi_maintenant": "Les actes de sabotage attribués à la Russie se multiplient en Europe (incendies, voies ferrées, câbles sous-marins). L'usine visée fabrique des drones, une arme clé pour l'Ukraine et pour la défense des pays baltes. Le gouvernement estonien a voulu rendre ces attaques plus difficiles à organiser.",
+        "gagnants": [
+          "Les services de sécurité estoniens, qui contrôlent mieux les entrées",
+          "Les industriels de défense baltes, mieux protégés"
+        ],
+        "perdants": [
+          "Les familles séparées de part et d'autre de la frontière",
+          "La ville de Narva et ses commerces, qui vivaient du passage",
+          "Les citoyens russes résidant en Estonie, qui devront faire de longs détours"
+        ],
+        "liens": [
+          {
+            "sujet": "Ukraine",
+            "explication": "Kiev a fait état de plans russes de déstabilisation dans les pays baltes ; les drones fabriqués en Estonie peuvent servir à l'Ukraine."
+          },
+          {
+            "sujet": "Flotte fantôme",
+            "explication": "La mer Baltique est aussi le théâtre de la flotte fantôme russe et de sabotages de câbles, évoqués dans le briefing d'hier."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. Pour la France, membre de l'OTAN, c'est un signal : des soldats français sont déployés en Estonie depuis 2017 dans le cadre de la présence avancée de l'Alliance, et la tension sur ce flanc les concerne directement.",
+        "a_retenir": "Quand un pays de l'OTAN ferme totalement sa frontière, c'est que la menace hybride russe est jugée aussi sérieuse qu'une menace militaire."
+      },
+      "sources": [
+        {
+          "nom": "Euronews (avec AFP)",
+          "pays": "Europe",
+          "titre": "Les derniers voyageurs passent d'Estonie en Russie avant la fermeture de la frontière après une tentative de sabotage présumée",
+          "url": "https://www.euronews.com/2026/11/30/last-people-cross-from-estonia-into-russia-ahead-of-border-closure-after-alleged-sabotage-"
+        },
+        {
+          "nom": "Radio-Canada",
+          "pays": "Canada",
+          "titre": "La fermeture de la frontière Estonie-Russie, un coup dur pour leurs relations bilatérales",
+          "url": "https://ici.radio-canada.ca/article/info/2303283/estonie-russie-fermeture-frontieres-ukraine"
+        },
+        {
+          "nom": "Voice of America",
+          "pays": "États-Unis",
+          "titre": "Le chef de la diplomatie estonienne explique à la VOA que les postes-frontières sont fermés à cause de la menace d'attaques",
+          "url": "https://www.voanews.com/a/estonian-fm-tells-voa-russian-border-crossings-shut-due-to-threat-of-attack/8229611.html"
+        },
+        {
+          "nom": "dpa (via Yahoo News)",
+          "pays": "Allemagne",
+          "titre": "L'Estonie ferme ses postes-frontières avec la Russie après un sabotage présumé",
+          "url": "https://www.yahoo.com/news/world/articles/estonia-closes-border-crossings-russia-021845897.html"
+        }
+      ]
+    },
+    {
+      "id": "kim-jong-un-visite-etat-chine",
+      "titre": "Kim Jong-un en Chine pour sa première visite d'État",
+      "faits": "Pékin et Pyongyang ont annoncé lundi une visite d'État de Kim Jong-un en Chine, à l'invitation de Xi Jinping. Il est parti lundi soir dans son train privé. C'est la première visite d'État d'un dirigeant nord-coréen en Chine depuis 1982.",
+      "pourquoi": "La Chine resserre ses liens avec la Corée du Nord, dont elle assure presque tout le commerce, au moment où les États-Unis cherchent à renouer avec Pyongyang.",
+      "non_confirme": "Selon le JoongAng Daily, citant les services de renseignement sud-coréens, la visite doit durer deux jours avec un retour jeudi, et le train aurait franchi la frontière vers 1 h du matin mardi. Pékin n'a pas donné de date officielle.",
+      "regards": [
+        {
+          "media": "AP (États-Unis)",
+          "angle": "Souligne que les discussions entre Washington et Pyongyang sont au point mort, Trump n'ayant pas pu rencontrer Kim lors de son dernier voyage en Chine."
+        },
+        {
+          "media": "JoongAng Daily (Corée du Sud)",
+          "angle": "Suit le trajet du train minute par minute et note que Xi pourrait informer Kim des discussions entre Chine, États-Unis et Russie."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "La Corée du Nord est une dictature dynastique dirigée par la famille Kim depuis 1948, dotée de l'arme nucléaire et soumise à de lourdes sanctions de l'ONU. La Chine est son seul véritable allié et son poumon économique : environ 98 % de son commerce extérieur en 2025. Kim est allé six fois en Chine depuis 2018, mais jamais en « visite d'État », le niveau protocolaire le plus élevé.",
+        "racines": {
+          "origines": "La Chine et la Corée du Nord se sont battues côte à côte pendant la guerre de Corée (1950-1953), quand des centaines de milliers de soldats chinois sont venus sauver le régime de Kim Il-sung. Les deux pays sont liés par un traité d'alliance depuis 1961. Pékin tient à garder la Corée du Nord comme tampon face aux troupes américaines stationnées en Corée du Sud.",
+          "dates_cles": [
+            {
+              "date": "1950-1953",
+              "fait": "Guerre de Corée : la Chine intervient aux côtés du Nord."
+            },
+            {
+              "date": "1961",
+              "fait": "Traité d'amitié et d'assistance mutuelle entre Pékin et Pyongyang."
+            },
+            {
+              "date": "1982",
+              "fait": "Dernière visite d'État d'un dirigeant nord-coréen en Chine, celle de Kim Il-sung."
+            },
+            {
+              "date": "2018",
+              "fait": "Première visite de Kim Jong-un à Pékin, avant ses sommets avec Donald Trump."
+            },
+            {
+              "date": "2024",
+              "fait": "Traité de défense mutuelle entre la Corée du Nord et la Russie."
+            }
+          ],
+          "precedent": "En 2018-2019, Kim s'était rendu plusieurs fois en Chine avant et après ses sommets avec Trump, Pékin voulant rester incontournable. La différence aujourd'hui : la Corée du Nord s'est aussi rapprochée de la Russie, et la Chine veut reprendre la main."
+        },
+        "pourquoi_maintenant": "Xi Jinping doit rencontrer Donald Trump au G20 de Miami en décembre. En recevant Kim avec les honneurs juste avant, Pékin montre qu'aucun accord sur la péninsule coréenne ne se fera sans elle.",
+        "gagnants": [
+          "La Chine, qui se pose en parrain incontournable de Pyongyang",
+          "Kim Jong-un, qui gagne en prestige et peut espérer une aide économique"
+        ],
+        "perdants": [
+          "La Corée du Sud et le Japon, inquiets d'un Nord plus soutenu",
+          "La Russie, dont l'influence à Pyongyang pourrait être concurrencée"
+        ],
+        "liens": [
+          {
+            "sujet": "Ukraine",
+            "explication": "Des soldats nord-coréens ont combattu aux côtés de la Russie : le sort de la guerre pèse sur les choix de Pyongyang."
+          },
+          {
+            "sujet": "États-Unis et Chine",
+            "explication": "La visite précède le sommet Trump-Xi de Miami, sur fond de tensions commerciales."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. Pour la France, la stabilité de l'Asie de l'Est compte : c'est par là que passe une grande partie du commerce mondial, et la France a des territoires et des forces dans l'Indo-Pacifique.",
+        "a_retenir": "En recevant Kim en grande pompe juste avant de voir Trump, Xi rappelle que la clé de la Corée du Nord est à Pékin."
+      },
+      "sources": [
+        {
+          "nom": "AP (via PBS NewsHour)",
+          "pays": "États-Unis",
+          "titre": "Xi invite le Nord-Coréen Kim en Chine pour une visite d'État",
+          "url": "https://www.pbs.org/newshour/world/xi-invites-north-koreas-kim-to-china-for-state-visit"
+        },
+        {
+          "nom": "Korea JoongAng Daily",
+          "pays": "Corée du Sud",
+          "titre": "Le train privé de Kim Jong-un franchit la frontière chinoise pour une visite d'État",
+          "url": "https://www.koreajoongangdaily.com/korea/kim-jonguns-private-train-crosses-border-into-china-for-state-visit-report/12998908"
+        },
+        {
+          "nom": "France 24",
+          "pays": "France",
+          "titre": "Le dirigeant nord-coréen Kim Jong-un devrait effectuer une visite d'État imminente en Chine",
+          "url": "https://france24.com/fr/asie-pacifique/20261130-le-dirigeant-nord-cor%C3%A9en-kim-jong-un-devrait-effectuer-prochainement-une-visite-d-%C3%A9tat-en-chine"
+        }
+      ]
+    },
+    {
+      "id": "yemen-coalition-frappes-ras-isa",
+      "titre": "Yémen : la coalition saoudienne riposte massivement contre les Houthis",
+      "faits": "Après les tirs de missiles houthis vers Riyad, la coalition menée par l'Arabie saoudite a frappé des dizaines de cibles au Yémen, dont le port pétrolier de Ras Isa, sur la mer Rouge. Les Houthis menacent en retour les ports saoudiens, dont Djeddah, et ont appelé les compagnies maritimes à les quitter.",
+      "pourquoi": "La guerre du Yémen, gelée depuis 2022, reprend à grande échelle au bord de la mer Rouge, l'une des routes commerciales les plus fréquentées du monde.",
+      "non_confirme": "La coalition affirme avoir mené une centaine de frappes en 24 heures, chiffre qui n'est pas vérifié de façon indépendante. Selon les médias saoudiens, elle a déclaré la ville d'Aden « ligne rouge » face à l'avancée houthie. Selon le titre du direct d'Al Jazeera, l'Iran juge en parallèle ses discussions avec Washington sans progrès.",
+      "regards": [
+        {
+          "media": "Asharq Al-Awsat (Arabie saoudite)",
+          "angle": "Présente les frappes comme une riposte légitime et détaille les cibles militaires détruites."
+        },
+        {
+          "media": "RTÉ (Irlande)",
+          "angle": "Rappelle que la trêve de l'ONU de 2022 a tenu jusqu'en juillet et insiste sur la menace pour la navigation."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Le Yémen, à la pointe sud de la péninsule arabique, est en guerre depuis 2014. Les Houthis, un mouvement armé soutenu par l'Iran, contrôlent la capitale Sanaa et le port de Hodeïda. Le gouvernement reconnu par l'ONU, basé à Aden, est soutenu par l'Arabie saoudite. Le pays contrôle le détroit de Bab el-Mandeb, entre la mer Rouge et le golfe d'Aden.",
+        "racines": {
+          "origines": "Le Yémen n'a été unifié qu'en 1990 entre un Nord et un Sud aux histoires différentes. Les Houthis, issus du courant zaïdite (une branche du chiisme), se sont révoltés contre le pouvoir central dès 2004. Leur prise de Sanaa en 2014 a provoqué l'intervention saoudienne de 2015, devenue une guerre par procuration avec l'Iran.",
+          "dates_cles": [
+            {
+              "date": "1990",
+              "fait": "Unification du Yémen du Nord et du Yémen du Sud."
+            },
+            {
+              "date": "2014",
+              "fait": "Les Houthis prennent Sanaa."
+            },
+            {
+              "date": "2015",
+              "fait": "L'Arabie saoudite intervient à la tête d'une coalition."
+            },
+            {
+              "date": "2022",
+              "fait": "Trêve négociée par l'ONU, qui tient largement."
+            },
+            {
+              "date": "Juillet 2026",
+              "fait": "Reprise des combats."
+            }
+          ],
+          "precedent": "De 2015 à 2022, des milliers de frappes saoudiennes n'avaient pas réussi à vaincre les Houthis et avaient provoqué l'une des pires crises humanitaires au monde. La différence aujourd'hui : le conflit s'inscrit dans une guerre ouverte entre l'Iran et les États-Unis."
+        },
+        "pourquoi_maintenant": "Les Houthis ont visé Riyad le week-end dernier et avancent vers Bab el-Mandeb. Riyad a activé son pacte de défense avec le Pakistan et la Turquie, et veut empêcher la chute d'Aden.",
+        "gagnants": [
+          "L'Iran, qui fixe l'Arabie saoudite sans s'engager directement",
+          "Les armateurs qui contournent l'Afrique, qui facturent plus cher"
+        ],
+        "perdants": [
+          "Les civils yéménites, dépendants des importations par Ras Isa et Hodeïda",
+          "L'Arabie saoudite, dont les ports et la vitrine économique sont menacés"
+        ],
+        "liens": [
+          {
+            "sujet": "Pakistan et Turquie",
+            "explication": "Le Pakistan envoie des soldats et la Turquie envisagerait de déployer des S-400 en Arabie saoudite (voir Défense)."
+          },
+          {
+            "sujet": "Pétrole",
+            "explication": "L'OPEP+, divisée, n'a pas fixé ses quotas pour 2027 : la menace sur les ports saoudiens rend le baril encore plus incertain."
+          }
+        ],
+        "pour_moi": "Le golfe d'Aden débouche sur l'océan Indien : une partie des navires qui évitent la mer Rouge passe au large de l'Afrique de l'Est et du canal du Mozambique. Pour Mayotte, qui importe presque tout par la mer, cela peut signifier des délais et des coûts de fret plus élevés.",
+        "a_retenir": "Au Yémen, la guerre reprend là où passe le commerce mondial : Bab el-Mandeb est un verrou aussi stratégique qu'Ormuz."
+      },
+      "sources": [
+        {
+          "nom": "RTÉ",
+          "pays": "Irlande",
+          "titre": "Les Houthis menacent les ports saoudiens de la mer Rouge, la coalition engage une « riposte militaire »",
+          "url": "https://www.rte.ie/news/middle-east/2026/1129/1601052-saudi-arabia-yemen/"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Guerre avec l'Iran en direct : Téhéran ne voit aucun progrès dans les discussions avec les États-Unis ; le port yéménite de Ras Isa frappé",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit"
+        },
+        {
+          "nom": "Asharq Al-Awsat (point de vue saoudien)",
+          "pays": "Arabie saoudite",
+          "titre": "La coalition étend ses frappes contre les Houthis et détruit des dizaines de cibles militaires",
+          "url": "https://english.aawsat.com/arab-world/5347351-coalition-expands-strikes-houthis-destroys-dozens-military-targets"
+        }
+      ]
+    }
+  ],
+  "economie": [
+    {
+      "id": "usa-chine-climat-investissement",
+      "titre": "Washington avertit ses entreprises : la Chine devient plus risquée",
+      "faits": "Trois administrations américaines ont publié lundi un avis commun : six décrets chinois adoptés depuis avril (blocage des délocalisations, saisies d'actifs étrangers, propriété intellectuelle affaiblie) marquent une « détérioration importante » du climat d'investissement.",
+      "pourquoi": "À deux semaines d'une rencontre Trump-Xi à Miami, Washington pousse ses entreprises à moins dépendre de la Chine.",
+      "non_confirme": "Selon Al Jazeera, l'avis intervient après un scandale chez Nvidia lié à des soupçons d'espionnage chinois rapportés par le New York Times ; Pékin dément.",
+      "comprendre": {
+        "cest_quoi": "Des milliers d'entreprises américaines produisent ou vendent en Chine. Les États-Unis cherchent depuis des années à réduire cette dépendance (« découplage »), et Pékin répond en rendant plus difficile le départ des entreprises et de leurs chaînes de production.",
+        "pourquoi_maintenant": "Pékin a multiplié les décrets depuis le printemps pour retenir les usines et les technologies étrangères. Washington veut peser avant le sommet de Miami.",
+        "gagnants": [
+          "L'Inde, le Vietnam et le Mexique, qui accueillent les usines qui quittent la Chine"
+        ],
+        "perdants": [
+          "Les entreprises américaines installées en Chine, exposées à des poursuites ou des saisies",
+          "Les consommateurs, si les coûts de production augmentent"
+        ],
+        "pour_moi": "En France aussi, les entreprises qui dépendent de la Chine (pièces, médicaments, électronique) peuvent subir ces tensions, sous forme de retards ou de prix plus élevés.",
+        "a_retenir": "La rivalité sino-américaine se joue désormais autant dans les usines et les tribunaux que sur le plan militaire."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera (avec AP et Reuters)",
+          "pays": "Qatar",
+          "titre": "Les États-Unis mettent en garde contre une « détérioration importante du climat d'investissement en Chine »",
+          "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate"
+        },
+        {
+          "nom": "CNBC",
+          "pays": "États-Unis",
+          "titre": "Les États-Unis avertissent que les nouvelles règles chinoises font peser des « risques accrus » sur les entreprises",
+          "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html"
+        }
+      ]
+    },
+    {
+      "id": "bolivie-greve-diesel-armee",
+      "titre": "Bolivie : l'armée déployée face à une grève contre la hausse du diesel",
+      "faits": "Le gouvernement de Rodrigo Paz a déployé l'armée dans tout le pays lundi, au premier jour d'une grève illimitée des transporteurs. Ils protestent contre la hausse du diesel, passé de 17,95 à 20,57 bolivianos le litre selon les syndicats. Des blocages sont signalés à La Paz, El Alto et Cochabamba.",
+      "pourquoi": "En supprimant des subventions au carburant pour sauver ses finances, la Bolivie prend le risque d'une crise sociale, un dilemme que connaissent beaucoup de pays endettés.",
+      "comprendre": {
+        "cest_quoi": "La Bolivie a longtemps vendu son carburant à prix bloqué grâce aux revenus de son gaz. Mais la production de gaz s'est effondrée, les dollars manquent, et l'État importe à perte l'essence et le diesel qu'il revend bon marché. Le président de centre droit Rodrigo Paz, élu en 2025 après vingt ans de pouvoir de la gauche, réduit ces subventions.",
+        "pourquoi_maintenant": "La nouvelle hausse du diesel touche d'abord les transporteurs et les agriculteurs. Une loi de juin permet au président d'utiliser l'armée pour lever des barrages, et le pays est déjà en état d'urgence face au phénomène climatique El Niño.",
+        "gagnants": [
+          "Les finances publiques, soulagées d'une subvention coûteuse",
+          "Les créanciers et le FMI, qui demandent ces réformes"
+        ],
+        "perdants": [
+          "Les transporteurs et les ménages modestes, qui paieront plus cher",
+          "Le gouvernement, exposé à une contestation durable"
+        ],
+        "pour_moi": "Pas d'effet direct. Mais à Mayotte aussi le prix des carburants est réglementé par l'État : la Bolivie montre combien toucher au prix à la pompe est politiquement explosif.",
+        "a_retenir": "Supprimer une subvention au carburant est l'une des réformes les plus risquées politiquement : partout, elle déclenche des grèves."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera (avec AP et Reuters)",
+          "pays": "Qatar",
+          "titre": "La Bolivie déploie l'armée dans tout le pays face à une grève contre la hausse du prix du diesel",
+          "url": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike"
+        },
+        {
+          "nom": "Reuters (via US News)",
+          "pays": "International",
+          "titre": "La Bolivie ordonne le déploiement de l'armée alors que débutent des grèves nationales",
+          "url": "https://www.usnews.com/news/world/articles/2026-11-30/bolivia-orders-military-deployment-as-nationwide-strikes-kick-off"
+        }
+      ]
+    }
+  ],
+  "defense": [
+    {
+      "id": "royaume-uni-blindes-ajax",
+      "titre": "Royaume-Uni : 2,6 milliards d'euros de plus pour des blindés qui rendent malades",
+      "faits": "Londres débloque 2,2 milliards de livres (2,6 milliards d'euros) pour mettre enfin en service le blindé Ajax, commandé en 2014. Un rapport publié lundi relève plus de 100 défauts par véhicule en moyenne, mais blanchit les responsables.",
+      "pourquoi": "Au moment où l'Europe veut se réarmer vite, ce fiasco montre qu'un programme mal conduit peut immobiliser une armée pendant plus de dix ans.",
+      "comprendre": {
+        "cest_quoi": "L'Ajax, construit par General Dynamics, devait remplacer les vieux blindés de reconnaissance de l'armée britannique : 589 véhicules pour environ 6,3 milliards de livres. Trop lourd pour son châssis, il a provoqué bruit et vibrations : une trentaine de soldats ont souffert de vomissements et de troubles auditifs en 2025, et son usage a été suspendu.",
+        "pourquoi_maintenant": "Le rapport d'enquête commandé après ces incidents vient d'être publié, et Londres a choisi de sauver le programme plutôt que de l'abandonner.",
+        "gagnants": [
+          "General Dynamics, qui obtient un contrat de soutien à long terme"
+        ],
+        "perdants": [
+          "Le contribuable britannique",
+          "L'armée de terre britannique, privée d'un blindé moderne au moment où l'OTAN renforce son flanc est"
+        ],
+        "pour_moi": "La France suit ces difficultés de près : Paris et Londres coopèrent étroitement en matière de défense, et l'armée française a fait le choix de blindés plus légers (programme Scorpion).",
+        "a_retenir": "Plus de dix ans après la commande, l'Ajax n'est toujours pas opérationnel : la vitesse du réarmement européen dépend aussi de la gestion des programmes."
+      },
+      "sources": [
+        {
+          "nom": "Opex360",
+          "pays": "France",
+          "titre": "Le ministère britannique de la Défense va dépenser 2,6 milliards d'euros de plus pour ses blindés Ajax",
+          "url": "https://www.opex360.com/2026/11/30/le-ministere-britannique-de-la-defense-va-depenser-26-milliards-deuros-de-plus-pour-ses-blindes-ajax/"
+        },
+        {
+          "nom": "Breaking Defense",
+          "pays": "États-Unis",
+          "titre": "Le Royaume-Uni injecte 2,9 milliards de dollars de plus dans le programme Ajax en difficulté et blanchit ses responsables",
+          "url": "https://breakingdefense.com/2026/11/uk-pumps-extra-2-9b-into-troubled-ajax-program-clears-leaders-of-hiding-safety-problems"
+        }
+      ]
+    },
+    {
+      "id": "turquie-s400-arabie-saoudite",
+      "titre": "La Turquie pourrait déployer ses missiles russes S-400 en Arabie saoudite",
+      "faits": "Selon le quotidien grec Kathimerini, repris par Opex360 et la presse turque, Ankara envisage de déployer en Arabie saoudite ses défenses antiaériennes russes S-400. Riyad paierait, mais les militaires turcs garderaient le contrôle.",
+      "pourquoi": "Se défaire des S-400 permettrait à la Turquie de lever les sanctions américaines et de revenir dans le programme d'avion de combat F-35, tout en aidant un allié saoudien sous le feu des Houthis.",
+      "non_confirme": "L'information vient d'un seul journal grec, et ni Ankara ni Riyad ne l'ont confirmée. Le Congrès américain aurait le dernier mot sur la levée des sanctions.",
+      "comprendre": {
+        "cest_quoi": "Le S-400 est l'un des systèmes antiaériens russes les plus performants. En l'achetant en 2019, la Turquie, membre de l'OTAN, a été sanctionnée par Washington et exclue du programme F-35, l'avion furtif américain. Depuis août, la Turquie, le Pakistan et l'Arabie saoudite sont liés par un pacte de défense, signé à La Mecque.",
+        "pourquoi_maintenant": "Riyad a activé ce pacte face aux missiles houthis, et Erdogan doit voir Trump au G20 de Miami dans deux semaines.",
+        "gagnants": [
+          "La Turquie, qui pourrait retrouver les F-35",
+          "L'Arabie saoudite, qui renforcerait sa défense aérienne"
+        ],
+        "perdants": [
+          "La Russie, qui perdrait le contrôle de l'usage de ses systèmes"
+        ],
+        "pour_moi": "Pas d'effet direct. Mais cela montre que les alliances au Moyen-Orient se recomposent vite, avec des effets sur la sécurité de la mer Rouge et de l'océan Indien.",
+        "a_retenir": "Pour la Turquie, les S-400 sont devenus un fardeau : les placer chez un allié serait une manière habile de s'en débarrasser."
+      },
+      "sources": [
+        {
+          "nom": "Opex360",
+          "pays": "France",
+          "titre": "La Turquie envisagerait de proposer ses systèmes russes de défense aérienne S-400 à l'Arabie saoudite",
+          "url": "https://www.opex360.com/2026/11/30/la-turquie-envisagerait-de-proposer-ses-systemes-russes-de-defense-aerienne-s400-a-larabie-saoudite/"
+        },
+        {
+          "nom": "SSB Bülten",
+          "pays": "Turquie",
+          "titre": "La Turquie pourrait déployer des S-400 en Arabie saoudite dans le cadre d'un pacte régional, selon un journal grec",
+          "url": "https://ssbulten.com.tr/en/gundem/detay/turkey-may-deploy-s-400-systems-to-saudi-arabia-under-regional-pact-greek-paper-reports--31373"
+        }
+      ]
+    }
+  ],
+  "signaux_faibles": [],
+  "a_surveiller": [
+    {
+      "quand": "Jusqu'au 7 déc.",
+      "evenement": "Assemblée des États parties de la Cour pénale internationale à La Haye",
+      "enjeu": "Budget 2027 d'une Cour visée par des sanctions américaines, en plein procès Duterte."
+    },
+    {
+      "quand": "Mi-décembre",
+      "evenement": "Sommet du G20 à Miami, avec une rencontre Trump-Xi attendue",
+      "enjeu": "Commerce, Corée du Nord et Ukraine : les grands dossiers de la fin d'année s'y croisent."
+    }
+  ]
+}
