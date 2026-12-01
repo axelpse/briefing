@@ -1,0 +1,141 @@
+{
+ "id": "les-acteurs",
+ "titre": "Qui joue ? États, ONU, ONG, entreprises",
+ "temps_lecture": 5,
+ "accroche": "Quand la guerre reprend au Yémen, qui décide ? L'Arabie saoudite et les Houthis, bien sûr. Mais aussi l'ONU qui négocie, les ONG qui soignent, les armateurs qui changent de route… et un président américain qui parle d'un « progrès » à des milliers de kilomètres. Sur la scène mondiale, les États ne jouent plus seuls.",
+ "sections": [
+  {
+   "titre": "🏛️ Les États, acteurs principaux",
+   "texte": "Dans la leçon sur les frontières, on a vu que l'État exerce sa souveraineté sur un territoire délimité. C'est encore l'acteur central des relations internationales : lui seul a une armée légitime, lève l'impôt, signe des traités et siège à l'ONU.\n\nMais tous les États ne pèsent pas pareil. La leçon sur la puissance l'a montré : les États-Unis ou la Chine combinent armée, argent et influence ; d'autres, comme les Comores, ont une voix à l'ONU mais peu de moyens. Juridiquement, tous les États sont égaux ; dans les faits, la puissance fait la différence.\n\nDerrière le mot « État », il y a aussi des personnes : un chef d'État, un gouvernement, des diplomates, des services de renseignement. Les choix d'un dirigeant, comme Vladimir Poutine en 2022, peuvent changer le cours de l'histoire."
+  },
+  {
+   "titre": "🌐 Les organisations internationales : l'ONU et les autres",
+   "texte": "Une organisation internationale (on dit aussi « intergouvernementale ») est un club d'États qui décident de coopérer selon des règles communes. La plus connue est l'Organisation des Nations unies (ONU), créée en 1945 après la Seconde Guerre mondiale, qui compte 193 États membres.\n\nSon organe le plus puissant est le Conseil de sécurité : 15 membres, dont 5 permanents (États-Unis, Chine, Russie, Royaume-Uni, France) qui disposent d'un droit de veto. Un seul « non » de l'un d'eux bloque une décision : c'est pourquoi l'ONU est souvent paralysée sur l'Ukraine ou le Proche-Orient.\n\nIl existe aussi des organisations régionales (Union européenne, Union africaine, OTAN) ou spécialisées (Fonds monétaire international, Organisation mondiale de la santé, Organisation mondiale du commerce). Elles n'ont que le pouvoir que leurs membres veulent bien leur donner. L'Union européenne fait exception : ses États lui ont transféré de vraies compétences, comme la monnaie ou le commerce."
+  },
+  {
+   "titre": "🤝 Les ONG : la société civile à l'international",
+   "texte": "Une organisation non gouvernementale (ONG) est une association privée, à but non lucratif, qui agit au-delà des frontières. La Croix-Rouge, fondée en 1863, en est l'ancêtre. Médecins sans frontières, née en France en 1971, Amnesty International ou Greenpeace en sont des exemples célèbres.\n\nLes ONG n'ont ni armée ni territoire, mais elles pèsent de trois façons : elles agissent sur le terrain (soigner, nourrir, déminer), elles alertent l'opinion (rapports, campagnes) et elles influencent le droit. Une coalition d'ONG a par exemple obtenu le traité d'interdiction des mines antipersonnel de 1997.\n\nLeur limite : elles dépendent des dons et de l'accord des États pour accéder aux zones de crise. À Gaza, au Soudan ou au Yémen, leurs équipes sont régulièrement empêchées d'agir, voire tuées."
+  },
+  {
+   "titre": "🏭 Les entreprises multinationales",
+   "texte": "Une multinationale est une entreprise qui produit ou vend dans de nombreux pays. Certaines ont un poids économique considérable : le chiffre d'affaires annuel de Walmart, premier distributeur mondial, a atteint 681 milliards de dollars sur son exercice 2025, l'équivalent de la richesse produite en un an par un pays européen de taille moyenne.\n\nCes entreprises choisissent où investir, où créer des emplois, où payer leurs impôts. Elles font du lobbying (pression sur les décideurs) auprès des gouvernements et de l'Union européenne. Dans le numérique, quelques géants contrôlent des outils devenus essentiels : réseaux sociaux, cloud, satellites, intelligence artificielle.\n\nMais elles restent soumises aux États : l'avis américain sur les risques d'investir en Chine, publié le 30 novembre 2026, montre qu'un gouvernement peut pousser ses entreprises à partir, et qu'un autre peut tenter de les retenir."
+  },
+  {
+   "titre": "🕸️ Et les autres : groupes armés, mafias, individus",
+   "texte": "La scène mondiale compte aussi des acteurs qui défient les États. Les groupes armés non étatiques, comme les Houthis au Yémen, contrôlent des territoires, lèvent des taxes et mènent des guerres. Les réseaux criminels (trafic de drogue, d'armes ou d'êtres humains) traversent les frontières plus vite que les polices.\n\nEnfin, certains individus pèsent comme des puissances : milliardaires qui financent des satellites ou des médias, dirigeants religieux, lanceurs d'alerte. Pour comprendre une crise, la bonne question est donc toujours : qui joue, avec quels moyens, et pour quels intérêts ?"
+  }
+ ],
+ "chiffres": [
+  {
+   "valeur": "193",
+   "legende": "États membres de l'ONU (ONU)",
+   "sens": "Presque tous les pays du monde y siègent, ce qui en fait le seul lieu où tous peuvent se parler, même en guerre."
+  },
+  {
+   "valeur": "5",
+   "legende": "membres permanents du Conseil de sécurité, avec droit de veto (ONU)",
+   "sens": "La France en fait partie : c'est l'un des principaux leviers de sa puissance diplomatique."
+  },
+  {
+   "valeur": "681 Md$",
+   "legende": "chiffre d'affaires de Walmart sur l'exercice 2025",
+   "sens": "Une seule entreprise brasse autant d'argent que l'économie entière d'un pays européen moyen, ce qui lui donne un vrai poids face aux gouvernements."
+  }
+ ],
+ "racines": {
+  "origines": "Pendant des siècles, la politique internationale était l'affaire des rois et de leurs diplomates. Au XIXe siècle apparaissent les premières organisations internationales (pour la poste ou le télégraphe) et la Croix-Rouge. Après les deux guerres mondiales, les États créent la Société des Nations puis l'ONU pour éviter de nouveaux conflits. La mondialisation de la fin du XXe siècle fait ensuite exploser le poids des multinationales et des ONG.",
+  "dates_cles": [
+   {
+    "date": "1863",
+    "fait": "Fondation à Genève du Comité international de la Croix-Rouge, première grande organisation humanitaire."
+   },
+   {
+    "date": "1919",
+    "fait": "Création de la Société des Nations, qui échoue à empêcher la Seconde Guerre mondiale."
+   },
+   {
+    "date": "1945",
+    "fait": "Création de l'ONU à San Francisco."
+   },
+   {
+    "date": "1971",
+    "fait": "Fondation de Médecins sans frontières en France."
+   },
+   {
+    "date": "1997",
+    "fait": "Traité d'Ottawa interdisant les mines antipersonnel, obtenu sous la pression des ONG."
+   }
+  ],
+  "precedent": "Au XVIIe siècle, la Compagnie néerlandaise des Indes orientales avait sa propre armée, battait monnaie et signait des traités : une entreprise qui agissait comme un État. Les multinationales d'aujourd'hui n'ont pas d'armée, mais leur influence sur les choix des gouvernements pose une question comparable : qui gouverne vraiment ?"
+ },
+ "a_retenir": [
+  "L'État reste l'acteur central, mais il partage la scène avec les organisations internationales, les ONG, les entreprises et les groupes armés.",
+  "À l'ONU, le droit de veto des cinq membres permanents explique pourquoi le Conseil de sécurité est souvent bloqué.",
+  "Pour lire une crise, demande-toi toujours : qui joue, avec quels moyens, pour quels intérêts ?"
+ ],
+ "dans_l_actu": "Tes derniers briefings en offrent un résumé : des États (Ukraine, Russie, Estonie), un groupe armé (les Houthis au Yémen), une juridiction internationale (la Cour pénale internationale, qui juge Rodrigo Duterte) et des entreprises américaines mises en garde par leur gouvernement contre les risques d'investir en Chine.",
+ "quiz": [
+  {
+   "question": "Combien de pays disposent d'un droit de veto au Conseil de sécurité de l'ONU ?",
+   "choix": [
+    "5",
+    "15",
+    "193"
+   ],
+   "reponse": 0,
+   "explication": "Les cinq membres permanents (États-Unis, Chine, Russie, Royaume-Uni, France) ont un droit de veto ; le Conseil compte 15 membres au total."
+  },
+  {
+   "question": "Qu'est-ce qui distingue une ONG d'une organisation internationale comme l'ONU ?",
+   "choix": [
+    "L'ONG réunit des États",
+    "L'ONG est une association privée, indépendante des gouvernements",
+    "L'ONG a une armée"
+   ],
+   "reponse": 1,
+   "explication": "Une organisation internationale est un club d'États ; une ONG est une association privée à but non lucratif."
+  },
+  {
+   "question": "Les Houthis au Yémen sont un exemple de…",
+   "choix": [
+    "groupe armé non étatique",
+    "organisation internationale",
+    "multinationale"
+   ],
+   "reponse": 0,
+   "explication": "Ils contrôlent un territoire et font la guerre sans être un État reconnu."
+  },
+  {
+   "question": "Quelle organisation a des compétences transférées par ses États membres, comme la monnaie ?",
+   "choix": [
+    "L'ONU",
+    "L'Union européenne",
+    "L'OTAN"
+   ],
+   "reponse": 1,
+   "explication": "L'Union européenne est un cas à part : ses membres lui ont confié de vraies compétences, comme l'euro ou la politique commerciale."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Nations unies",
+   "titre": "À propos de l'ONU",
+   "url": "https://www.un.org/fr/about-un/"
+  },
+  {
+   "nom": "Vie publique",
+   "titre": "Les multinationales dans les relations internationales",
+   "url": "https://www.vie-publique.fr/fiches/38248-les-multinationales-dans-les-relations-internationales"
+  },
+  {
+   "nom": "Vie publique (ONG)",
+   "titre": "Qu'est-ce qu'une organisation non gouvernementale (ONG) ?",
+   "url": "https://www.vie-publique.fr/fiches/38225-quest-ce-quune-organisation-non-gouvernementale-ong"
+  },
+  {
+   "nom": "Retail Insight Network",
+   "titre": "Résultats de Walmart au 4e trimestre de l'exercice 2025",
+   "url": "https://www.retail-insight-network.com/news/walmart-q4-fy25-result"
+  }
+ ]
+}
