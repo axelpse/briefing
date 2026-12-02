@@ -1,0 +1,151 @@
+{
+ "id": "lire-une-carte",
+ "titre": "Lire une carte (et s'en méfier)",
+ "temps_lecture": 5,
+ "accroche": "Sur la carte du monde accrochée dans les salles de classe, le Groenland paraît presque aussi grand que l'Afrique. En réalité, l'Afrique est environ 14 fois plus vaste. Une carte n'est jamais une photo de la Terre : c'est un choix, et chaque choix raconte une vision du monde.",
+ "sections": [
+  {
+   "titre": "🌍 Aplatir une orange",
+   "texte": "La Terre est ronde, la carte est plate. Essaie d'aplatir la peau d'une orange sans la déchirer : impossible. Les cartographes doivent donc choisir une « projection », c'est-à-dire une méthode mathématique pour passer de la sphère au plan. Et toute projection déforme quelque chose : les surfaces, les formes, les distances ou les angles.\n\nLa plus célèbre est celle du Flamand Gerardus Mercator, publiée en 1569. Elle a été conçue pour les marins : une ligne droite sur la carte correspond à un cap constant à la boussole. Parfait pour naviguer. Mais pour y arriver, elle étire les régions de plus en plus à mesure qu'on s'éloigne de l'équateur. Le Groenland, l'Europe du Nord, le Canada ou la Russie y paraissent énormes ; l'Afrique, l'Inde ou l'Amérique du Sud, situées près de l'équateur, paraissent petites.\n\nLe problème n'est pas Mercator lui-même : c'est que sa carte, faite pour la navigation, est devenue pendant des siècles l'image « normale » du monde, dans les écoles comme sur Internet."
+  },
+  {
+   "titre": "🧭 Le centre et la périphérie",
+   "texte": "Une carte a aussi un centre, et ce centre n'est jamais innocent. En France, le planisphère place l'Europe au milieu, avec l'Amérique à gauche et l'Asie à droite. Les cartes chinoises ou japonaises centrent souvent le monde sur le Pacifique : l'Europe se retrouve au bord. Les cartes américaines mettent volontiers les États-Unis au centre, entre deux océans qui les protègent.\n\nMême le haut et le bas sont une convention : rien dans l'espace n'oblige à mettre le nord en haut. En 1979, l'Australien Stuart McArthur a publié une carte « à l'envers », avec le sud en haut, pour protester contre l'image de son pays perdu « en bas » du monde.\n\nDans la leçon sur la puissance, on a vu que la puissance, c'est aussi l'influence et les représentations. Les cartes en font partie : celle qui place ton pays au centre et en grand te fait sentir important."
+  },
+  {
+   "titre": "🚩 Les cartes comme armes",
+   "texte": "Les États utilisent les cartes pour affirmer leurs revendications. La leçon sur les frontières l'a montré : une frontière est souvent disputée. Sur la carte, chacun dessine la sienne.\n\nLa Chine imprime sur ses cartes officielles une ligne en pointillés qui englobe presque toute la mer de Chine méridionale. En 2012, elle l'a même fait figurer dans ses nouveaux passeports, ce qui a provoqué des protestations du Vietnam et des Philippines. L'Inde et le Pakistan dessinent chacun le Cachemire comme le leur. Les services de cartes en ligne affichent parfois des frontières différentes selon le pays d'où on les consulte.\n\nPlus près de nous : sur les cartes officielles de l'Union des Comores, Mayotte apparaît comme une île comorienne. Pour la France, c'est un département français depuis 2011. La même île, deux cartes, deux récits."
+  },
+  {
+   "titre": "🔄 Corriger la carte ?",
+   "texte": "Depuis les années 1970, des projections dites « équivalentes » respectent les surfaces. L'Allemand Arno Peters a popularisé en 1973 une carte où l'Afrique retrouve sa vraie taille, mais avec des formes très étirées. En 2018, des cartographes ont proposé l'« Equal Earth », qui respecte les surfaces tout en gardant des formes plus naturelles.\n\nEn août 2025, l'Union africaine a soutenu la campagne « Correct the Map », qui demande aux écoles, aux organisations internationales et aux entreprises d'abandonner Mercator pour les cartes du monde générales. Son argument : une Afrique rapetissée nourrit l'idée d'un continent secondaire.\n\nIl n'existe pas de carte parfaite. Le bon réflexe est de se demander : quelle projection ? Qui l'a faite ? Pour montrer quoi ? Et qu'est-ce qu'elle laisse dans l'ombre ?"
+  }
+ ],
+ "chiffres": [
+  {
+   "valeur": "≈ 14 fois",
+   "legende": "l'Afrique est environ 14 fois plus vaste que le Groenland (environ 30 millions de km² contre 2,2 millions)",
+   "sens": "Sur une carte de Mercator, ils semblent presque de la même taille : la carte la plus répandue fausse notre idée du poids des continents."
+  },
+  {
+   "valeur": "1569",
+   "legende": "année de publication de la carte de Mercator",
+   "sens": "Une carte conçue pour la navigation à voile reste, plus de 450 ans après, l'image du monde de la plupart des gens."
+  },
+  {
+   "valeur": "≈ 1,4 milliard",
+   "legende": "habitants en Afrique en 2024 (ONU)",
+   "sens": "Un continent qui pèse près d'un humain sur six apparaît rapetissé : c'est l'argument central de l'Union africaine."
+  }
+ ],
+ "racines": {
+  "origines": "Les cartes ont toujours servi le pouvoir : celles des empires coloniaux montraient les possessions de chaque puissance d'une couleur différente, et les frontières africaines ont été tracées sur des cartes européennes, souvent à la règle. Au XXe siècle, la cartographie devient un outil de propagande pendant les guerres mondiales et la guerre froide. Aujourd'hui, les cartes en ligne, vues par des milliards de personnes, sont un nouvel enjeu.",
+  "dates_cles": [
+   {
+    "date": "1569",
+    "fait": "Mercator publie sa projection, conçue pour la navigation."
+   },
+   {
+    "date": "1884-1885",
+    "fait": "À la conférence de Berlin, les puissances européennes se partagent l'Afrique sur des cartes."
+   },
+   {
+    "date": "1973",
+    "fait": "Arno Peters popularise une carte qui rend à l'Afrique sa vraie taille."
+   },
+   {
+    "date": "2012",
+    "fait": "La Chine fait figurer sa revendication sur la mer de Chine méridionale dans ses passeports."
+   },
+   {
+    "date": "2018",
+    "fait": "Présentation de la projection « Equal Earth »."
+   },
+   {
+    "date": "2025",
+    "fait": "L'Union africaine soutient la campagne « Correct the Map »."
+   }
+  ],
+  "precedent": "Pendant la guerre froide, les cartes occidentales qui utilisaient Mercator faisaient paraître l'URSS immense et menaçante, ce qui servait le discours sur la « menace rouge ». Aujourd'hui, la bataille porte moins sur la taille que sur les frontières affichées et sur qui contrôle les cartes numériques."
+ },
+ "a_retenir": [
+  "Aucune carte n'est neutre : toute projection déforme, et tout centre est un choix.",
+  "La carte de Mercator, faite pour naviguer, agrandit le Nord et rapetisse l'Afrique et l'Asie du Sud.",
+  "Devant une carte, demande-toi : qui l'a faite, pour montrer quoi, et que cache-t-elle ?"
+ ],
+ "dans_l_actu": "Dans tes derniers briefings, la carte est partout : l'Estonie qui ferme sa frontière avec la Russie, la Chine qui envoie ses garde-côtes à l'est de Taïwan, une île que Pékin dessine comme la sienne, ou les Malouines que l'Argentine appelle Malvinas. Et pour Mayotte, la carte des Comores et celle de la France ne racontent pas la même histoire.",
+ "quiz": [
+  {
+   "question": "Pourquoi Mercator a-t-il conçu sa carte en 1569 ?",
+   "choix": [
+    "Pour la navigation",
+    "Pour montrer la taille réelle des continents",
+    "Pour l'armée britannique"
+   ],
+   "reponse": 0,
+   "explication": "Sur sa carte, une ligne droite correspond à un cap constant : idéal pour les marins, au prix de fortes déformations des surfaces."
+  },
+  {
+   "question": "Sur une carte de Mercator, quelles régions sont les plus agrandies ?",
+   "choix": [
+    "Celles proches des pôles",
+    "Celles proches de l'équateur",
+    "Toutes de la même façon"
+   ],
+   "reponse": 0,
+   "explication": "Plus on s'éloigne de l'équateur, plus la carte étire les surfaces : le Groenland ou la Russie paraissent énormes."
+  },
+  {
+   "question": "Qu'est-ce qu'une projection « équivalente » ?",
+   "choix": [
+    "Une carte qui respecte les surfaces",
+    "Une carte qui respecte les angles",
+    "Une carte sans frontières"
+   ],
+   "reponse": 0,
+   "explication": "Comme Peters ou Equal Earth : les surfaces sont justes, mais les formes sont un peu déformées."
+  },
+  {
+   "question": "Pourquoi l'Union africaine soutient-elle la campagne « Correct the Map » ?",
+   "choix": [
+    "Parce qu'une Afrique rapetissée nourrit l'idée d'un continent secondaire",
+    "Pour changer le nom des pays",
+    "Pour supprimer les frontières"
+   ],
+   "reponse": 0,
+   "explication": "Elle demande d'utiliser des projections qui montrent la vraie taille du continent."
+  },
+  {
+   "question": "Comment Mayotte apparaît-elle sur les cartes officielles des Comores ?",
+   "choix": [
+    "Comme une île comorienne",
+    "Comme une île malgache",
+    "Elle n'y figure pas"
+   ],
+   "reponse": 0,
+   "explication": "Les Comores revendiquent Mayotte ; la France la considère comme un département français depuis 2011."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "NPR",
+   "titre": "L'Union africaine soutient une campagne pour remplacer la carte de Mercator qui rapetisse l'Afrique (2025)",
+   "url": "https://www.npr.org/2025/08/21/nx-s1-5508358/mercator-map-africa"
+  },
+  {
+   "nom": "Union africaine",
+   "titre": "Communiqué sur la campagne « Correct the Map »",
+   "url": "https://au.int/sites/default/files/pressreleases/46520-pr-Correct_the_map_PR_Final.pdf"
+  },
+  {
+   "nom": "Slate",
+   "titre": "Depuis 1569, une carte très répandue fausse notre représentation du monde",
+   "url": "https://www.slate.fr/culture/carte-1569-fausse-vision-monde-representation-terre-planisphere-projection-gerard-mercator-histoire-cartographie-pays-continents-occident-gall-peters-geographie"
+  },
+  {
+   "nom": "Revue Conflits",
+   "titre": "Les batailles de la carte : quand les projections dessinent le monde",
+   "url": "https://www.revueconflits.com/les-batailles-de-la-carte-quand-les-projections-dessinent-le-monde/"
+  }
+ ]
+}
