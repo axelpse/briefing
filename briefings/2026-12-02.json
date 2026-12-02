@@ -1,0 +1,586 @@
+{
+  "date": "2026-12-02",
+  "titre_du_jour": "Ormuz s'embrase, l'ONU accuse Israël au Liban, des églises brûlent en Cisjordanie",
+  "temps_lecture": 3,
+  "essentiel": [
+    {
+      "id": "iran-ormuz-netanyahou",
+      "titre": "Iran : pétroliers minés à Ormuz, Nétanyahou renonce à frapper faute d'accord américain",
+      "faits": "Les Gardiens de la révolution iraniens affirment que trois pétroliers ont sauté sur des mines en sortant d'Ormuz par une route « non autorisée ». Selon des responsables cités par AP, Benyamin Nétanyahou a renoncé à frapper l'Iran, faute de soutien américain. Téhéran menace de briser le blocus imposé par Washington.",
+      "pourquoi": "Un cinquième du pétrole mondial passe par Ormuz : chaque mine fait grimper le baril, donc le prix du carburant jusqu'à Mayotte.",
+      "non_confirme": "Le bilan des pétroliers est une affirmation iranienne, non vérifiée de façon indépendante. Sur CNN, Mohsen Rezaei, haut responsable iranien, a menacé les centres de données américains en construction dans le Golfe ; ces menaces n'ont pas été suivies d'effet.",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "insiste sur l'offre iranienne de rouvrir le détroit en deux jours si Washington accepte ses conditions."
+        },
+        {
+          "media": "AP (États-Unis)",
+          "angle": "met l'accent sur le veto de fait de Donald Trump, qui veut d'abord un nouveau gouvernement en Israël."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Le détroit d'Ormuz sépare l'Iran d'Oman et des Émirats. Large d'une cinquantaine de kilomètres, il est la seule sortie du golfe Persique : le pétrole d'Arabie saoudite, d'Irak, du Koweït, des Émirats et du Qatar y passe. Depuis cet automne, l'Iran y attaque ou mine des navires, et les États-Unis bloquent ses ports pour l'empêcher d'exporter. Le trafic pétrolier y a fortement baissé.",
+        "racines": {
+          "origines": "L'hostilité entre l'Iran et les États-Unis date de la révolution islamique de 1979 et de la prise d'otages de l'ambassade américaine. Israël voit dans le programme nucléaire iranien une menace existentielle. Ormuz est l'arme de dernier recours de Téhéran : bloquer le détroit, c'est frapper l'économie mondiale.",
+          "dates_cles": [
+            {
+              "date": "1979",
+              "fait": "Révolution islamique en Iran, rupture avec les États-Unis."
+            },
+            {
+              "date": "1987-1988",
+              "fait": "« Guerre des pétroliers » : l'Iran mine le Golfe, la marine américaine riposte."
+            },
+            {
+              "date": "2018",
+              "fait": "Donald Trump sort de l'accord sur le nucléaire iranien."
+            },
+            {
+              "date": "Juin 2025",
+              "fait": "Israël puis les États-Unis bombardent des sites nucléaires iraniens."
+            },
+            {
+              "date": "2026",
+              "fait": "Crise d'Ormuz : attaques de navires et blocus américain des ports iraniens."
+            }
+          ],
+          "precedent": "En 1988, une frégate américaine touchée par une mine iranienne avait déclenché une riposte qui détruisit une partie de la marine iranienne en une journée. Aujourd'hui, Washington hésite à frapper, et c'est Israël qu'il retient."
+        },
+        "pourquoi_maintenant": "Le blocus américain asphyxie l'économie iranienne : le rial s'effondre. Téhéran fait monter la pression sur le pétrole pour forcer une négociation à ses conditions. Israël, en pleine crise politique, voulait profiter de la situation, mais Washington refuse un nouveau front.",
+        "gagnants": [
+          "Les producteurs hors du Golfe (États-Unis, Brésil, Norvège) : leur pétrole se vend plus cher",
+          "Les assureurs maritimes : primes en forte hausse"
+        ],
+        "perdants": [
+          "Les pays importateurs d'Asie (Japon, Inde, Corée du Sud), très dépendants du Golfe",
+          "La population iranienne, frappée par l'inflation et l'effondrement du rial",
+          "Les marins des pétroliers"
+        ],
+        "liens": [
+          {
+            "sujet": "Yémen",
+            "explication": "Les Houthis, alliés de l'Iran, frappent l'Arabie saoudite en parallèle (briefings du 29 novembre et du 1er décembre)."
+          },
+          {
+            "sujet": "Israël",
+            "explication": "La formation d'un gouvernement autour de Gadi Eisenkot, que Trump attend, pèse sur toute décision militaire."
+          }
+        ],
+        "pour_moi": "Le prix des carburants à Mayotte et à La Réunion est fixé chaque mois par le préfet à partir des cours mondiaux : une crise durable à Ormuz se retrouve à la pompe avec un mois de décalage. Les navires qui évitent la zone allongent aussi les routes vers l'océan Indien.",
+        "a_retenir": "Ormuz est le robinet du pétrole mondial : celui qui menace de le fermer tient tout le monde en otage, y compris lui-même."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "L'offre iranienne de rouvrir Ormuz en deux jours reste sur la table, selon Araghchi",
+          "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+        },
+        {
+          "nom": "Reuters",
+          "pays": "Royaume-Uni",
+          "titre": "L'Iran affirme que trois pétroliers ont heurté des mines près d'Ormuz",
+          "url": "https://www.reuters.com/world/middle-east/iran-says-three-tankers-hit-naval-mines-near-strait-hormuz-2026-12-01/"
+        },
+        {
+          "nom": "AP",
+          "pays": "États-Unis",
+          "titre": "Nétanyahou a renoncé à frapper l'Iran faute de soutien américain, selon des responsables",
+          "url": "https://apnews.com/article/israel-iran-us-netanyahu-trump-strike-war-28df857a8d51388d7fc00c06fbdd1bd7"
+        },
+        {
+          "nom": "La Presse",
+          "pays": "Canada",
+          "titre": "Nétanyahou aurait renoncé à frapper l'Iran sans l'aval de Trump",
+          "url": "https://www.lapresse.ca/international/moyen-orient/2026-11-30/netanyahou-aurait-renonce-a-frapper-l-iran-sans-l-aval-de-trump.php"
+        }
+      ]
+    },
+    {
+      "id": "liban-onu-crimes",
+      "titre": "Liban : l'ONU accuse Israël de probables crimes contre l'humanité",
+      "faits": "Un rapport du Haut-Commissariat de l'ONU aux droits de l'homme estime qu'Israël a probablement commis des crimes de guerre et contre l'humanité au Liban depuis mars : 60 villages et environ 23 000 logements détruits. Le Hezbollah est aussi accusé de possibles crimes de guerre pour ses roquettes. Israël rejette le rapport.",
+      "pourquoi": "Ces qualifications peuvent nourrir des poursuites internationales et compliquent l'arrivée d'une force étrangère au Sud-Liban.",
+      "regards": [
+        {
+          "media": "ONU Info",
+          "angle": "met en avant la destruction systématique des villages du Sud, assimilée à une politique de « terre brûlée »."
+        },
+        {
+          "media": "NPR (États-Unis)",
+          "angle": "souligne que le rapport vise les deux camps et cite le rejet israélien."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Le Hezbollah est un mouvement chiite libanais, à la fois parti politique et milice armée, soutenu par l'Iran. Il affronte Israël depuis les années 1980. Une nouvelle guerre a éclaté en mars 2026. Le rapport de l'ONU repose sur plus de 350 entretiens avec des victimes et des témoins. Un crime contre l'humanité est une attaque généralisée ou systématique contre des civils ; c'est plus grave qu'un crime de guerre isolé.",
+        "racines": {
+          "origines": "Le Sud-Liban est un champ de bataille depuis l'installation des combattants palestiniens dans les années 1970, puis l'invasion israélienne de 1982. Le Hezbollah est né de cette occupation. Israël s'est retiré en 2000, mais les guerres se succèdent, et l'État libanais n'a jamais réussi à désarmer la milice.",
+          "dates_cles": [
+            {
+              "date": "1978",
+              "fait": "Création de la FINUL, la force de l'ONU au Sud-Liban."
+            },
+            {
+              "date": "1982",
+              "fait": "Invasion israélienne du Liban ; naissance du Hezbollah."
+            },
+            {
+              "date": "2000",
+              "fait": "Retrait israélien du Sud-Liban."
+            },
+            {
+              "date": "2006",
+              "fait": "Guerre de 33 jours entre Israël et le Hezbollah."
+            },
+            {
+              "date": "2024",
+              "fait": "Nouvelle guerre, puis cessez-le-feu en novembre."
+            },
+            {
+              "date": "Mars 2026",
+              "fait": "Reprise des combats."
+            }
+          ],
+          "precedent": "En 2006, une commission de l'ONU avait déjà dénoncé des violations des deux côtés, sans aucune poursuite. La différence aujourd'hui : la Cour pénale internationale est plus active, comme le montre le procès Duterte."
+        },
+        "pourquoi_maintenant": "Le rapport couvre la guerre depuis mars. Il paraît au moment où les Casques bleus quittent le Sud-Liban et où la France chercherait à y déployer une force multinationale.",
+        "gagnants": [
+          "Le Hezbollah, qui s'en sert pour sa propagande, même s'il est lui aussi mis en cause",
+          "Les ONG et juristes qui documentent les crimes"
+        ],
+        "perdants": [
+          "Les habitants du Sud-Liban, chassés de leurs villages",
+          "Le gouvernement israélien, plus isolé diplomatiquement"
+        ],
+        "liens": [
+          {
+            "sujet": "Iran",
+            "explication": "Le Hezbollah est le principal allié armé de Téhéran."
+          },
+          {
+            "sujet": "Justice internationale",
+            "explication": "L'Assemblée des États parties de la CPI se tient en ce moment à La Haye (briefing du 1er décembre)."
+          }
+        ],
+        "pour_moi": "La France est historiquement proche du Liban et fournit des soldats à la FINUL. Si une nouvelle force se monte, des militaires français pourraient y être engagés. Pas d'effet direct pour Mayotte.",
+        "a_retenir": "Le rapport ne juge personne, mais il pose une base pour d'éventuels procès."
+      },
+      "sources": [
+        {
+          "nom": "ONU Info",
+          "pays": "ONU",
+          "titre": "Liban : l'ONU dénonce de probables crimes contre l'humanité commis par Israël",
+          "url": "https://news.un.org/fr/story/2026/12/1159925"
+        },
+        {
+          "nom": "Haut-Commissariat aux droits de l'homme",
+          "pays": "ONU",
+          "titre": "Liban : un rapport accuse de crimes de guerre et de crimes contre l'humanité",
+          "url": "https://www.ohchr.org/en/press-releases/2026/12/lebanon-un-human-rights-report-charges-war-crimes-and-crimes-against"
+        },
+        {
+          "nom": "NPR",
+          "pays": "États-Unis",
+          "titre": "L'ONU estime qu'Israël a peut-être commis des crimes contre l'humanité au Liban",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+        },
+        {
+          "nom": "AP",
+          "pays": "États-Unis",
+          "titre": "L'ONU accuse Israël de crimes de guerre et contre l'humanité au Liban",
+          "url": "https://apnews.com/article/israel-un-lebanon-war-crimes-humanity-d0929ea4a3ae6535abea25f3bd1d3b8c"
+        }
+      ]
+    },
+    {
+      "id": "cisjordanie-eglises",
+      "titre": "Cisjordanie : des colons attaquent trois églises en une nuit",
+      "faits": "Dans la nuit de lundi à mardi, des colons extrémistes ont incendié l'église melkite de Taybeh, seul village entièrement chrétien de Cisjordanie, et tenté de brûler celle d'Aboud ; un monastère orthodoxe a aussi été visé. Le gouvernement israélien condamne et paiera la reconstruction.",
+      "pourquoi": "Même les alliés d'Israël réagissent : l'ambassadeur américain parle de « terroristes israéliens » et l'Italie envisage des sanctions.",
+      "non_confirme": "Selon le curé de Taybeh, interrogé par Al Jazeera, l'incendie a détruit 80 % du bâtiment. Le maire évoque des pneus enflammés et des explosifs ; ces détails ne sont pas confirmés par l'armée.",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "replace l'attaque dans une série de plus de 4 000 violences de colons recensées par l'ONU depuis 2025."
+        },
+        {
+          "media": "Times of Israel (Israël)",
+          "angle": "insiste sur la condamnation unanime de la classe politique israélienne, de Nétanyahou à Eisenkot."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "La Cisjordanie est un territoire palestinien occupé par Israël depuis 1967. Environ 500 000 colons israéliens y vivent, au milieu de près de 3 millions de Palestiniens. Une minorité de colons radicaux, comme le mouvement des « jeunes des collines », multiplie les attaques contre les villages palestiniens. Les chrétiens ne représentent qu'une petite minorité des Palestiniens.",
+        "racines": {
+          "origines": "Après la guerre de 1967, Israël occupe la Cisjordanie. Les gouvernements successifs y encouragent les colonies, jugées illégales par l'ONU. Les accords d'Oslo devaient mener à un État palestinien ; ils sont restés lettre morte, et la colonisation s'est accélérée.",
+          "dates_cles": [
+            {
+              "date": "1967",
+              "fait": "Guerre des Six Jours, début de l'occupation."
+            },
+            {
+              "date": "1993",
+              "fait": "Accords d'Oslo."
+            },
+            {
+              "date": "2016",
+              "fait": "Le Conseil de sécurité de l'ONU déclare les colonies illégales (résolution 2334)."
+            },
+            {
+              "date": "Juillet 2025",
+              "fait": "Un incendie près de l'église Saint-Georges de Taybeh, attribué aux colons par les Églises, est contesté par une enquête israélienne."
+            },
+            {
+              "date": "1er déc. 2026",
+              "fait": "Attaques contre trois sites chrétiens en une nuit."
+            }
+          ],
+          "precedent": "En 2015, l'incendie de l'église de la Multiplication des pains, au bord du lac de Tibériade, par des extrémistes juifs avait déjà choqué : des auteurs avaient été condamnés. Cette fois, les attaques se multiplient dans un territoire où l'armée est moins présente."
+        },
+        "pourquoi_maintenant": "Les violences de colons ont explosé depuis la guerre de Gaza, et l'impunité est fréquente. L'approche de Noël donne un écho particulier aux attaques contre des églises.",
+        "gagnants": [
+          "Les colons radicaux, qui cherchent à pousser les Palestiniens à partir"
+        ],
+        "perdants": [
+          "Les chrétiens palestiniens, une communauté qui s'amenuise",
+          "L'image d'Israël auprès de ses alliés occidentaux et chrétiens"
+        ],
+        "liens": [
+          {
+            "sujet": "Liban",
+            "explication": "Même semaine, même question : Israël face à l'accusation de violations du droit international."
+          },
+          {
+            "sujet": "Politique israélienne",
+            "explication": "Gadi Eisenkot, qui tente de former un gouvernement, condamne des « actes terroristes »."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. En France, le sujet touche la diplomatie : Paris a reconnu l'État de Palestine en 2025 et soutient les sanctions européennes contre les colons violents.",
+        "a_retenir": "Quand l'allié américain lui-même parle de terrorisme, la question des colons devient un problème diplomatique pour Israël."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Attaques de colons contre des églises en Cisjordanie : ce que l'on sait",
+          "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settler-attacks-on-churches-in-the-occupied-west-bank-what-we-know"
+        },
+        {
+          "nom": "Times of Israel",
+          "pays": "Israël",
+          "titre": "Trois églises attaquées par des colons dans la nuit ; Huckabee dénonce des « terroristes israéliens »",
+          "url": "https://www.timesofisrael.com/3-west-bank-churches-attacked-by-settlers-overnight-huckabee-decries-israeli-terrorists/"
+        },
+        {
+          "nom": "France 24",
+          "pays": "France",
+          "titre": "Cisjordanie occupée : deux églises visées par des attaques de colons israéliens",
+          "url": "https://www.france24.com/fr/moyen-orient/20261201-cisjordanie-occup%C3%A9e-deux-%C3%A9glises-vis%C3%A9es-par-des-attaques-de-colons-isra%C3%A9liens"
+        },
+        {
+          "nom": "Reuters",
+          "pays": "Royaume-Uni",
+          "titre": "L'Italie dénonce une « persécution pure et simple » des Palestiniens en Cisjordanie",
+          "url": "https://www.reuters.com/world/middle-east/italy-denounces-outright-persecution-palestinians-west-bank-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-kiev-zaporijjia",
+      "titre": "Ukraine : Kiev frappée en plein jour, Moscou propose une trêve locale pour la centrale nucléaire",
+      "faits": "Une rare attaque russe de jour a tué au moins quatre personnes à Kiev et en a blessé des dizaines. Le patron de Rosatom propose un cessez-le-feu local à partir du 5 décembre pour réparer la dernière ligne électrique de la centrale de Zaporijjia, sur générateurs diesel depuis le 25 novembre.",
+      "pourquoi": "Moscou refuse de geler le front mais propose des trêves ciblées : la paix se négocie par petits morceaux.",
+      "non_confirme": "Le bilan varie : quatre morts selon Al Jazeera en milieu de journée, cinq morts et plus de 60 blessés selon le maire de Kiev cité par Meduza en soirée. L'Ukraine n'a pas encore accepté la trêve proposée, selon Rosatom.",
+      "regards": [
+        {
+          "media": "Euronews (Europe)",
+          "angle": "insiste sur les garanties de sécurité discutées par Zelensky avec le commandant de l'OTAN et le manque de missiles Patriot."
+        },
+        {
+          "media": "Kyiv Post (Ukraine)",
+          "angle": "rappelle que c'est la 28e coupure totale de courant de la centrale depuis le début de la guerre."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "La centrale de Zaporijjia, avec six réacteurs, est la plus grande d'Europe. Elle est occupée par l'armée russe depuis mars 2022. Ses réacteurs sont à l'arrêt, mais ils doivent être refroidis en permanence : sans électricité extérieure, seuls des générateurs diesel évitent un accident. L'Agence internationale de l'énergie atomique (AIEA) y a des inspecteurs.",
+        "racines": {
+          "origines": "La centrale a été construite à l'époque soviétique, sur le Dniepr. Depuis 2022, elle se trouve sur la ligne de front et sert de levier : Moscou veut la raccorder à son réseau, Kiev exige sa restitution. L'AIEA négocie régulièrement des trêves locales pour réparer les lignes.",
+          "dates_cles": [
+            {
+              "date": "1986",
+              "fait": "Catastrophe de Tchernobyl, en Ukraine soviétique."
+            },
+            {
+              "date": "Mars 2022",
+              "fait": "L'armée russe prend la centrale de Zaporijjia."
+            },
+            {
+              "date": "Sept. 2022",
+              "fait": "L'AIEA installe une mission permanente sur le site."
+            },
+            {
+              "date": "25 nov. 2026",
+              "fait": "Perte de la dernière ligne extérieure, 28e coupure."
+            },
+            {
+              "date": "5 déc. 2026",
+              "fait": "Début proposé de la trêve locale."
+            }
+          ],
+          "precedent": "L'AIEA a déjà obtenu huit trêves locales de ce type. Elles montrent que Russes et Ukrainiens peuvent s'entendre sur un point précis, sans que cela mène à un cessez-le-feu général."
+        },
+        "pourquoi_maintenant": "Zelensky a proposé de geler toute la ligne de front, Moscou a refusé (briefing du 1er décembre). La Russie intensifie les frappes avant l'hiver tout en se montrant « responsable » sur le nucléaire.",
+        "gagnants": [
+          "La Russie, qui contrôle le rythme des trêves",
+          "L'AIEA, dont le rôle de médiateur est renforcé"
+        ],
+        "perdants": [
+          "Les habitants de Kiev, privés de défense antiaérienne suffisante",
+          "Les Ukrainiens près du Dniepr, exposés au risque nucléaire"
+        ],
+        "liens": [
+          {
+            "sujet": "Estonie",
+            "explication": "La fermeture de la frontière estonienne montre la peur de l'Europe face à la Russie (briefing du 1er décembre)."
+          },
+          {
+            "sujet": "États-Unis",
+            "explication": "Les émissaires Witkoff et Kushner poursuivent les discussions avec Kiev."
+          }
+        ],
+        "pour_moi": "Un accident à Zaporijjia toucherait d'abord l'Ukraine et ses voisins. En France, la guerre pèse sur les prix de l'énergie et sur le budget de la défense. Pas d'effet direct pour Mayotte.",
+        "a_retenir": "Une centrale nucléaire sur une ligne de front, c'est une monnaie d'échange et une épée de Damoclès à la fois."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Des frappes russes de jour tuent quatre personnes à Kiev",
+          "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv"
+        },
+        {
+          "nom": "Euronews",
+          "pays": "Europe",
+          "titre": "Zelensky dit avoir discuté de garanties de sécurité « concrètes » avec le commandant de l'OTAN",
+          "url": "https://www.euronews.com/2026/12/01/concrete-security-guarantees-for-ukraine-discussed-with-top-nato-commander-zelenskyy-says"
+        },
+        {
+          "nom": "Kyiv Post",
+          "pays": "Ukraine",
+          "titre": "La Russie propose une trêve le 5 décembre pour la centrale de Zaporijjia, alimentée au diesel",
+          "url": "https://www.kyivpost.com/post/91722"
+        },
+        {
+          "nom": "Meduza",
+          "pays": "Lettonie",
+          "titre": "Les frappes russes font cinq morts et plus de 60 blessés à Kiev",
+          "url": "https://meduza.io/en/feature/2026/12/01/russian-strikes-kill-5-injure-more-than-60-in-kyiv-and-damage-a-dnipro-bridge-in-cherkasy"
+        }
+      ]
+    },
+    {
+      "id": "cyberattaques-canada-grece",
+      "titre": "Cyberattaques : le Canada et la Grèce visés au cœur de leur diplomatie",
+      "faits": "Au Canada, au moins 125 000 fichiers ont été volés dans le système de permis d'exportation militaire du ministère des Affaires étrangères, lors d'une attaque que le gouvernement dit menée avec l'aide de l'IA. En Grèce, des pirates ont pénétré les réseaux du ministère des Affaires étrangères ; l'agence nationale de cybersécurité soupçonne un groupe chinois.",
+      "pourquoi": "Les données d'exportation d'armes révèlent qui achète quoi : une mine d'or pour un rival.",
+      "non_confirme": "Aucun auteur n'est officiellement désigné au Canada. En Grèce, le chef de l'agence dit qu'un groupe chinois « pourrait » être impliqué, sans parler d'implication de l'État chinois.",
+      "regards": [
+        {
+          "media": "Radio-Canada / CBC (Canada)",
+          "angle": "insiste sur le rôle de l'IA, qui accélère et automatise les intrusions."
+        },
+        {
+          "media": "Reuters (Royaume-Uni)",
+          "angle": "relie l'attaque grecque à une série d'intrusions en Europe (Commission européenne, Autriche, Royaume-Uni, France)."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Une cyberattaque d'espionnage vise à voler des informations sans être vue, pendant des mois parfois. Les États y recourent tous, via leurs services ou des groupes de pirates liés. L'IA change la donne : elle aide à trouver des failles et à trier d'énormes volumes de données volées.",
+        "racines": {
+          "origines": "Le cyberespionnage s'est développé avec Internet dans les années 2000. La Chine, la Russie, l'Iran, la Corée du Nord, mais aussi les États-Unis et leurs alliés, y investissent massivement. Il est presque impossible de prouver qui est derrière une attaque : c'est ce qui la rend si utile.",
+          "dates_cles": [
+            {
+              "date": "2007",
+              "fait": "Première grande cyberattaque contre un État : l'Estonie, attribuée à des pirates russes."
+            },
+            {
+              "date": "2010",
+              "fait": "Le virus Stuxnet sabote le programme nucléaire iranien."
+            },
+            {
+              "date": "2020",
+              "fait": "Affaire SolarWinds : des agences américaines piratées."
+            },
+            {
+              "date": "Nov. 2026",
+              "fait": "Attaque, présentée comme assistée par l'IA, contre l'agence britannique des retraites et prestations."
+            },
+            {
+              "date": "1er déc. 2026",
+              "fait": "Le Canada et la Grèce révèlent leurs intrusions."
+            }
+          ],
+          "precedent": "En 2015, le vol de 21 millions de dossiers de fonctionnaires américains, attribué à la Chine, avait révélé l'ampleur du cyberespionnage. La nouveauté aujourd'hui, c'est l'IA, qui permet des attaques plus rapides et plus nombreuses."
+        },
+        "pourquoi_maintenant": "Les outils d'IA se diffusent, y compris chez les pirates. Le Canada et la Grèce, membres de l'OTAN, sont des cibles pour qui veut connaître les flux d'armes et les positions diplomatiques occidentales.",
+        "gagnants": [
+          "Les services de renseignement qui obtiennent les données",
+          "Les entreprises de cybersécurité"
+        ],
+        "perdants": [
+          "Les industriels de défense canadiens, dont les contrats sont exposés",
+          "La confiance des alliés de l'OTAN dans le partage d'informations"
+        ],
+        "liens": [
+          {
+            "sujet": "Chine",
+            "explication": "Washington vient d'avertir ses entreprises des risques accrus en Chine (briefing du 1er décembre)."
+          },
+          {
+            "sujet": "Défense",
+            "explication": "Même jour : la Chine aurait testé une arme spatiale, autre front invisible."
+          }
+        ],
+        "pour_moi": "La France a été visée par des attaques similaires. Les services publics, y compris à Mayotte (hôpital, collectivités), sont aussi des cibles de rançongiciels : les règles de sécurité numérique comptent pour tous.",
+        "a_retenir": "Avec l'IA, l'espionnage devient plus rapide, plus massif et toujours aussi difficile à attribuer."
+      },
+      "sources": [
+        {
+          "nom": "CBC / Radio-Canada",
+          "pays": "Canada",
+          "titre": "Au moins 125 000 fichiers volés dans un système d'Affaires mondiales Canada",
+          "url": "https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930"
+        },
+        {
+          "nom": "BNN Bloomberg",
+          "pays": "Canada",
+          "titre": "Plus de 125 000 fichiers compromis dans la cyberattaque d'Affaires mondiales, selon Anand",
+          "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/"
+        },
+        {
+          "nom": "Reuters",
+          "pays": "Royaume-Uni",
+          "titre": "Une agence grecque dit qu'un groupe chinois pourrait être derrière la cyberattaque contre des ministères",
+          "url": "https://www.reuters.com/legal/litigation/greek-agency-says-chinese-group-may-be-behind-cyberattack-government-ministries-2026-12-01/"
+        },
+        {
+          "nom": "AP",
+          "pays": "États-Unis",
+          "titre": "Le Canada détecte une intrusion informatique liée à l'IA",
+          "url": "https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37"
+        }
+      ]
+    }
+  ],
+  "economie": [
+    {
+      "id": "irak-opep",
+      "titre": "OPEP : l'Irak dément vouloir partir, mais réclame plus de pétrole",
+      "faits": "Selon Reuters, l'Irak envisageait de suspendre son adhésion à l'OPEP après un désaccord avec l'Arabie saoudite sur sa capacité de production. Bagdad dément et négocie un quota de 5,9 millions de barils par jour. Le ministre saoudien assure que l'OPEP « ne se disloque pas » ; la révision des capacités est reportée à juin 2027.",
+      "pourquoi": "Après le départ des Émirats cette année, une sortie de l'Irak affaiblirait la capacité de l'OPEP à tenir les prix.",
+      "non_confirme": "L'envie de départ de l'Irak repose sur des sources anonymes de Reuters ; le ministère irakien du Pétrole la dément.",
+      "sources": [
+        {
+          "nom": "The National (avec Reuters)",
+          "pays": "Émirats arabes unis",
+          "titre": "L'Irak dément envisager de suspendre son adhésion à l'OPEP",
+          "url": "https://thenationalnews.com/business/energy/2026/11/30/iraq-considers-suspending-opec-membership"
+        },
+        {
+          "nom": "The National",
+          "pays": "Émirats arabes unis",
+          "titre": "L'OPEP ne se disloque pas, assure le ministre saoudien de l'Énergie",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/01/opec-is-not-breaking-up-says-saudi-energy-minister-after-reports-of-iraq-leaving/"
+        },
+        {
+          "nom": "Reuters",
+          "pays": "Royaume-Uni",
+          "titre": "L'Irak envisage de suspendre son adhésion à l'OPEP, selon des sources",
+          "url": "https://www.reuters.com/business/energy/iraq-considers-suspending-opec-membership-amid-capacity-clash-sources-say-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "id": "zone-euro-inflation",
+      "titre": "Zone euro : l'inflation ralentit à 3,7 %, l'énergie reste chère",
+      "faits": "Selon l'estimation rapide d'Eurostat, les prix ont augmenté de 3,7 % sur un an en novembre dans la zone euro, contre 4,0 % en octobre. L'énergie coûte encore 18 % de plus qu'il y a un an. Une hausse des taux de la Banque centrale européenne reste attendue en décembre.",
+      "pourquoi": "Une hausse des taux renchérit les crédits immobiliers et les prêts des entreprises, en France comme à Mayotte.",
+      "sources": [
+        {
+          "nom": "Eurostat",
+          "pays": "Union européenne",
+          "titre": "L'inflation annuelle de la zone euro en baisse à 3,7 %",
+          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+        },
+        {
+          "nom": "CNBC",
+          "pays": "États-Unis",
+          "titre": "L'inflation de la zone euro recule de son plus haut de trois ans, mais une hausse des taux se profile",
+          "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+        }
+      ]
+    }
+  ],
+  "defense": [
+    {
+      "id": "chine-arme-spatiale",
+      "titre": "La Chine aurait testé une arme antisatellite en orbite",
+      "faits": "Selon Reuters puis ABC News, citant des sources anonymes, la Chine a testé fin octobre en orbite basse une arme capable de frapper un satellite avec un projectile. Le Pentagone dit être « au courant » de ce test ; Donald Trump affirme que les États-Unis « examinent l'incident ».",
+      "pourquoi": "Les satellites guident les armées, les GPS et les communications : pouvoir les détruire change l'équilibre militaire.",
+      "non_confirme": "La nature exacte du test reste floue : selon The War Zone, il est possible qu'aucune cible n'ait été visée. Pékin n'a pas réagi.",
+      "sources": [
+        {
+          "nom": "ABC News",
+          "pays": "États-Unis",
+          "titre": "La Chine a testé une arme spatiale en octobre, selon des sources",
+          "url": "https://abcnews.com/International/china-tested-space-weapon-october-sources/story?id=138582735"
+        },
+        {
+          "nom": "The War Zone",
+          "pays": "États-Unis",
+          "titre": "Le Pentagone « au courant » du test d'une arme spatiale chinoise",
+          "url": "https://www.twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test"
+        },
+        {
+          "nom": "Business Standard",
+          "pays": "Inde",
+          "titre": "Le Pentagone confirme que la Chine a testé une arme spatiale en octobre",
+          "url": "https://business-standard.com/amp/world-news/pentagon-confirms-china-tested-space-based-weapon-system-in-october-126120200077_1.html"
+        }
+      ]
+    },
+    {
+      "id": "houthis-soldats-yemenites",
+      "titre": "Yémen : un missile houthi aurait tué 60 soldats à la frontière saoudienne",
+      "faits": "Selon des sources militaires yéménites citées par l'AFP, une frappe de missile des Houthis a tué au moins 60 soldats yéménites près de la frontière saoudienne. Les Houthis ont aussi visé par drone un site gazier à Khamis Mushait, en Arabie saoudite, provoquant un incendie limité.",
+      "pourquoi": "La guerre du Yémen, relancée la semaine dernière, s'intensifie à la frontière saoudienne.",
+      "non_confirme": "Ni Riyad ni le gouvernement yéménite n'ont confirmé le bilan de 60 morts. L'attaque du site gazier est annoncée par la coalition saoudienne.",
+      "sources": [
+        {
+          "nom": "France 24 (avec l'AFP)",
+          "pays": "France",
+          "titre": "Une frappe houthie tue 60 soldats yéménites de l'autre côté de la frontière saoudienne",
+          "url": "https://www.france24.com/en/live-news/20261201-houthi-strike-kills-60-yemeni-soldiers-across-saudi-border-yemeni-military-sources-to-afp"
+        },
+        {
+          "nom": "Gulf News",
+          "pays": "Émirats arabes unis",
+          "titre": "L'Arabie saoudite signale une attaque de drone houthie contre une usine de gaz",
+          "url": "https://gulfnews.com/world/mena/middle-east-conflict-saudi-arabia-reports-houthi-drone-attack-on-gas-plant-as-oil-prices-edge-higher-1.500766886"
+        }
+      ]
+    }
+  ],
+  "a_surveiller": [
+    {
+      "quand": "À partir du sam. 5 déc.",
+      "evenement": "Trêve locale proposée par Moscou autour de la centrale de Zaporijjia",
+      "enjeu": "Si Kiev accepte, la centrale retrouvera son électricité ; un refus prolongerait la dépendance au diesel."
+    },
+    {
+      "quand": "Mer. 16 déc.",
+      "evenement": "Sheikh Hasina, ex-Première ministre du Bangladesh, dit vouloir rentrer chez elle, même par la frontière terrestre",
+      "enjeu": "Son retour pourrait raviver les tensions politiques au Bangladesh et entre Dacca et New Delhi."
+    }
+  ]
+}
