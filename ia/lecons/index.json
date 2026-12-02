@@ -1,6 +1,11 @@
 {
   "regles": [
     {
+      "id": "ia-histoire",
+      "titre": "De Turing à ChatGPT : une brève histoire",
+      "debut": "2026-12-02"
+    },
+    {
       "id": "ia-cest-quoi",
       "titre": "L'IA, c'est quoi ?",
       "debut": "2026-11-30"

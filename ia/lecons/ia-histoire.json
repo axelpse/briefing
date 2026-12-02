@@ -1,0 +1,282 @@
+{
+ "id": "ia-histoire",
+ "titre": "De Turing à ChatGPT : une brève histoire",
+ "bloc": "Comprendre la techno",
+ "debut": "2026-12-02",
+ "accroche": "ChatGPT a semblé tomber du ciel en novembre 2022. En réalité, c'est l'aboutissement de plus de 70 ans de recherches, avec des promesses folles, deux longues traversées du désert et une revanche inattendue.",
+ "regle": [
+  {
+   "titre": "📌 C'est quoi ?",
+   "texte": "L'histoire de l'IA tient en quatre étapes.\n\n1950 : le mathématicien britannique Alan Turing pose la question « Les machines peuvent-elles penser ? » et imagine un test : si on ne peut pas distinguer une machine d'un humain en discutant avec elle par écrit, on peut la dire intelligente.\n\n1956 : à la conférence de Dartmouth, aux États-Unis, des chercheurs inventent le mot « intelligence artificielle » et promettent des machines aussi intelligentes que l'homme en une génération.\n\n1970-1990 : les promesses ne sont pas tenues, les financements s'effondrent. On appelle ces périodes les « hivers de l'IA ».\n\nDepuis 2012 : l'apprentissage profond (vu dans la leçon précédente) décolle, jusqu'à l'IA générative et ChatGPT en 2022."
+  },
+  {
+   "titre": "🌱 La graine qui a attendu 50 ans",
+   "texte": "Imagine une graine plantée en 1958 qui ne germe qu'en 2012.\n\nEn 1958, l'Américain Frank Rosenblatt crée le « perceptron », un tout premier neurone artificiel. L'idée est là, mais il manque deux choses : des données et de la puissance de calcul. La graine reste en sommeil.\n\nPendant ce temps, l'IA mise sur les « systèmes experts » : des règles écrites à la main par des spécialistes. Ça marche pour des tâches étroites (en 1997, l'ordinateur Deep Blue d'IBM bat le champion d'échecs Garry Kasparov), mais ça ne sait rien faire d'autre.\n\nPuis Internet fournit des milliards d'images et de textes, et les cartes graphiques des jeux vidéo offrent une énorme puissance de calcul. En 2012, un réseau de neurones nommé AlexNet écrase la concurrence dans un concours de reconnaissance d'images. La graine germe enfin. En 2016, AlphaGo bat un champion du jeu de go. En 2017, des chercheurs de Google inventent le « Transformer », l'architecture sur laquelle reposent ChatGPT, Claude ou Mistral."
+  },
+  {
+   "titre": "💡 À retenir",
+   "texte": "L'IA progresse par vagues : des annonces spectaculaires, puis des déceptions, puis une percée.\n\nLa percée actuelle repose sur un trio : des algorithmes anciens (les réseaux de neurones), des montagnes de données et une puissance de calcul énorme. Ce trio explique pourquoi l'IA est devenue une affaire de géopolitique : qui contrôle les puces, l'énergie et les données contrôle l'IA.\n\nLe 30 novembre 2022, ChatGPT ouvre l'IA générative au grand public : selon une estimation de la banque UBS, il atteint 100 millions d'utilisateurs en deux mois, un record à l'époque."
+  },
+  {
+   "titre": "⚠️ Les idées reçues",
+   "texte": "« ChatGPT est une invention soudaine. » Non : il s'appuie sur 70 ans de recherche, dont le Transformer de 2017 et des modèles GPT successifs depuis 2018.\n\n« Le progrès de l'IA est continu. » Non : il y a eu deux hivers où presque personne n'y croyait plus. Certains se demandent aujourd'hui si l'enthousiasme actuel est une bulle ; personne ne le sait encore.\n\n« Tout s'est passé aux États-Unis. » Pas seulement : Turing était britannique, et des chercheurs français comme Yann LeCun (réseaux de neurones pour lire les chiffres écrits à la main, dans les années 1980-1990) ont joué un rôle clé. Ce vivier explique en partie la présence d'entreprises comme Mistral AI en France."
+  }
+ ],
+ "exemples": [
+  {
+   "bon": "Le tri automatique du courrier par lecture des codes postaux manuscrits",
+   "pourquoi": "Une des premières applications des réseaux de neurones dans les années 1990, issue des travaux de Yann LeCun."
+  },
+  {
+   "bon": "Un programme d'échecs sur ton téléphone",
+   "pourquoi": "Héritier de Deep Blue (1997) : une IA très forte, mais pour une seule tâche."
+  },
+  {
+   "bon": "La traduction automatique de qualité dans ton navigateur",
+   "pourquoi": "Elle a fait un bond grâce au Transformer, inventé en 2017 justement pour la traduction."
+  }
+ ],
+ "exercices": [
+  {
+   "jour": 1,
+   "titre": "Les grandes dates",
+   "items": [
+    {
+     "phrase": "Qui a proposé en 1950 un test pour savoir si une machine « pense » ?",
+     "choix": [
+      "Alan Turing",
+      "Bill Gates",
+      "Steve Jobs"
+     ],
+     "reponse": 0,
+     "explication": "Alan Turing, mathématicien britannique, dans son article de 1950."
+    },
+    {
+     "phrase": "Le mot « intelligence artificielle » est né…",
+     "choix": [
+      "En 1956, à Dartmouth",
+      "En 2022, avec ChatGPT",
+      "En 1997, avec Deep Blue"
+     ],
+     "reponse": 0,
+     "explication": "À la conférence de Dartmouth, aux États-Unis, en 1956."
+    },
+    {
+     "phrase": "ChatGPT a été lancé le…",
+     "choix": [
+      "30 novembre 2022",
+      "1er janvier 2000",
+      "14 juillet 2017"
+     ],
+     "reponse": 0,
+     "explication": "Le 30 novembre 2022, par l'entreprise américaine OpenAI."
+    },
+    {
+     "phrase": "En 1997, l'ordinateur Deep Blue a battu…",
+     "choix": [
+      "Le champion du monde d'échecs",
+      "Le champion du monde de go",
+      "Un médecin au diagnostic"
+     ],
+     "reponse": 0,
+     "explication": "Garry Kasparov, aux échecs. Le go viendra en 2016 avec AlphaGo."
+    },
+    {
+     "consigne": "Vrai ou faux ?",
+     "phrase": "Ces dates sont dans l'ordre chronologique : test de Turing, Dartmouth, AlexNet, ChatGPT.",
+     "choix": [
+      "Vrai",
+      "Faux"
+     ],
+     "reponse": 0,
+     "explication": "1950, 1956, 2012, 2022."
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "titre": "Hivers et renaissance",
+   "items": [
+    {
+     "phrase": "Qu'appelle-t-on les « hivers de l'IA » ?",
+     "choix": [
+      "Des périodes de déception où les financements s'effondrent",
+      "Des IA qui prévoient la météo",
+      "Les mois où les serveurs consomment moins"
+     ],
+     "reponse": 0,
+     "explication": "Les promesses n'étant pas tenues, chercheurs et financeurs se détournent du domaine."
+    },
+    {
+     "phrase": "Pourquoi le perceptron de 1958 n'a-t-il pas révolutionné le monde tout de suite ?",
+     "choix": [
+      "Il manquait des données et de la puissance de calcul",
+      "L'idée était fausse",
+      "Il était interdit"
+     ],
+     "reponse": 0,
+     "explication": "L'idée était bonne, mais il a fallu attendre Internet et les puces graphiques."
+    },
+    {
+     "phrase": "Les « systèmes experts » fonctionnaient grâce à…",
+     "choix": [
+      "Des règles écrites à la main",
+      "Des milliards de textes d'Internet",
+      "Des cartes graphiques"
+     ],
+     "reponse": 0,
+     "explication": "Des spécialistes écrivaient les règles : efficace pour une tâche étroite, impossible à généraliser."
+    },
+    {
+     "phrase": "Qu'a montré AlexNet en 2012 ?",
+     "choix": [
+      "Qu'un réseau de neurones profond pouvait écraser les autres méthodes en reconnaissance d'images",
+      "Qu'une machine pouvait passer le test de Turing",
+      "Que l'IA consommait peu d'énergie"
+     ],
+     "reponse": 0,
+     "explication": "C'est le début de la vague de l'apprentissage profond."
+    },
+    {
+     "phrase": "Les cartes graphiques ont été conçues au départ pour…",
+     "choix": [
+      "Les jeux vidéo",
+      "L'armée",
+      "Les banques"
+     ],
+     "reponse": 0,
+     "explication": "Leur capacité à faire des milliers de calculs en parallèle s'est révélée parfaite pour les réseaux de neurones."
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "titre": "Du Transformer à ChatGPT",
+   "items": [
+    {
+     "phrase": "Le « Transformer », inventé en 2017, est…",
+     "choix": [
+      "L'architecture sur laquelle reposent ChatGPT, Claude ou Mistral",
+      "Un robot",
+      "Un jeu vidéo"
+     ],
+     "reponse": 0,
+     "explication": "Des chercheurs de Google l'ont présenté en 2017, d'abord pour la traduction."
+    },
+    {
+     "phrase": "Selon UBS, ChatGPT a atteint 100 millions d'utilisateurs en…",
+     "choix": [
+      "Deux mois environ",
+      "Dix ans",
+      "Une semaine"
+     ],
+     "reponse": 0,
+     "explication": "Une estimation de la banque UBS publiée début 2023, record à l'époque pour une application grand public."
+    },
+    {
+     "phrase": "Le trio qui explique l'essor actuel de l'IA :",
+     "choix": [
+      "Algorithmes, données, puissance de calcul",
+      "Robots, satellites, pétrole",
+      "Brevets, impôts, publicité"
+     ],
+     "reponse": 0,
+     "explication": "Les réseaux de neurones existaient ; ce sont les données et le calcul qui ont manqué longtemps."
+    },
+    {
+     "phrase": "Pourquoi l'IA est-elle devenue un enjeu géopolitique ?",
+     "choix": [
+      "Parce qu'il faut contrôler les puces, l'énergie et les données",
+      "Parce qu'elle remplace les armées",
+      "Parce que l'ONU l'a décidé"
+     ],
+     "reponse": 0,
+     "explication": "Qui maîtrise ces ressources maîtrise l'IA : on le verra dans les leçons sur les puces et l'énergie."
+    },
+    {
+     "consigne": "Vrai ou faux ?",
+     "phrase": "ChatGPT est la première IA de l'histoire.",
+     "choix": [
+      "Vrai",
+      "Faux"
+     ],
+     "reponse": 1,
+     "explication": "Faux : l'IA existe depuis les années 1950. ChatGPT est la première IA générative à toucher le grand public à cette échelle."
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "titre": "Bilan et rappels",
+   "items": [
+    {
+     "phrase": "Un chercheur français a joué un rôle clé dans les réseaux de neurones dès les années 1980-1990 :",
+     "choix": [
+      "Yann LeCun",
+      "Alan Turing",
+      "Garry Kasparov"
+     ],
+     "reponse": 0,
+     "explication": "Ses réseaux lisaient les chiffres écrits à la main, par exemple sur les chèques et les codes postaux."
+    },
+    {
+     "phrase": "Rappel : l'IA générative est une forme…",
+     "choix": [
+      "D'apprentissage profond",
+      "De système expert",
+      "De robotique"
+     ],
+     "reponse": 0,
+     "explication": "Comme vu dans la leçon « L'IA, c'est quoi ? » : les poupées russes IA > apprentissage automatique > apprentissage profond > IA générative."
+    },
+    {
+     "phrase": "Rappel : un filtre anti-spam est plutôt une IA qui…",
+     "choix": [
+      "Classe ou prédit",
+      "Génère",
+      "Pense comme un humain"
+     ],
+     "reponse": 0,
+     "explication": "Il classe chaque mail : spam ou pas. C'est l'IA « discrète » qui existe depuis longtemps."
+    },
+    {
+     "consigne": "Vrai ou faux ?",
+     "phrase": "Le progrès de l'IA a toujours été continu depuis 1956.",
+     "choix": [
+      "Vrai",
+      "Faux"
+     ],
+     "reponse": 1,
+     "explication": "Faux : il y a eu deux hivers, dans les années 1970 et à la fin des années 1980."
+    },
+    {
+     "phrase": "Ce qui a vraiment changé en 2012, c'est…",
+     "choix": [
+      "La disponibilité massive de données et de calcul",
+      "L'invention du mot « IA »",
+      "La fin des ordinateurs"
+     ],
+     "reponse": 0,
+     "explication": "Le mot date de 1956 ; 2012 marque le décollage pratique de l'apprentissage profond."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Conseil de l'Europe",
+   "titre": "Histoire de l'intelligence artificielle",
+   "url": "https://www.coe.int/web/artificial-intelligence/history-of-ai"
+  },
+  {
+   "nom": "IBM",
+   "titre": "L'histoire de l'IA",
+   "url": "https://www.ibm.com/think/topics/history-of-artificial-intelligence"
+  },
+  {
+   "nom": "Euronews",
+   "titre": "ChatGPT atteint 100 millions d'utilisateurs, record de croissance (2023)",
+   "url": "https://www.euronews.com/next/2023/02/02/openai-chatgpt"
+  }
+ ]
+}
