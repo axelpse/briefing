@@ -1,0 +1,424 @@
+{
+ "id": "pp-pronominaux",
+ "titre": "Participe passé des verbes pronominaux",
+ "debut": "2026-12-02",
+ "accroche": "« Elle s'est lavée les mains » ou « lavé » ? « Ils se sont parlés » ou « parlé » ? Avec se, me, te, nous, vous, l'auxiliaire est être… mais on ne l'accorde pas toujours avec le sujet. Voici comment trancher à coup sûr.",
+ "regle": [
+  {
+   "titre": "📌 La règle",
+   "texte": "Un verbe pronominal se conjugue avec un pronom de la même personne que le sujet : je me, tu te, il se, nous nous, vous vous, ils se. Aux temps composés, il prend toujours l'auxiliaire être : elle s'est présentée, ils se sont parlé.\n\nPour l'accord, il y a deux cas.\n\n1. Les verbes qui n'existent qu'à la forme pronominale (s'absenter, s'enfuir, s'évanouir, se souvenir, se méfier…) et les verbes à sens passif (« les billets se sont vendus ») : accord avec le sujet. Elle s'est absentée. Les rumeurs se sont répandues.\n\n2. Tous les autres (se laver, se parler, se rencontrer, s'offrir…) : on fait comme si l'auxiliaire était avoir, et on accorde avec le COD seulement s'il est placé avant. Elle s'est lavée (elle a lavé qui ? se, c'est-à-dire elle, placé avant : accord). Elle s'est lavé les mains (elle a lavé quoi ? les mains, placé après : pas d'accord)."
+  },
+  {
+   "titre": "🔍 « Avec être, on accorde toujours avec le sujet » : faux ici !",
+   "texte": "La règle précédente disait : avec être, accord avec le sujet. Beaucoup de gens l'appliquent donc à « s'est » et écrivent « elle s'est lavée les mains » ou « ils se sont parlés ». C'est une faute.\n\nDécomposons « elle s'est lavé les mains » : elle (sujet) + s' (pronom se, mis pour « elle ») + est (être) + lavé (participe) + les mains (COD). Remplaçons être par avoir : « elle a lavé les mains à elle-même ». Ce qui est lavé, ce sont les mains, placées après : pas d'accord. Le pronom s' répond à « à qui ? » : c'est un complément indirect, il ne déclenche pas d'accord.\n\n« Ils se sont parlé » : on parle À quelqu'un. Se veut dire « l'un à l'autre » : complément indirect, donc pas d'accord, et il n'y a aucun COD.\n\nÀ l'inverse, « ils se sont rencontrés » : on rencontre QUELQU'UN. Se est COD, placé avant : accord.\n\nCe « être » des verbes pronominaux est donc un faux ami : il remplace avoir, et c'est la règle d'avoir qui s'applique."
+  },
+  {
+   "titre": "💡 L'astuce pour ne plus se tromper",
+   "texte": "1. Le verbe existe-t-il sans « se » ? Non (s'enfuir, s'évanouir, se souvenir) : accord avec le sujet, c'est fini.\n2. Sinon, remplace être par avoir et remets le pronom à sa place : « elle s'est lavé… » devient « elle a lavé elle-même / à elle-même ».\n3. Pose la question « … qui ? » ou « … quoi ? » juste après le participe.\n4. Si la réponse est le pronom se, placé avant : accord (ils se sont rencontrés).\n5. Si la réponse est un nom placé après (les mains, une victoire) ou s'il n'y en a pas parce que le verbe se construit avec « à » (parler à, téléphoner à, succéder à, nuire à, sourire à, plaire à, mentir à, ressembler à) : pas d'accord."
+  },
+  {
+   "titre": "⚠️ Les pièges",
+   "texte": "Le COD peut revenir avant avec « que » : « les blessures qu'il s'est faites » (il a fait quoi ? « que », mis pour les blessures, placé avant : accord).\n\n« Se rendre compte » est toujours invariable : elle s'est rendu compte, ils se sont rendu compte. Compte est le COD, placé après.\n\n« Se faire » suivi d'un infinitif est invariable : elle s'est fait arrêter.\n\n« S'arroger » (s'attribuer un droit sans y avoir droit) n'existe qu'à la forme pronominale mais s'accorde avec son COD placé avant : « elle s'est arrogé des pouvoirs », mais « les pouvoirs qu'elle s'est arrogés ».\n\nAttention aux verbes en « à » qui ressemblent à des verbes à COD : ils se sont succédé, se sont plu, se sont nui, se sont téléphoné : jamais d'accord."
+  }
+ ],
+ "exemples": [
+  {
+   "bon": "Kim Jong-un et Xi Jinping se sont rencontrés à Pékin.",
+   "pourquoi": "Ils ont rencontré qui ? se (l'un l'autre), placé avant : accord au masculin pluriel."
+  },
+  {
+   "bon": "Les deux dirigeants se sont serré la main.",
+   "pourquoi": "Ils ont serré quoi ? la main, placée après. Se veut dire « à l'un et à l'autre » : pas d'accord."
+  },
+  {
+   "bon": "Les gouvernements se sont succédé à Tirana.",
+   "pourquoi": "On succède À quelqu'un : se est complément indirect et il n'y a pas de COD. Invariable."
+  }
+ ],
+ "exercices": [
+  {
+   "jour": 1,
+   "titre": "Découverte : quand se est COD, on accorde",
+   "items": [
+    {
+     "phrase": "La ministre s'est ___ devant les députés.",
+     "choix": [
+      "présenté",
+      "présentée"
+     ],
+     "reponse": 1,
+     "explication": "Elle a présenté qui ? se, c'est-à-dire elle, placé avant : accord au féminin, présentée."
+    },
+    {
+     "phrase": "Les manifestants se sont ___ devant la préfecture de Mamoudzou.",
+     "choix": [
+      "rassemblé",
+      "rassemblés",
+      "rassemblées"
+     ],
+     "reponse": 1,
+     "explication": "Ils ont rassemblé qui ? se (eux-mêmes), placé avant : masculin pluriel, rassemblés."
+    },
+    {
+     "phrase": "Les deux dirigeants se sont ___ à Pékin.",
+     "choix": [
+      "rencontré",
+      "rencontrés"
+     ],
+     "reponse": 1,
+     "explication": "On rencontre quelqu'un : se est COD, placé avant. Accord : rencontrés."
+    },
+    {
+     "phrase": "Elle s'est ___ de la réunion.",
+     "choix": [
+      "absenté",
+      "absentée"
+     ],
+     "reponse": 1,
+     "explication": "S'absenter n'existe qu'à la forme pronominale : accord avec le sujet, absentée."
+    },
+    {
+     "phrase": "Les otages se sont ___ pendant la nuit.",
+     "choix": [
+      "enfui",
+      "enfuis",
+      "enfuies"
+     ],
+     "reponse": 1,
+     "explication": "S'enfuir n'existe qu'à la forme pronominale : accord avec le sujet « les otages », masculin pluriel."
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "titre": "Le COD est après : pas d'accord",
+   "items": [
+    {
+     "phrase": "La chirurgienne s'est ___ les mains.",
+     "choix": [
+      "lavé",
+      "lavée",
+      "lavées"
+     ],
+     "reponse": 0,
+     "explication": "Elle a lavé quoi ? les mains, placées après. Se veut dire « à elle-même » : pas d'accord."
+    },
+    {
+     "phrase": "Elle s'est ___ le poignet en tombant.",
+     "choix": [
+      "cassé",
+      "cassée"
+     ],
+     "reponse": 0,
+     "explication": "Elle a cassé quoi ? le poignet, placé après : pas d'accord."
+    },
+    {
+     "phrase": "Les Émirats se sont ___ une nouvelle flotte de drones.",
+     "choix": [
+      "offert",
+      "offerts",
+      "offerte"
+     ],
+     "reponse": 0,
+     "explication": "Ils ont offert quoi ? une flotte, placée après. Se = « à eux-mêmes » : invariable."
+    },
+    {
+     "phrase": "Les députées se sont ___ un délai de réflexion.",
+     "choix": [
+      "accordé",
+      "accordées",
+      "accordés"
+     ],
+     "reponse": 0,
+     "explication": "Elles ont accordé quoi ? un délai, placé après : pas d'accord, même avec un sujet féminin pluriel."
+    },
+    {
+     "phrase": "La France s'est ___ six mois pour décider.",
+     "choix": [
+      "donné",
+      "donnée"
+     ],
+     "reponse": 0,
+     "explication": "Elle a donné quoi ? six mois, placés après. S' = « à elle-même » : invariable."
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "titre": "Se veut dire « à soi » : verbes en « à »",
+   "items": [
+    {
+     "phrase": "Les deux présidents se sont ___ au téléphone.",
+     "choix": [
+      "parlé",
+      "parlés"
+     ],
+     "reponse": 0,
+     "explication": "On parle À quelqu'un : se est complément indirect, il n'y a pas de COD. Invariable."
+    },
+    {
+     "phrase": "Les gouvernements albanais se sont ___ rapidement.",
+     "choix": [
+      "succédé",
+      "succédés"
+     ],
+     "reponse": 0,
+     "explication": "On succède À quelqu'un : pas de COD, invariable."
+    },
+    {
+     "phrase": "Les candidates se sont ___ pendant le débat.",
+     "choix": [
+      "souri",
+      "souries"
+     ],
+     "reponse": 0,
+     "explication": "On sourit À quelqu'un : invariable."
+    },
+    {
+     "phrase": "Les deux pays se sont longtemps ___.",
+     "choix": [
+      "nui",
+      "nuis"
+     ],
+     "reponse": 0,
+     "explication": "On nuit À quelqu'un : pas de COD, invariable."
+    },
+    {
+     "phrase": "Ces deux dirigeants se sont ___ des lettres pendant des années.",
+     "choix": [
+      "écrit",
+      "écrits"
+     ],
+     "reponse": 0,
+     "explication": "Ils ont écrit quoi ? des lettres, placées après. Se = « l'un à l'autre » : pas d'accord."
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "titre": "Le piège du « être » : accord ou pas ?",
+   "items": [
+    {
+     "phrase": "Elles se sont ___ dans le miroir.",
+     "choix": [
+      "regardé",
+      "regardées"
+     ],
+     "reponse": 1,
+     "explication": "Elles ont regardé qui ? se (elles-mêmes), placé avant : accord, regardées."
+    },
+    {
+     "phrase": "Elles se sont ___ des messages toute la nuit.",
+     "choix": [
+      "envoyé",
+      "envoyées"
+     ],
+     "reponse": 0,
+     "explication": "Elles ont envoyé quoi ? des messages, placés après. Se = « l'une à l'autre » : pas d'accord."
+    },
+    {
+     "phrase": "Les ministres se sont ___ la parole pendant le Conseil.",
+     "choix": [
+      "coupé",
+      "coupés"
+     ],
+     "reponse": 0,
+     "explication": "Ils ont coupé quoi ? la parole, placée après, à qui ? à se : pas d'accord."
+    },
+    {
+     "phrase": "Les deux partis se sont ___ pendant des semaines.",
+     "choix": [
+      "disputé",
+      "disputés"
+     ],
+     "reponse": 1,
+     "explication": "Ils ont disputé qui ? se, placé avant : accord. Le sujet « être » n'y est pour rien, c'est le COD qui décide."
+    },
+    {
+     "phrase": "La juge s'est ___ une question.",
+     "choix": [
+      "posé",
+      "posée"
+     ],
+     "reponse": 0,
+     "explication": "Elle a posé quoi ? une question, placée après : invariable. « Elle s'est posée une question » est la faute typique."
+    }
+   ]
+  },
+  {
+   "jour": 5,
+   "titre": "Verbes toujours pronominaux et sens passif",
+   "items": [
+    {
+     "phrase": "Les billets pour Mayotte se sont ___ en une heure.",
+     "choix": [
+      "vendu",
+      "vendus"
+     ],
+     "reponse": 1,
+     "explication": "Sens passif (les billets ont été vendus) : accord avec le sujet, vendus."
+    },
+    {
+     "phrase": "Elle s'est ___ de son voyage aux Comores.",
+     "choix": [
+      "souvenu",
+      "souvenue"
+     ],
+     "reponse": 1,
+     "explication": "Se souvenir n'existe qu'à la forme pronominale : accord avec le sujet, souvenue."
+    },
+    {
+     "phrase": "Les rumeurs se sont vite ___ sur les réseaux sociaux.",
+     "choix": [
+      "répandu",
+      "répandues"
+     ],
+     "reponse": 1,
+     "explication": "Les rumeurs se répandent d'elles-mêmes : accord avec le sujet, répandues."
+    },
+    {
+     "phrase": "La patiente s'est ___ dans la salle d'attente.",
+     "choix": [
+      "évanoui",
+      "évanouie"
+     ],
+     "reponse": 1,
+     "explication": "S'évanouir n'existe qu'à la forme pronominale : accord avec le sujet."
+    },
+    {
+     "phrase": "Les habitants se sont ___ de la lenteur des secours.",
+     "choix": [
+      "plaint",
+      "plaints"
+     ],
+     "reponse": 1,
+     "explication": "Se plaindre (de) a un sens propre à la forme pronominale : accord avec le sujet, plaints."
+    }
+   ]
+  },
+  {
+   "jour": 6,
+   "titre": "Les pièges : rendre compte, faire, arroger, que",
+   "items": [
+    {
+     "phrase": "Elle s'est ___ compte de son erreur.",
+     "choix": [
+      "rendu",
+      "rendue"
+     ],
+     "reponse": 0,
+     "explication": "Se rendre compte est toujours invariable : compte est le COD, placé après."
+    },
+    {
+     "phrase": "La journaliste s'est ___ arrêter à la frontière.",
+     "choix": [
+      "fait",
+      "faite"
+     ],
+     "reponse": 0,
+     "explication": "Se faire suivi d'un infinitif est invariable."
+    },
+    {
+     "phrase": "Les pouvoirs que le président s'est ___ inquiètent l'opposition.",
+     "choix": [
+      "arrogé",
+      "arrogés"
+     ],
+     "reponse": 1,
+     "explication": "Il s'est arrogé quoi ? « que », mis pour les pouvoirs, placé avant : accord, arrogés."
+    },
+    {
+     "phrase": "Les blessures qu'il s'est ___ sont graves.",
+     "choix": [
+      "fait",
+      "faites"
+     ],
+     "reponse": 1,
+     "explication": "Il a fait quoi ? « qu' », mis pour les blessures, placé avant : accord, faites. Ici pas d'infinitif après."
+    },
+    {
+     "phrase": "Ils se sont ___ compte trop tard du danger.",
+     "choix": [
+      "rendu",
+      "rendus"
+     ],
+     "reponse": 0,
+     "explication": "Se rendre compte : toujours invariable, même au pluriel."
+    }
+   ]
+  },
+  {
+   "jour": 7,
+   "titre": "Bilan : deux trous et rappels",
+   "items": [
+    {
+     "phrase": "Elle s'est ___ la jambe, puis elle s'est ___ à l'hôpital.",
+     "choix": [
+      "cassé / rendue",
+      "cassée / rendue",
+      "cassé / rendu"
+     ],
+     "reponse": 0,
+     "explication": "Cassé quoi ? la jambe, après : cassé. Elle a rendu qui ? se (elle), avant : rendue."
+    },
+    {
+     "phrase": "Les deux ministres se sont ___ puis se sont ___ la main.",
+     "choix": [
+      "rencontrés / serré",
+      "rencontré / serré",
+      "rencontrés / serrés"
+     ],
+     "reponse": 0,
+     "explication": "Rencontré qui ? se, avant : rencontrés. Serré quoi ? la main, après : serré."
+    },
+    {
+     "phrase": "Ils se sont ___ puis se sont ___ pendant des heures.",
+     "choix": [
+      "téléphoné / disputés",
+      "téléphonés / disputés",
+      "téléphoné / disputé"
+     ],
+     "reponse": 0,
+     "explication": "On téléphone À quelqu'un : téléphoné. On dispute quelqu'un : se est COD, disputés."
+    },
+    {
+     "phrase": "Les sanctions que l'Union européenne a ___ sont entrées en vigueur.",
+     "choix": [
+      "adopté",
+      "adoptés",
+      "adoptées"
+     ],
+     "reponse": 2,
+     "explication": "Rappel de la règle avec avoir : « que », mis pour les sanctions, est placé avant : adoptées."
+    },
+    {
+     "phrase": "La loi a ___ ___ hier soir.",
+     "choix": [
+      "été / votée",
+      "étée / votée",
+      "été / voté"
+     ],
+     "reponse": 0,
+     "explication": "Rappel de la règle avec être : « été » ne s'accorde jamais, et « votée » s'accorde avec le sujet « la loi »."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Académie française",
+   "titre": "Dire, ne pas dire",
+   "url": "https://www.academie-francaise.fr/dire-ne-pas-dire"
+  },
+  {
+   "nom": "Projet Voltaire",
+   "titre": "Ressources orthographe",
+   "url": "https://www.projet-voltaire.fr/"
+  },
+  {
+   "nom": "Bescherelle",
+   "titre": "Grammaire et conjugaison",
+   "url": "https://www.bescherelle.com/"
+  }
+ ]
+}

@@ -1,6 +1,11 @@
 {
   "regles": [
     {
+      "id": "pp-pronominaux",
+      "titre": "Participe passé des verbes pronominaux",
+      "debut": "2026-12-02"
+    },
+    {
       "id": "pp-avoir",
       "titre": "Accord du participe passé avec avoir",
       "debut": "2026-11-30"
