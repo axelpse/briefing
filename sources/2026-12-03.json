@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "collecte": "2026-12-03T02:32:46.817599+00:00",
+ "collecte": "2026-12-03T04:10:42.189429+00:00",
  "bilan": [
   {
    "media": "Le Monde",
@@ -47,7 +47,7 @@
   {
    "media": "RFI",
    "url": "https://www.rfi.fr/fr/rss",
-   "articles": 23,
+   "articles": 24,
    "erreur": null
   },
   {
@@ -77,7 +77,7 @@
   {
    "media": "AFP",
    "url": "https://news.google.com/rss/search?q=when:1d+AFP+international&hl=fr&gl=FR&ceid=FR:fr",
-   "articles": 18,
+   "articles": 40,
    "erreur": null
   },
   {
@@ -89,13 +89,13 @@
   {
    "media": "BBC",
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "articles": 22,
+   "articles": 23,
    "erreur": null
   },
   {
    "media": "The Guardian",
    "url": "https://www.theguardian.com/world/rss",
-   "articles": 31,
+   "articles": 33,
    "erreur": null
   },
   {
@@ -107,7 +107,7 @@
   {
    "media": "Deutsche Welle",
    "url": "https://rss.dw.com/rdf/rss-en-all",
-   "articles": 24,
+   "articles": 23,
    "erreur": null
   },
   {
@@ -149,7 +149,7 @@
   {
    "media": "Radio-Canada",
    "url": "https://ici.radio-canada.ca/rss/96",
-   "articles": 14,
+   "articles": 13,
    "erreur": null
   },
   {
@@ -167,7 +167,7 @@
   {
    "media": "The Hindu",
    "url": "https://www.thehindu.com/news/international/feeder/default.rss",
-   "articles": 33,
+   "articles": 32,
    "erreur": null
   },
   {
@@ -197,17 +197,35 @@
   {
    "media": "Clicanoo",
    "url": "https://www.clicanoo.re/rss",
-   "articles": 17,
+   "articles": 16,
    "erreur": null
   },
   {
    "media": "Defense News",
    "url": "https://www.defensenews.com/arc/outboundfeeds/rss/",
-   "articles": 4,
+   "articles": 3,
    "erreur": null
   }
  ],
  "articles": [
+  {
+   "media": "Le Monde",
+   "pays": "France",
+   "langue": "fr",
+   "titre": "Affaire Nvidia : Alice Huang, la maîtresse de Jensen Huang, lui a demandé de l’embaucher, révèle un député démocrate",
+   "resume": "Après l’audition du patron de Nvidia, c’était au tour de Tim Teter, directeur juridique de l’entreprise, d’être entendu, mercredi, par les élus du Congrès américain. Les révélations issues de cet échange mettent dans l’embarras Jensen Huang, toujours plus embourbé dans ce scandale.",
+   "url": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-alice-huang-la-maitresse-de-jensen-huang-lui-a-demande-de-l-embaucher-revele-un-depute-democrate_6817771_3210.html",
+   "date": "2026-12-03T03:59:45+01:00"
+  },
+  {
+   "media": "Le Monde",
+   "pays": "France",
+   "langue": "fr",
+   "titre": "A bord du Mizukaze, seize écrivains français et japonais réunis pour créer un roman en commun",
+   "resume": "Le livre, auquel a notamment participé Hervé Le Tellier, Prix Goncourt 2020, a été élaboré lors d’un long voyage ferroviaire et devrait sortir en avril 2027.",
+   "url": "https://www.lemonde.fr/international/article/2026/12/03/a-bord-du-mizukaze-seize-ecrivains-francais-et-japonais-reunis-pour-creer-un-roman-en-commun_6817738_3210.html",
+   "date": "2026-12-03T03:30:11+01:00"
+  },
   {
    "media": "Le Monde",
    "pays": "France",
@@ -374,19 +392,10 @@
    "media": "Le Monde",
    "pays": "France",
    "langue": "fr",
-   "titre": "Sécurité énergétique : la Commission veut réviser la stratégie européenne et alerte sur les « attaques physiques » et les « cybermenaces » contre les infrastructures",
-   "resume": "Le commissaire chargé de l’énergie, le Danois Dan Jorgensen, a présenté une proposition de règlement, mercredi, et en explique les grandes lignes au « Monde ». Les Etats membres de l’Union européenne auraient notamment la liberté de gérer leurs stocks de gaz.",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/02/nous-devons-mieux-proteger-nos-infrastructures-contre-les-attaques-physiques-mais-aussi-contre-les-cybermenaces-alerte-le-commissaire-europeen-a-l-energie-dan-jorgensen_6817562_3234.html",
-   "date": "2026-12-02T15:30:10+01:00"
-  },
-  {
-   "media": "Le Monde",
-   "pays": "France",
-   "langue": "fr",
-   "titre": "La difficile route vers l’indépendance de Bougainville",
-   "resume": "L’île de 350 000 habitants, en Papouasie-Nouvelle-Guinée, avait voté pour l’indépendance en 2019, mais le Parlement national a refusé, mercredi, de ratifier le résultat de ce référendum.",
-   "url": "https://www.lemonde.fr/international/article/2026/12/02/la-difficile-route-vers-l-independance-de-bougainville_6817560_3210.html",
-   "date": "2026-12-02T15:30:10+01:00"
+   "titre": "Affaire Nvidia : Alice Huang, la maîtresse de Jensen Huang, lui a demandé de l’embaucher, révèle un député démocrate",
+   "resume": "Après l’audition du patron de Nvidia, c’était au tour de Tim Teter, directeur juridique de l’entreprise, d’être entendu, mercredi, par les élus du Congrès américain. Les révélations issues de cet échange mettent dans l’embarras Jensen Huang, toujours plus embourbé dans ce scandale.",
+   "url": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-alice-huang-la-maitresse-de-jensen-huang-lui-a-demande-de-l-embaucher-revele-un-depute-democrate_6817771_3210.html",
+   "date": "2026-12-03T03:59:45+01:00"
   },
   {
    "media": "Le Monde",
@@ -558,15 +567,6 @@
    "resume": "La panique s’est emparée des investisseurs lorsque la valeur du jeton émis par la structure de « finance décentralisée », portée par les fils du président américain, a été divisée par deux en l’espace d’un week-end.",
    "url": "https://www.lemonde.fr/economie/article/2026/12/02/la-societe-de-cryptomonnaies-soutenue-par-la-famille-trump-dans-la-tourmente_6817506_3234.html",
    "date": "2026-12-02T09:00:06+01:00"
-  },
-  {
-   "media": "Le Monde",
-   "pays": "France",
-   "langue": "fr",
-   "titre": "Catherine MacGregor (Engie) : « L’avenir de l’énergie tient à trois mots : diversification, transition et localisation »",
-   "resume": "La directrice générale d’Engie est l’invitée d’« Un Monde d’avance », notre nouveau rendez-vous entre des dirigeants de grandes entreprises, des journalistes du « Monde » et des jeunes. Dans la première partie de cette conversation, Catherine MacGregor tire des perspectives à moyen et long terme des sujets qui font l’actualité du secteur.",
-   "url": "https://www.lemonde.fr/podcasts/article/2026/12/02/catherine-macgregor-engie-l-avenir-de-l-energie-tient-a-trois-mots-diversification-transition-et-localisation_6817504_5463015.html",
-   "date": "2026-12-02T08:58:08+01:00"
   },
   {
    "media": "France Info",
@@ -1112,6 +1112,15 @@
    "media": "Courrier international",
    "pays": "France",
    "langue": "fr",
+   "titre": "L’horoscope de Rob Brezsny pour la semaine du 3 au 9 décembre 2026",
+   "resume": "Chaque semaine, “Courrier international” vous propose l’horoscope poétique de Rob Brezsny, un des astrologues les plus atypiques de la planète. Sagittaire est le signe de la semaine.",
+   "url": "https://www.courrierinternational.com/article/astrologie-l-horoscope-de-rob-brezsny-pour-la-semaine-du-3-au-9-decembre-2026_292254",
+   "date": "2026-12-03T05:00:14+01:00"
+  },
+  {
+   "media": "Courrier international",
+   "pays": "France",
+   "langue": "fr",
    "titre": "Semaine du 3 au 9 décembre 2026",
    "resume": "Que changerais-tu en toi si tu le pouvais ? Pourquoi ne le pourrais-tu pas ?",
    "url": "https://www.courrierinternational.com/horoscope/semaine-du-3-au-9-decembre-2026_289348",
@@ -1280,15 +1289,6 @@
    "date": "2026-12-02T13:45:45+01:00"
   },
   {
-   "media": "Courrier international",
-   "pays": "France",
-   "langue": "fr",
-   "titre": "Au Liban, le Hezbollah se retrouve “enfin dans le box des accusés”",
-   "resume": "Le gouvernement libanais a renvoyé devant la plus haute juridiction d’exception du pays un dossier concernant l’interception d’une demi-tonne de charges explosives destinée au parti armé pro-iranien. Une décision saluée par le quotidien “Nida’ Al-Watan”, très hostile au “parti de Dieu”, qui a mobilisé ses partisans dans les rues et dénoncé une initiative “américano-israélienne” visant à semer la “",
-   "url": "https://www.courrierinternational.com/une/une-du-jour-au-liban-le-hezbollah-se-retrouve-enfin-dans-le-box-des-accuses_292261",
-   "date": "2026-12-02T13:34:08+01:00"
-  },
-  {
    "media": "Mediapart",
    "pays": "France",
    "langue": "fr",
@@ -1391,6 +1391,15 @@
    "media": "RFI",
    "pays": "France",
    "langue": "fr",
+   "titre": "En Une du «Time», Macron assure qu'il peut battre Le Pen s'il pouvait se représenter",
+   "resume": "Dans une interview accordée au magazine Time, Emmanuel Macron déclare que s'il pouvait se représenter, il le ferait. Et qu'en cas de nouveau duel, il battrait Marine le Pen.",
+   "url": "https://www.rfi.fr/fr/france/20261203-en-une-du-time-macron-assure-qu-il-peut-battre-le-pen-s-il-pouvait-se-repr%C3%A9senter",
+   "date": "2026-12-03T03:33:36+00:00"
+  },
+  {
+   "media": "RFI",
+   "pays": "France",
+   "langue": "fr",
    "titre": "Israël: une crise de dernière minute complique la voie d'Eisenkot vers un gouvernement",
    "resume": "Gadi Eisenkot, principal rival de Benjamin Netanyahu, s'est dit mercredi 2 décembre toujours déterminé à former un nouveau gouvernement, malgré une crise qui a éclaté dans son camp après le veto posé par l'un de ses partenaires à une alliance avec un parti arabe.",
    "url": "https://www.rfi.fr/fr/moyen-orient/20261202-isra%C3%ABl-une-crise-de-derni%C3%A8re-minute-complique-la-voie-d-eisenkot-vers-un-gouvernement",
@@ -1409,6 +1418,15 @@
    "media": "RFI",
    "pays": "France",
    "langue": "fr",
+   "titre": "Ukraine: 24 morts dans des frappes russes, l'ambassade allemande endommagée à Kiev",
+   "resume": "Des frappes russes mercredi 2 décembre en pleine journée en Ukraine ont fait au moins 24 morts, dont dix à Kiev et six à Kharkiv, et ont endommagé l'ambassade d'Allemagne dans la capitale ukrainienne. Les frappes massives sont d'ordinaire effectuées de nuit pour compliquer le travail de la défense antiaérienne. « Pas de consensus » à l'Otan pour abattre des missiles russes au-dessus de l'Ukraine, ",
+   "url": "https://www.rfi.fr/fr/europe/20261202-ukraine-17-morts-dans-des-frappes-russes-l-ambassade-allemande-endommag%C3%A9e-%C3%A0-kiev",
+   "date": "2026-12-02T17:08:35+00:00"
+  },
+  {
+   "media": "RFI",
+   "pays": "France",
+   "langue": "fr",
    "titre": "Inde: manifestations à New Delhi contre la loi sur le redécoupage électoral",
    "resume": "En Inde, au lendemain du vote d’une loi sur le redécoupage électoral, des manifestations ont éclaté dans la capitale. Plusieurs protestataires ont été interpellés par la police. L’opposition et des étudiants dénoncent le risque d’un remodelage de la carte électorale au profit du parti au pouvoir, le BJP de Narendra Modi.",
    "url": "https://www.rfi.fr/fr/asie-pacifique/20261202-inde-manifestations-%C3%A0-new-delhi-contre-la-loi-sur-le-red%C3%A9coupage-%C3%A9lectoral",
@@ -1422,15 +1440,6 @@
    "resume": "En Syrie, un projet de réforme du code de la nationalité relance le débat sur l'égalité des droits : il permettrait enfin aux mères syriennes de transmettre leur nationalité à leurs enfants. Depuis 1969, la loi réserve ce droit au père. Or, près de quatorze ans de guerre civile — qui ont fait plus de 500 000 morts, en grande majorité des hommes — ont laissé d'innombrables veuves à la tête de foyer",
    "url": "https://www.rfi.fr/fr/moyen-orient/20261202-syrie-gr%C3%A2ce-%C3%A0-un-projet-de-r%C3%A9forme-les-femmes-pourraient-transmettre-leur-nationalit%C3%A9-%C3%A0-leurs-enfants",
    "date": "2026-12-02T23:27:01+00:00"
-  },
-  {
-   "media": "RFI",
-   "pays": "France",
-   "langue": "fr",
-   "titre": "Ukraine: 24 morts dans des frappes russes, l'ambassade allemande endommagée à Kiev",
-   "resume": "Des frappes russes mercredi 2 décembre en pleine journée en Ukraine ont fait au moins 24 morts, dont dix à Kiev et six à Kharkiv, et ont endommagé l'ambassade d'Allemagne dans la capitale ukrainienne. Les frappes massives sont d'ordinaire effectuées de nuit pour compliquer le travail de la défense antiaérienne. « Pas de consensus » à l'Otan pour abattre des missiles russes au-dessus de l'Ukraine, ",
-   "url": "https://www.rfi.fr/fr/europe/20261202-ukraine-17-morts-dans-des-frappes-russes-l-ambassade-allemande-endommag%C3%A9e-%C3%A0-kiev",
-   "date": "2026-12-02T17:08:35+00:00"
   },
   {
    "media": "RFI",
@@ -1584,6 +1593,15 @@
    "resume": "Au Burundi, Agathon Rwasa ne participera pas à la prochaine présidentielle. Le principal opposant est définitivement écarté de la compétition. Vendredi 27 novembre, la commission électorale a rejeté sa candidature, puis la Cour constitutionnelle a rejeté ce mardi 1ᵉʳ décembre le recours déposé par Agathon Rwasa, qu'elle estime infondé.",
    "url": "https://www.rfi.fr/fr/afrique/20261202-burundi-la-cour-constitutionnelle-confirme-l-exclusion-d-agathon-rwasa-de-la-pr%C3%A9sidentielle-apr%C3%A8s-son-recours",
    "date": "2026-12-02T14:40:25+00:00"
+  },
+  {
+   "media": "France 24",
+   "pays": "France",
+   "langue": "fr",
+   "titre": "Moyen-Orient en direct : Houthis et Saoudiens s'accusent de nouvelles frappes sur leurs capitales",
+   "resume": "Les Houthis du Yémen et les autorités saoudiennes ont fait état jeudi de nouvelles frappes dans la nuit sur leurs capitales respectives, avec quatre blessés légers recensés à Riyad. L'armée gouvernementale yéménite a de son côté affirmé qu'une frappe de drone houthie contre un camp de déplacés dans la province de Lahj, dans le sud du pays, avait tué quatre enfants d'une même famille. Suivez notre ",
+   "url": "https://www.france24.com/fr/moyen-orient/20261203-en-direct-moyen-orient-arabie-saoudite-intercepte-missile-houthi-yemen-iran-israel-liban",
+   "date": "2026-12-03T03:18:56+00:00"
   },
   {
    "media": "France 24",
@@ -1760,7 +1778,7 @@
    "media": "France 24",
    "pays": "France",
    "langue": "fr",
-   "titre": "Ballon d'Or africain en direct : razzia marocaine sur les trophées, Hakimi et Temwa Chawinga sacrés",
+   "titre": "Ballon d'Or africain : razzia marocaine sur les trophées, Hakimi et Temwa Chawinga sacrés",
    "resume": "La cérémonie des CAF Awards, qui décerne le titre de meilleur joueur africain, s'est tenue mercredi au Théâtre national de Lagos au Nigeria. Achraf Hakimi (Maroc) a remporté le trophée chez les hommes tandis que Temwa Chawinga (Malawi) a soulevé le Ballon d'Or africain chez les femmes. Le Maroc et le Cameroun ont remporté la majorité des trophées.",
    "url": "https://www.france24.com/fr/sports/20261202-caf-awards-enirect-ballon-or-africain-mane-hakimi",
    "date": "2026-12-02T16:00:25+00:00"
@@ -1791,15 +1809,6 @@
    "resume": "Châteaudun (Eure-et-Loir), c'est une \"ville miroir\" : ça fait 20 ans qu'à chaque élection présidentielle, la ville vote comme l’ensemble des Français. Nos journalistes sont allés y prendre la température, à cinq mois du retour aux urnes. Un reportage \"C'est en France\" à retrouver en intégralité sur france24.com.",
    "url": "https://www.france24.com/fr/vid%C3%A9o/20261202-pr%C3%A9sidentielle-2027-les-fran%C3%A7ais-en-col%C3%A8re-et-divis%C3%A9s",
    "date": "2026-12-02T15:30:26+00:00"
-  },
-  {
-   "media": "France 24",
-   "pays": "France",
-   "langue": "fr",
-   "titre": "Plus de 100 morts redoutés dans un accident survenu dans un bateau de migrants en Mauritanie",
-   "resume": "L'Organisation internationale pour les migrations a annoncé qu'un \"accident\" ayant conduit à la mort probable de \"plus de 100 personnes\" était survenu dans une embarcation transportant des migrants. Le bateau est arrivé en Mauritanie avec 176 survivants à bord. Selon les premiers témoignages, l'eau et la nourriture aurait manqué au bout de six jours de traversée, mais les circonstances précises du",
-   "url": "https://www.france24.com/fr/europe/20261202-plus-100-morts-tragique-incident-survenu-dans-bateau-migrants-mauritanie",
-   "date": "2026-12-02T15:12:18+00:00"
   },
   {
    "media": "Opex360",
@@ -1853,7 +1862,7 @@
    "titre": "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers - Reuters",
    "resume": "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers Reuters",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSm1pZktKV1lNMDBzcTdRNFBvLW1IVnNsaEE0V1BQb3lad00xeGRsQS00Nl8zT212NFRHLXFBcW5hSzJiUGJmemFGbU52ZDZPWmNTcmRZMEdBamlWdXJHU1pYN3FuRS0yWEsxaUduR3l6MmZxZlV0SS1YNDlxd0dyY253cDN5eHY3S1FNMS1WVFdQLTF4M0x6dDdnSkIzNEN6NTMzdzdDalBNVDNpaTJNNnBxemZDUQ?oc=5",
-   "date": "2026-12-02T17:37:28+00:00"
+   "date": "2026-12-02T11:14:00+00:00"
   },
   {
    "media": "Reuters",
@@ -1886,6 +1895,15 @@
    "media": "Reuters",
    "pays": "International",
    "langue": "en",
+   "titre": "UK PM Burnham to delay decision on Rosebank oilfield until next year, Telegraph reports - Reuters",
+   "resume": "UK PM Burnham to delay decision on Rosebank oilfield until next year, Telegraph reports Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZUVZdWlNZ2xocmJvMmUxb3o3aEk2R29GREZ5NFhvYVZZTUFuUXI3SHBYX1pzRnZSMjZqR1BJNGc3ZGdRTWIyMHBZYVM2SHpKZmpVUVFVbGdsbDEyVGMtbnMxUVQwQ3VtVkg0WGR5ejFqNy1uRlJheGZkREVSMXprVHFUUTlySHZCX1FyNjB1NHBBTWgwUW5XLW5HVE42dEJ1YnNoMUlOUERjWjRRWVdxWm9sU2Y3Z2lFSWNMU01lWXhTd3A4cmloQTRoQ1k?oc=5",
+   "date": "2026-12-02T15:51:14+00:00"
+  },
+  {
+   "media": "Reuters",
+   "pays": "International",
+   "langue": "en",
    "titre": "Ukraine is still waiting for interceptor deliveries, minister says - Reuters",
    "resume": "Ukraine is still waiting for interceptor deliveries, minister says Reuters",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQnpuMk5LSzJ0VkZ0bGREUnlDZnJhS1JzbXRKMF90ZEdxUnlIc2xlZy1TdmNXSzFNMkJMTWlnaTA3ZUZXaUwwRmdhTlRjWjZ2anI2djFxN0t1c05SN2NZbHh1ZFZmSXZzX0hjellRNDdEVVFERzl1MnJCcXAyaG1SU0hCbnp6al9sN2NtVkpXaHhxU1lYeXN2YTNMQVJZd29adDZSTUdxN2Rlc1I0eWlN?oc=5",
@@ -1913,19 +1931,46 @@
    "media": "Reuters",
    "pays": "International",
    "langue": "en",
-   "titre": "November inflation drop not a game changer for ECB, Kocher says - Reuters",
-   "resume": "November inflation drop not a game changer for ECB, Kocher says Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQjNPeDZ1clkwZWlUQWNKV1pOVEVBZTdaSDFiS2w4ZEkwRWk3OFRwLXdXRzYzb3daRmllbG0xdUJGNTc2cFk0T2RfN092aXNwQURHcl9OcUJ5WWMybXEwT21vZWc0TFFqZ0taMzBYX0xpVUI3SmxCSnEwZ0xtam5VZzlRSW5wSTVlOVZxeUpQZGtxX3B2a2FTQUluV29fVU1lbzlRc1J4WkQ?oc=5",
-   "date": "2026-12-02T16:53:23+00:00"
+   "titre": "German embassy damaged as Russia pounds Ukraine, killing at least 21 - Reuters",
+   "resume": "German embassy damaged as Russia pounds Ukraine, killing at least 21 Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEJOTXhnOWprb0w3TVFVQk04UEJNdnVLSExIVnJSOGRBMEZQTW1qUVdqQXc1MFFJYjIxWEZiZGppUXFFYXg5aE5zODliT0NhWjRkNWIyLWlsU0NoYk1Bdy1uVnNDeWx1dU1ERFpEVS03UEpwZXIzb0FPUUwtb1pKcFdpUEllQUMxNkdCQVJfSkxsdFUwbzZkU3NRdHFlakt5TjJqNEpsSXNGUldpZFFVOEpKcWpabXlvc3VBOXdIVQ?oc=5",
+   "date": "2026-12-02T08:39:00+00:00"
   },
   {
    "media": "Reuters",
    "pays": "International",
    "langue": "en",
-   "titre": "Gold gains as soft US jobs data eases higher-for-longer rates outlook - Reuters",
-   "resume": "Gold gains as soft US jobs data eases higher-for-longer rates outlook Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1NLQnZqSmVvbDNiZWlqVG9SaEdka0U4U2JneW14dGNMNU5DNXczZFhWam9QR0o2cVkybXVCYUpzU1pIbTJwb05aYTllXzRmN296Z0VyWTQ4dlVaNVk5Y2xIQUhqZF9xV3Nra0JKT0NvUk1tQUxxM0tiUWZqOGVfZzFLLUI4TExnOGVXYTVhSk1fa2lh?oc=5",
-   "date": "2026-12-02T03:14:00+00:00"
+   "titre": "NAACP eyes lawsuits against at least three AI companies, urges investment in diverse talent - Reuters",
+   "resume": "NAACP eyes lawsuits against at least three AI companies, urges investment in diverse talent Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSW9oZ3VtZXBfZ2xoN0lreXJhWjdOckJzbGRkZ0VHQ0QzMEx2TlVEQTVSWHJMeWlqZllDMzZ1SlVsT2VYZC1YcnQ3R2Z5eS1tQ1FEWldMcHI5T0lLdFNuU2YwSGkxZ3JzMXhFTEc2anZZQTFSbXFGeDhURWZFazlnWjlxV3BRdExyZ3NTakhkeG96aHE1MWtVM0hrUGpYbjhpR0tUSlFEVnNaRVN6T09OWnBoVjRid29CRjM0?oc=5",
+   "date": "2026-12-02T19:19:00+00:00"
+  },
+  {
+   "media": "Reuters",
+   "pays": "International",
+   "langue": "en",
+   "titre": "Japan's Katayama to hold online talks with US Treasury's Bessent, TV Asahi says - Reuters",
+   "resume": "Japan's Katayama to hold online talks with US Treasury's Bessent, TV Asahi says Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVJkZVR2WWU1aTY2aFRqYmo2UFNVc0xQQjBKcU5mRWFGZWhZcl9jd2ZocnFwQnAxNW1sRkFDQzJhZTVYQkdqQVhwSzlLYk4ySkFLS3JMWUhhRjJYRmd5YUN3Mi1welVwbnYtVFk4QWtJTlpUN0ZrR1FMcU5aYjQ2R0RBMmZHXzFaTFQ2bTNVUGxZWWFGU3FaazJDaU5kSGpGd2lqd19ZMDVHRk80R2JsMGdzWGIxZw?oc=5",
+   "date": "2026-12-02T15:31:34+00:00"
+  },
+  {
+   "media": "Reuters",
+   "pays": "International",
+   "langue": "en",
+   "titre": "Trump clears Syria to receive US military assistance in latest step towards normalising ties - Reuters",
+   "resume": "Trump clears Syria to receive US military assistance in latest step towards normalising ties Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOenkxb3FYTU9Ddk1lVWdVWjhDVEpIRjhSb2drbmEwZEJOaUVUN2FSN09nbnhhYk13TGRBR0tzNl95bS0yS1JuZzVLYUh0NEFYZEZIUWZnS3JRNm1sN2JRb3BmbHFDSGc5WlFVZzhvSTFoV1dmMXFOR0xWM1A2aVFfZVUyTllqSzFWa01fbzRkeFF2UmxJdnd0VkJGS2hlekFEclNDdk9ucWVDbEcwTjdQbmlXZVFsa2phbXdRVy0tcG0?oc=5",
+   "date": "2026-12-02T23:13:16+00:00"
+  },
+  {
+   "media": "Reuters",
+   "pays": "International",
+   "langue": "en",
+   "titre": "November inflation drop not a game changer for ECB, Kocher says - Reuters",
+   "resume": "November inflation drop not a game changer for ECB, Kocher says Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQjNPeDZ1clkwZWlUQWNKV1pOVEVBZTdaSDFiS2w4ZEkwRWk3OFRwLXdXRzYzb3daRmllbG0xdUJGNTc2cFk0T2RfN092aXNwQURHcl9OcUJ5WWMybXEwT21vZWc0TFFqZ0taMzBYX0xpVUI3SmxCSnEwZ0xtam5VZzlRSW5wSTVlOVZxeUpQZGtxX3B2a2FTQUluV29fVU1lbzlRc1J4WkQ?oc=5",
+   "date": "2026-12-02T16:53:23+00:00"
   },
   {
    "media": "Reuters",
@@ -1940,10 +1985,37 @@
    "media": "Reuters",
    "pays": "International",
    "langue": "en",
+   "titre": "Mexico wants lower US autos, metals tariffs, exemptions from future duties, envoy says - Reuters",
+   "resume": "Mexico wants lower US autos, metals tariffs, exemptions from future duties, envoy says Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTC1WM3dnR3AxY3FMQUM1bGw2WWd6T1ZrSFVvU041VjhRQWkzOGNFd1hOanhONDI5cXN4TlBwdmtYQmZKcmVWci1SaE5UYkVqYTk4SHhCSzBIM2ZnTHhJRFJoWDlBY2ZBclRIcnR3d2NUbXlLWVBTeDBjMEN0RWpwYU12Z0ZfbU5wQWZTLVljdWl4ak9DR3Y2Z0dEY21iX051RFVBRFdiLWl0c2ktbTQxQUdOLXBIcUJ1MEZ5MTYxZkp0MVlZbGFycw?oc=5",
+   "date": "2026-12-02T23:02:59+00:00"
+  },
+  {
+   "media": "Reuters",
+   "pays": "International",
+   "langue": "en",
+   "titre": "Trump administration to finalize rules on airline family seating fees - Reuters",
+   "resume": "Trump administration to finalize rules on airline family seating fees Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUncxc2Jnbl9fY3pLNHNhZ1VFWUZOOTFyUXExSHFrOUlWUjNJUzJKZktIdG02SU9xZ0NPWTNUM2Ruc05pNHRfUFlaMUZkYVo0UGthS2x1VDd5a0JLSjc3SFFqdFJBdUtQVzNyRkczaEREaTRtRjRSY1RJYXBXa3hRTEcxS3dSMmlyaXowbWZrR2VPc1ZBTExLRVQxLVVBUUFuRmoxX1lfSHdVSzhq?oc=5",
+   "date": "2026-12-02T18:25:06+00:00"
+  },
+  {
+   "media": "Reuters",
+   "pays": "International",
+   "langue": "en",
    "titre": "Gold Fields CEO confident revised bid will win Northern Star shareholder backing - Reuters",
    "resume": "Gold Fields CEO confident revised bid will win Northern Star shareholder backing Reuters",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU2Nnb3RnM1Jwd3h5LXhWTnpxcm9KR0d6Z1JIZlhQSzIzdkN6bW8yVDlRVkhTUUNJUjdXTUNuMWt6WlJlRzFGRnB4VzNoZlFtTkk4OERXc0pXSGo4MkxsZjUxOFk4VVl6TEFFVXpHVEVaYTYzOXdYQ1ZFZU84YnVFekZFLXhaQm5reE5SR18wVGZZbTlscW80Ml9yQkJpcXdXanNr?oc=5",
    "date": "2026-12-02T06:31:00+00:00"
+  },
+  {
+   "media": "Reuters",
+   "pays": "International",
+   "langue": "en",
+   "titre": "Families divided as Estonia shuts border with Russia - Reuters",
+   "resume": "Families divided as Estonia shuts border with Russia Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMHNZODFob2xmY2xLMXdZSHY5ZFF4MnpGRGYyLTV1YUhualZzbWl6OUM2Z0VpcTZ4clpkUXR2QjlhYXBiczBwQl9rUlRVVi1Ob05xaUM3UmNiUkR2MW92VTV3ckdnWk5SR3lGYUxseW5LRmFIMzNWdXVNa21nSDdva1laSGZuMldZdmw4bUUybFl6WnFKUGJWMXpOX0MxelU?oc=5",
+   "date": "2026-12-02T04:41:28+00:00"
   },
   {
    "media": "Reuters",
@@ -1958,28 +2030,19 @@
    "media": "Reuters",
    "pays": "International",
    "langue": "en",
+   "titre": "Iran threatens to destroy regional energy infrastructure if its own facilities are attacked - Reuters",
+   "resume": "Iran threatens to destroy regional energy infrastructure if its own facilities are attacked Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeUswaU10bzFLcVFiUXB4MEtidi1ZOWs0Wk03c0xvYVIzd3V1U1NLMEVvQVpDcUlXYzAwUmkweDQzSy1JX24xLWpBUG00LVE5OWZMWE5HaG5NVzZVQ3pYRDZWYlRFTWV1eEtkQThldGNEWnktOTRxYUZ6WE1iWDJXakVMZWpxaGFsRGthNWxNWjh6aXRPN1lxNHVxSy15MERJZVR6czZmSjRkZHVucmZORWJBaEJuLXhMUlNETjJyV281ZXh2YURmRC1uY1V6QQ?oc=5",
+   "date": "2026-12-02T19:03:44+00:00"
+  },
+  {
+   "media": "Reuters",
+   "pays": "International",
+   "langue": "en",
    "titre": "Takeaways from North Korean leader Kim's first state visit in China - Reuters",
    "resume": "Takeaways from North Korean leader Kim's first state visit in China Reuters",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTTAyWjhCMjJkYkJVVTR3Skl5d3RSWkRKZ09qRXd6RTlrUWZMWC1XQnNZa2NTaU5Md3F1bU90Q3luaDZkTGExT2pnLXcyUW5nNFo5enVodm9vNnJFVjBTV0xXZHlmaVlOWUo4Qm0zbEhtc2d3ZlJRc2l6Vl83UmRqbkloNXN4UzhSQ3R3Q2YzN1FZUllIbGJqLVBiOGZVbGticEhsRFpGNHptUQ?oc=5",
    "date": "2026-12-02T06:16:00+00:00"
-  },
-  {
-   "media": "Reuters",
-   "pays": "International",
-   "langue": "en",
-   "titre": "Rupee hits near two-week low on index rebalancing outflows, oil firms return - Reuters",
-   "resume": "Rupee hits near two-week low on index rebalancing outflows, oil firms return Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdW0zNGM1MGdNT3Q1UjdydkxhYU5xc1VJUk9LbU0xRWozeE9kYlVqUXBGekp6NTZNenFuRzRsY0x6YzhpSV9NSHd6MzFxeFI5YmN3bXRYQWF0YzZWUHFuel9LYWxSUUlReDcwZS13YzI5VVJQYVg4ajlVWEtKaVMyU004cFFkcmVOT2JQODR1aktIbkQ3bGg0a3ZnS0FHdjgxeHpjanN0cEdFTmhqbVZDRXRoN0RiajA?oc=5",
-   "date": "2026-12-02T02:46:00+00:00"
-  },
-  {
-   "media": "Reuters",
-   "pays": "International",
-   "langue": "en",
-   "titre": "Business Insider to cut around 25% of staff as AI upends web traffic - Reuters",
-   "resume": "Business Insider to cut around 25% of staff as AI upends web traffic Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSll6a2dtQW1HTEExUHFyUUZVMkExM3U5ZFhaSzhOQ050NVdLUmdTM0RLLUlUWWZBeEFEaWV2VmNOLWJSS1FsUkR4OWMycnlmVWxIUHptdldFR3B1TlQ1bEN6dTZubkN4MTduMzd4WWtlR19nbE9MbWJMWVpvbVhHa0hfMXBHZU1kZDVLZm5KeXphX0RubEI0bGxiSFJ4Q2FvcGdsY2xxcGk0VmNaSkE3MXNR?oc=5",
-   "date": "2026-12-02T21:36:52+00:00"
   },
   {
    "media": "Reuters",
@@ -1994,6 +2057,15 @@
    "media": "Reuters",
    "pays": "International",
    "langue": "en",
+   "titre": "Nvidia CEO Jensen Huang on Capitol Hill again on Wednesday morning - Reuters",
+   "resume": "Nvidia CEO Jensen Huang on Capitol Hill again on Wednesday morning Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdkltTjZENHpmT1hicXNSak55aktFNkdaMWlHcjJTZDA2YjduanpjSE5vMUZHUkRuM2FwSVpVSjVvUm1sSkRCbWozUjN1cUZhcE1IeFBycTF0VEJLRnNNbEJWOUktMVp2TUd3b082Q0tpejl0QU1CWTREeGl6RFFiZ05sMGYyRWpSc282MERfc0dYWkZxRWVEVF9BYldTYldUR1RwV3pIV2g?oc=5",
+   "date": "2026-12-02T14:39:43+00:00"
+  },
+  {
+   "media": "Reuters",
+   "pays": "International",
+   "langue": "en",
    "titre": "Six killed after attack in Indonesia's Papua around independence anniversary - Reuters",
    "resume": "Six killed after attack in Indonesia's Papua around independence anniversary Reuters",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb1NWSWlpLWlQQXdUdkdBQ25vX2U4MFd0UlM0Q3BxcUx6ZGdORmRlNUhtQ1A5TlFDSGg0cWJiMWxwRDdkbk9hcWwtR3JjZ2dRMkJvY2tZUzVwMHVwSDlSNXM2Q3JOaDV2TzdqeUM0QkFIQzNRRHNETU1lbWZLQlA3QTJwQXFmc2sxaE1YWTdxWUVybWxwVlpqeU5iTHE4Tk5kcXBQekVkeWlha19ydE13aHhLLVE4SmpZdHIwaFZIZlUzNXgzSVE?oc=5",
@@ -2003,10 +2075,10 @@
    "media": "Reuters",
    "pays": "International",
    "langue": "en",
-   "titre": "Nvidia CEO Jensen Huang on Capitol Hill again on Wednesday morning - Reuters",
-   "resume": "Nvidia CEO Jensen Huang on Capitol Hill again on Wednesday morning Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdkltTjZENHpmT1hicXNSak55aktFNkdaMWlHcjJTZDA2YjduanpjSE5vMUZHUkRuM2FwSVpVSjVvUm1sSkRCbWozUjN1cUZhcE1IeFBycTF0VEJLRnNNbEJWOUktMVp2TUd3b082Q0tpejl0QU1CWTREeGl6RFFiZ05sMGYyRWpSc282MERfc0dYWkZxRWVEVF9BYldTYldUR1RwV3pIV2g?oc=5",
-   "date": "2026-12-02T14:39:43+00:00"
+   "titre": "House intelligence panel chair seeks classified hearing with Nvidia's Huang - Reuters",
+   "resume": "House intelligence panel chair seeks classified hearing with Nvidia's Huang Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM1NKYmRUQTVsS21OVnAyRVcyN3dvNFBZNmRVLVdCZEtlbnA3LVMtUEtraDloY0tvdGRqeW83UFlvTVlfazNoUnhrZFpBZ3ZPZjJoSG5MM1dzZ1EzWmZWYUhVcHFiNGFLSFNjUHNTZmlQa1ZLdm1SWWcxR0xkQTAwMm5zeEVnSTJEUjBqRmw3d1phanlQUHdmb1g3R3VLbzhJanFMMF80WXBFMWw4ODJHTU1jajlRYkZUSFQ4?oc=5",
+   "date": "2026-12-02T22:44:41+00:00"
   },
   {
    "media": "Reuters",
@@ -2021,15 +2093,6 @@
    "media": "Reuters",
    "pays": "International",
    "langue": "en",
-   "titre": "Reuters | Breaking International News & Views - Reuters",
-   "resume": "Reuters | Breaking International News & Views Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
-   "date": "2026-12-02T14:41:46+00:00"
-  },
-  {
-   "media": "Reuters",
-   "pays": "International",
-   "langue": "en",
    "titre": "Russia says Ukraine used Albanian coast for attacks on Russian vessels off Libya - Reuters",
    "resume": "Russia says Ukraine used Albanian coast for attacks on Russian vessels off Libya Reuters",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNME9SSzY4TVZ5NG8tcTl2SmVTazdNRVdvR3dhNEVrNEFJQzEzeW9uYVMxV0VFLXk1YkNlTGkxSVRfbHVJcGVjel94UFBXVGtiaG9MVEtrU1A3YVZpVEgwR0VGUDRXc2lHNXZoZVg5SDFTRFZINzRFNWMzYW8zdVUydENSZzdfcXo1NGtPQzFwMW5WZzlSQTVGc3BzeGZTdk11Q3dnbEFhand4SXJOaGFnYVVKa2ZRUC1GSFZyMnV3UQ?oc=5",
@@ -2039,10 +2102,19 @@
    "media": "Reuters",
    "pays": "International",
    "langue": "en",
-   "titre": "Who is accompanying North Korean leader Kim Jong Un on his state visit to China? - Reuters",
-   "resume": "Who is accompanying North Korean leader Kim Jong Un on his state visit to China? Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdGNtS1lzYXJqZFJfckZhcnQzWU5CWWdxRDRXbUkxMWV6dThCUEtNdjJXaGdaQ0tPX0R0OXdRVFFJZmU2X3ZES0owZG1fZVVJU3I5WE05bVE2bGVZeWhlNVhsYjFNUXFhSlFxSjdfSGVvQWs5MUdGR0JSUGgzcHd0d3BBQWJkS1ZNb01YOUZtTGpwR1gxOGtXdjJkX2IwcWUtSVFQbjg2WWJqMlB4eGpSZVVtMzR3a2tvb2JxY1RR?oc=5",
-   "date": "2026-12-02T15:53:07+00:00"
+   "titre": "LNG tanker hit by projectile in Strait of Hormuz, UKMTO says - Reuters",
+   "resume": "LNG tanker hit by projectile in Strait of Hormuz, UKMTO says Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcml4d0VfeVNNd2V2NXI0dGk4MlIxdG93YUJVWmdMaGNkanpsZVJ2bUhUWHZmM1JRWmpVQWdpM29GRmx5dWFsdi0xb256UWhOTmZvNEFsS20tbkI1dHFzcXdtaUtodE1McUhHRlhlU2JKSERUa3BEamo3Vktoa0k2RkpISmFMWXB4Vk5uS2hQM1dxWHlENzlwaVAtM01VTXNUS3dCMTdzR2hZdm8?oc=5",
+   "date": "2026-12-02T13:33:59+00:00"
+  },
+  {
+   "media": "Reuters",
+   "pays": "International",
+   "langue": "en",
+   "titre": "Russian drone attack kills orchestra member, Ukrainian opera suspends activity - Reuters",
+   "resume": "Russian drone attack kills orchestra member, Ukrainian opera suspends activity Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTFF3dGR5YnB6Wk0zbUdRRGFEU1lzWm12bzRpQzUyN3Rwb0NObElzSUtiX0t1cDZCVjc4eFpfVGRvdHBBOGF6Mmdsb0hfbVV3NGh6c2JtQVlvazl6Rk1nZE43cmxtSUN0OEZpb2hfc2plNjh0RmZQcGRiWTFHWjlMN1IycldJci12MmhpR2VOUWNYbWU0aFc4OEJ3R0U3ZEpjd29oc0pPaWpDbno2TlRHbks0alFVNUQ1dncw?oc=5",
+   "date": "2026-12-02T23:49:33+00:00"
   },
   {
    "media": "Reuters",
@@ -2057,10 +2129,37 @@
    "media": "Reuters",
    "pays": "International",
    "langue": "en",
+   "titre": "Who is accompanying North Korean leader Kim Jong Un on his state visit to China? - Reuters",
+   "resume": "Who is accompanying North Korean leader Kim Jong Un on his state visit to China? Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdGNtS1lzYXJqZFJfckZhcnQzWU5CWWdxRDRXbUkxMWV6dThCUEtNdjJXaGdaQ0tPX0R0OXdRVFFJZmU2X3ZES0owZG1fZVVJU3I5WE05bVE2bGVZeWhlNVhsYjFNUXFhSlFxSjdfSGVvQWs5MUdGR0JSUGgzcHd0d3BBQWJkS1ZNb01YOUZtTGpwR1gxOGtXdjJkX2IwcWUtSVFQbjg2WWJqMlB4eGpSZVVtMzR3a2tvb2JxY1RR?oc=5",
+   "date": "2026-12-02T15:53:07+00:00"
+  },
+  {
+   "media": "Reuters",
+   "pays": "International",
+   "langue": "en",
+   "titre": "Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower - Reuters",
+   "resume": "Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower Reuters",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHNOZ2huOU5LSDN2dkdNTG1MVmRieFhfOFNOLWtUMFlnRHFIYlE4eEpobVZ5dG9ZZkZmUGFsZXRkeUdPakJFTDFUTFZmUXBjcnN0UGdZdGxCcmp5aWt5ZGU0YXpVUldRVUFlVVlPVWp6eEdyLWlXeWZ4dG9HWWNVd0JCT0ZUbndVaWlTMlV4LVVOb0JoYllrZFJ1VEdMSEFi?oc=5",
+   "date": "2026-12-02T23:29:00+00:00"
+  },
+  {
+   "media": "Reuters",
+   "pays": "International",
+   "langue": "en",
    "titre": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
    "resume": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown Reuters",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmE2RmtqRUJzTUFXZGYtMlExdlJTbUlPYmNJLUhxdGwySnJDc1ZCaHpYVEpfbmI4cm52eVRsTndBaVlLZnp0YXNqU1JaVlNzc240NFJEU0hPb0dkTXh0UlFLNXdLV0gtNWgtYkRsZlozTmszMDRnQkw2em5Sdmx2YVEyUDJCM24zc212RE5mcG5HSGY3Z3hqbzZhN2tvS2tlUmlWUUZEU2ExM0lrSTYzS0x2amJLU3RjeXJ1TWFlVlFzenpvSUE?oc=5",
    "date": "2026-12-02T12:40:37+00:00"
+  },
+  {
+   "media": "Reuters",
+   "pays": "International",
+   "langue": "en",
+   "titre": "Buffett's long-term investing style more relevant now than ever - Reuters",
+   "resume": "Buffett's long-term investing style more relevant now than ever Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZHJiWjVxU1RjOWYydUVMTWFVR3RDckNxYlN2TWNDeFpQRDRWSkswUml1eDlXWk44QzMtUzU0ZURad2xwWUZ2WHZwcjBrTXZzUFo0VlRDLUpjYzlacGV1NmNrOWF1X3dsa1B0QXM1MWx5MHJQUHU1bnM2RWo3clhtcU9tcHdiblpOUVJPUW9vNWZRdW53a0g4LU8yYmhpOGVwVnZtV2RiOTFVbGJsODJuYXNmTi1CTTZGLVNNaEZQR2Y?oc=5",
+   "date": "2026-12-02T16:42:05+00:00"
   },
   {
    "media": "Reuters",
@@ -2075,19 +2174,10 @@
    "media": "Reuters",
    "pays": "International",
    "langue": "en",
-   "titre": "Germany embassy damaged as Russia pounds Ukraine, killing 19 - Reuters",
-   "resume": "Germany embassy damaged as Russia pounds Ukraine, killing 19 Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEJOTXhnOWprb0w3TVFVQk04UEJNdnVLSExIVnJSOGRBMEZQTW1qUVdqQXc1MFFJYjIxWEZiZGppUXFFYXg5aE5zODliT0NhWjRkNWIyLWlsU0NoYk1Bdy1uVnNDeWx1dU1ERFpEVS03UEpwZXIzb0FPUUwtb1pKcFdpUEllQUMxNkdCQVJfSkxsdFUwbzZkU3NRdHFlakt5TjJqNEpsSXNGUldpZFFVOEpKcWpabXlvc3VBOXdIVQ?oc=5",
-   "date": "2026-12-02T21:07:13+00:00"
-  },
-  {
-   "media": "Reuters",
-   "pays": "International",
-   "langue": "en",
-   "titre": "Buffett's long-term investing style more relevant now than ever - Reuters",
-   "resume": "Buffett's long-term investing style more relevant now than ever Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZHJiWjVxU1RjOWYydUVMTWFVR3RDckNxYlN2TWNDeFpQRDRWSkswUml1eDlXWk44QzMtUzU0ZURad2xwWUZ2WHZwcjBrTXZzUFo0VlRDLUpjYzlacGV1NmNrOWF1X3dsa1B0QXM1MWx5MHJQUHU1bnM2RWo3clhtcU9tcHdiblpOUVJPUW9vNWZRdW53a0g4LU8yYmhpOGVwVnZtV2RiOTFVbGJsODJuYXNmTi1CTTZGLVNNaEZQR2Y?oc=5",
-   "date": "2026-12-02T16:42:05+00:00"
+   "titre": "Russia knows NATO's red lines, Rutte says - Reuters",
+   "resume": "Russia knows NATO's red lines, Rutte says Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMGZWbnE0VzFaYVYwLXo0YktmOGpCOFlHQk53bG9lQXJ4UzE2eFN1eEEtNkRQeUNraVpXVkg4aVlNQ1l2WllmT0VDWHV0ZEVjVm1nWWV5MERjU2dXM0xGc0h3TkZRdlE5TF9oLVdsNmxCQWpfSkVZVTlNS2JDRFNjRk5mY0gtTy1W?oc=5",
+   "date": "2026-12-02T07:49:00+00:00"
   },
   {
    "media": "Reuters",
@@ -2111,91 +2201,10 @@
    "media": "Reuters",
    "pays": "International",
    "langue": "en",
-   "titre": "Japan's Katayama to hold online talks with US Treasury's Bessent, TV Asahi says - Reuters",
-   "resume": "Japan's Katayama to hold online talks with US Treasury's Bessent, TV Asahi says Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVJkZVR2WWU1aTY2aFRqYmo2UFNVc0xQQjBKcU5mRWFGZWhZcl9jd2ZocnFwQnAxNW1sRkFDQzJhZTVYQkdqQVhwSzlLYk4ySkFLS3JMWUhhRjJYRmd5YUN3Mi1welVwbnYtVFk4QWtJTlpUN0ZrR1FMcU5aYjQ2R0RBMmZHXzFaTFQ2bTNVUGxZWWFGU3FaazJDaU5kSGpGd2lqd19ZMDVHRk80R2JsMGdzWGIxZw?oc=5",
-   "date": "2026-12-02T15:31:34+00:00"
-  },
-  {
-   "media": "Reuters",
-   "pays": "International",
-   "langue": "en",
-   "titre": "North Korean leader Kim visits Tianjin in China, KCNA reports - Reuters",
-   "resume": "North Korean leader Kim visits Tianjin in China, KCNA reports Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZVpnYjFXelF4WHF1UkNMTTVsaEFwVnM4dExkZkVFVE14Tm1kWHZYYV9oczRLQ2hLX3N5a05NbU52OFl0OERLd25qWlJDcnRhcDZWVlFuOFZQbEROSmdkYUtMbEZBNHRDaWlVZi0xZU9HNUFjZHBGa1VOV3gyMjVZMlgtNGRlNzByT3haNUdlOXdNZGlHeDlscHdJZGQwUU8zaWREMGRDMkI?oc=5",
-   "date": "2026-12-02T22:55:35+00:00"
-  },
-  {
-   "media": "Reuters",
-   "pays": "International",
-   "langue": "en",
-   "titre": "Latvia tightens Russia border crossing security, but will not shut frontier - Reuters",
-   "resume": "Latvia tightens Russia border crossing security, but will not shut frontier Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYmstLTRDT1NqaExyZy1iY2dyTmptVV9ZQ2RrdXVjRXlMQ2s2S2hjRnF0LU5HbnZUTEFfcTZMdk1uaDV6bUJvZldycDNkZjlqaTJIUmtFb25qNWc4ZEdGU2tHdUNuZ1BDejhnMWI2TUZZYXZuZHhiZk54UjhRc0xGNDVXU2NxNENUS05TX1RmYk91SEFtdEhQY21B?oc=5",
-   "date": "2026-12-02T12:35:19+00:00"
-  },
-  {
-   "media": "Reuters",
-   "pays": "International",
-   "langue": "en",
-   "titre": "Morning Bid: In memory of the Oracle - Reuters",
-   "resume": "Morning Bid: In memory of the Oracle Reuters",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ka3NHVUs2LXFubC1LWl90bTk1NFc3clp3YVJPNGxMX0EzQmRtdU0yUXU2VFpLUWxlY09UazZkaVR2WVVYdFQyLTVkSnhZdGRodkxaWFBFMUc5NFc3aG1QV2VWUUhscVJyMUlwQ2hvbnFQQWVSYkRPWEcxOHByVUk?oc=5",
-   "date": "2026-12-02T05:34:00+00:00"
-  },
-  {
-   "media": "Reuters",
-   "pays": "International",
-   "langue": "en",
-   "titre": "Jerusalem bread wins UNESCO Palestinian heritage recognition - Reuters",
-   "resume": "Jerusalem bread wins UNESCO Palestinian heritage recognition Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYWJ2ZWt1eFJ2QmxNbzEwX0cwSE1LdDlRVlVjaThRYWxVd19pOGFvYkVxUHM2a0JSdGkyb3Q1S2lhR3RJVmRjX01Sd3dZOS1faWl1ZEFxQm1rMW9DNFBYUnNnX1dnUDB2Tk01VDNramcyT095Z3Q1azZJTzQwMk8xRkJHMWlBZXlRb19GckM2LVhKMEU0OGR4T2NiS0MyM012VzVwcmJpMkMyeU5QNTNUR3oxZm0?oc=5",
-   "date": "2026-12-02T12:48:09+00:00"
-  },
-  {
-   "media": "Reuters",
-   "pays": "International",
-   "langue": "en",
-   "titre": "Brazil's Lula set to name Costa as mines and energy minister, sources say - Reuters",
-   "resume": "Brazil's Lula set to name Costa as mines and energy minister, sources say Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOck9CNi10MUJlMHdXcDItY1hYUEgyVzR2cXhmcDVtbk5OOXYxMlh6SkR2RmFkcXJOSGtaTW5LZXc2MjJHX2RjaFpOS2VDaHIteWZ3akgwYXpGTlZlRkRTZnhHQ1JtcWhLcTdjVjNJSlVSUzhxYnFWdnNobjZHejZwdTJ4ZTNtOFhRMFlPakUwZzdVM2RERmd3MFI3Q3dtd0JvYW45dWJGSE9XaDM5bnYzbVYwdw?oc=5",
-   "date": "2026-12-02T17:11:43+00:00"
-  },
-  {
-   "media": "Reuters",
-   "pays": "International",
-   "langue": "en",
-   "titre": "EXCLUSIVE: Pernod takes India to court over bulk Scotch imports amid India-UK standoff - Reuters",
-   "resume": "EXCLUSIVE: Pernod takes India to court over bulk Scotch imports amid India-UK standoff Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZzBsaFBoTXhGVlhQNktLYlFKUURhTzRUVUlXa2VNQUdLcWJHUGlDdkE1dHVwMUdua0FoY3Q3dmdsQXo3YmttTlFvOFpYMm94eWx6dmJScTBHUHhPbnpWRHctQ2taSXZaLVFwUmxfRzJzUU1QM0xOLUtsUVd3R0xRZjZlYXlXMmY3dXVsbXNMLTlTSjlOWlNOeVlVM0lxVzY5NEJEVUJTcTFFbENFLTRlR0tkdzNXNkhseVppSQ?oc=5",
-   "date": "2026-12-02T09:40:04+00:00"
-  },
-  {
-   "media": "Reuters",
-   "pays": "International",
-   "langue": "en",
-   "titre": "HSBC rolls out Apple Pay for credit card customers in India - Reuters",
-   "resume": "HSBC rolls out Apple Pay for credit card customers in India Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYks4WXdvdUpEbGpKcl82TjVmU1JHaGJNanAzMmpKUkhXZFBNUEZDSWxCd3hjWkMwb0JwMXA2STlpZVVfY2hILVJibkYzWUh6bHZvUm5ScjlGZ3lpcWVrNDNZUlozR25aaERINmxXSFVySVNjNS1rRDl1cE55bGpOWmY4WktTWlBHUjRzS3RkQjliTFQ2U0JONEdzWS1DNExHV1E?oc=5",
-   "date": "2026-12-02T06:30:00+00:00"
-  },
-  {
-   "media": "Reuters",
-   "pays": "International",
-   "langue": "en",
-   "titre": "Indonesia awaits clarity after Israel approves limited Gaza force mission, minister says - Reuters",
-   "resume": "Indonesia awaits clarity after Israel approves limited Gaza force mission, minister says Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRE4yTDhocmZJdnpUSmhaLWlEemdzQjVNWGlVUnByS2xRZzlTWmxPdTFqb3BIOHZ5NnJONGNjand2TkZSeUY0ODFtcjVMb3hxWmdmaGJzYjVlcVJTQnZGcWZFT1IxTjRsYllRaXl3SU5JYzQtc3FtMG9KV3R3WUNfWVBRLTA5UDg1MmdLZ2s5V2MzODgxaGQwTEtzUFptMmVKcGFwNTQ4UEtIcW5uMkhFOG8yN0VTSEVNLWVSX1kzZ19mX0NscVZF?oc=5",
-   "date": "2026-12-02T06:20:00+00:00"
-  },
-  {
-   "media": "Reuters",
-   "pays": "International",
-   "langue": "en",
-   "titre": "Stocks mixed as traders weigh AI trade, Fed path - Reuters",
-   "resume": "Stocks mixed as traders weigh AI trade, Fed path Reuters",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbHdBNXBMNnlvcl9RYTJlQVpnZ3c5QjVDb3dySU9Jb0tUNU1HbnlFbmRmTDRtcnZsdzRUU200Uzl3c0FvRVgyUUNTdlFYMEpCUnpKZGk1TkR3UVF6VHRDOU9tcFhCNEM5QkYzU1NneVYtVUNhcV92RGV5WERTQy1WYmxsNA?oc=5",
-   "date": "2026-12-02T02:53:00+00:00"
+   "titre": "UPS CEO says early holiday package shipment volume at or above retailer forecasts - Reuters",
+   "resume": "UPS CEO says early holiday package shipment volume at or above retailer forecasts Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY2dheVIwejhrR1RsdnNHUG1nc0stQTlHNTZyWTlPZnNTOFhwMGNlSGl6ZHNGRmxlN29tYlFDbGNEOGI2WFZ6Z1dBRnRnNWZHcThIY0xYbG9nSlVHTHNIT2lJMHptZmt2YmZNTERwTWlzeHc2YVdadUZhbkhEUXVTYVRILXhWUlpFMjRHX1NESlhMY0FMZlBqRFZpRlFMYkpWYVdIR3FwcHVVaDZzUlZaVjlUbUN0RXFnNmJYdDdHQQ?oc=5",
+   "date": "2026-12-02T18:48:45+00:00"
   },
   {
    "media": "AP",
@@ -2204,16 +2213,7 @@
    "titre": "Over a freeway near Los Angeles, animals can roam safely thanks to world's largest wildlife crossing - AP News",
    "resume": "Over a freeway near Los Angeles, animals can roam safely thanks to world's largest wildlife crossing AP News",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcDVFNmJmMVI1ZXY3RUNmWWdKbUx1OWJISTB3Ym1OeFhCZUhjUXBkamEtM1VuM3VYcndIOVNqUkRzTE40T1A3akhybnpydF9FX3FCZG1zUGQ4bVpoZ0dQczZZcXE0dXg1c0Uta2xTWHl3M3lUZUM5MDQ1Zy1hQWFtWW4tUWRhRlQ4QWkwR1Q1eWc2dlR4d3BJRUNvZUdJWFk4cUx4NHBVZHlDbmpCdjFTRlpwc0t1MjJ2?oc=5",
-   "date": "2026-12-02T18:11:00+00:00"
-  },
-  {
-   "media": "AP",
-   "pays": "International",
-   "langue": "en",
-   "titre": "World remembers Warren Buffett after his death at 96 - AP News",
-   "resume": "World remembers Warren Buffett after his death at 96 AP News",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZG5qNndWNkRVQ3I3RmoxT25wc3dUWTA0Umg3RHlQWl9UbmxsRkp2cTc5RTZ5b3F6R3d6QmFqTy1fY1VJRVdYY2d3OW5lMEhlNmJfTTJsZ2ZSNnNlQk4wdGpwUmdLeDZBcUVMM0FCRXh3WUhIT2ltbnRnbW4wcl91T0FFT1J0Q2Z2SGo0NDF1UHFTZw?oc=5",
-   "date": "2026-12-02T09:07:00+00:00"
+   "date": "2026-12-03T01:22:00+00:00"
   },
   {
    "media": "AP",
@@ -2228,19 +2228,19 @@
    "media": "AP",
    "pays": "International",
    "langue": "en",
-   "titre": "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope - AP News",
-   "resume": "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope AP News",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS29heUlUbDBnaDRaaXdrbEhVQ2FyeEVBQm9CNWdLTHdrSWpVZWtzMFRfUVFTdGx1MmN4ZUVJU0lBRWpsNThHTVdhcHhQdlktUG9EanMybi11MzJMMGlkUDl5cVBLV0ZMTkVGQzdaT0JWQWxCdU9sMzV3SktfcFpsMEMybUd5UENydEd5X1FlbUxUWUFaaVlfVTdVdXlJRUxKOW9nR09KbWRzUQ?oc=5",
-   "date": "2026-12-02T17:58:00+00:00"
+   "titre": "World remembers Warren Buffett after his death at 96 - AP News",
+   "resume": "World remembers Warren Buffett after his death at 96 AP News",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZG5qNndWNkRVQ3I3RmoxT25wc3dUWTA0Umg3RHlQWl9UbmxsRkp2cTc5RTZ5b3F6R3d6QmFqTy1fY1VJRVdYY2d3OW5lMEhlNmJfTTJsZ2ZSNnNlQk4wdGpwUmdLeDZBcUVMM0FCRXh3WUhIT2ltbnRnbW4wcl91T0FFT1J0Q2Z2SGo0NDF1UHFTZw?oc=5",
+   "date": "2026-12-02T09:07:00+00:00"
   },
   {
    "media": "AP",
    "pays": "International",
    "langue": "en",
-   "titre": "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96 - AP News",
-   "resume": "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96 AP News",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlhFV1ltakM5OWtsNW5SVVV1LXlaMXhmN25wczl2SlFtVU5oeDVtaFA1azlYYi11emk4SnB1MkhJTlBUem5ubkJveXYxVDlKd0lqZGwyNFVIQVgtbXhKOHpqTGFoQ3AtbGFobV9GMzlqeHZIZFhfT0ZPUlcyZDJ5TG9LVmxMMk4zR1ZmNWxDOHdrMTI4VDFZVnpQd09BRUFfMUFEYzNlWl81LWtYVHByUDFWLVhUZldU?oc=5",
-   "date": "2026-12-02T03:08:00+00:00"
+   "titre": "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope - AP News",
+   "resume": "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope AP News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS29heUlUbDBnaDRaaXdrbEhVQ2FyeEVBQm9CNWdLTHdrSWpVZWtzMFRfUVFTdGx1MmN4ZUVJU0lBRWpsNThHTVdhcHhQdlktUG9EanMybi11MzJMMGlkUDl5cVBLV0ZMTkVGQzdaT0JWQWxCdU9sMzV3SktfcFpsMEMybUd5UENydEd5X1FlbUxUWUFaaVlfVTdVdXlJRUxKOW9nR09KbWRzUQ?oc=5",
+   "date": "2026-12-02T17:58:00+00:00"
   },
   {
    "media": "AP",
@@ -2282,46 +2282,46 @@
    "media": "AP",
    "pays": "International",
    "langue": "en",
-   "titre": "Jensen Huang has argued chip sales to China will help the US. Not everyone agrees - AP News",
-   "resume": "Jensen Huang has argued chip sales to China will help the US. Not everyone agrees AP News",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeDFNTmIxNHRWc21NU0VHVHhLbnhaUWdFaWY1TVdWWEFlR284N2ZmSlBNM3hpd01ubjZjQUppUVhJVjl1YXNyMFpBWUV5cU5CajIyVC1SR29jSVE0YjRfZTNCS3AxOEJwNFlVUjdMTkMtSmtqeV9JeUhmN2FCOFd6dFZnRHc2VjZYaUlRbnVQRk9fRFBfSHpIZlJ5Q0RFWUNCOHc?oc=5",
-   "date": "2026-12-02T11:27:00+00:00"
+   "titre": "Only on AP: Wife of jailed Interpol president urges police body to demand proof of life from China - AP News",
+   "resume": "Only on AP: Wife of jailed Interpol president urges police body to demand proof of life from China AP News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWjc4d3pQTjBMWm9obnFjNlc4TUZkNnJJN0dCSWc3bVlXSnZCWDl3b1dSNWdYODVhbS1wOEg1LWNjR2FXZGd6dGFZaG45TkNWWE9peXRGTFVfR3Z4OVI5bFdFcTZXMTJsMVI0ZlJrRjNHamc5MGxhaUV4TUJxbk02Vmx1V3I5TjA0V3VHamg1TXYwOFU4R3c?oc=5",
+   "date": "2026-12-03T02:31:00+00:00"
   },
   {
    "media": "AP",
    "pays": "International",
    "langue": "en",
-   "titre": "Buffett was an icon on Wall Street, but kept his heart and home in Omaha, Nebraska - AP News",
-   "resume": "Buffett was an icon on Wall Street, but kept his heart and home in Omaha, Nebraska AP News",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2l1bEx4RGdyOGxNS1hha3hmRE1pb3VoLXpCVFIyMThka1BadEZRUkVJT0Q5Qll6UWRqMnJsTWRoZjVfbWZYTGNsazRXejdVdHQ2bHZHejN4c3ZGTmJTaDExTFFNMy1GSzRmaUhlMkdRNG83MTJxR1VWbS1iQi1YV3NZQVhWS2lrcU5OU21IMTVhQ0tzeTlXUl96SVI3cEFuMGYweXFfZk9vdlN4?oc=5",
-   "date": "2026-12-02T20:04:33+00:00"
+   "titre": "Democrats eye big spending and tax rewrites, but Trump likely to narrow what becomes law - AP News",
+   "resume": "Democrats eye big spending and tax rewrites, but Trump likely to narrow what becomes law AP News",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORWd3QmhXWVY2dzBxRF8xc3otRkxubldIRWRQcExWSWh4OVZqVlQ1MEV2U1habVltTWM3QnYycXdZeXhHRVJ0Vm85Tk8zRHpWUmxBM0dTQ1lpUXJyVVQ0QklZQi1BWngtbUYzd1pteWdSZjV4X2dXUm9IN194QmRjZmoxTEJlbTlHcU9ad1ZrTWNKSnVqbWtxNUxSMUVPZTlZTzFHZURoRi0?oc=5",
+   "date": "2026-12-02T12:14:00+00:00"
   },
   {
    "media": "AP",
    "pays": "International",
    "langue": "en",
-   "titre": "Warren Buffett's death isn't expected to lead to big changes at Berkshire Hathaway right away - AP News",
-   "resume": "Warren Buffett's death isn't expected to lead to big changes at Berkshire Hathaway right away AP News",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcy1qMWUyZmxCaXVfYVNFemdidkJEV0d4UzJxNUhuNVlmZFhQTnpORFNsQkJMSUw2ZHo1TF84amNtREY0VnhUS21ZS0Rlc3RlcUxmSnVnaC0tbGQtTm9hWnBuaFE3Ump0c253Ym9tRFZteUxfckhISk9DOTVwbkJfaER6SGI1YWRjZlkxbm9RZWFQWHR3ckhZTjFMQ1FIdzFoVEpQdDh2NU9aZUo5MWs4c1hsWQ?oc=5",
-   "date": "2026-12-02T21:59:00+00:00"
+   "titre": "Edmunds Top Rated vehicle awards are out for 2027 - AP News",
+   "resume": "Edmunds Top Rated vehicle awards are out for 2027 AP News",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNekVZX2tnekhuVWoxWHNoU0dhWGhENDh6WWthcS1pbDk5dl9ibTZzLTA0VkEtdzUzUGVTQ1REbWg2WGhiYkQ4MS1kY3R0bmxfS2ZVb1I1YlRGY05odTJCV0xoT0l2VldYMmZxZjEwRktOaWxKTW1WQVVnbGFZdF8yRTJ6VTlDajZ4dTlGN1RfUQ?oc=5",
+   "date": "2026-12-02T17:58:00+00:00"
   },
   {
    "media": "AP",
    "pays": "International",
    "langue": "en",
-   "titre": "India’s lower house passes bill to expand Parliament and reserve a third of seats for women - AP News",
-   "resume": "India’s lower house passes bill to expand Parliament and reserve a third of seats for women AP News",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSTVhZjYydGVZcnpnYU9jeFVCOVJmcGxMbGcyLTVOY19VSVNTYUV3Q3NUNGpvZUU1alF3N0VLMEhMazlWZnZvWFhmU0ZMcjNnY2o5U2RUN0pKQmU2SnJHTWFwTnRIWDVGYmwtX09TLWNYQ0kxQU02Q3BabkpZZTFrQWZCcEE0SEpZc3gtN3djclNVQ2lHVjczQ1RUc0hkR0FtVE8wWEotZG4?oc=5",
-   "date": "2026-12-02T03:10:00+00:00"
+   "titre": "Family and friends mourn the Somali American Uber driver who was allegedly killed by a passenger - AP News",
+   "resume": "Family and friends mourn the Somali American Uber driver who was allegedly killed by a passenger AP News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNklVQXJBLVhyVk40OUFKTUlfVzJYY0xFZ21WV3NRcXJIUkkxampBLUNZbV9hVjJPLWhBd0NTT0hhRXJfUVhyZ1g3eGpNSVd2Q05ycHlrSkNOYnlWeml2Y3FUZzRzUTNIbm4zeWxMM08zVmtkQW11VnFMbHF0Y0xuOTVJUzlra18xcW5sYTk0cEV6ZDRIMzhNRlpWSUxVMXIyQW1iZmZ3X2w0UQ?oc=5",
+   "date": "2026-12-02T23:33:00+00:00"
   },
   {
    "media": "AP",
    "pays": "International",
    "langue": "en",
-   "titre": "Russia-Ukraine | Breaking News & Live Updates - AP News",
-   "resume": "Russia-Ukraine | Breaking News & Live Updates AP News",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw?oc=5",
-   "date": "2026-12-02T19:52:52+00:00"
+   "titre": "Eisenkot and Netanyahu trade accusations as clock ticks on forming a new government in Israel - AP News",
+   "resume": "Eisenkot and Netanyahu trade accusations as clock ticks on forming a new government in Israel AP News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVlhERjNLVVg1ZTRKenZfTGJmWkgzQm92Q2JqQ3Z3dElMSEVubGIzUmNSd0dwWC1lS3lBNFozQU9wWm5nSy1MYkpZSFdkNUc4YmJ0M2RGSzBnN3pvZ25OYnYxb25zR3kwbFRrS3FxQnF5WWk3Ykc5TWw5MjVwSkloVlNMR1B2ak9tcnBFWkdieHBQQWExS3hNc0NMaHFRcHpndUdJTw?oc=5",
+   "date": "2026-12-02T22:33:00+00:00"
   },
   {
    "media": "AP",
@@ -2331,6 +2331,15 @@
    "resume": "EU naval force boards vessel in the Indian Ocean, ‘tightening the net’ around Russian shadow fleet AP News",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLW1kQ1NKVHJiNVVzak9CUWp6VzlGbmxwWXBOeFNxSFY3c3VOSmdUdzMybnFLXzNWWDR2c2FkYThiMVpJSmVBVXpiNlc5cDRHUEltNEdMQ3pmX2xoVkhFLVRGRWdIZG5fWUZLUUwzQURnNVRMMU9PLURGSXhOa3pZYm1MWF82S2Ywb3VYcXBiQnNac2x4MFdZcWdJbHZuYjBWcUtrQkxR?oc=5",
    "date": "2026-12-02T21:36:00+00:00"
+  },
+  {
+   "media": "AP",
+   "pays": "International",
+   "langue": "en",
+   "titre": "Buffett was an icon on Wall Street, but kept his heart and home in Omaha, Nebraska - AP News",
+   "resume": "Buffett was an icon on Wall Street, but kept his heart and home in Omaha, Nebraska AP News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2l1bEx4RGdyOGxNS1hha3hmRE1pb3VoLXpCVFIyMThka1BadEZRUkVJT0Q5Qll6UWRqMnJsTWRoZjVfbWZYTGNsazRXejdVdHQ2bHZHejN4c3ZGTmJTaDExTFFNMy1GSzRmaUhlMkdRNG83MTJxR1VWbS1iQi1YV3NZQVhWS2lrcU5OU21IMTVhQ0tzeTlXUl96SVI3cEFuMGYweXFfZk9vdlN4?oc=5",
+   "date": "2026-12-02T20:04:33+00:00"
   },
   {
    "media": "AP",
@@ -2363,37 +2372,19 @@
    "media": "AP",
    "pays": "International",
    "langue": "en",
+   "titre": "AP picks the greatest power conference football championships in history - AP News",
+   "resume": "AP picks the greatest power conference football championships in history AP News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcmxtdWZpaUl6U2JNbDlWOW10blhadzI0M29oQ0loNWp4WUE4azNrcTBqUlRrUzdnTm9jTnBoczJnTmQxRWlyaUptZnhxRGVveS1LbkFBNWVVaWh0QW15RFQ1RFd1cVhOMlM5WEUtYV96TjNBendfaFFHWElPbnVTQnNucjU0VXBydlBZVWFqWlYzdjQ1cVN2S1ViVmRqbkE?oc=5",
+   "date": "2026-12-02T23:04:00+00:00"
+  },
+  {
+   "media": "AP",
+   "pays": "International",
+   "langue": "en",
    "titre": "Army made ‘every effort’ to prevent deaths from Iranian drone in Kuwait, report obtained by AP says - AP News",
    "resume": "Army made ‘every effort’ to prevent deaths from Iranian drone in Kuwait, report obtained by AP says AP News",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU3RWTHk0aGZNcmY2UlVnWDN5anYtY0VyZW4wVU15SW0zY2hwRGNFWS1qOHJwcnZoNnJUV2RPOTBSLW50b0xjdkdoTTRaaE1fNXR2b2RVSzVYbWN0dGZUQ3llWFlWQ085OXU0dUNIVnBSRUxBVE13RnlRa1lCS2hKdmt1dDFTSEtQRWtLT25SdnpSLVJPNHJGUXRvSUNtdw?oc=5",
    "date": "2026-12-03T01:33:00+00:00"
-  },
-  {
-   "media": "AP",
-   "pays": "International",
-   "langue": "en",
-   "titre": "Democrats eye big spending and tax rewrites, but Trump likely to narrow what becomes law - AP News",
-   "resume": "Democrats eye big spending and tax rewrites, but Trump likely to narrow what becomes law AP News",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORWd3QmhXWVY2dzBxRF8xc3otRkxubldIRWRQcExWSWh4OVZqVlQ1MEV2U1habVltTWM3QnYycXdZeXhHRVJ0Vm85Tk8zRHpWUmxBM0dTQ1lpUXJyVVQ0QklZQi1BWngtbUYzd1pteWdSZjV4X2dXUm9IN194QmRjZmoxTEJlbTlHcU9ad1ZrTWNKSnVqbWtxNUxSMUVPZTlZTzFHZURoRi0?oc=5",
-   "date": "2026-12-02T12:21:11+00:00"
-  },
-  {
-   "media": "AP",
-   "pays": "International",
-   "langue": "en",
-   "titre": "Pope Leo XIV condemns Israeli settlers' attacks on West Bank churches, and other Mideast news - AP News",
-   "resume": "Pope Leo XIV condemns Israeli settlers' attacks on West Bank churches, and other Mideast news AP News",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMjUwd0FxMUtOUy14YUJkVHNCZzlqWmdNZGlsa0lpOUxoTmx3N0dHQTNqU0ZUN1V1RFIwUmZicU5wLS1nWmdERUhUR3RjdnQ5N3pMZ0ZqQl9TQmp5c2dVSlZvbTQ2aHgtblBPaXJ1VzZ1aE5yYVpnTktKYlhJQmpBUi1fZ0JwZ0g2c3dJYnlPTGllZlF0RVlWSHdNa2FRNG9JWEUwUDV4TE1hWUMxTjg4bDBKczg?oc=5",
-   "date": "2026-12-02T18:21:00+00:00"
-  },
-  {
-   "media": "AP",
-   "pays": "International",
-   "langue": "en",
-   "titre": "'Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s - AP News",
-   "resume": "'Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s AP News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNGZMUXZWclVIdHdBT2VpZXNLQ2xxU1dpN1o3MndaMHd2c0h6bGF2c0IyTWo0VGdHSy1mMUpZdDlpcEhDR3N0ZlI4VmdwbEIycHRRdkJMdldmM3JOTEhzejAyekJGYkhRZ21mSTlMOFc4TkFCRjlEQ2dmb0tBQXIxSV9nV1NpUHFWeXltQzdkMnZBdlNNQ2Rfb1AwOE9lSXNRLXpkOURUZw?oc=5",
-   "date": "2026-12-02T22:38:00+00:00"
   },
   {
    "media": "AP",
@@ -2408,19 +2399,19 @@
    "media": "AP",
    "pays": "International",
    "langue": "en",
-   "titre": "Edmunds Top Rated vehicle awards are out for 2027 - AP News",
-   "resume": "Edmunds Top Rated vehicle awards are out for 2027 AP News",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNekVZX2tnekhuVWoxWHNoU0dhWGhENDh6WWthcS1pbDk5dl9ibTZzLTA0VkEtdzUzUGVTQ1REbWg2WGhiYkQ4MS1kY3R0bmxfS2ZVb1I1YlRGY05odTJCV0xoT0l2VldYMmZxZjEwRktOaWxKTW1WQVVnbGFZdF8yRTJ6VTlDajZ4dTlGN1RfUQ?oc=5",
-   "date": "2026-12-02T17:58:00+00:00"
+   "titre": "Romania and Bulgaria discuss Black Sea security following a series of deadly drone attacks - AP News",
+   "resume": "Romania and Bulgaria discuss Black Sea security following a series of deadly drone attacks AP News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWpBOU5ORVg5clo2NHlsclhjRmwtd2RKZlYxQldHRUg2SWhKUGJhdGlJRURMcEttZlI2Wk95M2pudHh5VWtrX0lsUWZ1Si04a2FNN1lqa0VkN0ZLQUd6Q1hPd0N0QmhXZzVELWpFWWlEaVNqVWtCZk5vS3ZwV2xNU0cwS3g0cWxYV21Cemt5T2pHQzhDdjdoZzFaeXY0QjJVeExQZnJEZmt3bmM?oc=5",
+   "date": "2026-12-02T14:47:00+00:00"
   },
   {
    "media": "AP",
    "pays": "International",
    "langue": "en",
-   "titre": "Family and friends mourn the Somali American Uber driver who was allegedly killed by a passenger - AP News",
-   "resume": "Family and friends mourn the Somali American Uber driver who was allegedly killed by a passenger AP News",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNklVQXJBLVhyVk40OUFKTUlfVzJYY0xFZ21WV3NRcXJIUkkxampBLUNZbV9hVjJPLWhBd0NTT0hhRXJfUVhyZ1g3eGpNSVd2Q05ycHlrSkNOYnlWeml2Y3FUZzRzUTNIbm4zeWxMM08zVmtkQW11VnFMbHF0Y0xuOTVJUzlra18xcW5sYTk0cEV6ZDRIMzhNRlpWSUxVMXIyQW1iZmZ3X2w0UQ?oc=5",
-   "date": "2026-12-02T23:33:00+00:00"
+   "titre": "Eisenkot says he’s close to forming an Israeli government. There are still obstacles - AP News",
+   "resume": "Eisenkot says he’s close to forming an Israeli government. There are still obstacles AP News",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaTM2YzRlWUczVEZacnN5SXJ4SFdSRGY5TERnWU1iSFBvNGN5dy1HekNkTTU4OW9vZWdteDNLdElZdXdPYXVZNmdUZ3p3MURoSkpkbmo3ZzFWVWpMNTRuQmllWTRKTm56eFUxTUVwU01ZZWRieDIwc29oLVhXem54WGNHVm1GWW9kVTVkNDJtTWQ2ekNnc0RQVHY0NEtqWUVta0llZnFXMkhBNjZhczVTNVNHanc4QQ?oc=5",
+   "date": "2026-12-02T23:50:00+00:00"
   },
   {
    "media": "AP",
@@ -2430,6 +2421,24 @@
    "resume": "10 of the most memorable Big Ten championship games as the event comes to a close AP News",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeWJGbUNHcGlLTExxcUNtQ0ZOeDFxdzdqUXNLaWNnck5uTEFESGxoMUcxOW8xVjBibWVtcXotMG9jTXdxZUlVeHJvdXVWZUpuZXo1bEEwWkhHWmhFZm9uRkpnNmNwekdqX09SVHFYU0dMQ1pMQ21UZ2F5UUpEdm9tVVROOUYzQmZSWmlzNndB?oc=5",
    "date": "2026-12-02T16:45:00+00:00"
+  },
+  {
+   "media": "AP",
+   "pays": "International",
+   "langue": "en",
+   "titre": "Rob Reiner’s son Nick plans to sue psychiatrist in death of parents he is charged with killing - AP News",
+   "resume": "Rob Reiner’s son Nick plans to sue psychiatrist in death of parents he is charged with killing AP News",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZUFQN1Qtbm0xS3RyQ1hJU1JOMEZUM2FrNjNlMzZBVFRJZ0dLWWR5T2tvRTlHYW95Wm9GMklCTzI1VVl6S0RDSTBKVmZYX0tHS2hldnlKSTlrRF92MGg0dHhCT21lR3k5MmZCU0tYZTRxWjQzUjRVMU56MVR0VUZISm04bm9Tb3ZPbTR4d0RTUFAxek5KV2RULTBEbw?oc=5",
+   "date": "2026-12-03T01:20:00+00:00"
+  },
+  {
+   "media": "AP",
+   "pays": "International",
+   "langue": "en",
+   "titre": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO - AP News",
+   "resume": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO AP News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOFM0NExsd29HS0dpaGpjNFFGN242T3lIZDZnb3RJVy1zMEhfcExKMG9HNHlNRm4tUmhybUtXeW5LOERnZlVVOGp0UUZVUjcxRHlqMUNlTzMxaTZ5ZWVOTVFRTlAxTWxSSXk5LVg5ZnRuM1BZNWpKV2I5VHRXOHNleFAwOGNobkZfb01qR2tlanp2cHBUT2YtZUVHYzVRSU9wOVVYTlNrdU4xdw?oc=5",
+   "date": "2026-12-02T17:11:00+00:00"
   },
   {
    "media": "AP",
@@ -2453,10 +2462,19 @@
    "media": "AP",
    "pays": "International",
    "langue": "en",
-   "titre": "White House says Lutnick will testify before Congress on Nvidia after GOP chair threatens subpoena - AP News",
-   "resume": "White House says Lutnick will testify before Congress on Nvidia after GOP chair threatens subpoena AP News",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1BTY2VJTnE5TjFSbElWaHdDN1JwR3lIVTFMQXZpVk9MV0tpWXJYQWFybmFqN2YwUnUzSUJnMWhzSzBRbktXcGlBR1FRbTIyWWlPREN3eTV0eEUyLUpUc3V0RXpkeHNRNWd4UWlIT0taNktFZmdBaU5VT0F0MjBDSkZUUmFvWEJwZ2cwTWliSmwwazFFQnp0YV9oREFjV3NmQVlVd0VkdTU?oc=5",
-   "date": "2026-12-02T02:50:00+00:00"
+   "titre": "Paraguay charges ex-first lady with laundering $350,000 to furnish summer home - AP News",
+   "resume": "Paraguay charges ex-first lady with laundering $350,000 to furnish summer home AP News",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQkxWTThzU2I5Nnl0Ml9wbkJETjVjS3U1ZG9BZHFiQXktSVVQcFlyRzc1bFUtMmVlTl9JdXZhLXk4SW41YVNpSmtpdFBvRmNsREZGbTdnc1AzcHdwMnNDcFowWHNpNS1OclBWR21WMjJ6bzBKYkdsTlhQMFNKOXVYTTAwcGRYVVpNM21GWGVBMFg3TXNYR1poWVRmVEEyekc2T1hQYTZIMUppNVhoLURoaw?oc=5",
+   "date": "2026-12-02T19:45:00+00:00"
+  },
+  {
+   "media": "AP",
+   "pays": "International",
+   "langue": "en",
+   "titre": "State Department sees high-level departures before Democrats take control of Congress - AP News",
+   "resume": "State Department sees high-level departures before Democrats take control of Congress AP News",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN1hsYk9ZRElnYllocXNOcnJjNHZlbmRQNFQ0bDM1RmZCVF9BRjJmWEhaN1FybTZPZFZ5TFB2ZndSWXpiOUdXZHZZb1JLOEZxal9RQW9TZDNkd05wVWl6bWlrS2dHTnl4LWs3QjNNNWdxR0FVT21yTExIbGdrMHlfSVN0UGJZZlN1UHJaZkJBbU14ZFpfS1dZcG1iQmtqT2FWbjNR?oc=5",
+   "date": "2026-12-03T02:08:00+00:00"
   },
   {
    "media": "AP",
@@ -2471,28 +2489,10 @@
    "media": "AP",
    "pays": "International",
    "langue": "en",
-   "titre": "Officials vote to strip John Wayne’s name from California airport over actor’s racist comments - AP News",
-   "resume": "Officials vote to strip John Wayne’s name from California airport over actor’s racist comments AP News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX3NNNkVBcUluU2Joa1h4X3FmYUc5VWZrcGRfZUc3SFJhcW5tMXMwUHBCQkRuWU0xNUVqemc5aWgyVFlzLVVXaGl0QkdjalhFRE1yN2FkOTV4SThweDVoYUt0aUd3b2pNczA4NThuWTVqOHFwd3ZoemJneEQzUFBzNDVYX2RlbG1Kc2V2SlBVaTlZdXNrb3VBU2ZCSHNvZkd2YXlxQlM2WQ?oc=5",
-   "date": "2026-12-02T06:20:00+00:00"
-  },
-  {
-   "media": "AP",
-   "pays": "International",
-   "langue": "en",
-   "titre": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO - AP News",
-   "resume": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO AP News",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOFM0NExsd29HS0dpaGpjNFFGN242T3lIZDZnb3RJVy1zMEhfcExKMG9HNHlNRm4tUmhybUtXeW5LOERnZlVVOGp0UUZVUjcxRHlqMUNlTzMxaTZ5ZWVOTVFRTlAxTWxSSXk5LVg5ZnRuM1BZNWpKV2I5VHRXOHNleFAwOGNobkZfb01qR2tlanp2cHBUT2YtZUVHYzVRSU9wOVVYTlNrdU4xdw?oc=5",
-   "date": "2026-12-02T17:11:00+00:00"
-  },
-  {
-   "media": "AP",
-   "pays": "International",
-   "langue": "en",
-   "titre": "Thai appeals court upholds ex-Prime Minister Thaksin's acquittal on royal defamation charge - AP News",
-   "resume": "Thai appeals court upholds ex-Prime Minister Thaksin's acquittal on royal defamation charge AP News",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbkl2b0VwR0JXUW1DNlM1TjNzUXZwNVJVSDk4SHRSV0NZbkwzZHNycjdtVlg4aWIzWF9kZUVjMWFUVjduVFdoS05nSnF3RmY2bHNPMkJnaHA1eThEa2FyUnBkOTFNbEFCa05GRkpJMmVSb2l2MlFLMzhTMWJFYTB5QU5Tc3hib1hFdk94Rjk4N0ZLYnk4alZGcHB1RGItNkE?oc=5",
-   "date": "2026-12-02T04:06:00+00:00"
+   "titre": "Trump calls Sen. Chuck Schumer to congratulate him on his reelection as Democratic leader - AP News",
+   "resume": "Trump calls Sen. Chuck Schumer to congratulate him on his reelection as Democratic leader AP News",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGNCdnpYV0prTmVqOXpZeVdvZTRNMFNlaWxkQTRSMkxYMmdNd2U5a3U4UlA3UkdBYTZKS0JBczZDaDlDNDczdmVnWlJCWlVxMzNnVGxuaGFaOVQyc2tOcktnTjZmdHRKVXdtY1dtMl9nbkg2X3NfbHdITC0tbE13NFd4M3JqNXZoU2ZraHZR?oc=5",
+   "date": "2026-12-02T23:26:00+00:00"
   },
   {
    "media": "AP",
@@ -2507,6 +2507,24 @@
    "media": "AP",
    "pays": "International",
    "langue": "en",
+   "titre": "Officials vote to strip John Wayne’s name from California airport over actor’s racist comments - AP News",
+   "resume": "Officials vote to strip John Wayne’s name from California airport over actor’s racist comments AP News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX3NNNkVBcUluU2Joa1h4X3FmYUc5VWZrcGRfZUc3SFJhcW5tMXMwUHBCQkRuWU0xNUVqemc5aWgyVFlzLVVXaGl0QkdjalhFRE1yN2FkOTV4SThweDVoYUt0aUd3b2pNczA4NThuWTVqOHFwd3ZoemJneEQzUFBzNDVYX2RlbG1Kc2V2SlBVaTlZdXNrb3VBU2ZCSHNvZkd2YXlxQlM2WQ?oc=5",
+   "date": "2026-12-02T06:20:00+00:00"
+  },
+  {
+   "media": "AP",
+   "pays": "International",
+   "langue": "en",
+   "titre": "Nvidia’s top lawyer contradicts CEO Jensen Huang testimony in widening inquiry - AP News",
+   "resume": "Nvidia’s top lawyer contradicts CEO Jensen Huang testimony in widening inquiry AP News",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbmthQWNvVjdqVzg5d3pXMm9sS2JOamk1VFBwNER4R256SHd1UGJqTnA3S1RLR0xaak42TGJEY25ITmtraUN4VWw5ZEdic0hoOGN4V0N0OXRiNEEwNkNKWnl2dDBiUnZtV3hGR24xQTJpN0lnLUhzQV9jQWV0M1hWeVBqS0dILWVXYjU2Q3hpUGZ0SElWbG5xSXZ5ZWo4cjJXMDhYZmpDZUM?oc=5",
+   "date": "2026-12-03T02:12:00+00:00"
+  },
+  {
+   "media": "AP",
+   "pays": "International",
+   "langue": "en",
    "titre": "SEC postpones meeting to discuss LSU ouster to Monday, seeking ‘good faith’ resolution - AP News",
    "resume": "SEC postpones meeting to discuss LSU ouster to Monday, seeking ‘good faith’ resolution AP News",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcks0V2Uta0MwMnd1VE8tWWpfUEI1VzZUcXRGOE9ncGtOaVJodkZRQTlrODNNUVY5OVpPMllCYVBXcF90Q1Z3QmZ0T1RLV1VIMTZMel8tbFdMTmE2Y01CR2tXaXZzUVVERmQwS1Z6RUNuNFNJb3ZVQmdTTkJqcURlRXZuTQ?oc=5",
@@ -2516,46 +2534,37 @@
    "media": "AP",
    "pays": "International",
    "langue": "en",
-   "titre": "Spence scores and Jamaica stuns the US 1-0 in the W Championship semifinal - AP News",
-   "resume": "Spence scores and Jamaica stuns the US 1-0 in the W Championship semifinal AP News",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaGsxNlRvNi1ENHBqbU9td1pzSXFfZDVRS2pSbUIyRzl3TlVRTGVpeW5WWDk1WUt2VHl1RFJqMkY5YnA4SzJ6cl9zMzBZaTAzVGw3U3VhVkcwWUhadTVjZ0hoUkdHTlJVbkQ4Qm5BQkdwenVGV3dwQjV0NFAzYWZacHI2VmVTbkx1aGxJa1d1UDlSYXBYd1FwbFVCY20?oc=5",
-   "date": "2026-12-02T04:40:00+00:00"
+   "titre": "Pope Leo XIV condemns Israeli settlers' attacks on West Bank churches, and other Mideast news - AP News",
+   "resume": "Pope Leo XIV condemns Israeli settlers' attacks on West Bank churches, and other Mideast news AP News",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMjUwd0FxMUtOUy14YUJkVHNCZzlqWmdNZGlsa0lpOUxoTmx3N0dHQTNqU0ZUN1V1RFIwUmZicU5wLS1nWmdERUhUR3RjdnQ5N3pMZ0ZqQl9TQmp5c2dVSlZvbTQ2aHgtblBPaXJ1VzZ1aE5yYVpnTktKYlhJQmpBUi1fZ0JwZ0g2c3dJYnlPTGllZlF0RVlWSHdNa2FRNG9JWEUwUDV4TE1hWUMxTjg4bDBKczg?oc=5",
+   "date": "2026-12-02T18:21:00+00:00"
   },
   {
    "media": "AP",
    "pays": "International",
    "langue": "en",
-   "titre": "The top photos of the day by AP’s photojournalists - AP News",
-   "resume": "The top photos of the day by AP’s photojournalists AP News",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa1VQc19SQVJyQ2RNM24wNFRqZ3Y2TVhYck02d1l5LTl0cW5ub3FnXzkwZG95eWRFb0NTbGdfRlBwS1dXdG5nYUYxcnpTcDNFYjRURUtRT000Q3I4TmYxVmd1djJMSENEQW5JNWZVeVJuUlRiOXRJRnVCSTNUQUJsS3B2ZUVGaXVFRUNocGpQczU1bkNiN0xuWnM0SUZUVm5Fei1Rbg?oc=5",
-   "date": "2026-12-02T18:51:10+00:00"
+   "titre": "For Warren Buffett, 55th and Farnam Street was home sweet home - AP News",
+   "resume": "For Warren Buffett, 55th and Farnam Street was home sweet home AP News",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa1NFellMNUdzNlRhUWpxYkVWNW1Od05JUk1FY01vVFdBOTNjRkRzVElhRjFDSW5zYTU0dUl5aWZrRWtHYVFxYTBjeWVxLWFxbmZkSDdjcU1rS2F4RWxJclltWFBTRFRtSml0Zm55b0JQOVFrSUdOaUczenRiQlB1enlraGEwdw?oc=5",
+   "date": "2026-12-02T23:59:00+00:00"
   },
   {
    "media": "AP",
    "pays": "International",
    "langue": "en",
-   "titre": "A silver soup dish smashes records and sells for almost $16 million at auction - AP News",
-   "resume": "A silver soup dish smashes records and sells for almost $16 million at auction AP News",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMURVN3pMZDVqYUpmWnlEZ3RiUkpfTHEwNVNiaHRvSWtxejhKNlZkUWxmdjFFSWpuVGNOOGxwZDhWRWpvRjVDZkE2LTlaanQ1R0FxUk1aS3RXLWY4VVIyWGUtaURYM1ZJVTRKalNhb28wWDNUbmxJR2lVS01mLWVzZ1NLUE1FVEl1ZnV6X1dldEFPU0Y0aWxHSXY2M2NNcnhpZ2tNNWZrR2lVaVFtcUk0?oc=5",
-   "date": "2026-12-02T10:26:00+00:00"
+   "titre": "Trump administration invokes executive privilege to avoid turning over Qatari Air Force One memo - AP News",
+   "resume": "Trump administration invokes executive privilege to avoid turning over Qatari Air Force One memo AP News",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOWVxdk5KMmdSSGN2UVNTQkdHMlY1eTE0bHJ3ZWlDT0NScmZXX1VuNjVXNkQtdkg0MDVzSlVRMDhjb0Nnb2RHb3p0eXJIQnlmMDU3OFJXd29tMTNGVEZfYktpYkJTdnBoTW1zX2dUOXpHMXZJRlBNd00xMHR3djROV0JmV2lrZzFKVGUwdm9rRnpuQTdES3pz?oc=5",
+   "date": "2026-12-02T23:56:00+00:00"
   },
   {
    "media": "AP",
    "pays": "International",
    "langue": "en",
-   "titre": "Rep. Ayanna Pressley is released from a hospital after being treated for acute severe hypertension - AP News",
-   "resume": "Rep. Ayanna Pressley is released from a hospital after being treated for acute severe hypertension AP News",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmxHcmRqZ3pja1J3NkhpVkRGS0JQa1ZIYWdwdlVkZjZYQkx1NTBPczk2Zm9mRHQ3MTI0NjlQSVRZMk1LSHJ1NEZGN2xnZlBNc0VZSF9JOXh3eUxyWDhDNS1KTnFnbVY3YzlZSTNfSEZLd2RzOXB6M0xJb1BqM2xkTmxhY3NJN1h5eTlMWUpobDE2YVdkYTgtWHQwSFBtc2tVLThwNklvbm1BVmZGLWc?oc=5",
-   "date": "2026-12-02T22:30:00+00:00"
-  },
-  {
-   "media": "AP",
-   "pays": "International",
-   "langue": "en",
-   "titre": "Supreme Court seems split on whether assault weapons bans violate the Second Amendment - AP News",
-   "resume": "Supreme Court seems split on whether assault weapons bans violate the Second Amendment AP News",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYjdTTkJCN2txanVXb0hjWEFmZ1ZmSGRFQWlVdVg2RmZLV3U4TEJjbENGZmsyajQydFRoZVVfS3c0MVpUSnhpQ1NNRVItdGFwV3lmUFJNeEVMRWtIdFpXb0xYa0FLUUVTSHNJT3ZpdkUxVDhCVUtaa2pMeU81RVNVTHRKMzEwZ0p2bWNsT1lOeVVoeHlFcnBBUUVsM1FueDBlQUVXaWhocWJjc3gxU29tU0ZJMm50dw?oc=5",
-   "date": "2026-12-03T01:22:00+00:00"
+   "titre": "Longtime radio host Diane Rehm plans medically assisted death after cancer diagnosis - AP News",
+   "resume": "Longtime radio host Diane Rehm plans medically assisted death after cancer diagnosis AP News",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTnYyQW9ZTFhLdVhVR1ZoZl9kWVR4LXBQZUpKSTVRYTkwS3VwRm10XzByQ3VmOWtOOUJCUjZOeTNyemRCM3ZMazg1ZmN2Q1QzbkQ5NU0zaTV0SHh2cm5ZVGQ3NVBxR2c3bFlpZnZ2aS1oNFhzZmxySVBOLTFfUEZxLUYyX0pfQUtDanRHTTZ3?oc=5",
+   "date": "2026-12-02T21:28:00+00:00"
   },
   {
    "media": "AFP",
@@ -2597,37 +2606,19 @@
    "media": "AFP",
    "pays": "International",
    "langue": "fr",
-   "titre": "Procès Duterte: témoignage poignant de la Nobel de la paix Maria Ressa - Courrier international",
-   "resume": "Procès Duterte: témoignage poignant de la Nobel de la paix Maria Ressa Courrier international",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMFhoUmtGTFA0ZzY5R1BYUktqTERwVGVYa3FPTTNnWmhFMFVCMEtPbkRCMjNLWl9sMTRIc1hfREdNWVhJXzJPNEoxTUJ4bFZ1eVpxWEcxYUo3VlZnM1kxamRxdWVyNEp6b2J5azZaQ19TYlBrSTB1d3NHR3JMVXNVSEZicmZyT3RsMzJtSmhJNk5qeElPUS1fdnpvM3RiVkZRbmhjYzRJUkVJYlI2WGRuM3hqVFhYaFE2Y3NUMjBTbEYxaUQ1a3hjcGdvTVhRZXNzdEJSX29PTEI5UGFjZ3FQdk13?oc=5",
-   "date": "2026-12-02T15:36:17+00:00"
+   "titre": "Xi dit être parvenu à d'\"importants accords\" avec Kim lors d'une visite \"historique\" - Courrier international",
+   "resume": "Xi dit être parvenu à d'\"importants accords\" avec Kim lors d'une visite \"historique\" Courrier international",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPcVdURElRNHM0anVkb2t2Rm5lREJiWWJiVUtuNnFqSW1JS3liUXEwVWhjTFExOG5EMEtZN2ZPTEZOV3VGTnpiR1ZSamg3Z2laUURWaC1MX1lHeG5HVDlDSFlDbHk1NE5XRWtZLW9JUmRFVjJvNHVtQU5PV0JOTm95RnE2S1B3UjhtNnVpaXFxT2Fza1NjNGhvZloxOVVpd1BoMHhhakZfRGNDSU1vYWtQNlkzazJpUmg0cThnTkhFQko5Y3F3blNnUHBvcUxfRGdBWWg3b3k0VEt0eFJ0SDdqTm0wSl9Wcm9LYy0wZUJNWFg?oc=5",
+   "date": "2026-12-02T18:11:00+00:00"
   },
   {
    "media": "AFP",
    "pays": "International",
    "langue": "fr",
-   "titre": "La Papouasie-Nouvelle-Guinée rejette l'indépendance de l'île de Bougainville - Courrier international",
-   "resume": "La Papouasie-Nouvelle-Guinée rejette l'indépendance de l'île de Bougainville Courrier international",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORzNfMElGdHF6dUxZdmhReFF0LUpEcVZsYzIydGE0aUg5ZnFFQnE3d1c1a01NXzdpQ29wOHF0SVV4QTducTJxZEp2S2NuRks0UDhsVW91YUQ3VnhMRTNfWjZZUnVBRzFUMmdFSjV1YVZhVnhBVVJSb1pnTlNqRkY5UnAxZHQzeDloMmhZWUIzTUhNTHk4QWJFVHF0TTNCT2RCTEZVOThLXzVCS0VCaks3aWJ1S1dlaTc1UFoyNGVUQk9HbzFtQll4TllOVUlFYVNzTW9fYXhxSS0zbF9saTZud0tGZndlS0p2NjBB?oc=5",
-   "date": "2026-12-02T05:58:00+00:00"
-  },
-  {
-   "media": "AFP",
-   "pays": "International",
-   "langue": "fr",
-   "titre": "Climat : le monde s'est réchauffé de plus de 2°C en novembre par rapport à l'ère préindustrielle, une première - tv5monde",
-   "resume": "Climat : le monde s'est réchauffé de plus de 2°C en novembre par rapport à l'ère préindustrielle, une première tv5monde",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaGI2YnBzTVR4REVSclp1SU1SdHNuR1cxM1B0MjI0Z2c3bnB3VFNTTVlFa19FY2o2dHpHWV94X1haTkhqUXZ5QmJvQVRmcWpVcThiaGJSOVphSDFtS19FSW50U0gwVHJxS2VucGhHNE1vZTlSZFpLOFYxdEo0RUxyblN3eFFLbnlfeHVRSFNIVElVXzdhNHdaZ2NHcWNVRUc2WlREdkZZSGFHNHhxcTlqZUxCdHUwSW9CUzE5Q0dMM1BKb3MweG1qRzlKREpmU2FBWEV1TTJuTnlLaVNoTXF6UHE3TWFXZGpoaGxBbnNTbFhBdw?oc=5",
-   "date": "2026-12-02T14:13:00+00:00"
-  },
-  {
-   "media": "AFP",
-   "pays": "International",
-   "langue": "fr",
-   "titre": "Gaza : plus de 20.000 tentes de déplacés inondées après des pluies, selon le Hamas - tv5monde",
-   "resume": "Gaza : plus de 20.000 tentes de déplacés inondées après des pluies, selon le Hamas tv5monde",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY281bF9UTE82RE5oUUNyNmhZTWV2QzZpcXJVOTlfVDhNNG1HVU96QkdzMDloOUJrajBUcDdaXzRiaDBSWTNHWmJ1WmYwM1JYNlJ6cjRwT2t1dkhRN25YckI3Vy02Z25CWVdtRDJCUzh1bXcwNVRLS3JnbDk4VzVRRzNva2FDRUEwNVh0WkdtVHhGbnY1VmdDX0kxYURVMnMwNVJOSW1GRm83ZmVGbFhDbnR6aUQtU0RPdVBibks2bWVQRDlZQlNrNFpHeUZaWDh3MHdV?oc=5",
-   "date": "2026-12-02T16:21:53+00:00"
+   "titre": "Défense: Safran en discussions exclusives pour acquérir 70,1 % du grec Theon - TradingView",
+   "resume": "Défense: Safran en discussions exclusives pour acquérir 70,1 % du grec Theon TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IT2ZHRHd2MDBsMTFFNmxkMWRrcEFsbjctR21FOGt2dGRjM2RQMDdWSW9CaU8yaHdoUkpiSW5pa0MtSnU1NnJuV21uRHM0dHowbV95TFdnX1ZIZkpoNkViajdR?oc=5",
+   "date": "2026-12-02T15:08:04+00:00"
   },
   {
    "media": "AFP",
@@ -2642,10 +2633,10 @@
    "media": "AFP",
    "pays": "International",
    "langue": "fr",
-   "titre": "Israël : une crise de dernière minute complique la voie d'Eisenkot vers un gouvernement - tv5monde",
-   "resume": "Israël : une crise de dernière minute complique la voie d'Eisenkot vers un gouvernement tv5monde",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYVBNckZYR2dLVGJ6b2FzSGF6OWE2c3o1MEl5VGNIbWdlLWdGNktxWUZYOVpYR0hjX1Fya09zX2trMUl6M0tLaE5pZldxdHZwQm5tWWtTdUhRc0ZuTkxLX3R0dFZHdktjVHAtLWZsa25qTVhSNmI2aG1rUEtqYzRVTThVaWczdWxTX1FmUnJwT0p1LUNpWFNEcWd3S1ZNRmxoTXV3eDJmZXVWejhSWmduYVNueVlBekt5TUZEZDFTVncwVmt4NjBPSWFvaC13QXFGb1JEbjF1bnk0bW8?oc=5",
-   "date": "2026-12-02T21:53:38+00:00"
+   "titre": "El director de estrategia de Enova International vendió acciones por más de $3.1 millones - TradingView",
+   "resume": "El director de estrategia de Enova International vendió acciones por más de $3.1 millones TradingView",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Tc1BLNkNWRVZVT0VTSUhObXA2ZE9KV1RIT2ZVanB3d3BmY2FOV0tKVXBZdUcxaVo5ZzhlTFlTVTF0RUlfWWZfZ0hhUmxobFBBTVdfdzBEcWJCekk2ZmU1TWstcVdkSGFkVGV0Wg?oc=5",
+   "date": "2026-12-02T21:40:01+00:00"
   },
   {
    "media": "AFP",
@@ -2669,6 +2660,15 @@
    "media": "AFP",
    "pays": "International",
    "langue": "fr",
+   "titre": "Gaza : plus de 20.000 tentes de déplacés inondées après des pluies, selon le Hamas - tv5monde",
+   "resume": "Gaza : plus de 20.000 tentes de déplacés inondées après des pluies, selon le Hamas tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY281bF9UTE82RE5oUUNyNmhZTWV2QzZpcXJVOTlfVDhNNG1HVU96QkdzMDloOUJrajBUcDdaXzRiaDBSWTNHWmJ1WmYwM1JYNlJ6cjRwT2t1dkhRN25YckI3Vy02Z25CWVdtRDJCUzh1bXcwNVRLS3JnbDk4VzVRRzNva2FDRUEwNVh0WkdtVHhGbnY1VmdDX0kxYURVMnMwNVJOSW1GRm83ZmVGbFhDbnR6aUQtU0RPdVBibks2bWVQRDlZQlNrNFpHeUZaWDh3MHdV?oc=5",
+   "date": "2026-12-02T16:21:53+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
    "titre": "Espagne: Pedro Sanchez rattrapé par une enquête sur le Parti socialiste - tv5monde",
    "resume": "Espagne: Pedro Sanchez rattrapé par une enquête sur le Parti socialiste tv5monde",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT2ZITEFmSHdCZWxHQnV6bEtZdHFKMUltb0xtNHIzZFZpanh1eFUtNUdFZDhxRXY5Qmo1cmY2V2lweWpsQ0xLeEs2X3FYaUd4WUUxUFFsRzlHLVJjOEdMcUlWX3FEUWVOMFpwVnpwTGxQTlJ4X0dmR2lDaVVFSW5zSjlvbTBqQmg2dDVKblJoWTY4OUN0Z19JaVlqdHM3MVZibEhHbVVsNW5EV2lwOGJGcE9FYVZPYU9EZFJxRU5GRG0xVW9jb0JnbQ?oc=5",
@@ -2687,10 +2687,136 @@
    "media": "AFP",
    "pays": "International",
    "langue": "fr",
+   "titre": "Procès Duterte: témoignage poignant de la Nobel de la paix Maria Ressa - tv5monde",
+   "resume": "Procès Duterte: témoignage poignant de la Nobel de la paix Maria Ressa tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTXo5TGVaeXNlVWFjbHlWWWVfRElKU0RxdjdxTzJaZmJrbmhoNDYxWjJFWExma3AxaVlBTllIZ21saVNDeGVpTWxBYnItRzdSZ2lfcGN6cm5uU2NRVHV4X2ZUc0pNQVpMX0F2OGVpMHhscl9MekdJRk9ScS1TS3N0b0ZaZ201SWx0dWFsREpVWF9fOEMwd181Q2l1ZEhybXBQekVWazJKUnJiNm5TQ0hWRXhlZ05rbEEwUWVuY0dKVTJqMWRET2hn?oc=5",
+   "date": "2026-12-02T14:23:00+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "Climat : le monde s'est réchauffé de plus de 2°C en novembre par rapport à l'ère préindustrielle, une première - tv5monde",
+   "resume": "Climat : le monde s'est réchauffé de plus de 2°C en novembre par rapport à l'ère préindustrielle, une première tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaGI2YnBzTVR4REVSclp1SU1SdHNuR1cxM1B0MjI0Z2c3bnB3VFNTTVlFa19FY2o2dHpHWV94X1haTkhqUXZ5QmJvQVRmcWpVcThiaGJSOVphSDFtS19FSW50U0gwVHJxS2VucGhHNE1vZTlSZFpLOFYxdEo0RUxyblN3eFFLbnlfeHVRSFNIVElVXzdhNHdaZ2NHcWNVRUc2WlREdkZZSGFHNHhxcTlqZUxCdHUwSW9CUzE5Q0dMM1BKb3MweG1qRzlKREpmU2FBWEV1TTJuTnlLaVNoTXF6UHE3TWFXZGpoaGxBbnNTbFhBdw?oc=5",
+   "date": "2026-12-02T14:13:00+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "Israël : une crise de dernière minute complique la voie d'Eisenkot vers un gouvernement - tv5monde",
+   "resume": "Israël : une crise de dernière minute complique la voie d'Eisenkot vers un gouvernement tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYVBNckZYR2dLVGJ6b2FzSGF6OWE2c3o1MEl5VGNIbWdlLWdGNktxWUZYOVpYR0hjX1Fya09zX2trMUl6M0tLaE5pZldxdHZwQm5tWWtTdUhRc0ZuTkxLX3R0dFZHdktjVHAtLWZsa25qTVhSNmI2aG1rUEtqYzRVTThVaWczdWxTX1FmUnJwT0p1LUNpWFNEcWd3S1ZNRmxoTXV3eDJmZXVWejhSWmduYVNueVlBekt5TUZEZDFTVncwVmt4NjBPSWFvaC13QXFGb1JEbjF1bnk0bW8?oc=5",
+   "date": "2026-12-02T21:53:38+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "Israël : Eisenkot tente de rallier les ultra-orthodoxes et rejette à nouveau une alliance avec Netanyahu - tv5monde",
+   "resume": "Israël : Eisenkot tente de rallier les ultra-orthodoxes et rejette à nouveau une alliance avec Netanyahu tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSmFxMHEySkNtVDB0LU9ZcnhCcEVtRktWSERTZm42cHJTQWlkZzV6OHQzTS0zVUFJdEpaTjE1TjROVUlma3JTbVRRRDFSUXlpa05UWm1BbGlGS25aN0tGUTNaYVhZRHd2REc0SGdJTVJYek1iMjNGWWpIV0htU001TE9xbHJvQUxOVGcyR0RIZkhOeFprb043dmF2RTBreGdBaDJMaGtSbnVjNWJTYmh1YlNJRVhqVlFfNzhfU2VJNEYxOWRIZ1NFWWRDNlJCYy1Qd1liU0RRdDVfdG5wUnVjaVJwX0VMV0JGaTVGYWRkS2c?oc=5",
+   "date": "2026-12-02T19:23:09+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "L'ex-ministre ukrainien de la Défense voit l'Europe à la traîne sur les technologies militaires - Courrier international",
+   "resume": "L'ex-ministre ukrainien de la Défense voit l'Europe à la traîne sur les technologies militaires Courrier international",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNS1UzRzY5Nm9Hd3V1ZU1BS3ZMUTdFaF9uc1BNYkhrM1ZwWE9WbUdzMElEQWxHSEdPTWV5cFlOM3p5SmNrTl92a0NscVZjWmhfWVQ3aEk0MlRoTDBuVHZvQWlkZndCZlZkU0s0LUxhTU1PYlZnZ3pyVnRIVTJCRlNyVlQwbEhuOHB3SFVVajlFbW1rMG1vcDFCRFlpQ01wVE9XSU54c0ZNeW1SMEFmQW1tU1YtWGo1UUJON1BHcmI4M3dmMGRrWXVJNU1NdXF3VnlaRnUtMWNDY0JKcEpWTUhTeHE4cDlQUFNrMWY0T0pmSzhQcEdzNHlROUxTaExQdllaWDB4aQ?oc=5",
+   "date": "2026-12-02T17:30:50+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "L'Otan divisée sur la possibilité d'abattre des missiles russes au-dessus de l'Ukraine - tv5monde",
+   "resume": "L'Otan divisée sur la possibilité d'abattre des missiles russes au-dessus de l'Ukraine tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTmJRcUtnT2pqd2VzLXBmdU5RNGtfTzhKTXJDbkF0aFh1c2h1dEZubndmaS1nVW1neDRKU25qX3h3QkxmVVdEckotZENxcWU5YjlBV0syZmY5YmJsSUdMTkpBZk1uc1d1bEJVeXBhaXlsMmZTTkhmenNvcGpkbThwRHUwaWFOYWxaU3dGTzFBLVkwM0JRSzNXM1NJaFBBVVk3ZHR0ZnF2dDU4S2ZKd0dHa0xLZHhieTVRSkVtRkRMbWNieUxjSjZMeXZfZ0N0M0Y4VG1qNjN3UzNsQQ?oc=5",
+   "date": "2026-12-02T17:34:39+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "Le Premier ministre arménien dit à Poutine vouloir surmonter les \"divergences\" - tv5monde",
+   "resume": "Le Premier ministre arménien dit à Poutine vouloir surmonter les \"divergences\" tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWGlZYmM0N3NZMHNycEQ5M0hOeTFWQ2Z1dzl5UTl2aFQ0dUx2M21WLW5JdURYRS1qQ1had0tnUUpuSXoxeXZ5dlczdE12bDdWZFdxcFl0M3pzbXdHY2JpTVg5WHkzbWZwX2lCSzZZSmc1M2RkNWdDVFBGUkhpSy1hb2dxNS1xYl9KcWMzZmE1enhQaWx3bFJDLXRGY1V0azVzejA3eVhxZWNDdktnMnp6aU12RlRGRlhzWnNCTW1WRW53OFdmS2ZPVWZlcjNkZw?oc=5",
+   "date": "2026-12-02T16:52:50+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "JP Morgan belässt Standex International auf „Neutral“ und senkt das Kursziel von $320 auf $250 - TradingView",
+   "resume": "JP Morgan belässt Standex International auf „Neutral“ und senkt das Kursziel von $320 auf $250 TradingView",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyVGRNaGQ0VDhmcGVNRlFmWFN1eDlHRk96UnN0X2F1OG9ZMzNSYlBaR1ExNHk3Y3JnYmd0ZzJWXzE5RXJmckt4M1NILWFWMzdwdnBQVC13TldTX0RYbHFPRDBVVlVmTGRYaTdONA?oc=5",
+   "date": "2026-12-02T16:57:37+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "Prêt-à-porter : après des années difficiles, Pimkie renoue avec les bénéfices - TradingView",
+   "resume": "Prêt-à-porter : après des années difficiles, Pimkie renoue avec les bénéfices TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Hel9uMmMwYl95eU1wZGZwZ1FYdVNwWUI4SXF2U0huN1J1T0l2Yk1CREdZVUlyemRGa3EtSE9JLURZZWQxS1BvZmQwR2M5eGs0RExDUHhISlQwc1c3dUktUVNB?oc=5",
+   "date": "2026-12-02T15:41:21+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "L'Allemagne instaure un plafond sur les prix des carburants à partir de janvier - tv5monde",
+   "resume": "L'Allemagne instaure un plafond sur les prix des carburants à partir de janvier tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcUxpWUx4LVliOXRUUWxGaDQ0RGMyWGtZX19SX2wwNzJMM21lckpoc3otZ0hHSHRQek1RLUF2ZGRfclIwc1VGRGV3QkRMcVlQVnZoMjlHQnJjbzRfQXJKMlB4T1Mzd3ZjbVZ4UHVLWXZnN3FOOUxWS1NvaGl3WHd6cnpSYWdfNGU1UjgtRjhjWWZNRnpFVHBLWFZ2RS1DT1h6eW1mT2ljVFhrVjdRblhmQS00ck9wREV1dFE2QjlpSDhkdVJaZXp4bTcyQQ?oc=5",
+   "date": "2026-12-02T11:55:00+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "Les auditions Nvidia se poursuivent au Congrès après une journée difficile pour Jensen Huang - tv5monde",
+   "resume": "Les auditions Nvidia se poursuivent au Congrès après une journée difficile pour Jensen Huang tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOXRFRHRRcExPS2hINW8wN0JJTnM4OFdmZUhGTzVsbXlBNmlhMW9DVkt5cERKdlFRaXpHVVZ4OHlQQkxtUFN3TlQwUldtLWV6YzV2Wk1GZzRzU09IdU1wcnNFWVhnX2NpNTNNa0xKa3hoYktUN3RWbUNRSVFnWVVVZnB0TGswc3hJS1BFNElXbG5PaVBfZFdQOE5Yd3N0VDkzOHpWMzhybkZfODFMUG5FTEVtYXl6R2pOWEpvVnNtMWNSeGpPWVJwcWg2T1lZbmFRX0Y1NGxYSmZHQUZiNEFxUA?oc=5",
+   "date": "2026-12-02T16:54:03+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "Rubio met en garde contre le risque d'extension de la guerre en Ukraine à d'autres pays - tv5monde",
+   "resume": "Rubio met en garde contre le risque d'extension de la guerre en Ukraine à d'autres pays tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd0pJMFJQdFJOOWl2UGZzcVhHMEZuZFUzWGJqWC1FZkUzcVRfUk45ZGlSa2NmZTM4RHlxY19ablFPeGs4ek9zWU9RYzZWemRKbE9mcWJiMk13azNZYUZoZWxqMkdrWlp3ckJyel81V2owVUxFVzR5WUdZX2thSUJTamdkOTZ0VTJOM2R3UkwwMTNaZnlaTE8ySDZuTGhsS2hrcS1TRG9ZNUhJS0pHdlBBMzlCeXBXNUV4amJ3ZDZzWWc2d0xsVlplS2Zham9uNVlVeDRqbQ?oc=5",
+   "date": "2026-12-02T12:05:33+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "Ukraine : six morts dans une frappe russe sur une gare routière à Kharkiv - tv5monde",
+   "resume": "Ukraine : six morts dans une frappe russe sur une gare routière à Kharkiv tv5monde",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeW52TW5MWmVBSHJ5Wm1BV3FBZXB5Rmd2cDc1MVczWXVJNTNEVFdDRFBoMTZXbmctclJiTnphelB0OTh3VkJ3c3gtOEprVmZlR3d4SU1JM29wcHBXaXh0VFZORWpGREloMVpBYm83OFc2dTlueXVLYmxfUThlUGNqbVB6M0I4Z3BhNnkwb3VpeVpCNnVEV2MwTkV1TXVyZzB6U21JeXY2ZHMxUDBwbDZSclgwRGNicndZZUZTbHF2VWw1QQ?oc=5",
+   "date": "2026-12-02T12:12:10+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
    "titre": "Israël : Eisenkot tente de rallier les ultra-orthodoxes avant d'annoncer un gouvernement - tv5monde",
    "resume": "Israël : Eisenkot tente de rallier les ultra-orthodoxes avant d'annoncer un gouvernement tv5monde",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU09ycEtPOXE5U0VsUmlOR2JkM2F0T1dZRThfSkRreDNQVjlXMThIWjlGS2s1Vl9pX0xFWmdvTGl0cTJ0LUtWMmpVdF9CLTQ5NThObHg1cjNwZ29jMThSTU5IOFM1RjdrWFRhNDkyek9GUEJGR19ISUdSM2dQbmQ0T0VxQ25EeHh4VWdCazFONlprZm9nNFVmMVMtOUhmS0J4VGVvclM2SzFHYXRfZW9lckZBV1ltbkFUb2dvV0RqYXkwYWwzdk5TWDFudnVuamY0UHRjT0NIZHloOFhu?oc=5",
-   "date": "2026-12-02T08:40:00+00:00"
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTVFlTkZwY3BtOUprcXU3eGI0VkpoWGpXaXRoUEUxTmg2a2k0d1NBN3pCSFBzMUhzMzlZOVBYMVNpSXBOYWZ5bHRXUFFYdlBFMll6VVQwN3pVcEgzV1dyeHFua0xCZ0UtalNmX2FROGgyaHp5THkwbkNGRTJaZDZSaDM5N1I2NG9ubl93bVBidGp0eFgxa3FVZmlJVm9NbUpQcE9vaTBxMExfdnpENUp0N0hxTW1SckFKYk9paHNic2t3ZzBtQ0hlRlMzdnEtTl9nR1lfaFNNTQ?oc=5",
+   "date": "2026-12-02T09:38:27+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "Eurovision 2027 : l’ONG Amnesty International appelle à exclure Israël du concours et dénonce une « politique du deux poids, deux mesures - Programme TV Ouest-France",
+   "resume": "Eurovision 2027 : l’ONG Amnesty International appelle à exclure Israël du concours et dénonce une « politique du deux poids, deux mesures Programme TV Ouest-France",
+   "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOdURvYnZSdTBYTmtlNDFzamI1UnJoTkd0MFB1cGZCRjFKVE9LclFOazgwX1ZhVFRnZ201cTNzUFA2LWdETmxEZ2VUUktXcnJGX2h0SFFHN182VXhaNWV1NUx6LXBMTE9Wcml4OGl6OHBQVmlSOFdKMlU1Y01GQXZ0ekx1VW9adTdybTQzWEZLZG1rU1hnd28yOEp3bV9SMnVBeXV2TEh3R0hXbHk5a2prckRsVVU2YmN5TUxsX1lhVFRqa2RFNEZfVWozaHNxS1BmSFRHWXpCVm8wY2x1LVB3NkZlM2lKSm9PU3ZGYW05RURzT0VnR3N1LXdlSTJwVVR2cTBZcjBJOFo3ZVF2Rjh5bGFPWC1ibVF5MzZlbkpLTW1JeTBkWFZBblotNWJvcjFCOHMwS3VLb014eklnRkxvdjU1OHFlYmJEWndtSFRBTGFBY2tidGdheg?oc=5",
+   "date": "2026-12-02T14:31:21+00:00"
   },
   {
    "media": "AFP",
@@ -2705,10 +2831,46 @@
    "media": "AFP",
    "pays": "International",
    "langue": "fr",
-   "titre": "Kim poursuit son séjour en Chine, fort du \"soutien indéfectible\" de Pékin - tv5monde",
-   "resume": "Kim poursuit son séjour en Chine, fort du \"soutien indéfectible\" de Pékin tv5monde",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSFlGNWQzS3A3X2N4YkhHdWthOTVzWjlfNDhNM3VHUW1FNjRMeFVtVlJDaUFGNXFTajRjTm5rNWNQNFoyMEVqaVUwem5PY3VrQWtlRVdVd2s3MW0zdUpfaUdSWWFzeU12MVVYU1V2Y1JiMmFjMkhlUXBzbm9yQURSVFR5QzFUUWFFUDhHRXlpdWd3R3VDMHdSbWVlazhsakFjZVJrNnFpc2R2UEFvZmpDRllYeXdIME9QM1lmU2dOSGxPV2s?oc=5",
-   "date": "2026-12-02T03:11:39+00:00"
+   "titre": "La Papouasie-Nouvelle-Guinée rejette l'indépendance de l'île de Bougainville - Courrier international",
+   "resume": "La Papouasie-Nouvelle-Guinée rejette l'indépendance de l'île de Bougainville Courrier international",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORzNfMElGdHF6dUxZdmhReFF0LUpEcVZsYzIydGE0aUg5ZnFFQnE3d1c1a01NXzdpQ29wOHF0SVV4QTducTJxZEp2S2NuRks0UDhsVW91YUQ3VnhMRTNfWjZZUnVBRzFUMmdFSjV1YVZhVnhBVVJSb1pnTlNqRkY5UnAxZHQzeDloMmhZWUIzTUhNTHk4QWJFVHF0TTNCT2RCTEZVOThLXzVCS0VCaks3aWJ1S1dlaTc1UFoyNGVUQk9HbzFtQll4TllOVUlFYVNzTW9fYXhxSS0zbF9saTZud0tGZndlS0p2NjBB?oc=5",
+   "date": "2026-12-02T05:58:00+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "Reed Brody: «Sauver la CPI en faisant des concessions aux États-Unis, ce serait la dénaturer» - RFI",
+   "resume": "Reed Brody: «Sauver la CPI en faisant des concessions aux États-Unis, ce serait la dénaturer» RFI",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNcDNoRUktb2N2ZmNuTWdUT1FsQzdhckRCZFVaVThQbERkU2w1bjdVcE1CczFPaWQ1SFM2T3FTb1dLT0VtYkJ6TUNTeFJ3VmRXRWFUN09VVm5hMkd2M1l1elhxcVJ1T2JFY3dyZ0FyX0RXYjA5dFAyTnBVSnhra3VWNWtpY2hHWWFwSm9BZXNCRlFFbGhDNWpicmNnOHhLczAzem1zbDl0MmJvVER1TkhUWVRNVWJFQW9xcjRxRkRNWlg5YnUtQ3hsTjZqVWowRXRSUTl4VG9wZGJ5UlR4Y0ZRYm84akI5c0hfM0dkN2RpbTN6MEU4Q1dydWhqS2l4cFBTeDc1SQ?oc=5",
+   "date": "2026-12-02T07:33:29+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "Des victimes de viols sous soumission chimique appellent à l'action - Lequotidien",
+   "resume": "Des victimes de viols sous soumission chimique appellent à l'action Lequotidien",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVS1VYzJnOV84LV9TcU5tSElHc2QwZjdlMmFUSENYU1pvQzRTU3Y4SnZZeWRxVWtlMm9aRUI1UjBURjA4T2JRcFhyMjdVZ1FpVkZJWEk3NE8zeW5FZkhIV184ZWVjMXhjVk11aWxSSFV5THlXY0JwNjhiSmhCenppNjZHdlZublVyODJ4SE5MbkpSbDlINVBFZzhhcFM0SFBzdFBXLWJMZzdJUkE?oc=5",
+   "date": "2026-12-02T11:53:27+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "Des intelligences artificielles trop puissantes - Lequotidien",
+   "resume": "Des intelligences artificielles trop puissantes Lequotidien",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOC0tMjZabFp4X050TVlFbl9zQkZmWWZVaGx1ZDZ0MkNib0xCTjc5dW9CeFpoMTRvRE5Rb3hRWEx3YTRQeHJvb2tUVzhSbzhiNnc2R1Znejd3RDhxeGo1ekZseEx0bVZ5a1JGUGZMLUtFYW8xTDZzZFVjcGJ4Y0NMdXNLM3ZFTDcyd0Q2VUY2ZTVEdw?oc=5",
+   "date": "2026-12-02T10:45:41+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "Un record de température mondial en novembre - Lequotidien",
+   "resume": "Un record de température mondial en novembre Lequotidien",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeTMya3Z3WUg0Q09BWkRWUEgtc1NiVE1la25kUWZfWTdEVHVJN1Q3THlad0pCYXRXRkNqa1VianU0SGplcG5rOFJRdVZHcFExRHJ1SXZ3U19aUkZLTmVyMnpPQVF6QzVrTkNLeXJ3Wk5mcF90YTFjbDNMN0FUYnJ0cEhGYk83ejUwaGstOUNn?oc=5",
+   "date": "2026-12-02T15:26:22+00:00"
   },
   {
    "media": "AFP",
@@ -2718,6 +2880,51 @@
    "resume": "[IMAGES] À Cuba, un butin inespéré après le naufrage d’un porte-conteneurs TVA Nouvelles",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYWoya0V6b3c0cTluaUZYUWZfaUVhSU1sMWlNNUdzUUI3Wm9peUFaaWJZeGlNTVBjN2dOdFVxNVJqYlFVTDJTWm9WMUlwUTRqTjZVUVc1R19xYnRaeEt3N0RWeXVUaW9BaUVtbC1lUVVuTmRvVlI4cmtsQ3BFMHhLLUtLcm54d3Q4Q1o0Q1I3T2JzSGJ6eHhJY040NzFCd1lQOWFIXzY3NmxvM0cxVmc?oc=5",
    "date": "2026-12-02T22:12:00+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "Des prisonniers politiques bientôt libérés - Lequotidien",
+   "resume": "Des prisonniers politiques bientôt libérés Lequotidien",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ1VDbFoyYkZ2eEU0aC1VaVlKMEFscmNTajdUWlVGYmxqTTA0bkpoX0x1a2tINzNKcXVrWFE2M3RNWW1rVEdweGdfWTd0b2RJQVZpUU55NGswQU1Pb3FZbk1NVUZqbHBBWVotaEx4Umd4Vzh4SWxXMEpNQkpjTTVaY2pzNXlWdUFYM05R?oc=5",
+   "date": "2026-12-02T10:51:39+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "Une arme chinoise dans l'espace - Lequotidien",
+   "resume": "Une arme chinoise dans l'espace Lequotidien",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10eDJ1R2RkZk1xemdrYWZWRkVOYmNsdlR2TXdPQUpWZVJqX1JDR2pwdHhkSnNKbHVVS1ROZjI2WmFycW1iemIyOElUU0tsME1NcE4taDg5VlNNNWJLM3dpcGJKTzZYcnV4T2VWQ1VuVFRqX2luLWEwOWtzdw?oc=5",
+   "date": "2026-12-02T10:57:16+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "Erdogan en colère contre la Belgique - Lequotidien",
+   "resume": "Erdogan en colère contre la Belgique Lequotidien",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTnl1UE1rQ1JXaHhGSUFZQU4tTWY3RmdCWUxhMGFrNlJKVGRKc0R4dllkQS1heExQMzBpLWJvTmhqMWs4ZEZQVngtVmhmLUFzWUlacGZyVUVNQXVnRWtfOFdXbDBDLWlvTHVmSmNUUy1BR29OaGdWQ0lxYjlONmNteXdDdw?oc=5",
+   "date": "2026-12-02T15:40:21+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "La Chine teste une nouvelle arme dans l'espace... Les USA s'inquiètent - Mosaique FM",
+   "resume": "La Chine teste une nouvelle arme dans l'espace... Les USA s'inquiètent Mosaique FM",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeDA1b2x6d3NEbGljd2lFNnlEQjZRQ3RQR1kzU2psWDFDOUFsXzc1T2xKWDltWDM2X2x1Rlp6Vy14cWpvblRLQWs0XzUzRnJOWU5zRUlJTFVGWkxDVEpaRlVoNHpJdWpENEIwRmVvRkJlbEhMQjB1WDZBZVBHMklkMy16NU1vdjlkaWhjVnY2aDNzazQ3SkpTSWE4REJBd25PcUdCTUhtbEh2c19nVnZhMFc2ZnBWdmM1QTdGVGd4RHdwazJKcXdQOWNncEE?oc=5",
+   "date": "2026-12-02T11:32:00+00:00"
+  },
+  {
+   "media": "AFP",
+   "pays": "International",
+   "langue": "fr",
+   "titre": "Soudan du Sud: 20 tués dans des affrontements intercommunautaires - Afrique - International - Ahraminfo",
+   "resume": "Soudan du Sud: 20 tués dans des affrontements intercommunautaires - Afrique - International Ahraminfo",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44VUFHejBfUjUxQTNYbW40Ukh1ZjFfOWgzd2ktUG0tUl9SQ2VzSjRHR2pRbHZsU19oVmxIb1dDcW1uM3BReFptTkpSTU1XQUxDeHV4VGpB?oc=5",
+   "date": "2026-12-02T19:07:43+00:00"
   },
   {
    "media": "BBC",
@@ -2780,7 +2987,7 @@
    "titre": "Trump condemns decision to strip John Wayne's name from California airport",
    "resume": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
    "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-02T17:59:24+00:00"
+   "date": "2026-12-03T03:46:06+00:00"
   },
   {
    "media": "BBC",
@@ -2975,15 +3182,6 @@
    "media": "BBC",
    "pays": "Royaume-Uni",
    "langue": "en",
-   "titre": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
-   "resume": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
-   "url": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-03T00:01:33+00:00"
-  },
-  {
-   "media": "BBC",
-   "pays": "Royaume-Uni",
-   "langue": "en",
    "titre": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
    "resume": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.",
    "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
@@ -2993,19 +3191,28 @@
    "media": "BBC",
    "pays": "Royaume-Uni",
    "langue": "en",
-   "titre": "Decision on Rosebank oil field likely to be pushed into next year",
-   "resume": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
-   "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-02T22:37:03+00:00"
+   "titre": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+   "resume": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+   "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03T00:31:07+00:00"
   },
   {
    "media": "BBC",
    "pays": "Royaume-Uni",
    "langue": "en",
-   "titre": "Open second bank account in case of cyber shutdown, Britons told",
-   "resume": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
-   "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-02T14:48:03+00:00"
+   "titre": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+   "resume": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
+   "url": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03T00:01:33+00:00"
+  },
+  {
+   "media": "BBC",
+   "pays": "Royaume-Uni",
+   "langue": "en",
+   "titre": "Decision on Rosebank oil field likely to be pushed into next year",
+   "resume": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
+   "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T22:37:03+00:00"
   },
   {
    "media": "BBC",
@@ -3024,6 +3231,15 @@
    "resume": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
    "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-02T22:00:36+00:00"
+  },
+  {
+   "media": "BBC",
+   "pays": "Royaume-Uni",
+   "langue": "en",
+   "titre": "Open second bank account in case of cyber shutdown, Britons told",
+   "resume": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
+   "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T14:48:03+00:00"
   },
   {
    "media": "BBC",
@@ -3191,6 +3407,24 @@
    "media": "The Guardian",
    "pays": "Royaume-Uni",
    "langue": "en",
+   "titre": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+   "resume": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama platforms after the state broadcasting regulator issued measures intended to reduce “vulgar” and “homogeneous” content. M",
+   "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+   "date": "2026-12-03T03:00:38+00:00"
+  },
+  {
+   "media": "The Guardian",
+   "pays": "Royaume-Uni",
+   "langue": "en",
+   "titre": "At least 17 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+   "resume": "Unrest follows demonstrations in several cities marking the region’s 1961 declaration of independence Violence swept across Indonesia’s Papua region on Wednesday, with angry mobs burning homes, shops and vehicles and killing at least 17 people amid heightened tensions surrounding the anniversary of Papua’s independence declaration , police said. Unidentified attackers set fire to buildings and veh",
+   "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+   "date": "2026-12-03T02:48:06+00:00"
+  },
+  {
+   "media": "The Guardian",
+   "pays": "Royaume-Uni",
+   "langue": "en",
    "titre": "A hedgehog in NZ scampered a record-breaking 4km in one night ... and that’s a big worry",
    "resume": "Female adult hedgehog named HH7 covered a huge distance, but scientist fear its sizeable range puts threatened native species in peril On a spring night in New Zealand’s north, a hedgehog set out on a mammoth journey in search of food, snuffling across farmland and picking its way through hedges until it reached a sweep of grassy dunes along the eastern coast. Its incredible four-kilometre (2.5-mi",
    "url": "https://www.theguardian.com/environment/2026/dec/03/this-nz-hedgehog-scampered-a-record-breaking-4km-in-one-night-and-thats-a-big-worry",
@@ -3218,10 +3452,19 @@
    "media": "The Guardian",
    "pays": "Royaume-Uni",
    "langue": "en",
+   "titre": "Jess Wilson rewards loyal MPs and former Liberal leaders as she reveals new cabinet",
+   "resume": "Former opposition leader John Pesutto to become lower house speaker as new Victorian premier says he will bring ‘gravitas’ to role Get our daily political email , free app or daily news podcast The Victorian premier, Jess Wilson, has announced her cabinet after the Coalition’s historic victory at the Victorian election, rewarding loyal MPs and elevating three former Liberal leaders. Wilson unveile",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/03/jess-wilson-rewards-loyal-mps-and-former-liberal-leaders-as-she-reveals-new-cabinet-ntwnfb",
+   "date": "2026-12-03T03:38:40+00:00"
+  },
+  {
+   "media": "The Guardian",
+   "pays": "Royaume-Uni",
+   "langue": "en",
    "titre": "Albanese government approves largest coalmine expansion in NSW history",
-   "resume": "Hunter Valley Operations project, which will create more than 800m tonnes of climate pollution, will continue until 2045 Get our daily political email , free app or daily news podcast The Albanese government has approved the largest coalmine expansion in New South Wales history, allowing mining to continue until 2045 at a Hunter Valley project that would create more than 800m tonnes of climate pol",
+   "resume": "Hunter Valley Operations project, which will create more than 800m tonnes of climate pollution, will continue until 2045 Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The Albanese government has approved the largest coalmine expansion in New South Wales history, allowing mining to continue until 2045 at a Hunter Valley project that would create more than 8",
    "url": "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history",
-   "date": "2026-12-03T01:24:16+00:00"
+   "date": "2026-12-03T02:29:51+00:00"
   },
   {
    "media": "The Guardian",
@@ -3249,15 +3492,6 @@
    "resume": "Just six people have received the Victoria Cross for Australia since the award was created in 1991 Get our breaking news email , free app or daily news podcast David Hore has been named the latest recipient of the Victoria Cross, Australia’s highest military honour, for “the most conspicuous acts of gallantry in action in Afghanistan” in 2010, when he helped a fellow soldier during an enemy ambush",
    "url": "https://www.theguardian.com/australia-news/2026/dec/03/david-hore-awarded-victoria-cross-afghanistan-soldier",
    "date": "2026-12-03T00:36:28+00:00"
-  },
-  {
-   "media": "The Guardian",
-   "pays": "Royaume-Uni",
-   "langue": "en",
-   "titre": "Bluebottle forecasting app takes the sting out of trips to the beach",
-   "resume": "Many Australian beachgoers have felt the pain inflicted by the iridescent blue siphonophore. A new tool is helping swimmers avoid the scourge Get our breaking news email , free app or daily news podcast Beachgoers have long been able to monitor conditions at their favoured splashing grounds. Water quality, wind speed, swell: there’s an app for that. Now, researchers have built another platform to ",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/03/bluebottle-watch-app-helping-swimmers-jellyfish-stingers",
-   "date": "2026-12-02T19:18:29+00:00"
   },
   {
    "media": "The Guardian",
@@ -3398,6 +3632,24 @@
    "media": "The Guardian",
    "pays": "Royaume-Uni",
    "langue": "en",
+   "titre": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – as it happened",
+   "resume": "This live blog is now closed. US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony Sign up for the Breaking News US email Howard Lutnick, the US commerce secretary, has agreed to sit before lawmakers on the Senate banking committee, after he pulled out of an appearance before the panel set for 10 December. A White House officialsaid that Lutnick “will agree",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
+   "date": "2026-12-03T02:59:55+00:00"
+  },
+  {
+   "media": "The Guardian",
+   "pays": "Royaume-Uni",
+   "langue": "en",
+   "titre": "Trump posthumously pardons boxing legend Joe Louis over tax debt",
+   "resume": "President hails world heavyweight champion and ‘great American’ who was forced back into ring to pay IRS debt Donald Trump issued a posthumous pardon to American boxing legend Joe Louis on Wednesday over tax issues that haunted the later years of the iconic heavyweight fighter’s career. Louis, who died in 1981 at age 66, finished with a record of 66-3 with 52 knockout triumphs and was among the fi",
+   "url": "https://www.theguardian.com/sport/2026/dec/02/trump-pardons-joe-louis",
+   "date": "2026-12-03T02:57:29+00:00"
+  },
+  {
+   "media": "The Guardian",
+   "pays": "Royaume-Uni",
+   "langue": "en",
    "titre": "Adrienne Kennedy, influential US playwright, dies aged 95",
    "resume": "Writer of celebrated plays Funnyhouse of a Negro and Ohio State Murders made her Broadway debut in her nineties Adrienne Kennedy, the Obie-winning US playwright whose experimental, surreal productions reckoned with racism, trauma and identity in America, has died aged 95. Kennedy died on Friday in hospital in Virginia, her son Adam confirmed to the New York Times. Continue reading...",
    "url": "https://www.theguardian.com/stage/2026/dec/03/adrienne-kennedy-influential-us-playwright-dies-aged-95",
@@ -3425,24 +3677,6 @@
    "media": "The Guardian",
    "pays": "Royaume-Uni",
    "langue": "en",
-   "titre": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – live",
-   "resume": "Todd Blanche tells Fox News Nvidia not investigated for illegal sale of chips; Jensen Huang will publicly testify about his affair with an alleged Chinese spy Sign up for the Breaking News US email Howard Lutnick, the US commerce secretary, has agreed to sit before lawmakers on the Senate banking committee, after he pulled out of an appearance before the panel set for 10 December. A White House of",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
-   "date": "2026-12-03T01:26:20+00:00"
-  },
-  {
-   "media": "The Guardian",
-   "pays": "Royaume-Uni",
-   "langue": "en",
-   "titre": "Watchdog finds ICE training ‘ineffective’ after sharp cuts for hiring spree",
-   "resume": "Inspector general for homeland security says officers got up to 45% less in-person basic training before deploying The Department of Homeland Security moved too quickly to hire and train deportation officers after Donald Trump returned to the White House last year, jettisoning longtime training safeguards to achieve expansion targets, according to an internal watchdog report released Wednesday. Th",
-   "url": "https://www.theguardian.com/us-news/2026/dec/02/ice-watchdog-training-hiring",
-   "date": "2026-12-03T00:49:03+00:00"
-  },
-  {
-   "media": "The Guardian",
-   "pays": "Royaume-Uni",
-   "langue": "en",
    "titre": "Anthony Albanese’s reading list: which six books should the PM be reading this summer?",
    "resume": "At the end of each year, the Grattan Institute compiles a list of must-reads for the prime minister. Here are the titles it recommends in 2026 For the summer holidays, many of us – the prime minister included – will be looking for some good reads to help us make sense of the world we are living in, and there is no doubt we are living through turbulent times. This year’s list invites readers to tak",
    "url": "https://www.theguardian.com/books/ng-interactive/2026/dec/03/anthony-albanese-summer-reading-list-ntwnfb",
@@ -3465,6 +3699,24 @@
    "resume": "A slower economy with higher unemployment will only lead to more pain for no gain Get our breaking news email , free app or daily news podcast The September quarter GDP figures released on Wednesday showed the Australian economy barely grew as households cut back on non-essential spending. And yet at the end of September the Reserve Bank caused more pain and hiked interest rates. The figures sugge",
    "url": "https://www.theguardian.com/business/grogonomics/2026/dec/03/australia-is-not-in-a-recession-but-there-truly-is-no-reason-to-wish-for-things-to-be-any-worse",
    "date": "2026-12-02T14:00:36+00:00"
+  },
+  {
+   "media": "Deutsche Welle",
+   "pays": "Allemagne",
+   "langue": "en",
+   "titre": "Scientists alarmed as world crosses 2°C temperature line in November years ahead of schedule",
+   "resume": "November broke temperature records, with scientists warning that the world is approaching dangerous levels of global warming much sooner than expected.",
+   "url": "https://www.dw.com/en/scientists-alarmed-as-world-crosses-2°c-temperature-line-in-november-years-ahead-of-schedule/a-80124562?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-03T03:20:00+00:00"
+  },
+  {
+   "media": "Deutsche Welle",
+   "pays": "Allemagne",
+   "langue": "en",
+   "titre": "Trump administration proposes new school meal rules and a research definition of ultraprocessed foods",
+   "resume": "Deep frying and artificial sweeteners would be off the menu in US school cafeterias under proposed federal rules. A separate proposal would define ultraprocessed foods for researchers using ingredient lists.",
+   "url": "https://www.dw.com/en/trump-administration-proposes-new-school-meal-rules-and-a-research-definition-of-ultraprocessed-foods/a-80124561?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-03T02:55:00+00:00"
   },
   {
    "media": "Deutsche Welle",
@@ -3632,24 +3884,6 @@
    "media": "Deutsche Welle",
    "pays": "Allemagne",
    "langue": "en",
-   "titre": "UAE pulls out of Sudan 'Quad' mediation group",
-   "resume": "Abu Dhabi said its vision for an \"immediate\" and unconditional ceasefire did not have consensus within the group and it would no longer be party to talks regarding Sudan.",
-   "url": "https://www.dw.com/en/uae-pulls-out-of-sudan-quad-mediation-group/a-80115079?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-02T10:39:00+00:00"
-  },
-  {
-   "media": "Deutsche Welle",
-   "pays": "Allemagne",
-   "langue": "en",
-   "titre": "North Korea's Kim Jong Un seeks stronger strategic ties with China",
-   "resume": "Kim's rare state visit to Beijing highlights North Korea's focus on its most important ally and comes amid speculations of backchannel diplomacy with the US.",
-   "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-seeks-stronger-strategic-ties-with-china/a-80113986?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-02T09:53:00+00:00"
-  },
-  {
-   "media": "Deutsche Welle",
-   "pays": "Allemagne",
-   "langue": "en",
    "titre": "Azerbaijan between Ukraine and Russia: a risky balancing act?",
    "resume": "Azerbaijan is expanding cooperation with Kyiv while maintaining close ties with Moscow. The partnership offers Baku a new market and military expertise but also raises questions about Russia's response.",
    "url": "https://www.dw.com/en/azerbaijan-between-ukraine-and-russia-a-risky-balancing-act/a-80106056?maca=en-rss-en-all-1573-rdf",
@@ -3674,13 +3908,13 @@
    "date": "2026-12-02T00:26:00+00:00"
   },
   {
-   "media": "Deutsche Welle",
+   "media": "Süddeutsche Zeitung",
    "pays": "Allemagne",
-   "langue": "en",
-   "titre": "Germany: Ford to end Cologne vehicle production",
-   "resume": "About 2,300 jobs in the German city of Cologne would be impacted by the decision. The move is the latest setback for Germany's beleaguered auto sector.",
-   "url": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-01T20:44:00+00:00"
+   "langue": "de",
+   "titre": "Newsblog zu den Landtagswahlen: Merkel warnt vor Wahl Siegmunds zum Ministerpräsidenten",
+   "resume": "Die ehemalige Bundeskanzlerin möchte nicht, dass jemand bei der Wahl des AfD-Politikers zum Handlager wird – schon gar nicht aus ihrer Partei, der CDU.",
+   "url": "https://www.sueddeutsche.de/politik/landtagswahlen-deutschland-sachsen-anhalt-bsw-afd-wagenknecht-chrupalla-merkel-li.3590083",
+   "date": "2026-12-03T02:58:56+00:00"
   },
   {
    "media": "Süddeutsche Zeitung",
@@ -3809,15 +4043,6 @@
    "date": "2026-12-02T13:56:39+00:00"
   },
   {
-   "media": "Süddeutsche Zeitung",
-   "pays": "Allemagne",
-   "langue": "de",
-   "titre": "Ukraine-Krieg: Die Nato fürchtet, dass sie Russland nicht mehr abschrecken kann",
-   "resume": "Moskaus Aktionen gegen europäische Länder werden immer gefährlicher. In der Allianz aber gibt es unterschiedliche Meinungen dazu, wie man sich verteidigen soll.",
-   "url": "https://www.sueddeutsche.de/politik/nato-russland-ukraine-krieg-abschreckung-artikel-5-li.3589568",
-   "date": "2026-12-02T13:43:03+00:00"
-  },
-  {
    "media": "El País",
    "pays": "Espagne",
    "langue": "es",
@@ -3906,6 +4131,33 @@
    "resume": "Robert Ménard, cofundador de Reporteros sin Fronteras y hoy una de las figuras más mediáticas de la ultraderecha, vetó la unión al considerar que la boda estaba amañada. Ha recibido el apoyo de los candidatos a la presidencia Bruno Retailleau y David Lisnard",
    "url": "https://elpais.com/internacional/2026-12-02/la-justicia-francesa-condena-a-un-ano-de-inhabilitacion-a-un-alcalde-por-negarse-a-casar-a-un-argelino-en-situacion-irregular.html",
    "date": "2026-12-02T09:28:53+00:00"
+  },
+  {
+   "media": "Le Temps",
+   "pays": "Suisse",
+   "langue": "fr",
+   "titre": "Nouvelle révélation embarrassante: Alice Huang a demandé à Jensen Huang de l'embaucher chez Nvidia",
+   "resume": "Le député démocrate Gregory Meeks a indiqué que la femme d'affaires chinoise Alice Huang avait demandé à son puissant amant un poste de chargé de relations avec le gouvernement en Chine. L'intéressé ne l'a pas mentionné lors de sa première audition au Congrès Nouvelle révélation dans le scandale Nvidia. La femme d'affaires chinoise Alice Huang a demandé au patron de Nvidia Jensen Huang de l'embauc",
+   "url": "https://www.letemps.ch/economie/nouvelle-revelation-embarrassante-alice-huang-a-demande-a-jensen-huang-de-l-embaucher-chez-nvidia",
+   "date": "2026-12-03T05:04:12+01:00"
+  },
+  {
+   "media": "Le Temps",
+   "pays": "Suisse",
+   "langue": "fr",
+   "titre": "En direct, guerre contre l’Ukraine – Des frappes russes menées en pleine journée en Ukraine ont fait au moins 24 morts",
+   "resume": "Face aux frappes massives, le président Volodymyr Zelensky a dénoncé des «actes de terreur russes tout à fait délibérés», appelant une nouvelle fois les alliés occidentaux de l'Ukraine à lui fournir davantage de moyens pour faire face aux missiles. Notre suivi Retrouvez ici tous nos articles sur la guerre en Ukraine",
+   "url": "https://www.letemps.ch/monde/en-direct-guerre-contre-l-ukraine-des-frappes-russes-menees-en-pleine-journee-en-ukraine-ont-fait-au-moins-24-morts",
+   "date": "2026-12-03T04:46:30+01:00"
+  },
+  {
+   "media": "Le Temps",
+   "pays": "Suisse",
+   "langue": "fr",
+   "titre": "En direct, Moyen-Orient – Houthis et Saoudiens s'accusent de nouvelles frappes sur leurs capitales respectives",
+   "resume": "«La défense aérienne a intercepté et détruit un missile de croisière tiré par la milice terroriste houthie vers Riyad», a indiqué la coalition menée par l'Arabie saoudite, précisant que des «débris de l'interception» étaient tombés sur un immeuble de bureaux. La protection civile saoudienne a indiqué que «deux Saoudiens et deux résidents égyptiens» ont été blessés. Notre suivi (function(){function",
+   "url": "https://www.letemps.ch/monde/moyenorient/en-direct-moyen-orient-houthis-et-saoudiens-s-accusent-de-nouvelles-frappes-sur-leurs-capitales-respectives",
+   "date": "2026-12-03T04:33:29+01:00"
   },
   {
    "media": "Le Temps",
@@ -4068,33 +4320,6 @@
    "resume": "Seuls vingt jours avaient déjà franchi ce seuil symbolique dans l’histoire des relevés que les Accords de Paris voulaient éviter. L’ONU avait averti en septembre que contenir le réchauffement sous 1,5 °C était désormais hors de portée Les températures préindustrielles ont été dépassées de plus de 2 °C en novembre 2026, une première depuis le début des relevés, selon les données du programme europé",
    "url": "https://www.letemps.ch/sciences/environnement/en-novembre-2026-le-monde-a-franchi-pour-la-premiere-fois-la-barre-des-2-c-de-rechauffement-climatique",
    "date": "2026-12-02T16:20:03+01:00"
-  },
-  {
-   "media": "Le Temps",
-   "pays": "Suisse",
-   "langue": "fr",
-   "titre": "Un documentaire intime et engagé de la Genevoise Laura Cazador retrace le parcours de la révolutionnaire française Michèle Firk",
-   "resume": "La cinéaste genevoise Laura Cazador se penche de manière personnelle et intime, dans «Tricontinentale, lettre à ouvrir au cas où», sur le parcours de la combattante révolutionnaire française Michèle Firk dans les années 1960. Un moyen de questionner plus largement l’engagement politique et les déséquilibres géopolitiques Critique de cinéma pour la revue Positif , scénariste, assistante scripte et ",
-   "url": "https://www.letemps.ch/culture/ecrans/un-documentaire-intime-et-engage-de-la-genevoise-laura-cazador",
-   "date": "2026-12-02T15:31:38+01:00"
-  },
-  {
-   "media": "Le Temps",
-   "pays": "Suisse",
-   "langue": "fr",
-   "titre": "Michèle Gurtner reçoit l’Anneau Hans Reinhart 2026: l’audace et l’étrangeté récompensées",
-   "resume": "La plus haute distinction suisse des arts de la scène vient d’être attribuée à la comédienne romande la plus décalée. Un signe de reconnaissance au «pas de côté», ce trait helvétique qui fait recette à l’étranger Les programmations de Sélection Suisse en Avignon en témoignent. Depuis 2016, avec des artistes comme François Gremaud , Tiphanie Bovay-Klameth , Joëlle Fontannaz , le Collectif BPM ou Jo",
-   "url": "https://www.letemps.ch/culture/scenes/michele-gurtner-recoit-l-anneau-hans-reinhart-2026-l-audace-et-l-etrangete-recompensees",
-   "date": "2026-12-02T13:57:39+01:00"
-  },
-  {
-   "media": "Le Temps",
-   "pays": "Suisse",
-   "langue": "fr",
-   "titre": "Jensen Huang a admis le détournement de puces Nvidia vers la Chine",
-   "resume": "Le patron de Nvidia a admis sous serment mardi que des puces électroniques de sa société avaient bien été détournées vers la Chine, assurent des élus à l’issue de son audition marathon à huis clos au Congrès Le patron de Nvidia, Jensen Huang, a admis sous serment mardi que des puces électroniques de sa société avaient bien été détournées vers la Chine, ont assuré des élus à l’issue de son audition",
-   "url": "https://www.letemps.ch/cyber/jensen-huang-a-admis-le-detournement-de-puces-nvidia-vers-la-chine",
-   "date": "2026-12-02T13:49:19+01:00"
   },
   {
    "media": "RTBF",
@@ -4667,6 +4892,15 @@
    "media": "Radio-Canada",
    "pays": "Canada",
    "langue": "fr",
+   "titre": "La maîtresse chinoise du patron de Nvidia lui a demandé de l’embaucher",
+   "resume": "Jensen Huang a admis « que des puces Nvidia avaient été détournées vers la Chine ».",
+   "url": "https://ici.radio-canada.ca/article/info/2304586/poursuite-auditions-nvidia-congres-americain",
+   "date": "2026-12-03T03:26:51+00:00"
+  },
+  {
+   "media": "Radio-Canada",
+   "pays": "Canada",
+   "langue": "fr",
    "titre": "Liban : nouvelle manifestation de partisans du Hezbollah",
    "resume": "Les partisans du Hezbollah ont bloqué plusieurs axes routiers de la capitale avant que l’armée les rouvre.",
    "url": "https://ici.radio-canada.ca/article/info/2304615/liban-nouvelle-manifestation-partisans-hezbollah",
@@ -4689,15 +4923,6 @@
    "resume": "Une émission de caméra cachée a suscité la controverse au Danemark. Alle elsker Rasmus (« Tout le monde aime Rasmus ») suit l’humoriste Rasmus Wallbridge alors qu’il pense être en train de créer une parodie de film d’horreur. Il est en réalité au cœur d’une émission à son insu, où tout le monde est dans le coup, sauf lui. Rosalie Sinclair nous donne plus de détails.",
    "url": "https://ici.radio-canada.ca/videos/1-10824884/une-emission-camera-cachee-rappelant-truman-show-critiquee-au-danemark",
    "date": "2026-12-02T22:40:53+00:00"
-  },
-  {
-   "media": "Radio-Canada",
-   "pays": "Canada",
-   "langue": "fr",
-   "titre": "Le directeur juridique de Nvidia témoigne au Congrès après l’audition critiquée de Huang",
-   "resume": "Son témoigne se déroule à huis clos, comme celui de son patron, Jensen Huang, mardi.",
-   "url": "https://ici.radio-canada.ca/article/info/2304586/poursuite-auditions-nvidia-congres-americain",
-   "date": "2026-12-02T22:15:36+00:00"
   },
   {
    "media": "Radio-Canada",
@@ -4781,13 +5006,40 @@
    "date": "2026-12-01T22:15:12+00:00"
   },
   {
-   "media": "Radio-Canada",
-   "pays": "Canada",
-   "langue": "fr",
-   "titre": "Cisjordanie : tollé après des attaques de colons israéliens contre trois sites chrétiens",
-   "resume": "La communauté chrétienne palestinienne compte 45 000 fidèles en Cisjordanie et à Jérusalem-Est.",
-   "url": "https://ici.radio-canada.ca/article/info/2304324/cisjordanie-attaques-colons-israeliens-sites-chretiens",
-   "date": "2026-12-01T21:30:26+00:00"
+   "media": "Al Jazeera",
+   "pays": "Qatar",
+   "langue": "en",
+   "titre": "AI users as satisfied with life as general public, Anthropic study says",
+   "resume": "Claude users who engage with AI intentionally report greater wellbeing, study finds.",
+   "url": "https://www.aljazeera.com/economy/2026/12/3/ai-users-as-satisfied-with-life-as-general-public-anthropic-study-says?traffic_source=rss",
+   "date": "2026-12-03T03:50:29+00:00"
+  },
+  {
+   "media": "Al Jazeera",
+   "pays": "Qatar",
+   "langue": "en",
+   "titre": "Ressa recounts ‘hog tied’ drug-war victims at Duterte trial",
+   "resume": "Philippines journalist Maria Ressa has told the ICC that drug-war linked murders began when Duterte took office in 2016.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/ressa-recounts-hog-tied-drug-war-victims-at-duterte-trial?traffic_source=rss",
+   "date": "2026-12-03T03:31:53+00:00"
+  },
+  {
+   "media": "Al Jazeera",
+   "pays": "Qatar",
+   "langue": "en",
+   "titre": "Italy’s Salvini calls ‘Islamic hatred’ the country’s ‘number one problem’",
+   "resume": "The deputy prime minister attacks Islam as he rallies young League supporters ahead of next year's elections.",
+   "url": "https://www.aljazeera.com/news/2026/12/3/italys-salvini-calls-islamic-hatred-the-countrys-number-one-problem?traffic_source=rss",
+   "date": "2026-12-03T03:05:08+00:00"
+  },
+  {
+   "media": "Al Jazeera",
+   "pays": "Qatar",
+   "langue": "en",
+   "titre": "BBC launches independent review of its coverage of Israel and Palestine",
+   "resume": "Five-member panel to spend a year assessing the BBC's reporting for accuracy, fairness and context.",
+   "url": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine?traffic_source=rss",
+   "date": "2026-12-03T02:41:59+00:00"
   },
   {
    "media": "Al Jazeera",
@@ -4977,42 +5229,6 @@
    "resume": "UN Secretary-General Antonio Guterres says that progress in Gaza remains difficult amid Israeli resistance.",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_guterres-highlights-ongoing-obstacles-to-gaza-peace-021226?traffic_source=rss",
    "date": "2026-12-02T20:56:13+00:00"
-  },
-  {
-   "media": "Al Jazeera",
-   "pays": "Qatar",
-   "langue": "en",
-   "titre": "Jensen Huang jokes on stage as he surprises Nvidia conference",
-   "resume": "Nvidia CEO Jensen Huang made an unannounced appearance at the company’s developers conference in Washington DC.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jensen-huang-jokes-on-stage-as-he-surprises-nvidia-conference?traffic_source=rss",
-   "date": "2026-12-02T20:50:22+00:00"
-  },
-  {
-   "media": "Al Jazeera",
-   "pays": "Qatar",
-   "langue": "en",
-   "titre": "Rubio: Russia-Ukraine war could spread across the globe",
-   "resume": "US Secretary of State Marco Rubio warned that Russia’s war in Ukraine risks “metastasising” into NATO territory.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/rubio-russia-ukraine-war-could-spread-across-the-globe?traffic_source=rss",
-   "date": "2026-12-02T20:37:33+00:00"
-  },
-  {
-   "media": "Al Jazeera",
-   "pays": "Qatar",
-   "langue": "en",
-   "titre": "Suspected arson attacks gut two mosques in Texas",
-   "resume": "An official from one of the mosques estimated more than $1m in damage had been done.",
-   "url": "https://www.aljazeera.com/news/2026/12/2/suspected-arson-attacks-gut-two-mosques-in-texas?traffic_source=rss",
-   "date": "2026-12-02T20:25:21+00:00"
-  },
-  {
-   "media": "Al Jazeera",
-   "pays": "Qatar",
-   "langue": "en",
-   "titre": "Trump declares Syria eligible to receive US military aid",
-   "resume": "The move is the latest sign of improving US-Syria ties, nearly two years after the fall of Bashar al-Assad.",
-   "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance?traffic_source=rss",
-   "date": "2026-12-02T20:22:40+00:00"
   },
   {
    "media": "The Hindu",
@@ -5303,13 +5519,31 @@
    "date": "2026-12-02T04:23:04+05:30"
   },
   {
-   "media": "The Hindu",
-   "pays": "Inde",
+   "media": "South China Morning Post",
+   "pays": "Hong Kong",
    "langue": "en",
-   "titre": "U.S. not looking for agreement with Iran: Trump",
-   "resume": "The U.S. President said ‌that he was not seeking ​leadership change in Iran, but it would be fine ⁠if it happened",
-   "url": "https://www.thehindu.com/news/international/us-not-looking-for-agreement-with-iran-trump/article71766769.ece",
-   "date": "2026-12-02T02:09:46+05:30"
+   "titre": "Philippines’ Sara Duterte tipped to deliver ‘drag-me-to-hell’ speech at impeachment trial",
+   "resume": "Philippine Vice-President Sara Duterte-Carpio is set to testify on Friday in an impeachment trial that could determine her political fate and drastically alter power dynamics in the country. Analysts believe the 48-year-old daughter of former leader Rodrigo Duterte will use her testimony before a nationwide audience to attack President Ferdinand Marcos Jnr and political allies deemed to have aband",
+   "url": "https://www.scmp.com/week-asia/people/article/3376664/philippines-sara-duterte-tipped-deliver-drag-me-hell-speech-impeachment-trial",
+   "date": "2026-12-03T04:10:18+00:00"
+  },
+  {
+   "media": "South China Morning Post",
+   "pays": "Hong Kong",
+   "langue": "en",
+   "titre": "Archaeologists find China’s oldest iron scale body armour in Qin Shi Huang’s mausoleum",
+   "resume": "When archaeologists sifted through a tomb in the mausoleum of China’s first emperor – guarded in death by his famous terracotta warriors – they found a pile of iron scales on the ground from when the chamber ceiling collapsed. The 800 to 1,200 iron scales – weighing an estimated 10kg (22lbs) in total – were reconstructed into a protective corslet that is now believed to be the earliest complete pi",
+   "url": "https://www.scmp.com/news/china/science/article/3376530/archaeologists-find-chinas-oldest-iron-scale-body-armour-qin-shi-huangs-mausoleum",
+   "date": "2026-12-03T04:00:10+00:00"
+  },
+  {
+   "media": "South China Morning Post",
+   "pays": "Hong Kong",
+   "langue": "en",
+   "titre": "Female leaders’ shared vision for more inclusive future champions opportunity and competitiveness",
+   "resume": "How can leaders turn uncertainty into lasting opportunity? At the second Women Chief Executives (WCE) Summit, the answer pointed to investing in people, bringing diverse perspectives into decisions and applying innovation with purpose. Held in November, the summit drew over 450 guests – more than double the attendance of the inaugural gathering last year. Under the theme “Female Voices of Impact a",
+   "url": "https://www.scmp.com/native/news/hong-kong/topics/championing-female-leaders/article/3375861/female-leaders-shared-vision-more-inclusive-future-champions-opportunity-and-competitiveness",
+   "date": "2026-12-03T04:00:08+00:00"
   },
   {
    "media": "South China Morning Post",
@@ -5396,8 +5630,8 @@
    "media": "South China Morning Post",
    "pays": "Hong Kong",
    "langue": "en",
-   "titre": "Fort Hood gunman Nidal Hasan’s execution can proceed, US appeal court rules",
-   "resume": "A US federal appeal court on Wednesday again cleared the way for former Army major Nidal Hasan to die by firing squad over a deadly 2009 attack at Fort Hood, overturning a judge’s order that had blocked the US military’s first scheduled execution in decades. It was not clear if the military could still conduct the execution by Thursday as originally scheduled after the 10th Circuit Court of Appeal",
+   "titre": "US Army sets new date for firing squad execution of Fort Hood mass shooter",
+   "resume": "The US Army says it will execute former Major Nidal Hasan by firing squad on Saturday for a 2009 massacre at Fort Hood in Texas that left 13 people dead and about 30 wounded. The announcement Wednesday followed a series of seesawing court rulings about whether the execution could go forward as planned, or whether Hasan would be allowed to make further legal challenges. The death will be the US mil",
    "url": "https://www.scmp.com/news/world/united-states-canada/article/3376636/fort-hood-gunman-nidal-hasans-execution-can-proceed-us-appeal-court-rules",
    "date": "2026-12-02T23:01:15+00:00"
   },
@@ -5645,33 +5879,6 @@
    "date": "2026-12-02T11:00:18+00:00"
   },
   {
-   "media": "South China Morning Post",
-   "pays": "Hong Kong",
-   "langue": "en",
-   "titre": "Decades of trips but just 2 state visits: inside the Kim dynasty’s China diplomacy",
-   "resume": "Kim Jong-un arrived in Beijing on Tuesday for what is just the second state visit to neighbouring China by a North Korean leader in 44 years. A state visit involves the highest level of diplomatic protocol, usually with full ceremonial honours and a joint statement. In contrast, unofficial visits involve minimal protocol and there is usually a practical or personal agenda. For over seven decades s",
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3376515/decades-trips-just-2-state-visits-inside-kim-dynastys-china-diplomacy",
-   "date": "2026-12-02T11:00:14+00:00"
-  },
-  {
-   "media": "South China Morning Post",
-   "pays": "Hong Kong",
-   "langue": "en",
-   "titre": "US national Asian museum in Washington feasible, to cost at least US$324 million: report",
-   "resume": "Four years after the US Congress passed legislation to study the creation of a national Asian Pacific American museum, a congressional commission has concluded that the project is feasible but will require substantial public and private funding. The National Asian Pacific American Museum Commission is expected to release its report on Wednesday. It urges Congress to act “without delay” to establis",
-   "url": "https://www.scmp.com/news/us/society-culture/article/3376488/us-national-asian-museum-washington-feasible-cost-least-us324-million-report",
-   "date": "2026-12-02T11:00:12+00:00"
-  },
-  {
-   "media": "South China Morning Post",
-   "pays": "Hong Kong",
-   "langue": "en",
-   "titre": "Malaysia defends US$56m MySiren after alert system stays silent during flash floods",
-   "resume": "Malaysian authorities have clarified that MySiren is not fully operational yet after the 235 million ringgit (US$56 million) emergency disaster alert system was criticised for not warning of flash floods in parts of Selangor on Tuesday. Continuous rain from around 3pm triggered flash floods across several areas in Shah Alam and Klang, causing widespread disruption and displacing hundreds of reside",
-   "url": "https://www.scmp.com/week-asia/health-environment/article/3376599/malaysia-defends-us56m-mysiren-after-alert-system-stays-silent-during-flash-floods",
-   "date": "2026-12-02T10:36:16+00:00"
-  },
-  {
    "media": "Jeune Afrique",
    "pays": "Afrique",
    "langue": "fr",
@@ -5891,6 +6098,15 @@
    "media": "Clicanoo",
    "pays": "La Réunion",
    "langue": "fr",
+   "titre": "Météo : des nuages et quelques averses attendus ce jeudi",
+   "resume": "La journée de ce jeudi débutera sous un ciel partagé à La Réunion. Les entrées maritimes apporteront des nuages sur les côtes Est et Sud, avec quelques averses possibles dans le Sud Sauvage et sur les pentes du volcan. Dans les autres secteurs, les éclaircies devraient être plus généreuses en matinée. Au fil des heures, les nuages s'accrocheront progressivement aux reliefs, tandis que les plus hau",
+   "url": "https://www.clicanoo.re/article/meteo/2026/12/03/meteo-des-nuages-et-quelques-averses-attendus-ce-jeudi",
+   "date": "2026-12-03T03:25:20+04:00"
+  },
+  {
+   "media": "Clicanoo",
+   "pays": "La Réunion",
+   "langue": "fr",
    "titre": "Les associations LGBTQIA+ réunionnaises soutiennent Mélenchon, aux côtés de l'UFR et du Planning familial",
    "resume": "À quatre mois et demi du premier tour de l'élection présidentielle, le barrage se construit. Aux côtés de l'Union des femmes réunionnaises (UFR) et du Planning familial 974, des associations LGBTQIA+ ont appelé hier, à l'occasion de la Journée mondiale de lutte contre le sida, à faire barrage au Rassemblement national et à soutenir la candidature de Jean-Luc Mélenchon et de La France insoumise (LF",
    "url": "https://www.clicanoo.re/article/societe/2026/12/02/les-associations-lgbtqia-reunionnaises-soutiennent-melenchon-aux-cotes-de-lufr-et-du-planning-familial",
@@ -6023,24 +6239,6 @@
    "date": "2026-12-02T07:15:37+04:00"
   },
   {
-   "media": "Clicanoo",
-   "pays": "La Réunion",
-   "langue": "fr",
-   "titre": "Météo : des averses dans les hauts et une houle de Sud-Ouest ce mercredi",
-   "resume": "Après les épisodes pluvieux de ces derniers jours, une accalmie se dessine sur une partie de La Réunion. Au lever du jour, des pluies persistent dans le Sud, mais le reste de l’île bénéficie d’un temps plutôt sec, sous un ciel plus ou moins nuageux. En journée, les averses se concentrent principalement dans les hauts et dans la région du volcan. Elles pourraient également déborder sur le littoral ",
-   "url": "https://www.clicanoo.re/article/meteo/2026/12/02/meteo-des-averses-dans-les-hauts-et-une-houle-de-sud-ouest-ce-mercredi",
-   "date": "2026-12-02T02:08:47+04:00"
-  },
-  {
-   "media": "Clicanoo",
-   "pays": "La Réunion",
-   "langue": "fr",
-   "titre": "80 ans de départementalisation : La Réunion à l'épreuve de ses ambitions",
-   "resume": "Hier, mardi 1er décembre, s'est tenue au Palais de la Source, à Saint-Denis, la première journée du colloque consacré aux quatre-vingts ans de la départementalisation, organisé par l'Académie de l'île de La Réunion et le Conseil départemental. Les échanges ont porté aussi bien sur l'évolution des institutions que sur les mutations économiques de l'île, ses transformations sociales et ses perspecti",
-   "url": "https://www.clicanoo.re/article/politique/2026/12/02/80-ans-de-departementalisation-la-reunion-a-lepreuve-de-ses-ambitions",
-   "date": "2026-12-02T00:50:32+04:00"
-  },
-  {
    "media": "Defense News",
    "pays": "États-Unis",
    "langue": "en",
@@ -6066,15 +6264,6 @@
    "resume": "“We can’t afford to lose track of the target for more than five seconds, because after five seconds, even a single second, we don’t know if we’ll be able to find it again,” Marceau said.",
    "url": "https://www.defensenews.com/global/europe/2026/12/02/how-drones-and-hypersonic-missiles-are-shaping-naval-radar-design/",
    "date": "2026-12-02T11:10:14+00:00"
-  },
-  {
-   "media": "Defense News",
-   "pays": "États-Unis",
-   "langue": "en",
-   "titre": "New NATO Arctic force launches inaugural drills with Finnish troops",
-   "resume": "A new NATO force designed to move quickly from Sweden to defend Finland along its long border with Russia moved out recently for drills in Lapland to test cooperative abilities.",
-   "url": "https://www.defensenews.com/video/2026/12/01/new-nato-arctic-force-launches-inaugural-drills-with-finnish-troops/",
-   "date": "2026-12-01T22:02:13+00:00"
   }
  ]
 }
