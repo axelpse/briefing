@@ -1,276 +1,277 @@
 {
- "id": "g-pronom-nature",
- "titre": "Les natures 4/6 : le pronom",
- "accroche": "« Le ministre parle. IL annonce… » Le pronom évite de répéter un nom. Facile ? Oui, sauf quand il ressemble comme deux gouttes d'eau à un déterminant.",
- "regle": [
-  {
-   "titre": "📌 C'est quoi ?",
-   "texte": "Le PRONOM remplace un nom (ou un groupe de mots) déjà cité, pour éviter de le répéter.\n\n« Les ministres arrivent. ILS vont signer. » → ils = les ministres.\n\nLes plus courants : je, tu, il, elle, on, nous, vous, ils, elles, me, te, se, le, la, les, lui, leur, en, y, celui-ci, qui, que, dont…"
-  },
-  {
-   "titre": "🔍 Comment le reconnaître ?",
-   "texte": "Pose-toi la question : « il remplace qui ou quoi ? ». Si tu trouves un nom, c'est un pronom.\n\nEt regarde son voisin : un pronom se place souvent devant un VERBE (je LE vois, elle LEUR parle). Un déterminant se place devant un NOM (LE pays, LEUR pays)."
-  },
-  {
-   "titre": "💡 L'astuce",
-   "texte": "Les mots-jumeaux : le, la, les, leur.\n\nDevant un nom → déterminant : LA loi, LEURS armées.\n\nDevant un verbe → pronom : je LA vote, je LEUR parle.\n\n« Leur » pronom (devant un verbe) ne prend JAMAIS de s. « Leur » déterminant (devant un nom) prend un s si le nom est pluriel."
-  },
-  {
-   "titre": "⚠️ À quoi ça sert pour écrire ?",
-   "texte": "« Je LEUR ai dit » : jamais « leurs ». C'est l'une des fautes les plus fréquentes.\n\nEt pour l'accord avec avoir, tu verras bientôt que le pronom placé avant le verbe compte : « Ces lois, je LES ai VOTÉES. » Savoir repérer le pronom, c'est la clé."
-  }
- ],
- "exemples": [
-  {
-   "bon": "Les ministres arrivent. ILS vont signer.",
-   "pourquoi": "ils remplace les ministres : pronom."
-  },
-  {
-   "bon": "La loi a été votée, mais le Conseil LA censure.",
-   "pourquoi": "la est devant un verbe et remplace la loi : pronom."
-  },
-  {
-   "bon": "J'ai écrit aux élus et je LEUR ai demandé une réponse.",
-   "pourquoi": "leur devant un verbe : pronom, jamais de s."
-  }
- ],
- "exercices": [
-  {
-   "jour": 1,
-   "titre": "Qui remplace qui ?",
-   "items": [
+  "id": "g-pronom-nature",
+  "titre": "Les natures 4/6 : le pronom",
+  "accroche": "« Le ministre parle. IL annonce… » Le pronom évite de répéter un nom. Facile ? Oui, sauf quand il ressemble comme deux gouttes d'eau à un déterminant.",
+  "regle": [
     {
-     "consigne": "Quelle est la nature du mot en majuscules ?",
-     "phrase": "Les ministres arrivent. ILS vont signer l'accord.",
-     "choix": [
-      "Pronom",
-      "Déterminant"
-     ],
-     "reponse": 0,
-     "explication": "« ils » remplace les ministres : pronom."
+      "titre": "📌 C'est quoi ?",
+      "texte": "Le PRONOM remplace un nom (ou un groupe de mots) déjà cité, pour éviter de le répéter.\n\n« Les ministres arrivent. ILS vont signer. » → ils = les ministres.\n\nLes plus courants : je, tu, il, elle, on, nous, vous, ils, elles, me, te, se, le, la, les, lui, leur, en, y, celui-ci, qui, que, dont…"
     },
     {
-     "consigne": "Quelle est la nature du mot en majuscules ?",
-     "phrase": "La préfète visite l'hôpital. ELLE rencontre les soignants.",
-     "choix": [
-      "Pronom",
-      "Nom"
-     ],
-     "reponse": 0,
-     "explication": "« elle » remplace la préfète : pronom."
+      "titre": "🔍 Comment le reconnaître ?",
+      "texte": "Pose-toi la question : « il remplace qui ou quoi ? ». Si tu trouves un nom, c'est un pronom.\n\nEt regarde son voisin : un pronom se place souvent devant un VERBE (je LE vois, elle LEUR parle). Un déterminant se place devant un NOM (LE pays, LEUR pays)."
     },
     {
-     "consigne": "Quelle est la nature du mot en majuscules ?",
-     "phrase": "Le maire QUI a été élu prend ses fonctions.",
-     "choix": [
-      "Pronom",
-      "Déterminant"
-     ],
-     "reponse": 0,
-     "explication": "« qui » remplace « le maire » dans la suite : pronom (relatif)."
+      "titre": "💡 L'astuce",
+      "texte": "Les mots-jumeaux : le, la, les, leur.\n\nDevant un nom → déterminant : LA loi, LEURS armées.\n\nDevant un verbe → pronom : je LA vote, je LEUR parle.\n\n« Leur » pronom (devant un verbe) ne prend JAMAIS de s. « Leur » déterminant (devant un nom) prend un s si le nom est pluriel."
     },
     {
-     "consigne": "Quelle est la nature du mot en majuscules ?",
-     "phrase": "Les élus en parlent, NOUS en parlons aussi.",
-     "choix": [
-      "Pronom",
-      "Nom"
-     ],
-     "reponse": 0,
-     "explication": "« nous » est un pronom personnel."
-    },
-    {
-     "consigne": "Réfléchis.",
-     "phrase": "Dans « Le rapport est prêt, le ministre LE lira demain », que remplace « le » ?",
-     "choix": [
-      "Le rapport",
-      "Le ministre"
-     ],
-     "reponse": 0,
-     "explication": "On lira… le rapport : le pronom « le » remplace le rapport."
+      "titre": "⚠️ À quoi ça sert pour écrire ?",
+      "texte": "« Je LEUR ai dit » : jamais « leurs ». C'est l'une des fautes les plus fréquentes.\n\nEt pour l'accord avec avoir, tu verras bientôt que le pronom placé avant le verbe compte : « Ces lois, je LES ai VOTÉES. » Savoir repérer le pronom, c'est la clé."
     }
-   ]
-  },
-  {
-   "jour": 2,
-   "titre": "Le, la, les : pronom ou déterminant ?",
-   "items": [
+  ],
+  "exemples": [
     {
-     "consigne": "Quelle est la nature du mot en majuscules ?",
-     "phrase": "LA loi a été votée hier.",
-     "choix": [
-      "Pronom",
-      "Déterminant"
-     ],
-     "reponse": 1,
-     "explication": "« la » est devant le nom loi : déterminant."
+      "bon": "Les ministres arrivent. ILS vont signer.",
+      "pourquoi": "ils remplace les ministres : pronom."
     },
     {
-     "consigne": "Quelle est la nature du mot en majuscules ?",
-     "phrase": "La loi a été votée, mais le Conseil LA censure.",
-     "choix": [
-      "Pronom",
-      "Déterminant"
-     ],
-     "reponse": 0,
-     "explication": "« la » est devant le verbe censure : pronom."
+      "bon": "La loi a été votée, mais le Conseil LA censure.",
+      "pourquoi": "la est devant un verbe et remplace la loi : pronom."
     },
     {
-     "consigne": "Quelle est la nature du mot en majuscules ?",
-     "phrase": "Je LES ai rencontrés hier.",
-     "choix": [
-      "Pronom",
-      "Déterminant"
-     ],
-     "reponse": 0,
-     "explication": "« les » est devant le verbe : pronom."
-    },
-    {
-     "consigne": "Quelle est la nature du mot en majuscules ?",
-     "phrase": "LES députés ont voté.",
-     "choix": [
-      "Pronom",
-      "Déterminant"
-     ],
-     "reponse": 1,
-     "explication": "« les » est devant le nom députés : déterminant."
-    },
-    {
-     "consigne": "Quelle est la nature du mot en majuscules ?",
-     "phrase": "Je LE sais depuis hier.",
-     "choix": [
-      "Pronom",
-      "Déterminant"
-     ],
-     "reponse": 0,
-     "explication": "« le » est devant le verbe sais : pronom."
+      "bon": "J'ai écrit aux élus et je LEUR ai demandé une réponse.",
+      "pourquoi": "leur devant un verbe : pronom, jamais de s."
     }
-   ]
-  },
-  {
-   "jour": 3,
-   "titre": "Leur ou leurs ?",
-   "items": [
+  ],
+  "exercices": [
     {
-     "consigne": "Quelle est la nature du mot en majuscules ?",
-     "phrase": "J'ai écrit aux élus et je LEUR ai demandé une réponse.",
-     "choix": [
-      "Pronom",
-      "Déterminant"
-     ],
-     "reponse": 0,
-     "explication": "Devant le verbe : pronom, jamais de s."
+      "jour": 1,
+      "titre": "Qui remplace qui ?",
+      "items": [
+        {
+          "consigne": "Quelle est la nature du mot en majuscules ?",
+          "phrase": "Les ministres arrivent. ILS vont signer l'accord.",
+          "choix": [
+            "Pronom",
+            "Déterminant"
+          ],
+          "reponse": 0,
+          "explication": "« ils » remplace les ministres : pronom."
+        },
+        {
+          "consigne": "Quelle est la nature du mot en majuscules ?",
+          "phrase": "La préfète visite l'hôpital. ELLE rencontre les soignants.",
+          "choix": [
+            "Pronom",
+            "Nom"
+          ],
+          "reponse": 0,
+          "explication": "« elle » remplace la préfète : pronom."
+        },
+        {
+          "consigne": "Quelle est la nature du mot en majuscules ?",
+          "phrase": "Le maire QUI a été élu prend ses fonctions.",
+          "choix": [
+            "Pronom",
+            "Déterminant"
+          ],
+          "reponse": 0,
+          "explication": "« qui » remplace « le maire » dans la suite : pronom (relatif)."
+        },
+        {
+          "consigne": "Quelle est la nature du mot en majuscules ?",
+          "phrase": "Les élus en parlent, NOUS en parlons aussi.",
+          "choix": [
+            "Pronom",
+            "Nom"
+          ],
+          "reponse": 0,
+          "explication": "« nous » est un pronom personnel."
+        },
+        {
+          "consigne": "Réfléchis.",
+          "phrase": "Dans « Le rapport est prêt, le ministre LE lira demain », que remplace « le » ?",
+          "choix": [
+            "Le rapport",
+            "Le ministre"
+          ],
+          "reponse": 0,
+          "explication": "On lira… le rapport : le pronom « le » remplace le rapport."
+        }
+      ]
     },
     {
-     "consigne": "Quelle est la nature du mot en majuscules ?",
-     "phrase": "Les élus ont présenté LEURS propositions.",
-     "choix": [
-      "Pronom",
-      "Déterminant"
-     ],
-     "reponse": 1,
-     "explication": "Devant le nom propositions : déterminant, il s'accorde."
+      "jour": 2,
+      "titre": "Le, la, les : pronom ou déterminant ?",
+      "items": [
+        {
+          "consigne": "Quelle est la nature du mot en majuscules ?",
+          "phrase": "LA loi a été votée hier.",
+          "choix": [
+            "Pronom",
+            "Déterminant"
+          ],
+          "reponse": 1,
+          "explication": "« la » est devant le nom loi : déterminant."
+        },
+        {
+          "consigne": "Quelle est la nature du mot en majuscules ?",
+          "phrase": "La loi a été votée, mais le Conseil LA censure.",
+          "choix": [
+            "Pronom",
+            "Déterminant"
+          ],
+          "reponse": 0,
+          "explication": "« la » est devant le verbe censure : pronom."
+        },
+        {
+          "consigne": "Quelle est la nature du mot en majuscules ?",
+          "phrase": "Je LES ai rencontrés hier.",
+          "choix": [
+            "Pronom",
+            "Déterminant"
+          ],
+          "reponse": 0,
+          "explication": "« les » est devant le verbe : pronom."
+        },
+        {
+          "consigne": "Quelle est la nature du mot en majuscules ?",
+          "phrase": "LES députés ont voté.",
+          "choix": [
+            "Pronom",
+            "Déterminant"
+          ],
+          "reponse": 1,
+          "explication": "« les » est devant le nom députés : déterminant."
+        },
+        {
+          "consigne": "Quelle est la nature du mot en majuscules ?",
+          "phrase": "Je LE sais depuis hier.",
+          "choix": [
+            "Pronom",
+            "Déterminant"
+          ],
+          "reponse": 0,
+          "explication": "« le » est devant le verbe sais : pronom."
+        }
+      ]
     },
     {
-     "consigne": "Complète.",
-     "phrase": "Les pêcheurs attendent : on ___ a promis des aides.",
-     "choix": [
-      "leur",
-      "leurs"
-     ],
-     "reponse": 0,
-     "explication": "Devant le verbe « a promis » : pronom, toujours « leur »."
+      "jour": 3,
+      "titre": "Leur ou leurs ?",
+      "items": [
+        {
+          "consigne": "Quelle est la nature du mot en majuscules ?",
+          "phrase": "J'ai écrit aux élus et je LEUR ai demandé une réponse.",
+          "choix": [
+            "Pronom",
+            "Déterminant"
+          ],
+          "reponse": 0,
+          "explication": "Devant le verbe : pronom, jamais de s."
+        },
+        {
+          "consigne": "Quelle est la nature du mot en majuscules ?",
+          "phrase": "Les élus ont présenté LEURS propositions.",
+          "choix": [
+            "Pronom",
+            "Déterminant"
+          ],
+          "reponse": 1,
+          "explication": "Devant le nom propositions : déterminant, il s'accorde."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les pêcheurs attendent : on ___ a promis des aides.",
+          "choix": [
+            "leur",
+            "leurs"
+          ],
+          "reponse": 0,
+          "explication": "Devant le verbe « a promis » : pronom, toujours « leur »."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les pays défendent ___ intérêts.",
+          "choix": [
+            "leur",
+            "leurs"
+          ],
+          "reponse": 1,
+          "explication": "Devant le nom pluriel « intérêts » : déterminant pluriel, leurs."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Le ministre ___ parle chaque semaine.",
+          "choix": [
+            "leur",
+            "leurs"
+          ],
+          "reponse": 0,
+          "explication": "Devant le verbe parle : pronom, leur."
+        }
+      ]
     },
     {
-     "consigne": "Complète.",
-     "phrase": "Les pays défendent ___ intérêts.",
-     "choix": [
-      "leur",
-      "leurs"
-     ],
-     "reponse": 1,
-     "explication": "Devant le nom pluriel « intérêts » : déterminant pluriel, leurs."
-    },
-    {
-     "consigne": "Complète.",
-     "phrase": "Le ministre ___ parle chaque semaine.",
-     "choix": [
-      "leur",
-      "leurs"
-     ],
-     "reponse": 0,
-     "explication": "Devant le verbe parle : pronom, leur."
+      "jour": 4,
+      "titre": "Bilan",
+      "items": [
+        {
+          "consigne": "Quelle est la nature du mot en majuscules ?",
+          "phrase": "Les Comores et la France discutent. ELLES veulent un accord.",
+          "choix": [
+            "Pronom",
+            "Nom"
+          ],
+          "reponse": 0,
+          "explication": "« elles » remplace les Comores et la France : pronom."
+        },
+        {
+          "consigne": "Quelle est la nature du mot en majuscules ?",
+          "phrase": "CETTE réforme inquiète.",
+          "choix": [
+            "Pronom",
+            "Déterminant"
+          ],
+          "reponse": 1,
+          "explication": "« cette » devant le nom réforme : déterminant."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Il ne faut pas les oublier : on doit ___ rendre hommage.",
+          "choix": [
+            "leur",
+            "leurs"
+          ],
+          "reponse": 0,
+          "explication": "Devant le verbe rendre : pronom, leur."
+        },
+        {
+          "consigne": "Quelle est la nature du mot en majuscules ?",
+          "phrase": "Le texte, le Sénat L'a adopté.",
+          "choix": [
+            "Pronom",
+            "Déterminant"
+          ],
+          "reponse": 0,
+          "explication": "« l' » est devant le verbe (a adopté) et remplace le texte : pronom."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les syndicats attendent : le ministre ___ répondra demain.",
+          "choix": [
+            "leur",
+            "leurs"
+          ],
+          "reponse": 0,
+          "explication": "Devant le verbe répondra : pronom, toujours « leur »."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "jour": 4,
-   "titre": "Bilan",
-   "items": [
+  ],
+  "type": "grammaire",
+  "sources": [
     {
-     "consigne": "Quelle est la nature du mot en majuscules ?",
-     "phrase": "Les Comores et la France discutent. ELLES veulent un accord.",
-     "choix": [
-      "Pronom",
-      "Nom"
-     ],
-     "reponse": 0,
-     "explication": "« elles » remplace les Comores et la France : pronom."
+      "nom": "Le Robert",
+      "titre": "Guide de grammaire",
+      "url": "https://dictionnaire.lerobert.com/guide"
     },
     {
-     "consigne": "Quelle est la nature du mot en majuscules ?",
-     "phrase": "CETTE réforme inquiète.",
-     "choix": [
-      "Pronom",
-      "Déterminant"
-     ],
-     "reponse": 1,
-     "explication": "« cette » devant le nom réforme : déterminant."
-    },
-    {
-     "consigne": "Complète.",
-     "phrase": "Il ne faut pas les oublier : on doit ___ rendre hommage.",
-     "choix": [
-      "leur",
-      "leurs"
-     ],
-     "reponse": 0,
-     "explication": "Devant le verbe rendre : pronom, leur."
-    },
-    {
-     "consigne": "Quelle est la nature du mot en majuscules ?",
-     "phrase": "Le texte, le Sénat L'a adopté.",
-     "choix": [
-      "Pronom",
-      "Déterminant"
-     ],
-     "reponse": 0,
-     "explication": "« l' » est devant le verbe (a adopté) et remplace le texte : pronom."
-    },
-    {
-     "consigne": "Complète.",
-     "phrase": "Les syndicats attendent : le ministre ___ répondra demain.",
-     "choix": [
-      "leur",
-      "leurs"
-     ],
-     "reponse": 0,
-     "explication": "Devant le verbe répondra : pronom, toujours « leur »."
+      "nom": "Académie française",
+      "titre": "Dire, ne pas dire",
+      "url": "https://www.academie-francaise.fr/dire-ne-pas-dire"
     }
-   ]
-  }
- ],
- "type": "grammaire",
- "sources": [
-  {
-   "nom": "Le Robert",
-   "titre": "Guide de grammaire",
-   "url": "https://dictionnaire.lerobert.com/guide"
-  },
-  {
-   "nom": "Académie française",
-   "titre": "Dire, ne pas dire",
-   "url": "https://www.academie-francaise.fr/dire-ne-pas-dire"
-  }
- ]
+  ],
+  "debut": "2026-12-03"
 }

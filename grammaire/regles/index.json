@@ -1,6 +1,11 @@
 {
   "regles": [
     {
+      "id": "g-pronom-nature",
+      "titre": "Les natures 4/6 : le pronom",
+      "debut": "2026-12-03"
+    },
+    {
       "id": "g-adjectif-adverbe",
       "titre": "Les natures 3/6 : l'adjectif et l'adverbe",
       "debut": "2026-12-02"
