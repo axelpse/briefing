@@ -1,0 +1,145 @@
+{
+ "id": "mondialisation",
+ "titre": "La mondialisation en 5 minutes",
+ "temps_lecture": 5,
+ "accroche": "Ton téléphone a été conçu en Californie ou en Corée, assemblé en Chine ou en Inde, avec des métaux venus d'Afrique et des puces fabriquées à Taïwan. Il a traversé plusieurs océans avant d'arriver à Mayotte. Comment le monde est-il devenu à ce point interdépendant, et pourquoi ce mouvement semble-t-il aujourd'hui marquer le pas ?",
+ "sections": [
+  {
+   "titre": "🌐 C'est quoi, la mondialisation ?",
+   "texte": "La mondialisation, c'est l'intensification des échanges entre les pays : échanges de marchandises, de services, d'argent, de personnes et d'idées. Ce n'est pas un phénomène nouveau. Les routes de la soie reliaient déjà la Chine à la Méditerranée il y a deux mille ans, et les grandes découvertes du XVe siècle ont connecté l'Europe, l'Afrique et l'Amérique, pour le meilleur et pour le pire (traite négrière, colonisation).\n\nCe qui change depuis la fin du XXe siècle, c'est l'échelle et la vitesse. Selon la Banque mondiale, le commerce (exportations plus importations) représentait environ un quart de la production mondiale en 1970 ; il en représente aujourd'hui autour de 60 %. En 2024, selon la CNUCED, l'agence de l'ONU pour le commerce et le développement, le commerce mondial a atteint un record d'environ 33 000 milliards de dollars."
+  },
+  {
+   "titre": "📦 Les trois moteurs : la boîte, la puce et la règle",
+   "texte": "Premier moteur : le conteneur. En 1956, l'Américain Malcom McLean charge des boîtes métalliques standardisées sur un navire. Avant, on chargeait les sacs un par un, ce qui prenait des jours. Avec le conteneur, une grue remplit un navire en quelques heures, et le coût du transport s'effondre. Aujourd'hui, plus de 80 % des marchandises échangées dans le monde, en volume, voyagent par la mer.\n\nDeuxième moteur : l'informatique et Internet. Une entreprise peut piloter en temps réel une usine à l'autre bout du monde, et l'argent circule en une seconde d'une Bourse à l'autre.\n\nTroisième moteur : les règles. Après 1945, les pays occidentaux ont réduit peu à peu leurs droits de douane. En 1995 naît l'Organisation mondiale du commerce (OMC), qui fixe les règles et arbitre les conflits. En 2001, la Chine y entre et devient « l'atelier du monde ». Dans la leçon sur les acteurs, on a vu que les entreprises comptent autant que les États : les multinationales sont les grandes ordonnatrices de cette mondialisation."
+  },
+  {
+   "titre": "🔗 Les chaînes de valeur : qui fait quoi ?",
+   "texte": "Un produit n'est plus fabriqué dans un seul pays. Il est découpé en étapes, chacune réalisée là où elle coûte le moins ou là où se trouve le savoir-faire : c'est ce qu'on appelle une « chaîne de valeur mondiale ». La conception et la marque, qui rapportent le plus, restent souvent aux États-Unis ou en Europe ; l'assemblage, moins rémunérateur, part en Asie ; les matières premières viennent d'Afrique ou d'Amérique latine.\n\nRésultat : des prix plus bas pour les consommateurs, et des centaines de millions de personnes sorties de la pauvreté, surtout en Chine et en Asie de l'Est. Mais aussi des usines fermées dans les vieux pays industriels, comme le nord et l'est de la France, et une dépendance aux fournisseurs lointains."
+  },
+  {
+   "titre": "⚠️ Les failles : quand la chaîne casse",
+   "texte": "La crise financière de 2008, partie des États-Unis, a montré qu'un choc local pouvait devenir mondial en quelques semaines. La pandémie de Covid-19, en 2020, a révélé que l'Europe ne savait plus produire elle-même ses masques ou certains médicaments. La guerre en Ukraine, en 2022, a rappelé la dépendance européenne au gaz russe.\n\nDepuis, les États reprennent la main. Ils parlent de « souveraineté », de « relocalisation » ou de « friendshoring » (produire chez des pays amis). Les États-Unis et la Chine se livrent une guerre commerciale et technologique à coups de droits de douane et d'interdictions d'exporter. Certains économistes parlent de « slowbalisation » : la mondialisation ne recule pas vraiment, mais elle ralentit et se fragmente en blocs rivaux."
+  },
+  {
+   "titre": "📍 Et pour Mayotte ?",
+   "texte": "Mayotte est un bon exemple de territoire très dépendant des échanges. L'île produit peu de biens industriels : l'essentiel de ce qu'on y consomme arrive par bateau au port de Longoni, depuis la métropole, l'Asie ou l'Afrique de l'Est. Chaque étape (fret, assurance, carburant, intermédiaires) s'ajoute au prix final, ce qui explique en partie la vie chère.\n\nQuand le pétrole monte, quand un détroit comme Ormuz ou Bab el-Mandeb est menacé, ou quand les navires font un détour, le coût finit par se voir dans les rayons. La mondialisation n'est donc pas une idée abstraite : elle se lit sur les étiquettes du supermarché."
+  }
+ ],
+ "chiffres": [
+  {
+   "valeur": "≈ 33 000 Md$",
+   "legende": "Commerce mondial de biens et services (2024, CNUCED)",
+   "sens": "Un record : jamais le monde n'a autant échangé, malgré les tensions."
+  },
+  {
+   "valeur": "≈ 60 %",
+   "legende": "Part du commerce dans le PIB mondial ces dernières années, contre environ 25 % en 1970 (Banque mondiale)",
+   "sens": "Plus de la moitié de la richesse produite passe par des échanges entre pays : un choc ailleurs nous touche vite."
+  },
+  {
+   "valeur": "> 80 %",
+   "legende": "Part du commerce mondial, en volume, transportée par la mer (CNUCED)",
+   "sens": "Les océans et les détroits sont les artères de l'économie : les bloquer, c'est frapper tout le monde."
+  }
+ ],
+ "racines": {
+  "origines": "Les échanges lointains existent depuis l'Antiquité, mais la mondialisation moderne naît avec les empires coloniaux européens, puis la révolution industrielle et la vapeur au XIXe siècle. Une première mondialisation, très poussée avant 1914, a été brisée par les deux guerres mondiales et la crise de 1929. La seconde, lancée après 1945, s'accélère avec la fin de la guerre froide.",
+  "dates_cles": [
+   {
+    "date": "1492",
+    "fait": "Christophe Colomb atteint l'Amérique : début des échanges entre continents à l'échelle de la planète."
+   },
+   {
+    "date": "1869",
+    "fait": "Ouverture du canal de Suez, qui raccourcit la route entre l'Europe et l'Asie."
+   },
+   {
+    "date": "1956",
+    "fait": "Premier transport de conteneurs par Malcom McLean aux États-Unis."
+   },
+   {
+    "date": "1995",
+    "fait": "Création de l'Organisation mondiale du commerce."
+   },
+   {
+    "date": "2001",
+    "fait": "La Chine entre à l'OMC et devient l'atelier du monde."
+   },
+   {
+    "date": "2020",
+    "fait": "La pandémie de Covid-19 révèle la fragilité des chaînes d'approvisionnement."
+   }
+  ],
+  "precedent": "Avant 1914, le commerce et les capitaux circulaient déjà très librement, et beaucoup pensaient la guerre impossible entre pays aussi liés. La Première Guerre mondiale a prouvé le contraire. Aujourd'hui, l'interdépendance entre les États-Unis et la Chine pose la même question : protège-t-elle de la guerre, ou devient-elle une arme ?"
+ },
+ "a_retenir": [
+  "La mondialisation repose sur trois moteurs : le transport bon marché (le conteneur), les technologies de l'information et des règles communes (l'OMC).",
+  "Elle a enrichi le monde et fait baisser les prix, mais elle a aussi créé des perdants et des dépendances dangereuses.",
+  "Depuis 2008, 2020 et 2022, elle ralentit et se fragmente : les États cherchent à sécuriser leurs approvisionnements."
+ ],
+ "dans_l_actu": "Le briefing du 3 décembre en est plein : l'affaire Nvidia montre comment Washington tente de couper la Chine des puces d'IA, l'Europe achète encore du gaz russe juste avant l'embargo, et l'UE arraisonne dans l'océan Indien un pétrolier de la « flotte fantôme » qui contourne les sanctions. Trois exemples d'une mondialisation devenue champ de bataille.",
+ "quiz": [
+  {
+   "question": "Quelle invention de 1956 a fait chuter le coût du transport maritime ?",
+   "choix": [
+    "Le conteneur standardisé",
+    "Le moteur diesel",
+    "Le GPS"
+   ],
+   "reponse": 0,
+   "explication": "Malcom McLean a lancé le transport de conteneurs : on charge un navire en quelques heures au lieu de plusieurs jours."
+  },
+  {
+   "question": "Que signifie « chaîne de valeur mondiale » ?",
+   "choix": [
+    "Un classement des entreprises les plus riches",
+    "La fabrication d'un produit découpée en étapes réalisées dans différents pays",
+    "Un accord commercial entre l'Europe et l'Asie"
+   ],
+   "reponse": 1,
+   "explication": "Conception, composants, assemblage et vente se répartissent entre plusieurs pays, chacun selon ses coûts ou son savoir-faire."
+  },
+  {
+   "question": "Quel événement de 2001 a fait de la Chine « l'atelier du monde » ?",
+   "choix": [
+    "Les Jeux olympiques de Pékin",
+    "Son entrée à l'OMC",
+    "La rétrocession de Hong Kong"
+   ],
+   "reponse": 1,
+   "explication": "En entrant à l'OMC, la Chine a obtenu un accès facilité aux marchés mondiaux et attiré massivement les usines étrangères."
+  },
+  {
+   "question": "Pourquoi la mondialisation pèse-t-elle sur les prix à Mayotte ?",
+   "choix": [
+    "Parce que l'île importe l'essentiel de ce qu'elle consomme par bateau",
+    "Parce que Mayotte exporte beaucoup de pétrole",
+    "Parce que l'OMC fixe les prix dans les départements d'outre-mer"
+   ],
+   "reponse": 0,
+   "explication": "Fret, assurance, carburant et intermédiaires s'ajoutent au prix de chaque produit importé."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "CNUCED (ONU)",
+   "titre": "Le commerce mondial atteint un record de 33 000 milliards de dollars en 2024",
+   "url": "https://unctad.org/fr/news/le-commerce-mondial-atteint-un-record-33-000-milliards-de-dollars-en-2024-porte-par-les"
+  },
+  {
+   "nom": "Banque mondiale",
+   "titre": "Commerce (% du PIB), indicateur mondial",
+   "url": "https://donnees.banquemondiale.org/indicateur/NE.TRD.GNFS.ZS"
+  },
+  {
+   "nom": "Our World in Data",
+   "titre": "Le commerce en part du PIB, de 1970 à aujourd'hui",
+   "url": "https://ourworldindata.org/grapher/trade-as-share-of-gdp"
+  },
+  {
+   "nom": "OMC",
+   "titre": "Perspectives du commerce mondial et statistiques",
+   "url": "https://www.wto.org/french/res_f/booksp_f/trade_outlook24_f.pdf"
+  }
+ ]
+}
