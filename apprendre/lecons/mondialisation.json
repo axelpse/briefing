@@ -10,7 +10,41 @@
   },
   {
    "titre": "📦 Les trois moteurs : la boîte, la puce et la règle",
-   "texte": "Premier moteur : le conteneur. En 1956, l'Américain Malcom McLean charge des boîtes métalliques standardisées sur un navire. Avant, on chargeait les sacs un par un, ce qui prenait des jours. Avec le conteneur, une grue remplit un navire en quelques heures, et le coût du transport s'effondre. Aujourd'hui, plus de 80 % des marchandises échangées dans le monde, en volume, voyagent par la mer.\n\nDeuxième moteur : l'informatique et Internet. Une entreprise peut piloter en temps réel une usine à l'autre bout du monde, et l'argent circule en une seconde d'une Bourse à l'autre.\n\nTroisième moteur : les règles. Après 1945, les pays occidentaux ont réduit peu à peu leurs droits de douane. En 1995 naît l'Organisation mondiale du commerce (OMC), qui fixe les règles et arbitre les conflits. En 2001, la Chine y entre et devient « l'atelier du monde ». Dans la leçon sur les acteurs, on a vu que les entreprises comptent autant que les États : les multinationales sont les grandes ordonnatrices de cette mondialisation."
+   "texte": "Premier moteur : le conteneur. En 1956, l'Américain Malcom McLean charge des boîtes métalliques standardisées sur un navire. Avant, on chargeait les sacs un par un, ce qui prenait des jours. Avec le conteneur, une grue remplit un navire en quelques heures, et le coût du transport s'effondre. Aujourd'hui, plus de 80 % des marchandises échangées dans le monde, en volume, voyagent par la mer.\n\nDeuxième moteur : l'informatique et Internet. Une entreprise peut piloter en temps réel une usine à l'autre bout du monde, et l'argent circule en une seconde d'une Bourse à l'autre.\n\nTroisième moteur : les règles. Après 1945, les pays occidentaux ont réduit peu à peu leurs droits de douane. En 1995 naît l'Organisation mondiale du commerce (OMC), qui fixe les règles et arbitre les conflits. En 2001, la Chine y entre et devient « l'atelier du monde ». Dans la leçon sur les acteurs, on a vu que les entreprises comptent autant que les États : les multinationales sont les grandes ordonnatrices de cette mondialisation.",
+   "carte": {
+    "titre": "Les géants du conteneur",
+    "groupes": [
+     {
+      "nom": "Chine, « atelier du monde » depuis son entrée à l'OMC en 2001",
+      "pays": [
+       "CN"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Shanghai, premier port à conteneurs du monde",
+      "lat": 31.23,
+      "lon": 121.47
+     },
+     {
+      "nom": "Singapour, carrefour entre l'Asie et l'océan Indien",
+      "lat": 1.26,
+      "lon": 103.82
+     },
+     {
+      "nom": "Rotterdam, premier port d'Europe",
+      "lat": 51.95,
+      "lon": 4.14
+     },
+     {
+      "nom": "Los Angeles et Long Beach, porte d'entrée des États-Unis",
+      "lat": 33.75,
+      "lon": -118.2
+     }
+    ],
+    "legende": "Les plus grands ports du monde sont en Asie de l'Est : c'est là que se fabrique une grande partie de ce que nous achetons."
+   }
   },
   {
    "titre": "🔗 Les chaînes de valeur : qui fait quoi ?",
@@ -18,7 +52,43 @@
   },
   {
    "titre": "⚠️ Les failles : quand la chaîne casse",
-   "texte": "La crise financière de 2008, partie des États-Unis, a montré qu'un choc local pouvait devenir mondial en quelques semaines. La pandémie de Covid-19, en 2020, a révélé que l'Europe ne savait plus produire elle-même ses masques ou certains médicaments. La guerre en Ukraine, en 2022, a rappelé la dépendance européenne au gaz russe.\n\nDepuis, les États reprennent la main. Ils parlent de « souveraineté », de « relocalisation » ou de « friendshoring » (produire chez des pays amis). Les États-Unis et la Chine se livrent une guerre commerciale et technologique à coups de droits de douane et d'interdictions d'exporter. Certains économistes parlent de « slowbalisation » : la mondialisation ne recule pas vraiment, mais elle ralentit et se fragmente en blocs rivaux."
+   "texte": "La crise financière de 2008, partie des États-Unis, a montré qu'un choc local pouvait devenir mondial en quelques semaines. La pandémie de Covid-19, en 2020, a révélé que l'Europe ne savait plus produire elle-même ses masques ou certains médicaments. La guerre en Ukraine, en 2022, a rappelé la dépendance européenne au gaz russe.\n\nDepuis, les États reprennent la main. Ils parlent de « souveraineté », de « relocalisation » ou de « friendshoring » (produire chez des pays amis). Les États-Unis et la Chine se livrent une guerre commerciale et technologique à coups de droits de douane et d'interdictions d'exporter. Certains économistes parlent de « slowbalisation » : la mondialisation ne recule pas vraiment, mais elle ralentit et se fragmente en blocs rivaux.",
+   "carte": {
+    "titre": "Les points de passage obligés du commerce mondial",
+    "points": [
+     {
+      "nom": "Détroit d'Ormuz (pétrole du Golfe)",
+      "lat": 26.57,
+      "lon": 56.25
+     },
+     {
+      "nom": "Bab el-Mandeb (entre la mer Rouge et l'océan Indien)",
+      "lat": 12.6,
+      "lon": 43.4
+     },
+     {
+      "nom": "Canal de Suez",
+      "lat": 30.5,
+      "lon": 32.35
+     },
+     {
+      "nom": "Détroit de Malacca (entre l'Asie et l'océan Indien)",
+      "lat": 2.5,
+      "lon": 101.5
+     },
+     {
+      "nom": "Canal de Panama",
+      "lat": 9.1,
+      "lon": -79.7
+     },
+     {
+      "nom": "Mayotte, au bout de la chaîne",
+      "lat": -12.8,
+      "lon": 45.15
+     }
+    ],
+    "legende": "Une grande partie des navires passe par quelques détroits et canaux étroits. Qu'un seul soit bloqué (Suez en 2021, la mer Rouge depuis 2023) et les prix montent partout, jusqu'à Mayotte."
+   }
   },
   {
    "titre": "📍 Et pour Mayotte ?",

@@ -382,3 +382,29 @@ details.rd summary b { flex: 1; font-size: 15px; font-weight: 600; }
 .consigne { color: var(--muted); font-size: 14px; margin: 0 0 6px; }
 .t-gram { border-left-color: #3a8fc2; }
 .t-ia { border-left-color: #5c6bc2; }
+
+/* Illustrations : cartes thématiques et images */
+.fig { margin: 12px 0 4px; }
+.fig img { width: 100%; height: auto; display: block; border-radius: 10px; background: var(--soft); }
+.fig figcaption { font-size: 13.5px; color: var(--muted); margin-top: 6px; }
+.fig figcaption small { display: block; font-size: 12px; }
+.figtitle { font-weight: 700; margin: 0 0 4px; }
+.figcap { font-size: 14.5px; margin: 8px 0 0; padding: 8px 10px; background: var(--soft); border-radius: 10px; }
+.figsrc { font-size: 12px; color: var(--muted); margin: 4px 0 0; }
+.map .land.g0 { fill: var(--accent); }
+.map .land.g1 { fill: var(--eco); }
+.map .land.g2 { fill: var(--def); }
+.map .land.g3 { fill: #c98b2b; }
+.map .arrow { fill: none; stroke: #1c1d21; stroke-linecap: round; opacity: .85; }
+.map .arrowhead { fill: #1c1d21; }
+.map .pin text.lbl.end { text-anchor: end; }
+.mapkey { list-style: none; padding: 0; margin: 6px 0; display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13.5px; }
+.mapkey li { display: flex; align-items: center; gap: 6px; }
+.mapkey .sw { width: 14px; height: 14px; border-radius: 4px; display: inline-block; flex: none; }
+.sw.g0 { background: var(--accent); } .sw.g1 { background: var(--eco); } .sw.g2 { background: var(--def); } .sw.g3 { background: #c98b2b; }
+.sw.arr { height: 3px; border-radius: 2px; background: var(--ink); }
+.thumb { margin: -4px 0 10px; border-radius: 10px; overflow: hidden; background: color-mix(in srgb, var(--eco) 12%, var(--card)); }
+.map.mini { margin: 0 auto; max-height: 150px; border-radius: 0; }
+@media (prefers-color-scheme: dark) {
+  .map .arrow { stroke: #ecebe7; } .map .arrowhead { fill: #ecebe7; }
+}

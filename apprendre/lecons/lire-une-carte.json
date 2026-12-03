@@ -6,15 +6,164 @@
  "sections": [
   {
    "titre": "🌍 Aplatir une orange",
-   "texte": "La Terre est ronde, la carte est plate. Essaie d'aplatir la peau d'une orange sans la déchirer : impossible. Les cartographes doivent donc choisir une « projection », c'est-à-dire une méthode mathématique pour passer de la sphère au plan. Et toute projection déforme quelque chose : les surfaces, les formes, les distances ou les angles.\n\nLa plus célèbre est celle du Flamand Gerardus Mercator, publiée en 1569. Elle a été conçue pour les marins : une ligne droite sur la carte correspond à un cap constant à la boussole. Parfait pour naviguer. Mais pour y arriver, elle étire les régions de plus en plus à mesure qu'on s'éloigne de l'équateur. Le Groenland, l'Europe du Nord, le Canada ou la Russie y paraissent énormes ; l'Afrique, l'Inde ou l'Amérique du Sud, situées près de l'équateur, paraissent petites.\n\nLe problème n'est pas Mercator lui-même : c'est que sa carte, faite pour la navigation, est devenue pendant des siècles l'image « normale » du monde, dans les écoles comme sur Internet."
+   "texte": "La Terre est ronde, la carte est plate. Essaie d'aplatir la peau d'une orange sans la déchirer : impossible. Les cartographes doivent donc choisir une « projection », c'est-à-dire une méthode mathématique pour passer de la sphère au plan. Et toute projection déforme quelque chose : les surfaces, les formes, les distances ou les angles.\n\nLa plus célèbre est celle du Flamand Gerardus Mercator, publiée en 1569. Elle a été conçue pour les marins : une ligne droite sur la carte correspond à un cap constant à la boussole. Parfait pour naviguer. Mais pour y arriver, elle étire les régions de plus en plus à mesure qu'on s'éloigne de l'équateur. Le Groenland, l'Europe du Nord, le Canada ou la Russie y paraissent énormes ; l'Afrique, l'Inde ou l'Amérique du Sud, situées près de l'équateur, paraissent petites.\n\nLe problème n'est pas Mercator lui-même : c'est que sa carte, faite pour la navigation, est devenue pendant des siècles l'image « normale » du monde, dans les écoles comme sur Internet.",
+   "carte": {
+    "titre": "Le Groenland et l'Afrique, selon deux projections",
+    "projection": "comparer",
+    "groupes": [
+     {
+      "nom": "Groenland : environ 2,2 millions de km²",
+      "pays": [
+       "GL"
+      ]
+     },
+     {
+      "nom": "Afrique : environ 30 millions de km²",
+      "pays": [
+       "DZ",
+       "AO",
+       "BJ",
+       "BW",
+       "BF",
+       "BI",
+       "CV",
+       "CM",
+       "CF",
+       "TD",
+       "KM",
+       "CD",
+       "CG",
+       "CI",
+       "DJ",
+       "EG",
+       "GQ",
+       "ER",
+       "SZ",
+       "ET",
+       "GA",
+       "GM",
+       "GH",
+       "GN",
+       "GW",
+       "KE",
+       "LS",
+       "LR",
+       "LY",
+       "MG",
+       "MW",
+       "ML",
+       "MR",
+       "MU",
+       "MA",
+       "MZ",
+       "NA",
+       "NE",
+       "NG",
+       "RW",
+       "ST",
+       "SN",
+       "SC",
+       "SL",
+       "SO",
+       "ZA",
+       "SS",
+       "SD",
+       "TZ",
+       "TG",
+       "TN",
+       "UG",
+       "ZM",
+       "ZW",
+       "EH"
+      ]
+     }
+    ],
+    "legende": "En haut, sur Mercator, le Groenland paraît presque aussi grand que l'Afrique. En bas, avec les surfaces respectées, on voit la réalité : l'Afrique est environ 14 fois plus vaste. Les deux cartes sont justes, mais elles ne montrent pas la même chose."
+   }
   },
   {
    "titre": "🧭 Le centre et la périphérie",
-   "texte": "Une carte a aussi un centre, et ce centre n'est jamais innocent. En France, le planisphère place l'Europe au milieu, avec l'Amérique à gauche et l'Asie à droite. Les cartes chinoises ou japonaises centrent souvent le monde sur le Pacifique : l'Europe se retrouve au bord. Les cartes américaines mettent volontiers les États-Unis au centre, entre deux océans qui les protègent.\n\nMême le haut et le bas sont une convention : rien dans l'espace n'oblige à mettre le nord en haut. En 1979, l'Australien Stuart McArthur a publié une carte « à l'envers », avec le sud en haut, pour protester contre l'image de son pays perdu « en bas » du monde.\n\nDans la leçon sur la puissance, on a vu que la puissance, c'est aussi l'influence et les représentations. Les cartes en font partie : celle qui place ton pays au centre et en grand te fait sentir important."
+   "texte": "Une carte a aussi un centre, et ce centre n'est jamais innocent. En France, le planisphère place l'Europe au milieu, avec l'Amérique à gauche et l'Asie à droite. Les cartes chinoises ou japonaises centrent souvent le monde sur le Pacifique : l'Europe se retrouve au bord. Les cartes américaines mettent volontiers les États-Unis au centre, entre deux océans qui les protègent.\n\nMême le haut et le bas sont une convention : rien dans l'espace n'oblige à mettre le nord en haut. En 1979, l'Australien Stuart McArthur a publié une carte « à l'envers », avec le sud en haut, pour protester contre l'image de son pays perdu « en bas » du monde.\n\nDans la leçon sur la puissance, on a vu que la puissance, c'est aussi l'influence et les représentations. Les cartes en font partie : celle qui place ton pays au centre et en grand te fait sentir important.",
+   "carte": {
+    "titre": "Le monde vu depuis le Pacifique",
+    "centre": 150,
+    "groupes": [
+     {
+      "nom": "La France, rejetée au bord gauche",
+      "pays": [
+       "FR"
+      ]
+     },
+     {
+      "nom": "Chine et Japon, au centre",
+      "pays": [
+       "CN",
+       "JP"
+      ]
+     },
+     {
+      "nom": "États-Unis, de l'autre côté du Pacifique",
+      "pays": [
+       "US"
+      ]
+     }
+    ],
+    "legende": "Même monde, autre centre : sur cette carte, comme sur beaucoup de cartes chinoises ou japonaises, l'Europe passe au bord et le Pacifique devient le cœur du monde."
+   }
   },
   {
    "titre": "🚩 Les cartes comme armes",
-   "texte": "Les États utilisent les cartes pour affirmer leurs revendications. La leçon sur les frontières l'a montré : une frontière est souvent disputée. Sur la carte, chacun dessine la sienne.\n\nLa Chine imprime sur ses cartes officielles une ligne en pointillés qui englobe presque toute la mer de Chine méridionale. En 2012, elle l'a même fait figurer dans ses nouveaux passeports, ce qui a provoqué des protestations du Vietnam et des Philippines. L'Inde et le Pakistan dessinent chacun le Cachemire comme le leur. Les services de cartes en ligne affichent parfois des frontières différentes selon le pays d'où on les consulte.\n\nPlus près de nous : sur les cartes officielles de l'Union des Comores, Mayotte apparaît comme une île comorienne. Pour la France, c'est un département français depuis 2011. La même île, deux cartes, deux récits."
+   "texte": "Les États utilisent les cartes pour affirmer leurs revendications. La leçon sur les frontières l'a montré : une frontière est souvent disputée. Sur la carte, chacun dessine la sienne.\n\nLa Chine imprime sur ses cartes officielles une ligne en pointillés qui englobe presque toute la mer de Chine méridionale. En 2012, elle l'a même fait figurer dans ses nouveaux passeports, ce qui a provoqué des protestations du Vietnam et des Philippines. L'Inde et le Pakistan dessinent chacun le Cachemire comme le leur. Les services de cartes en ligne affichent parfois des frontières différentes selon le pays d'où on les consulte.\n\nPlus près de nous : sur les cartes officielles de l'Union des Comores, Mayotte apparaît comme une île comorienne. Pour la France, c'est un département français depuis 2011. La même île, deux cartes, deux récits.",
+   "carte": {
+    "titre": "La mer de Chine méridionale, disputée",
+    "bbox": [
+     98,
+     -1,
+     126,
+     26
+    ],
+    "groupes": [
+     {
+      "nom": "Chine (et Taïwan, qui a la même revendication)",
+      "pays": [
+       "CN",
+       "TW"
+      ]
+     },
+     {
+      "nom": "Vietnam",
+      "pays": [
+       "VN"
+      ]
+     },
+     {
+      "nom": "Philippines",
+      "pays": [
+       "PH"
+      ]
+     },
+     {
+      "nom": "Malaisie et Brunei",
+      "pays": [
+       "MY",
+       "BN"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Îles Paracels",
+      "lat": 16.5,
+      "lon": 112.0
+     },
+     {
+      "nom": "Îles Spratleys",
+      "lat": 10.0,
+      "lon": 114.5
+     }
+    ],
+    "legende": "La ligne chinoise englobe presque toute cette mer, jusqu'aux abords des côtes vietnamiennes, philippines et malaisiennes. Les îlots Paracels et Spratleys, minuscules, sont au cœur de la dispute car ils donnent droit à des zones maritimes."
+   }
   },
   {
    "titre": "🔄 Corriger la carte ?",

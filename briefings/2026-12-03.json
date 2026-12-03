@@ -121,7 +121,93 @@
           "titre": "Rubio rencontre les ministres de l'OTAN sur fond de divisions croissantes face à la Russie",
           "url": "https://www.euronews.com/2026/12/02/rubio-meets-nato-ministers-amid-deepening-divisions-over-russia"
         }
-      ]
+      ],
+      "carte": {
+        "titre": "L'Ukraine, entre la Russie et l'OTAN",
+        "bbox": [
+          2,
+          40,
+          46,
+          60
+        ],
+        "groupes": [
+          {
+            "nom": "Russie et Biélorussie, son alliée",
+            "pays": [
+              "RU",
+              "BY"
+            ]
+          },
+          {
+            "nom": "Ukraine (pas membre de l'OTAN)",
+            "pays": [
+              "UA"
+            ]
+          },
+          {
+            "nom": "Pologne, qui veut intercepter les missiles",
+            "pays": [
+              "PL"
+            ]
+          },
+          {
+            "nom": "Autres pays de l'OTAN",
+            "pays": [
+              "US",
+              "CA",
+              "GB",
+              "FR",
+              "DE",
+              "IT",
+              "ES",
+              "PT",
+              "NL",
+              "BE",
+              "LU",
+              "DK",
+              "NO",
+              "IS",
+              "TR",
+              "GR",
+              "CZ",
+              "SK",
+              "HU",
+              "RO",
+              "BG",
+              "SI",
+              "HR",
+              "AL",
+              "ME",
+              "MK",
+              "EE",
+              "LV",
+              "LT",
+              "FI",
+              "SE"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Kiev",
+            "lat": 50.45,
+            "lon": 30.52,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Kharkiv",
+            "lat": 49.99,
+            "lon": 36.23,
+            "cote": "droite"
+          },
+          {
+            "nom": "Bruxelles (OTAN)",
+            "lat": 50.85,
+            "lon": 4.35
+          }
+        ],
+        "legende": "L'Ukraine forme un tampon entre la Russie et l'OTAN. Abattre un missile au-dessus de l'ouest de l'Ukraine, c'est agir hors du territoire de l'Alliance : c'est pourquoi l'idée polonaise divise."
+      }
     },
     {
       "id": "israel-eisenkot-bennett",
@@ -226,7 +312,55 @@
           "titre": "En Israël, la question du service militaire des ultraorthodoxes complique la quête de majorité d'Eisenkot",
           "url": "https://www.liberation.fr/international/moyen-orient/en-israel-la-question-du-service-militaire-des-ultraorthodoxes-complique-la-quete-de-majorite-deisenkot-20261202_AAT5J3W2VREQBD62GMYQRICQSA/"
         }
-      ]
+      ],
+      "carte": {
+        "titre": "Les fronts qui attendent le futur gouvernement israélien",
+        "bbox": [
+          30,
+          26,
+          60,
+          39
+        ],
+        "groupes": [
+          {
+            "nom": "Israël",
+            "pays": [
+              "IL"
+            ]
+          },
+          {
+            "nom": "Territoires palestiniens (Gaza, Cisjordanie)",
+            "pays": [
+              "PS"
+            ]
+          },
+          {
+            "nom": "Liban (Hezbollah)",
+            "pays": [
+              "LB"
+            ]
+          },
+          {
+            "nom": "Iran",
+            "pays": [
+              "IR"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Jérusalem",
+            "lat": 31.77,
+            "lon": 35.21
+          },
+          {
+            "nom": "Téhéran",
+            "lat": 35.69,
+            "lon": 51.39
+          }
+        ],
+        "legende": "Israël est un petit pays (environ 22 000 km², un peu moins que la Bretagne) entouré de fronts : Gaza au sud-ouest, le Liban au nord, et l'Iran à plus de 1 500 km à l'est."
+      }
     },
     {
       "id": "nvidia-puces-chine",
@@ -331,7 +465,81 @@
           "titre": "Jensen Huang affirme que vendre des puces à la Chine aide les États-Unis. Tout le monde n'est pas d'accord",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeDFNTmIxNHRWc21NU0VHVHhLbnhaUWdFaWY1TVdWWEFlR284N2ZmSlBNM3hpd01ubjZjQUppUVhJVjl1YXNyMFpBWUV5cU5CajIyVC1SR29jSVE0YjRfZTNCS3AxOEJwNFlVUjdMTkMtSmtqeV9JeUhmN2FCOFd6dFZnRHc2VjZYaUlRbnVQRk9fRFBfSHpIZlJ5Q0RFWUNCOHc?oc=5"
         }
-      ]
+      ],
+      "carte": {
+        "titre": "Comment les puces d'IA contournent l'embargo",
+        "bbox": [
+          45,
+          -15,
+          -60,
+          62
+        ],
+        "groupes": [
+          {
+            "nom": "États-Unis, qui interdisent l'export",
+            "pays": [
+              "US"
+            ]
+          },
+          {
+            "nom": "Chine, destination interdite depuis 2022",
+            "pays": [
+              "CN",
+              "HK"
+            ]
+          },
+          {
+            "nom": "Pays tiers par où passent les puces",
+            "pays": [
+              "SG",
+              "MY",
+              "AE"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Santa Clara, siège de Nvidia (Californie)",
+            "lat": 37.35,
+            "lon": -121.95
+          },
+          {
+            "nom": "Singapour",
+            "lat": 1.35,
+            "lon": 103.82
+          },
+          {
+            "nom": "Shenzhen, grand marché de l'électronique",
+            "lat": 22.54,
+            "lon": 114.06
+          }
+        ],
+        "fleches": [
+          {
+            "nom": "Vente légale vers un pays tiers",
+            "de": [
+              37.35,
+              -121.95
+            ],
+            "vers": [
+              1.35,
+              103.82
+            ]
+          },
+          {
+            "nom": "Revente illégale vers la Chine",
+            "de": [
+              1.35,
+              103.82
+            ],
+            "vers": [
+              22.54,
+              114.06
+            ]
+          }
+        ],
+        "legende": "Carte centrée sur le Pacifique, comme en Asie : on voit que Singapour et la Malaisie sont à quelques heures de vol de la Chine, ce qui rend les détournements difficiles à contrôler."
+      }
     },
     {
       "id": "climat-2-degres",
@@ -524,7 +732,62 @@
           "titre": "Somalie : au cœur d'un pays ravagé par la guerre, le combat quotidien des familles pour se nourrir",
           "url": "https://www.franceinfo.fr/monde/afrique/somalie/somalie-au-c-ur-d-un-pays-ravage-par-la-guerre-le-combat-quotidien-des-familles-pour-se-nourrir-en-pleine-famine_8311773.html#xtor=RSS-3-%5Bmonde%5D"
         }
-      ]
+      ],
+      "carte": {
+        "titre": "Soudan : la guerre, la faim et les médiateurs",
+        "bbox": [
+          18,
+          -4,
+          60,
+          33
+        ],
+        "groupes": [
+          {
+            "nom": "Soudan, en guerre depuis avril 2023",
+            "pays": [
+              "SD"
+            ]
+          },
+          {
+            "nom": "Risque de famine selon l'ONU",
+            "pays": [
+              "SS",
+              "SO"
+            ]
+          },
+          {
+            "nom": "Médiateurs restants du Quad (avec les États-Unis)",
+            "pays": [
+              "SA",
+              "EG"
+            ]
+          },
+          {
+            "nom": "Émirats arabes unis, qui quittent le Quad",
+            "pays": [
+              "AE"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Khartoum",
+            "lat": 15.5,
+            "lon": 32.56
+          },
+          {
+            "nom": "Darfour",
+            "lat": 13.63,
+            "lon": 25.35
+          },
+          {
+            "nom": "Port-Soudan",
+            "lat": 19.62,
+            "lon": 37.22
+          }
+        ],
+        "legende": "Le Soudan, troisième plus grand pays d'Afrique, borde la mer Rouge face à l'Arabie saoudite : c'est pour cela que les puissances du Golfe s'y intéressent autant."
+      }
     }
   ],
   "economie": [
@@ -553,7 +816,82 @@
           "titre": "L'Europe augmente ses achats de gaz liquéfié russe à un mois de l'interdiction totale",
           "url": "https://elpais.com/internacional/2026-12-02/europa-aumenta-las-compras-de-gas-licuado-ruso-al-filo-de-la-prohibicion-total.html"
         }
-      ]
+      ],
+      "carte": {
+        "titre": "Le GNL russe de Yamal vers l'Europe",
+        "bbox": [
+          -12,
+          36,
+          90,
+          76
+        ],
+        "groupes": [
+          {
+            "nom": "Russie",
+            "pays": [
+              "RU"
+            ]
+          },
+          {
+            "nom": "Pays de l'UE",
+            "pays": [
+              "FR",
+              "DE",
+              "IT",
+              "ES",
+              "PT",
+              "NL",
+              "BE",
+              "LU",
+              "DK",
+              "IE",
+              "AT",
+              "PL",
+              "CZ",
+              "SK",
+              "HU",
+              "SI",
+              "HR",
+              "RO",
+              "BG",
+              "GR",
+              "CY",
+              "MT",
+              "EE",
+              "LV",
+              "LT",
+              "FI",
+              "SE"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Yamal LNG",
+            "lat": 71.27,
+            "lon": 72.06
+          },
+          {
+            "nom": "Zeebrugge (Belgique)",
+            "lat": 51.33,
+            "lon": 3.2
+          }
+        ],
+        "fleches": [
+          {
+            "nom": "Méthaniers par l'océan Arctique et la mer du Nord",
+            "de": [
+              71.27,
+              72.06
+            ],
+            "vers": [
+              51.33,
+              3.2
+            ]
+          }
+        ],
+        "legende": "Le gaz de Yamal, dans l'Arctique russe, est liquéfié puis transporté par bateau : il n'a pas besoin de gazoduc, ce qui l'a longtemps protégé des sanctions."
+      }
     },
     {
       "id": "bresil-recession",
@@ -659,6 +997,52 @@
         ],
         "pour_moi": "Atalanta patrouille aussi au large de l'Afrique de l'Est ; la marine française basée à La Réunion et à Mayotte y contribue. Un vieux pétrolier en détresse dans la région serait une menace directe pour les lagons.",
         "a_retenir": "Les sanctions se jouent aussi en mer, à des milliers de kilomètres du front."
+      },
+      "carte": {
+        "titre": "La zone de l'opération européenne Atalanta",
+        "bbox": [
+          30,
+          -28,
+          78,
+          28
+        ],
+        "groupes": [
+          {
+            "nom": "Russie, d'où vient le pétrole",
+            "pays": [
+              "RU"
+            ]
+          },
+          {
+            "nom": "France (dont Mayotte et La Réunion)",
+            "pays": [
+              "FR"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Mer d'Arabie (inspection du Soufia 1)",
+            "lat": 16,
+            "lon": 63
+          },
+          {
+            "nom": "Golfe d'Aden",
+            "lat": 12.5,
+            "lon": 47.5
+          },
+          {
+            "nom": "Mayotte",
+            "lat": -12.8,
+            "lon": 45.15
+          },
+          {
+            "nom": "Canal du Mozambique",
+            "lat": -18,
+            "lon": 41
+          }
+        ],
+        "legende": "Atalanta patrouille de la mer Rouge au canal du Mozambique : les eaux autour de Mayotte font partie de sa zone. L'emplacement de l'inspection en mer d'Arabie est approximatif."
       }
     },
     {
@@ -719,7 +1103,56 @@
           "titre": "Les médias houthis font état de frappes saoudiennes sur plusieurs villes du Yémen",
           "url": "https://www.thehindu.com/news/international/houthi-media-report-saudi-strikes-on-several-cities-in-yemen/article71768041.ece"
         }
-      ]
+      ],
+      "carte": {
+        "titre": "Du Yémen à Riyad",
+        "bbox": [
+          34,
+          10,
+          60,
+          30
+        ],
+        "groupes": [
+          {
+            "nom": "Yémen (les Houthis tiennent le nord-ouest)",
+            "pays": [
+              "YE"
+            ]
+          },
+          {
+            "nom": "Arabie saoudite",
+            "pays": [
+              "SA"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Sanaa",
+            "lat": 15.37,
+            "lon": 44.19
+          },
+          {
+            "nom": "Riyad",
+            "lat": 24.71,
+            "lon": 46.68
+          }
+        ],
+        "fleches": [
+          {
+            "nom": "Trajectoire du missile (schématique)",
+            "de": [
+              15.37,
+              44.19
+            ],
+            "vers": [
+              24.71,
+              46.68
+            ]
+          }
+        ],
+        "legende": "Environ 1 000 km séparent Sanaa de Riyad : la capitale saoudienne est à portée des missiles houthis."
+      }
     }
   ],
   "signaux_faibles": [
@@ -736,7 +1169,53 @@
           "titre": "L'armée éthiopienne s'approche de la frontière avec l'Érythrée dans un climat d'avant-guerre",
           "url": "https://elpais.com/internacional/2026-12-02/el-ejercito-de-etiopia-se-acerca-a-la-frontera-con-eritrea-en-un-clima-prebelico.html"
         }
-      ]
+      ],
+      "carte": {
+        "titre": "Éthiopie et Érythrée, la frontière sous tension",
+        "bbox": [
+          32,
+          3,
+          49,
+          19
+        ],
+        "groupes": [
+          {
+            "nom": "Éthiopie",
+            "pays": [
+              "ET"
+            ]
+          },
+          {
+            "nom": "Érythrée",
+            "pays": [
+              "ER"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Addis-Abeba",
+            "lat": 9.03,
+            "lon": 38.74
+          },
+          {
+            "nom": "Asmara",
+            "lat": 15.32,
+            "lon": 38.93
+          },
+          {
+            "nom": "Tigré",
+            "lat": 13.8,
+            "lon": 38.9
+          },
+          {
+            "nom": "Port d'Assab",
+            "lat": 13.0,
+            "lon": 42.74
+          }
+        ],
+        "legende": "Depuis l'indépendance de l'Érythrée en 1993, l'Éthiopie n'a plus d'accès à la mer : la région du Tigré, frontalière, est au cœur des tensions."
+      }
     },
     {
       "id": "comores-ambassadeur-russe",
@@ -751,7 +1230,48 @@
           "titre": "Comores : un nouvel ambassadeur russe accrédité officiellement à Moroni",
           "url": "https://lejournaldemayotte.yt/articles/comores-un-nouvel-ambassadeur-russe-accredite-officiellement-a-moroni"
         }
-      ]
+      ],
+      "carte": {
+        "titre": "Les Comores, à 70 km de Mayotte",
+        "bbox": [
+          42.6,
+          -13.6,
+          46,
+          -11.1
+        ],
+        "groupes": [
+          {
+            "nom": "Union des Comores",
+            "pays": [
+              "KM"
+            ]
+          },
+          {
+            "nom": "Mayotte (France)",
+            "pays": [
+              "FR"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Moroni",
+            "lat": -11.7,
+            "lon": 43.26
+          },
+          {
+            "nom": "Anjouan",
+            "lat": -12.2,
+            "lon": 44.4
+          },
+          {
+            "nom": "Mamoudzou",
+            "lat": -12.78,
+            "lon": 45.23
+          }
+        ],
+        "legende": "Anjouan, l'île comorienne la plus proche, n'est qu'à 70 km de Mayotte. Sur les cartes officielles des Comores, Mayotte est comorienne."
+      }
     }
   ],
   "a_surveiller": [

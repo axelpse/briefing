@@ -69,6 +69,7 @@ function card(item, date, n, lu) {
   const href = hasFiche ? ` href="#/jour/${date}/${encodeURIComponent(item.id)}"` : "";
   return `
   <${tag} class="card"${href}>
+    ${vignette(item)}
     <h3>${n ? `<span class="num">${n}.</span>` : ""}${esc(item.titre)}</h3>
     <p>${esc(item.faits)}</p>
     ${item.pourquoi ? `<div class="why">🔎 <b>Pourquoi ça compte :</b> ${esc(item.pourquoi)}</div>` : ""}
@@ -78,7 +79,7 @@ function card(item, date, n, lu) {
 }
 
 async function viewDay(date) {
-  const idx = await getIndex();
+  const [idx] = await Promise.all([getIndex(), chargerMonde()]);
   if (!date) date = idx.dates[0];
   if (!date) {
     app.innerHTML = `<p class="empty">Aucun briefing pour l'instant. Le premier arrive demain à 6 h.</p>`;
@@ -151,7 +152,7 @@ async function viewDay(date) {
 }
 
 async function viewFiche(date, id) {
-  const d = await getDay(date);
+  const [d] = await Promise.all([getDay(date), chargerMonde()]);
   const item = allItems(d).find((x) => x.id === id);
   if (!item || !item.comprendre) return viewDay(date);
   const c = item.comprendre;
@@ -165,6 +166,7 @@ async function viewFiche(date, id) {
     <p class="lead">${esc(item.faits)}</p>
     <p>${badge(item)}</p>
     ${item.non_confirme ? `<p class="unconfirmed">⚠️ ${esc(item.non_confirme)}</p>` : ""}
+    ${item.carte || item.image ? `<section class="block"><h2>🗺️ La carte</h2>${illustrations(item)}</section>` : ""}
 
     <section class="block"><h2>🧭 C'est quoi ?</h2><p>${esc(c.cest_quoi)}</p></section>
     ${racines(c.racines)}
@@ -422,7 +424,7 @@ async function viewParcours() {
 /* ---------- Apprendre : une leçon en cartes ---------- */
 
 async function viewLecon(id) {
-  const [parcours, l] = await Promise.all([getJSON("apprendre/parcours.json"), getJSON(`apprendre/lecons/${id}.json`)]);
+  const [parcours, l] = await Promise.all([getJSON("apprendre/parcours.json"), getJSON(`apprendre/lecons/${id}.json`), chargerMonde()]);
   const toutes = parcours.modules.flatMap((m) => m.lecons.map((x) => ({ ...x, module: m })));
   const i = toutes.findIndex((x) => x.id === id);
   const info = toutes[i];
@@ -431,7 +433,7 @@ async function viewLecon(id) {
 
   const slides = [];
   slides.push(`<div class="slide intro"><p class="dateline">${esc(info?.module.titre || "")}</p><h1>${esc(l.titre)}</h1><p class="lead">${esc(l.accroche)}</p><p class="meta">⏱️ ${esc(l.temps_lecture || 5)} min · ${l.quiz?.length || 0} questions</p></div>`);
-  (l.sections || []).forEach((s) => slides.push(`<div class="slide"><h2>${esc(s.titre)}</h2>${paras(s.texte)}</div>`));
+  (l.sections || []).forEach((s) => slides.push(`<div class="slide"><h2>${esc(s.titre)}</h2>${paras(s.texte)}${illustrations(s)}</div>`));
   if ((l.chiffres || []).length)
     slides.push(`<div class="slide"><h2>🔢 En chiffres</h2>${l.chiffres
       .map((c) => `<div class="fig2"><b>${esc(c.valeur)}</b><div><div>${esc(c.legende)}</div>${c.sens ? `<div class="sens">→ ${esc(c.sens)}</div>` : ""}</div></div>`)
@@ -924,6 +926,152 @@ async function carteHtml(code, carte) {
   }
   return `<section class="block"><h2>🗺️ Où est-ce ?</h2>${monde_svg}${legende}${zoom}</section>`;
 }
+
+/* ---------- Illustrations : cartes thématiques et images (briefings et leçons) ---------- */
+// Une carte se décrit en JSON (voir PROMPT.md) : l'app la dessine à partir de pays/monde.json,
+// sans image externe. Champs : titre, projection, bbox ou centre, groupes, points, fleches, legende, source.
+let MONDE = null;
+async function chargerMonde() {
+  if (!MONDE) MONDE = await getJSON("pays/monde.json").catch(() => ({}));
+  return MONDE;
+}
+
+// Les tracés de monde.json sont en projection équirectangulaire (10 unités par degré). Les projections proposées
+// sont toutes cylindriques : x reste le même, seule la hauteur y dépend de la projection.
+const PROJS = {
+  equi: { nom: "Projection équirectangulaire", y: (lat) => (90 - lat) * 10 },
+  mercator: {
+    nom: "Projection de Mercator (1569) : les angles sont justes, les surfaces gonflent vers les pôles",
+    y: (lat) => {
+      const p = (Math.max(-85, Math.min(85, lat)) * Math.PI) / 180;
+      return 900 - (Math.log(Math.tan(Math.PI / 4 + p / 2)) * 1800) / Math.PI;
+    },
+  },
+  peters: {
+    nom: "Projection de Gall-Peters (1855, 1973) : les surfaces sont justes, les formes s'étirent",
+    y: (lat) => 900 - (3600 / Math.PI) * Math.sin((lat * Math.PI) / 180),
+  },
+};
+const tracesCache = {};
+function traces(proj) {
+  if (tracesCache[proj]) return tracesCache[proj];
+  const fy = PROJS[proj].y, out = {};
+  for (const [k, d] of Object.entries(MONDE || {})) {
+    if (proj === "equi") { out[k] = d; continue; }
+    const t = d.match(/[MLlz]|-?\d+(?:\.\d+)?/g) || [];
+    let x = 0, y = 0, x0 = 0, y0 = 0, cmd = "M", s = "", i = 0;
+    while (i < t.length) {
+      const v = t[i];
+      if (v === "M" || v === "l" || v === "L") { cmd = v; i++; continue; }
+      if (v === "z") { s += "z"; x = x0; y = y0; i++; continue; }
+      const a = +t[i], b = +t[i + 1];
+      i += 2;
+      if (cmd === "l") { x += a; y += b; } else { x = a; y = b; }
+      if (cmd === "M") { x0 = x; y0 = y; }
+      s += `${cmd === "M" ? "M" : "L"}${x} ${Math.round(fy(90 - y / 10) * 10) / 10}`;
+      if (cmd === "M") cmd = "L";
+    }
+    out[k] = s;
+  }
+  return (tracesCache[proj] = out);
+}
+
+let numCarte = 0;
+function svgCarte(c, cls = "map") {
+  const proj = PROJS[c.projection] ? c.projection : "equi";
+  const fy = PROJS[proj].y;
+  const ctr = typeof c.centre === "number" ? c.centre : 0;
+  let [lo1, la1, lo2, la2] = Array.isArray(c.bbox) && c.bbox.length === 4 ? c.bbox : [ctr - 180, -58, ctr + 180, 84];
+  if (lo2 <= lo1) lo2 += 360; // zone à cheval sur l'antiméridien (Pacifique)
+  const x1 = (lo1 + 180) * 10, x2 = (lo2 + 180) * 10, y1 = fy(la2), y2 = fy(la1);
+  const w = x2 - x1, h = y2 - y1;
+  const groupe = {};
+  (c.groupes || []).forEach((g, i) => (g.pays || []).forEach((k) => (groupe[k] = i % 4)));
+  const t = traces(proj);
+  const copies = [0];
+  if (x1 < 0) copies.push(-3600);
+  if (x2 > 3600) copies.push(3600);
+  const terres = copies
+    .map((dx) => `<g${dx ? ` transform="translate(${dx} 0)"` : ""}>${Object.entries(t)
+      .map(([k, d]) => `<path d="${d}" class="land${k in groupe ? " g" + groupe[k] : ""}" vector-effect="non-scaling-stroke"/>`)
+      .join("")}</g>`)
+    .join("");
+  const P = (lat, lon) => {
+    let x = (lon + 180) * 10;
+    if (x < x1) x += 3600;
+    if (x > x2) x -= 3600;
+    return [x, fy(lat)];
+  };
+  const id = "fl" + ++numCarte;
+  const sw = w / 260;
+  const fleches = (c.fleches || [])
+    .map((f) => {
+      if (!Array.isArray(f.de) || !Array.isArray(f.vers)) return "";
+      const [ax, ay] = P(f.de[0], f.de[1]), [bx, by] = P(f.vers[0], f.vers[1]);
+      const mx = (ax + bx) / 2 - (by - ay) * 0.18, my = (ay + by) / 2 + (bx - ax) * 0.18;
+      return `<path class="arrow" d="M${ax} ${ay}Q${mx} ${my} ${bx} ${by}" stroke-width="${sw}" marker-end="url(#${id})"/>`;
+    })
+    .join("");
+  const pts = c.points || [];
+  const numerotes = w > 1500; // carte très large : pastilles numérotées + légende, sinon étiquettes sur la carte
+  const fs = numerotes ? w / 38 : w / 30;
+  const pins = pts
+    .map((p, i) => {
+      const [x, y] = P(p.lat, p.lon);
+      if (numerotes)
+        return `<g class="pin"><circle cx="${x}" cy="${y}" r="${fs * 0.75}"/><text x="${x}" y="${y + fs * 0.35}" font-size="${fs}">${i + 1}</text></g>`;
+      const gauche = p.cote ? p.cote === "gauche" : x > x1 + w * 0.68;
+      return `<g class="pin"><circle cx="${x}" cy="${y}" r="${fs / 3}"/><text class="lbl${gauche ? " end" : ""}" x="${gauche ? x - fs / 2 : x + fs / 2}" y="${y + fs / 3}" font-size="${fs}">${esc(p.nom)}</text></g>`;
+    })
+    .join("");
+  return `<svg class="${cls}" viewBox="${x1} ${y1} ${w} ${h}" role="img" aria-label="${esc(c.titre || "Carte")}">
+    <defs><marker id="${id}" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrowhead"/></marker></defs>
+    <rect x="${x1}" y="${y1}" width="${w}" height="${h}" class="sea"/>${terres}${fleches}${pins}</svg>`;
+}
+
+function legendeCarte(c) {
+  const groupes = (c.groupes || []).filter((g) => g.nom);
+  const pts = c.points || [];
+  const large = (() => {
+    const b = c.bbox;
+    if (!Array.isArray(b) || b.length !== 4) return true;
+    let w = b[2] - b[0];
+    if (w <= 0) w += 360;
+    return w * 10 > 1500;
+  })();
+  const fl = (c.fleches || []).filter((f) => f.nom);
+  return `${groupes.length ? `<ul class="mapkey">${groupes.map((g, i) => `<li><i class="sw g${i % 4}"></i>${esc(g.nom)}</li>`).join("")}</ul>` : ""}
+    ${fl.length ? `<ul class="mapkey">${fl.map((f) => `<li><i class="sw arr"></i>${esc(f.nom)}</li>`).join("")}</ul>` : ""}
+    ${large && pts.length ? `<ol class="maplegend">${pts.map((p) => `<li>${esc(p.nom)}</li>`).join("")}</ol>` : ""}
+    ${c.legende ? `<p class="figcap">👁️ ${esc(c.legende)}</p>` : ""}
+    ${c.source ? `<p class="figsrc">Source : ${esc(c.source)}</p>` : ""}`;
+}
+
+function carteFig(c) {
+  if (!c || !MONDE || !Object.keys(MONDE).length) return "";
+  const titre = c.titre ? `<p class="figtitle">${esc(c.titre)}</p>` : "";
+  if (c.projection === "comparer")
+    return `<figure class="fig">${titre}${["mercator", "peters"]
+      .map((p) => `<p class="maptitle">${esc(PROJS[p].nom)}</p>${svgCarte({ ...c, projection: p })}`)
+      .join("")}${legendeCarte(c)}</figure>`;
+  return `<figure class="fig">${titre}${svgCarte(c)}${legendeCarte(c)}</figure>`;
+}
+
+// Images : uniquement des fichiers libres de Wikimedia Commons, avec leur crédit.
+const safeImg = (u) => (/^https:\/\/upload\.wikimedia\.org\//.test(u || "") ? u : "");
+function imageFig(im) {
+  const u = safeImg(im && im.url);
+  if (!u) return "";
+  const credit = im.credit
+    ? `<small>${im.source ? `<a href="${esc(safeUrl(im.source))}" target="_blank" rel="noopener">${esc(im.credit)}</a>` : esc(im.credit)}</small>`
+    : "";
+  return `<figure class="fig"><img src="${esc(u)}" alt="${esc(im.alt || im.legende || "")}" loading="lazy">${
+    im.legende || credit ? `<figcaption>${esc(im.legende || "")} ${credit}</figcaption>` : ""
+  }</figure>`;
+}
+
+const illustrations = (o) => (o ? carteFig(o.carte) + imageFig(o.image) : "");
+const vignette = (item) => (item.carte && MONDE && Object.keys(MONDE).length ? `<div class="thumb">${svgCarte({ ...item.carte, projection: item.carte.projection === "comparer" ? "mercator" : item.carte.projection, points: (item.carte.points || []).map((p) => ({ ...p, nom: "" })) }, "map mini")}</div>` : "");
 
 function quizHtml(quiz) {
   if (!(quiz || []).length) return "";

@@ -93,6 +93,47 @@ Exemple avec l'uranium : à quoi ça sert, où on en trouve dans le monde, pourq
 - `sources` : les articles utilisés, avec le nom du média, son pays, le titre traduit en français et le lien exact.
   **Uniquement des liens réels** (consultés, ou présents dans la collecte du matin).
 
+## Illustrations : une carte par sujet (demandé par Axel)
+
+Axel trouve que le texte seul manque d'illustrations, surtout en géopolitique. **Au moins 3 des 5 sujets de L'essentiel**
+(idéalement tous ceux qui se passent quelque part) ont un champ `carte`, et les points Économie, Défense et Signaux faibles
+en ont une dès qu'un lieu compte (un détroit, une frontière, une route commerciale). L'app la dessine elle-même à partir de
+`pays/monde.json` : pas d'image à chercher, il suffit de décrire la carte.
+
+```json
+"carte": {
+  "titre": "L'Ukraine, entre la Russie et l'OTAN",
+  "bbox": [2, 40, 46, 60],
+  "groupes": [
+    { "nom": "Russie et Biélorussie", "pays": ["RU", "BY"] },
+    { "nom": "Ukraine", "pays": ["UA"] }
+  ],
+  "points": [{ "nom": "Kiev", "lat": 50.45, "lon": 30.52, "cote": "gauche" }],
+  "fleches": [{ "nom": "Trajectoire (schématique)", "de": [15.37, 44.19], "vers": [24.71, 46.68] }],
+  "legende": "Ce qu'il faut voir sur la carte, en une ou deux phrases.",
+  "source": "(facultatif) d'où viennent les données"
+}
+```
+
+- `bbox` = [lonMin, latMin, lonMax, latMax] : cadre la carte sur la zone utile (un rapport largeur/hauteur de 2 pour 1
+  environ se lit bien sur téléphone). Sans `bbox`, c'est le monde entier. Pour une zone qui traverse le Pacifique, lonMax
+  peut être plus petit que lonMin (ex. `[45, -15, -60, 62]`), ou utilise `"centre": 150` pour un planisphère centré sur le Pacifique.
+- `groupes` : 1 à 4 groupes de pays colorés (codes ISO à 2 lettres présents dans `pays/monde.json`), chacun avec un `nom`
+  qui dit **pourquoi** ces pays sont colorés (« Pays qui ont quitté la médiation », pas seulement « Émirats »).
+- `points` : villes, bases, détroits, îles (2 à 5). Sur une carte régionale le nom s'écrit sur la carte (`cote` : `gauche` ou
+  `droite` si deux étiquettes se chevauchent) ; sur un planisphère, les points sont numérotés avec une légende.
+- `fleches` : flux, routes, trajectoires (facultatif), avec un `nom` qui les explique. Elles sont schématiques : dis-le si besoin.
+- `legende` (obligatoire) : la clé de lecture, ce qu'Axel doit retenir en regardant la carte (distances, voisinages, taille).
+- `projection` (facultatif) : `mercator`, `peters` (surfaces respectées), ou `comparer` pour montrer les deux l'une sous
+  l'autre (utile dès qu'une comparaison de tailles ou de latitudes est en jeu, comme dans la leçon « Lire une carte »).
+- **Exactitude** : coordonnées vérifiées, aucun lieu inventé. Si l'emplacement exact d'un fait n'est pas connu (« en mer
+  d'Arabie »), place le point sur la zone et écris dans la légende qu'il est approximatif.
+
+Image (facultatif, en plus ou à la place d'une carte) : `"image": { "url": "https://upload.wikimedia.org/…", "legende": "…",
+"credit": "auteur, licence", "source": "https://commons.wikimedia.org/wiki/File:…" }`. **Uniquement Wikimedia Commons**,
+une image libre de droits dont tu as vérifié l'adresse (le validateur refuse une adresse en 404). Si tu ne peux pas vérifier,
+pas d'image : une carte suffit.
+
 ## Format de sortie
 
 Un fichier JSON `briefings/AAAA-MM-JJ.json` (date de Mayotte) qui respecte exactement ce modèle :
@@ -124,7 +165,8 @@ Un fichier JSON `briefings/AAAA-MM-JJ.json` (date de Mayotte) qui respecte exact
         "pour_moi": "…",
         "a_retenir": "…"
       },
-      "sources": [{ "nom": "Le Monde", "pays": "France", "titre": "… (traduit en français si besoin)", "url": "https://…" }]
+      "sources": [{ "nom": "Le Monde", "pays": "France", "titre": "… (traduit en français si besoin)", "url": "https://…" }],
+      "carte": { "titre": "…", "bbox": [0, 0, 0, 0], "groupes": [], "points": [], "legende": "…" }
     }
   ],
   "economie": [ "même format (comprendre facultatif)" ],
@@ -133,6 +175,9 @@ Un fichier JSON `briefings/AAAA-MM-JJ.json` (date de Mayotte) qui respecte exact
   "a_surveiller": [{ "quand": "Mardi 1er déc.", "evenement": "…", "enjeu": "…" }]
 }
 ```
+
+Lance `python3 scripts/valider.py briefings/AAAA-MM-JJ.json` jusqu'à OK : il vérifie aussi les cartes (codes pays,
+coordonnées, légende) et refuse un briefing dont moins de 3 sujets de L'essentiel sont illustrés.
 
 Le compte de 600 mots concerne la vue du briefing (titres, faits, pourquoi, à surveiller). Les fiches « Comprendre » s'ajoutent à part.
 
@@ -159,7 +204,7 @@ Chaque matin, une fois le briefing validé et poussé, rédige **une nouvelle le
 {
   "id": "…", "titre": "…", "temps_lecture": 5,
   "accroche": "une question ou un fait qui donne envie de lire",
-  "sections": [{ "titre": "emoji + titre", "texte": "paragraphes séparés par une ligne vide" }],
+  "sections": [{ "titre": "emoji + titre", "texte": "paragraphes séparés par une ligne vide", "carte": "(facultatif) même format que dans le briefing" }],
   "chiffres": [{ "valeur": "≈ 30 %", "legende": "… (2024)", "sens": "ce que ça change concrètement" }],
   "racines": { "origines": "…", "dates_cles": [{ "date": "…", "fait": "…" }], "precedent": "…" },
   "a_retenir": ["3 idées clés"],
@@ -169,6 +214,9 @@ Chaque matin, une fois le briefing validé et poussé, rédige **une nouvelle le
 }
 ```
 
+   **Illustrations** : au moins une section a une `carte` (même format que dans le briefing), idéalement 2 ou 3 sections.
+   La carte doit servir l'explication : frontières tracées à la règle, détroits stratégiques, pays d'une alliance, comparaison
+   de projections (`"projection": "comparer"`)… Le validateur refuse une leçon sans illustration.
 5. Lance `python3 scripts/valider_lecon.py apprendre/lecons/ID.json` jusqu'à OK, puis commit « Leçon : TITRE » et pousse sur main.
 6. Ajoute le titre de la leçon à ton résumé final.
 
