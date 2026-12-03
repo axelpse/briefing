@@ -10,11 +10,106 @@
   },
   {
    "titre": "🔍 « Avec être, on accorde toujours avec le sujet » : faux ici !",
-   "texte": "La règle précédente disait : avec être, accord avec le sujet. Beaucoup de gens l'appliquent donc à « s'est » et écrivent « elle s'est lavée les mains » ou « ils se sont parlés ». C'est une faute.\n\nDécomposons « elle s'est lavé les mains » : elle (sujet) + s' (pronom se, mis pour « elle ») + est (être) + lavé (participe) + les mains (COD). Remplaçons être par avoir : « elle a lavé les mains à elle-même ». Ce qui est lavé, ce sont les mains, placées après : pas d'accord. Le pronom s' répond à « à qui ? » : c'est un complément indirect, il ne déclenche pas d'accord.\n\n« Ils se sont parlé » : on parle À quelqu'un. Se veut dire « l'un à l'autre » : complément indirect, donc pas d'accord, et il n'y a aucun COD.\n\nÀ l'inverse, « ils se sont rencontrés » : on rencontre QUELQU'UN. Se est COD, placé avant : accord.\n\nCe « être » des verbes pronominaux est donc un faux ami : il remplace avoir, et c'est la règle d'avoir qui s'applique."
+   "texte": "La règle précédente disait : avec être, accord avec le sujet. Beaucoup de gens l'appliquent donc à « s'est » et écrivent « elle s'est lavée les mains » ou « ils se sont parlés ». C'est une faute.\n\nDécomposons « elle s'est lavé les mains » : elle (sujet) + s' (pronom se, mis pour « elle ») + est (être) + lavé (participe) + les mains (COD). Remplaçons être par avoir : « elle a lavé les mains à elle-même ». Ce qui est lavé, ce sont les mains, placées après : pas d'accord. Le pronom s' répond à « à qui ? » : c'est un complément indirect, il ne déclenche pas d'accord.\n\n« Ils se sont parlé » : on parle À quelqu'un. Se veut dire « l'un à l'autre » : complément indirect, donc pas d'accord, et il n'y a aucun COD.\n\nÀ l'inverse, « ils se sont rencontrés » : on rencontre QUELQU'UN. Se est COD, placé avant : accord.\n\nCe « être » des verbes pronominaux est donc un faux ami : il remplace avoir, et c'est la règle d'avoir qui s'applique.",
+   "schema": {
+    "type": "phrase",
+    "titre": "Qui est lavé ? Qui est rencontré ?",
+    "phrases": [
+     [
+      {
+       "t": "Elle",
+       "nature": "pronom",
+       "etiquette": "sujet"
+      },
+      {
+       "t": "s'",
+       "nature": "pronom",
+       "etiquette": "à elle"
+      },
+      {
+       "t": "est",
+       "nature": "auxiliaire",
+       "etiquette": "= a"
+      },
+      {
+       "t": "lavé",
+       "nature": "verbe",
+       "etiquette": "pas d'accord",
+       "id": "p"
+      },
+      {
+       "t": "les mains.",
+       "nature": "nom",
+       "etiquette": "COD après",
+       "id": "c"
+      }
+     ],
+     [
+      {
+       "t": "Ils",
+       "nature": "pronom",
+       "etiquette": "sujet"
+      },
+      {
+       "t": "se",
+       "nature": "pronom",
+       "etiquette": "COD avant",
+       "id": "se"
+      },
+      {
+       "t": "sont",
+       "nature": "auxiliaire",
+       "etiquette": "= ont"
+      },
+      {
+       "t": "rencontrés.",
+       "nature": "verbe",
+       "etiquette": "accord",
+       "id": "r"
+      }
+     ]
+    ],
+    "liens": [
+     {
+      "de": "p",
+      "vers": "c",
+      "nom": "lavé quoi ?"
+     },
+     {
+      "de": "r",
+      "vers": "se",
+      "nom": "rencontré qui ?"
+     }
+    ],
+    "legende": "On remplace être par avoir et on cherche le COD : après le verbe, pas d'accord ; avant (se), accord."
+   }
   },
   {
    "titre": "💡 L'astuce pour ne plus se tromper",
-   "texte": "1. Le verbe existe-t-il sans « se » ? Non (s'enfuir, s'évanouir, se souvenir) : accord avec le sujet, c'est fini.\n2. Sinon, remplace être par avoir et remets le pronom à sa place : « elle s'est lavé… » devient « elle a lavé elle-même / à elle-même ».\n3. Pose la question « … qui ? » ou « … quoi ? » juste après le participe.\n4. Si la réponse est le pronom se, placé avant : accord (ils se sont rencontrés).\n5. Si la réponse est un nom placé après (les mains, une victoire) ou s'il n'y en a pas parce que le verbe se construit avec « à » (parler à, téléphoner à, succéder à, nuire à, sourire à, plaire à, mentir à, ressembler à) : pas d'accord."
+   "texte": "1. Le verbe existe-t-il sans « se » ? Non (s'enfuir, s'évanouir, se souvenir) : accord avec le sujet, c'est fini.\n2. Sinon, remplace être par avoir et remets le pronom à sa place : « elle s'est lavé… » devient « elle a lavé elle-même / à elle-même ».\n3. Pose la question « … qui ? » ou « … quoi ? » juste après le participe.\n4. Si la réponse est le pronom se, placé avant : accord (ils se sont rencontrés).\n5. Si la réponse est un nom placé après (les mains, une victoire) ou s'il n'y en a pas parce que le verbe se construit avec « à » (parler à, téléphoner à, succéder à, nuire à, sourire à, plaire à, mentir à, ressembler à) : pas d'accord.",
+   "schema": {
+    "type": "etapes",
+    "titre": "La méthode pas à pas",
+    "etapes": [
+     {
+      "question": "Le verbe existe-t-il sans « se » ?",
+      "non": "Accord avec le sujet (elle s'est enfuie), c'est fini."
+     },
+     {
+      "question": "Remplace être par avoir : « elle s'est lavé… » devient « elle a lavé… »"
+     },
+     {
+      "question": "Pose « … qui ? » ou « … quoi ? » juste après le participe."
+     },
+     {
+      "question": "La réponse est-elle le pronom se, placé avant ?",
+      "oui": "Accord (ils se sont rencontrés)",
+      "nature": "verbe",
+      "non": "Pas d'accord (elle s'est lavé les mains, ils se sont parlé)."
+     }
+    ],
+    "legende": "Le « être » des verbes pronominaux est un faux ami : c'est la règle d'avoir qui s'applique."
+   }
   },
   {
    "titre": "⚠️ Les pièges",

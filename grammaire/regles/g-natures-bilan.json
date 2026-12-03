@@ -5,15 +5,138 @@
  "regle": [
   {
    "titre": "📌 Les 8 natures en un coup d'œil",
-   "texte": "Variables (elles s'accordent) : le NOM, le DÉTERMINANT, l'ADJECTIF, le PRONOM, le VERBE.\n\nInvariables (jamais d'accord) : l'ADVERBE, la PRÉPOSITION, la CONJONCTION."
+   "texte": "Variables (elles s'accordent) : le NOM, le DÉTERMINANT, l'ADJECTIF, le PRONOM, le VERBE.\n\nInvariables (jamais d'accord) : l'ADVERBE, la PRÉPOSITION, la CONJONCTION.",
+   "schema": {
+    "type": "tableau",
+    "titre": "Les 8 natures",
+    "colonnes": [
+     "Variables (elles s'accordent)",
+     "Invariables (jamais d'accord)"
+    ],
+    "entete_ligne": false,
+    "lignes": [
+     [
+      "{nom:Nom}",
+      "{adverbe:Adverbe}"
+     ],
+     [
+      "{determinant:Déterminant}",
+      "{preposition:Préposition}"
+     ],
+     [
+      "{adjectif:Adjectif}",
+      "{conjonction:Conjonction}"
+     ],
+     [
+      "{pronom:Pronom}",
+      ""
+     ],
+     [
+      "{verbe:Verbe}",
+      ""
+     ]
+    ],
+    "legende": "Les couleurs sont celles de toutes les leçons : un coup d'œil suffit pour savoir si un mot peut s'accorder."
+   }
   },
   {
    "titre": "🔍 La méthode en 3 questions",
-   "texte": "1. Ça se conjugue quand je change le temps ? → verbe.\n\n2. Je peux mettre « le » ou « un » devant ? → nom.\n\n3. Sinon, regarde le voisin : devant un nom → déterminant ou adjectif ; devant un verbe → pronom ; il décrit un nom → adjectif ; il précise un verbe ou un adjectif → adverbe ; il relie → préposition ou conjonction."
+   "texte": "1. Ça se conjugue quand je change le temps ? → verbe.\n\n2. Je peux mettre « le » ou « un » devant ? → nom.\n\n3. Sinon, regarde le voisin : devant un nom → déterminant ou adjectif ; devant un verbe → pronom ; il décrit un nom → adjectif ; il précise un verbe ou un adjectif → adverbe ; il relie → préposition ou conjonction.",
+   "schema": {
+    "type": "etapes",
+    "titre": "La méthode pour trouver la nature d'un mot",
+    "etapes": [
+     {
+      "question": "Il change quand je change le temps de la phrase ?",
+      "oui": "Verbe",
+      "nature": "verbe"
+     },
+     {
+      "question": "Je peux mettre « le » ou « un » devant ?",
+      "oui": "Nom",
+      "nature": "nom",
+      "non": "regarde son voisin"
+     },
+     {
+      "question": "Il est collé devant un nom pour l'annoncer ?",
+      "oui": "Déterminant",
+      "nature": "determinant"
+     },
+     {
+      "question": "Il remplace un nom (souvent devant un verbe) ?",
+      "oui": "Pronom",
+      "nature": "pronom"
+     },
+     {
+      "question": "Il décrit un nom ?",
+      "oui": "Adjectif",
+      "nature": "adjectif"
+     },
+     {
+      "question": "Il précise un verbe, un adjectif ou un adverbe ?",
+      "oui": "Adverbe",
+      "nature": "adverbe"
+     }
+    ],
+    "fin": "Il relie ? Préposition s'il est suivi d'un nom ou d'un infinitif, conjonction s'il relie deux éléments ou introduit une phrase.",
+    "legende": "Pose les questions dans l'ordre : la première réponse « oui » donne la nature."
+   }
   },
   {
    "titre": "💡 Les mots caméléons",
-   "texte": "« le / la / les / leur » : déterminant devant un nom, pronom devant un verbe.\n\n« fort, cher, bas » : adjectif quand ils décrivent un nom (des vents forts), adverbe quand ils précisent un verbe (parler fort).\n\n« dîner, vote, marche » : nom avec un déterminant (le vote), verbe quand ils se conjuguent (ils votent).\n\n« même » : adjectif s'il veut dire « identique » (les mêmes erreurs), adverbe s'il veut dire « aussi » (même les ministres)."
+   "texte": "« le / la / les / leur » : déterminant devant un nom, pronom devant un verbe.\n\n« fort, cher, bas » : adjectif quand ils décrivent un nom (des vents forts), adverbe quand ils précisent un verbe (parler fort).\n\n« dîner, vote, marche » : nom avec un déterminant (le vote), verbe quand ils se conjuguent (ils votent).\n\n« même » : adjectif s'il veut dire « identique » (les mêmes erreurs), adverbe s'il veut dire « aussi » (même les ministres).",
+   "schema": {
+    "type": "phrase",
+    "titre": "Les mots caméléons",
+    "phrases": [
+     [
+      {
+       "t": "Même",
+       "nature": "adverbe"
+      },
+      "les",
+      "ministres",
+      "ont",
+      "fait",
+      "les",
+      {
+       "t": "mêmes",
+       "nature": "adjectif"
+      },
+      "erreurs."
+     ],
+     [
+      "Je",
+      {
+       "t": "leur",
+       "nature": "pronom"
+      },
+      "ai",
+      "donné",
+      {
+       "t": "leurs",
+       "nature": "determinant"
+      },
+      "documents."
+     ],
+     [
+      "Le",
+      {
+       "t": "vote",
+       "nature": "nom"
+      },
+      "a",
+      "eu",
+      "lieu :",
+      "ils",
+      {
+       "t": "votent.",
+       "nature": "verbe"
+      }
+     ]
+    ],
+    "legende": "Même orthographe, natures différentes : « même » adverbe veut dire « aussi », « mêmes » adjectif veut dire « identiques ». Seuls l'adjectif « mêmes » et le déterminant « leurs » prennent un s."
+   }
   },
   {
    "titre": "⚠️ À quoi ça sert pour écrire ?",

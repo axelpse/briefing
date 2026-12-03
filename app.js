@@ -1140,6 +1140,112 @@ async function serieGeo(prefix = "geo", dossier = "apprendre/lecons", retour = "
   lancerSerie("Révisions", shuffle(qs), retour);
 }
 
+/* ---------- Schémas de grammaire et d'orthographe (rendus par l'app, sans image) ---------- */
+// Une règle d'orthographe ou une notion de grammaire porte des `schema` sur ses cartes (voir PROMPT.md).
+// Types : phrase (mots colorés selon leur nature, flèches « remplace »), tableau, arbre (un test qui oriente),
+// etapes (une méthode pas à pas), manip (une manipulation : avant → après).
+const NATURES = {
+  nom: "Nom", determinant: "Déterminant", adjectif: "Adjectif", pronom: "Pronom", verbe: "Verbe",
+  adverbe: "Adverbe", preposition: "Préposition", conjonction: "Conjonction", auxiliaire: "Auxiliaire",
+};
+const natKey = (n) => String(n || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
+const natCls = (n) => (NATURES[natKey(n)] ? ` nat-${natKey(n)}` : "");
+// *mot* = mot mis en valeur ; {pronom:leur} = mot coloré selon sa nature.
+const marque = (s) =>
+  esc(s)
+    .replace(/\{([a-zéèêàâîôûç]+):([^}]+)\}/gi, (m, n, t) => `<b class="nat${natCls(n)}">${t}</b>`)
+    .replace(/\*([^*]+)\*/g, "<mark>$1</mark>");
+
+function schemaPhrase(s) {
+  const lignes = Array.isArray(s.phrases) ? s.phrases : [s.mots || []];
+  const liens = (s.liens || []).filter((l) => l.de && l.vers);
+  const html = lignes
+    .map((mots) => `<p class="ph">${(mots || [])
+      .map((m) => {
+        if (typeof m === "string") return `<span class="w">${esc(m)}</span>`;
+        const lbl = m.etiquette || m.fonction || NATURES[natKey(m.nature)] || "";
+        return `<span class="w wtag${natCls(m.nature)}"${m.id ? ` data-id="${esc(m.id)}"` : ""}><span class="wt">${esc(m.t)}</span>${lbl ? `<small>${esc(lbl)}</small>` : ""}</span>`;
+      })
+      .join(" ")}</p>`)
+    .join("");
+  return `<div class="phrases${liens.length ? " avec-liens" : ""}" data-liens="${esc(JSON.stringify(liens))}">${html}</div>`;
+}
+
+function schemaTableau(s) {
+  const cols = s.colonnes || [];
+  return `<div class="tabwrap"><table class="tab">${cols.length ? `<thead><tr>${cols.map((c) => `<th>${marque(c)}</th>`).join("")}</tr></thead>` : ""}<tbody>${(s.lignes || [])
+    .map((l) => `<tr>${(l || []).map((c, i) => (i === 0 && s.entete_ligne !== false ? `<th>${marque(c)}</th>` : `<td>${marque(c)}</td>`)).join("")}</tr>`)
+    .join("")}</tbody></table></div>`;
+}
+
+function schemaArbre(s) {
+  const b = s.branches || [];
+  return `<div class="arbre"><div class="q">❓ ${marque(s.question)}</div><div class="branches n${b.length}">${b
+    .map((x) => `<div class="br${natCls(x.nature)}"><div class="si">${marque(x.si)}</div><div class="alors">${marque(x.alors)}</div>${(x.exemples || []).length ? `<ul>${x.exemples.map((e) => `<li>${marque(e)}</li>`).join("")}</ul>` : ""}${x.note ? `<p class="note">${marque(x.note)}</p>` : ""}</div>`)
+    .join("")}</div></div>`;
+}
+
+function schemaEtapes(s) {
+  return `<ol class="etapes">${(s.etapes || [])
+    .map((e) => `<li><div class="q">${marque(e.question)}</div>${e.oui ? `<div class="oui${natCls(e.nature)}"><span>Oui →</span> ${marque(e.oui)}</div>` : ""}${e.non ? `<div class="non"><span>Non ↓</span> ${marque(e.non)}</div>` : ""}</li>`)
+    .join("")}</ol>${s.fin ? `<p class="fin">🏁 ${marque(s.fin)}</p>` : ""}`;
+}
+
+function schemaManip(s) {
+  return `<div class="manips">${(s.lignes || [])
+    .map((l) => `<div class="manip${l.ok === false ? " ko" : ""}"><div class="av">${marque(l.avant)}</div><div class="fl">${esc(l.geste || "")}</div><div class="ap">${marque(l.apres)}</div>${l.verdict ? `<div class="vd">${l.ok === false ? "✗" : "✓"} ${marque(l.verdict)}</div>` : ""}</div>`)
+    .join("")}</div>`;
+}
+
+const SCHEMAS = { phrase: schemaPhrase, tableau: schemaTableau, arbre: schemaArbre, etapes: schemaEtapes, manip: schemaManip };
+
+function schemaFig(s) {
+  if (!s || !SCHEMAS[s.type]) return "";
+  return `<figure class="fig schema s-${s.type}">${s.titre ? `<p class="figtitle">${esc(s.titre)}</p>` : ""}${SCHEMAS[s.type](s)}${
+    s.legende ? `<p class="figcap">👁️ ${esc(s.legende)}</p>` : ""
+  }</figure>`;
+}
+const schemas = (o) => (o ? [].concat(o.schema || []).map(schemaFig).join("") : "");
+
+// Flèches « remplace » : dessinées une fois la page affichée, d'après la position réelle des mots.
+function dessinerLiens(root = document) {
+  root.querySelectorAll(".phrases.avec-liens").forEach((box) => {
+    box.querySelector("svg.liens")?.remove();
+    let liens = [];
+    try { liens = JSON.parse(box.dataset.liens || "[]"); } catch (e) {}
+    const r0 = box.getBoundingClientRect();
+    const ns = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("class", "liens");
+    svg.setAttribute("width", r0.width);
+    svg.setAttribute("height", r0.height);
+    const mid = "fl-" + Math.random().toString(36).slice(2, 8);
+    svg.innerHTML = `<defs><marker id="${mid}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs>`;
+    liens.forEach((l) => {
+      const a = box.querySelector(`[data-id="${CSS.escape(l.de)}"] .wt`), b = box.querySelector(`[data-id="${CSS.escape(l.vers)}"] .wt`);
+      if (!a || !b) return;
+      const ra = a.getBoundingClientRect(), rb = b.getBoundingClientRect();
+      const ax = ra.left + ra.width / 2 - r0.left, ay = ra.top - r0.top - 2;
+      const bx = rb.left + rb.width / 2 - r0.left, by = rb.top - r0.top - 2;
+      const haut = Math.min(ay, by) - Math.min(26, 10 + Math.abs(bx - ax) / 8);
+      const p = document.createElementNS(ns, "path");
+      p.setAttribute("d", `M${ax} ${ay}C${ax} ${haut} ${bx} ${haut} ${bx} ${by}`);
+      p.setAttribute("marker-end", `url(#${mid})`);
+      svg.appendChild(p);
+      if (l.nom) {
+        const t = document.createElementNS(ns, "text");
+        t.setAttribute("x", (ax + bx) / 2);
+        t.setAttribute("y", haut + 6);
+        t.textContent = l.nom;
+        svg.appendChild(t);
+      }
+    });
+    box.appendChild(svg);
+  });
+}
+let liensTimer;
+window.addEventListener("resize", () => { clearTimeout(liensTimer); liensTimer = setTimeout(() => dessinerLiens(), 150); });
+
 /* ---------- Modules « règle + séries d'exercices » : orthographe et rhétorique ---------- */
 
 const MODULES = {
@@ -1254,7 +1360,7 @@ async function viewRegleMod(M, id) {
     <p class="dateline">${M.titre}</p>
     <h1>${esc(r.titre)}</h1>
     <p class="lead">${esc(r.accroche)}</p>
-    ${(r.regle || []).map((s) => `<section class="block"><h2>${esc(s.titre)}</h2>${paras(s.texte)}</section>`).join("")}
+    ${(r.regle || []).map((s) => `<section class="block"><h2>${esc(s.titre)}</h2>${paras(s.texte)}${schemas(s)}</section>`).join("")}
     ${
       (r.exemples || []).length
         ? `<section class="block"><h2>✅ Exemples</h2>${r.exemples
@@ -1267,6 +1373,7 @@ async function viewRegleMod(M, id) {
       .map((s) => `<li><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.nom)}${s.titre ? " : " + esc(s.titre) : ""}</a></li>`)
       .join("")}</ul></details>
   </article>`;
+  dessinerLiens(app);
   window.scrollTo(0, 0);
 }
 

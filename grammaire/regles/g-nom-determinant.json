@@ -5,11 +5,83 @@
  "regle": [
   {
    "titre": "📌 C'est quoi ?",
-   "texte": "Le NOM désigne une personne, un lieu, une chose ou une idée : ministre, Mayotte, frontière, liberté.\n\nLe DÉTERMINANT est le petit mot placé juste avant le nom pour l'annoncer : le, la, les, un, une, des, ce, cette, ces, mon, sa, leurs, quelques, plusieurs, chaque…\n\nIls vont ensemble : le déterminant prend le genre et le nombre du nom (LA frontière, LES frontières)."
+   "texte": "Le NOM désigne une personne, un lieu, une chose ou une idée : ministre, Mayotte, frontière, liberté.\n\nLe DÉTERMINANT est le petit mot placé juste avant le nom pour l'annoncer : le, la, les, un, une, des, ce, cette, ces, mon, sa, leurs, quelques, plusieurs, chaque…\n\nIls vont ensemble : le déterminant prend le genre et le nombre du nom (LA frontière, LES frontières).",
+   "schema": {
+    "type": "phrase",
+    "titre": "Le déterminant annonce le nom",
+    "phrases": [
+     [
+      {
+       "t": "Ces",
+       "nature": "determinant"
+      },
+      {
+       "t": "îles",
+       "nature": "nom"
+      },
+      "attendent",
+      {
+       "t": "une",
+       "nature": "determinant"
+      },
+      {
+       "t": "réponse.",
+       "nature": "nom"
+      }
+     ],
+     [
+      {
+       "t": "Le",
+       "nature": "determinant"
+      },
+      {
+       "t": "président",
+       "nature": "nom"
+      },
+      "a",
+      "reçu",
+      {
+       "t": "son",
+       "nature": "determinant"
+      },
+      {
+       "t": "homologue.",
+       "nature": "nom"
+      }
+     ]
+    ],
+    "legende": "Le déterminant (violet) est toujours juste devant son nom (bleu) : ils vont par deux."
+   }
   },
   {
    "titre": "🔍 Comment le reconnaître ?",
-   "texte": "NOM : essaie de mettre « le », « la » ou « un » devant. « un accord », « la crise » : ça marche, c'est un nom.\n\nDÉTERMINANT : il est toujours collé devant un nom (parfois avec un adjectif entre les deux : « ces GRANDS pays »). Si tu l'enlèves, la phrase sonne bizarre : « pays ont voté »."
+   "texte": "NOM : essaie de mettre « le », « la » ou « un » devant. « un accord », « la crise » : ça marche, c'est un nom.\n\nDÉTERMINANT : il est toujours collé devant un nom (parfois avec un adjectif entre les deux : « ces GRANDS pays »). Si tu l'enlèves, la phrase sonne bizarre : « pays ont voté ».",
+   "schema": {
+    "type": "manip",
+    "titre": "Le test du « le, la, un »",
+    "lignes": [
+     {
+      "avant": "accord",
+      "geste": "+ un",
+      "apres": "*un* accord",
+      "verdict": "Ça marche : c'est un nom."
+     },
+     {
+      "avant": "crise",
+      "geste": "+ la",
+      "apres": "*la* crise",
+      "verdict": "Ça marche : c'est un nom."
+     },
+     {
+      "avant": "signer",
+      "geste": "+ le",
+      "apres": "*le* signer",
+      "ok": false,
+      "verdict": "Ça ne marche pas : ce n'est pas un nom (c'est un verbe)."
+     }
+    ],
+    "legende": "Si on peut mettre « le », « la » ou « un » devant un mot, c'est un nom."
+   }
   },
   {
    "titre": "💡 L'astuce",
@@ -17,7 +89,29 @@
   },
   {
    "titre": "⚠️ À quoi ça sert pour écrire ?",
-   "texte": "Le déterminant te dit si le nom est au pluriel : « CES pays », « LEURS armées », « QUELQUES États ». C'est lui qui t'avertit de mettre le s.\n\nAttention : « le », « la », « les » et « leur » peuvent aussi être autre chose (on le verra dans la leçon sur les pronoms). Ils sont déterminants seulement quand ils sont devant un nom."
+   "texte": "Le déterminant te dit si le nom est au pluriel : « CES pays », « LEURS armées », « QUELQUES États ». C'est lui qui t'avertit de mettre le s.\n\nAttention : « le », « la », « les » et « leur » peuvent aussi être autre chose (on le verra dans la leçon sur les pronoms). Ils sont déterminants seulement quand ils sont devant un nom.",
+   "schema": {
+    "type": "tableau",
+    "titre": "Le déterminant donne le nombre",
+    "colonnes": [
+     "Déterminant",
+     "Nombre",
+     "Le nom s'écrit"
+    ],
+    "lignes": [
+     [
+      "le, la, un, une, ce, cette, son, leur",
+      "singulier",
+      "île, armée, État"
+     ],
+     [
+      "les, des, ces, leurs, quelques, plusieurs",
+      "pluriel",
+      "île*s*, armée*s*, État*s*"
+     ]
+    ],
+    "legende": "Lis le déterminant d'abord : c'est lui qui t'avertit de mettre le s au nom."
+   }
   }
  ],
  "exemples": [

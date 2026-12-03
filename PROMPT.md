@@ -269,6 +269,31 @@ Chaque matin, une fois le briefing validé et poussé, rédige **une nouvelle le
 
 ---
 
+# Schémas des règles d'orthographe et des notions de grammaire (demandé par Axel)
+
+Comme les cartes de la géopolitique, chaque règle d'orthographe et chaque notion de grammaire est **illustrée** : au moins
+**2 des 4 cartes** de `regle` (idéalement 3) ont un champ `schema`, que l'app dessine elle-même (rien à chercher, tout marche
+hors connexion). Chaque nature de mot a toujours la même couleur dans toutes les leçons : `nom`, `determinant`, `adjectif`,
+`pronom`, `verbe`, `adverbe`, `preposition`, `conjonction`, `auxiliaire`. Choisis le type qui sert l'explication :
+
+- `phrase` : une ou deux phrases annotées, chaque mot important coloré selon sa nature, avec une étiquette courte
+  (`etiquette` : fonction ou rôle, 2 ou 3 mots, ex. « COD avant », « sujet », « accord ») et des flèches (`liens`, du mot
+  `de` vers le mot `vers`, avec un `nom` : « remplace », « s'accorde avec », « mis pour »). Phrases courtes (6 à 8 mots,
+  pour tenir sur une ligne de téléphone) : une flèche ne doit pas changer de ligne.
+  `{ "type": "phrase", "titre": "…", "phrases": [[{ "t": "Les ministres", "nature": "nom", "id": "a" }, "arrivent.", { "t": "Ils", "nature": "pronom", "id": "b" }, "signent."]], "liens": [{ "de": "b", "vers": "a", "nom": "remplace" }], "legende": "…" }`
+- `tableau` : conjugaison, accords, comparaison (4 colonnes au plus, lignes courtes).
+  `{ "type": "tableau", "titre": "…", "colonnes": ["", "Devant un verbe", "Devant un nom"], "lignes": [["Nature", "{pronom:Pronom}", "{determinant:Déterminant}"]], "legende": "…" }`
+- `arbre` : un test qui oriente vers 2 ou 3 réponses (« Quel mot vient après ? » → déterminant / pronom).
+  `{ "type": "arbre", "titre": "…", "question": "…", "branches": [{ "si": "…", "alors": "Pronom", "nature": "pronom", "exemples": ["je {pronom:leur} parle"], "note": "…" }], "legende": "…" }`
+- `etapes` : une méthode pas à pas (2 à 6 questions), chacune avec `oui` et/ou `non` (et `nature` pour colorer le oui), plus `fin` facultatif.
+- `manip` : une manipulation qui montre le test en action, `avant` → `apres` avec un `geste` (« hier », « → avait »,
+  « féminin pluriel ») et un `verdict` ; `"ok": false` barre une phrase impossible (a/à : « Il va avait Paris »).
+
+Dans les textes des schémas, `*mot*` met un mot en valeur et `{pronom:leur}` le colore selon sa nature. `titre` et `legende`
+(ce qu'Axel doit voir, en une ou deux phrases) sont obligatoires. Mêmes exigences d'exactitude que les exercices : chaque
+étiquette de nature ou de fonction doit être juste sans discussion. Exemples à suivre : `grammaire/regles/g-pronom-nature.json`
+et `orthographe/regles/pp-avoir.json`. Lance `python3 scripts/valider_regle.py CHEMIN.json` jusqu'à OK avant de pousser.
+
 # Lundi, mercredi et vendredi : une nouvelle règle d'orthographe
 
 **Uniquement si on est lundi, mercredi ou vendredi (heure de Mayotte) et que la règle la plus récente**
@@ -294,7 +319,10 @@ libre illimité, et l'app glisse automatiquement 2 phrases de rappel des règles
    - **Relis chaque phrase** : une seule réponse doit être correcte, et la bonne réponse doit l'être sans ambiguïté
      (en cas de doute, s'appuyer sur l'Académie française, le Bescherelle ou le Projet Voltaire).
    - Ajoute une ou deux phrases qui **réinvestissent les règles précédentes** dans le bilan de la série 7.
-3. Ajoute la règle **en tête** de `orthographe/regles/index.json` (`id`, `titre`, `debut`), valide le JSON, commit
+   - `schema` sur au moins 2 cartes (voir « Schémas » plus haut) : par exemple la forme composée décomposée mot par mot
+     en `phrase`, et la méthode de l'astuce en `etapes`.
+3. Ajoute la règle **en tête** de `orthographe/regles/index.json` (`id`, `titre`, `debut`), lance
+   `python3 scripts/valider_regle.py orthographe/regles/ID.json` jusqu'à OK, commit
    « Orthographe : TITRE » et pousse sur main. Ajoute la règle à ton résumé final.
 
 # Le lundi : la technique de rhétorique de la semaine
@@ -333,7 +361,7 @@ reconnaître la nature et la fonction des mots.
 **Leçons déjà rédigées** : si la prochaine entrée du programme porte `"pre_redigee": true`, son fichier existe déjà dans
 `grammaire/regles/`. Publie-la **chaque jour sauf le dimanche** (même hors mardi, jeudi, samedi) si la notion la plus récente
 n'a pas déjà été publiée aujourd'hui : mets `debut` à la date du jour dans le fichier, ajoute-la en tête de l'index, commit
-« Grammaire : TITRE », pousse. Ne la réécris pas.
+« Grammaire : TITRE », pousse. Ne la réécris pas (ses schémas sont déjà faits).
 
 **Sinon, uniquement si on est mardi, jeudi ou samedi (heure de Mayotte) et que la notion la plus récente**
 (`grammaire/regles/index.json`, première entrée) **n'a pas déjà été publiée aujourd'hui**, rédige une nouvelle notion.
@@ -349,7 +377,10 @@ n'a pas déjà été publiée aujourd'hui : mets `debut` à la date du jour dans
    quoi ça sert pour écrire juste (ex. le COD placé avant pour l'accord avec avoir, « leur » pronom ou déterminant). La série 7
    glisse une ou deux questions qui réinvestissent les notions et règles d'orthographe précédentes. Phrases sur l'actualité,
    la géopolitique ou Mayotte. Une seule réponse défendable : relis chaque question.
-3. Ajoute la notion **en tête** de `grammaire/regles/index.json` (`id`, `titre`, `debut`), valide le JSON, commit
+   Ajoute un `schema` sur au moins 2 cartes (voir « Schémas » plus haut) : en général une `phrase` annotée sur 📌, et un
+   `arbre`, une `manip` ou des `etapes` qui montrent le test de 🔍 ou l'astuce 💡.
+3. Ajoute la notion **en tête** de `grammaire/regles/index.json` (`id`, `titre`, `debut`), lance
+   `python3 scripts/valider_regle.py grammaire/regles/ID.json` jusqu'à OK, commit
    « Grammaire : TITRE » et pousse sur main. Ajoute-la à ton résumé final.
 
 # Mercredi et dimanche : la leçon IA

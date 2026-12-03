@@ -10,15 +10,95 @@
   },
   {
    "titre": "🔍 Comment le reconnaître ?",
-   "texte": "Le test magique : change le temps de la phrase. Le mot qui change, c'est le verbe.\n\n« Le ministre annonce » → « Le ministre annonçait » → « Le ministre annoncera ». C'est « annonce » qui bouge : c'est le verbe.\n\nAutre test : mets « ne… pas » autour. « Le ministre N'annonce PAS. » Le mot coincé au milieu est le verbe."
+   "texte": "Le test magique : change le temps de la phrase. Le mot qui change, c'est le verbe.\n\n« Le ministre annonce » → « Le ministre annonçait » → « Le ministre annoncera ». C'est « annonce » qui bouge : c'est le verbe.\n\nAutre test : mets « ne… pas » autour. « Le ministre N'annonce PAS. » Le mot coincé au milieu est le verbe.",
+   "schema": {
+    "type": "manip",
+    "titre": "Le test magique : changer le temps",
+    "lignes": [
+     {
+      "avant": "Le ministre *annonce*",
+      "geste": "hier",
+      "apres": "Le ministre *annonçait*",
+      "verdict": "Le mot qui change, c'est le verbe."
+     },
+     {
+      "avant": "Le ministre *annonce*",
+      "geste": "demain",
+      "apres": "Le ministre *annoncera*",
+      "verdict": "Toujours lui : annonce est le verbe."
+     },
+     {
+      "avant": "Le ministre annonce",
+      "geste": "ne… pas",
+      "apres": "Le ministre *n'*annonce *pas*",
+      "verdict": "Le mot coincé au milieu est le verbe."
+     }
+    ],
+    "legende": "Le nom et le déterminant ne bougent pas quand on change le temps : seul le verbe se conjugue."
+   }
   },
   {
    "titre": "💡 L'astuce",
-   "texte": "Le verbe n'est pas toujours conjugué. Il peut être :\n\nà l'infinitif (sa forme du dictionnaire) : voter, prendre, partir. « Il veut VOTER. »\n\nau participe passé : voté, pris, parti. « Il a VOTÉ. »\n\nDans « a voté », il y a deux morceaux : « a » (l'auxiliaire avoir) et « voté » (le participe). Les deux forment le verbe au passé composé."
+   "texte": "Le verbe n'est pas toujours conjugué. Il peut être :\n\nà l'infinitif (sa forme du dictionnaire) : voter, prendre, partir. « Il veut VOTER. »\n\nau participe passé : voté, pris, parti. « Il a VOTÉ. »\n\nDans « a voté », il y a deux morceaux : « a » (l'auxiliaire avoir) et « voté » (le participe). Les deux forment le verbe au passé composé.",
+   "schema": {
+    "type": "phrase",
+    "titre": "Le verbe a plusieurs formes",
+    "phrases": [
+     [
+      "Il",
+      {
+       "t": "veut",
+       "nature": "verbe",
+       "etiquette": "conjugué"
+      },
+      {
+       "t": "voter.",
+       "nature": "verbe",
+       "etiquette": "infinitif"
+      }
+     ],
+     [
+      "Il",
+      {
+       "t": "a",
+       "nature": "auxiliaire",
+       "etiquette": "auxiliaire avoir"
+      },
+      {
+       "t": "voté.",
+       "nature": "verbe",
+       "etiquette": "participe passé"
+      }
+     ]
+    ],
+    "legende": "« a » + « voté » forment ensemble le verbe voter au passé composé. « voter » est la forme du dictionnaire."
+   }
   },
   {
    "titre": "⚠️ À quoi ça sert pour écrire ?",
-   "texte": "Repérer le verbe, c'est la première étape pour l'accorder avec son sujet (ils VOTENT) et pour choisir entre -er et -é : « il va VOTER » (infinitif) ou « il a VOTÉ » (participe). L'astuce : remplace par « prendre » / « pris ». Il va prendre → voter. Il a pris → voté."
+   "texte": "Repérer le verbe, c'est la première étape pour l'accorder avec son sujet (ils VOTENT) et pour choisir entre -er et -é : « il va VOTER » (infinitif) ou « il a VOTÉ » (participe). L'astuce : remplace par « prendre » / « pris ». Il va prendre → voter. Il a pris → voté.",
+   "schema": {
+    "type": "tableau",
+    "titre": "Voter ou voté ? Remplace par prendre",
+    "colonnes": [
+     "Je remplace…",
+     "Ça donne",
+     "Donc j'écris"
+    ],
+    "lignes": [
+     [
+      "par prendre",
+      "Il va prendre",
+      "Il va vot*er* (infinitif)"
+     ],
+     [
+      "par pris",
+      "Il a pris",
+      "Il a vot*é* (participe)"
+     ]
+    ],
+    "legende": "« Prendre » et « pris » s'entendent différemment : ils disent quelle terminaison écrire."
+   }
   }
  ],
  "exemples": [
