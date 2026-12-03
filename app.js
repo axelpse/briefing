@@ -69,6 +69,7 @@ function card(item, date, n, lu) {
   const href = hasFiche ? ` href="#/jour/${date}/${encodeURIComponent(item.id)}"` : "";
   return `
   <${tag} class="card"${href}>
+    ${vignette(item)}
     <h3>${n ? `<span class="num">${n}.</span>` : ""}${esc(item.titre)}</h3>
     <p>${esc(item.faits)}</p>
     ${item.pourquoi ? `<div class="why">🔎 <b>Pourquoi ça compte :</b> ${esc(item.pourquoi)}</div>` : ""}
@@ -78,7 +79,7 @@ function card(item, date, n, lu) {
 }
 
 async function viewDay(date) {
-  const idx = await getIndex();
+  const [idx] = await Promise.all([getIndex(), chargerMonde()]);
   if (!date) date = idx.dates[0];
   if (!date) {
     app.innerHTML = `<p class="empty">Aucun briefing pour l'instant. Le premier arrive demain à 6 h.</p>`;
@@ -151,7 +152,7 @@ async function viewDay(date) {
 }
 
 async function viewFiche(date, id) {
-  const d = await getDay(date);
+  const [d] = await Promise.all([getDay(date), chargerMonde()]);
   const item = allItems(d).find((x) => x.id === id);
   if (!item || !item.comprendre) return viewDay(date);
   const c = item.comprendre;
@@ -165,6 +166,7 @@ async function viewFiche(date, id) {
     <p class="lead">${esc(item.faits)}</p>
     <p>${badge(item)}</p>
     ${item.non_confirme ? `<p class="unconfirmed">⚠️ ${esc(item.non_confirme)}</p>` : ""}
+    ${item.carte || item.image ? `<section class="block"><h2>🗺️ La carte</h2>${illustrations(item)}</section>` : ""}
 
     <section class="block"><h2>🧭 C'est quoi ?</h2><p>${esc(c.cest_quoi)}</p></section>
     ${racines(c.racines)}
@@ -422,7 +424,7 @@ async function viewParcours() {
 /* ---------- Apprendre : une leçon en cartes ---------- */
 
 async function viewLecon(id) {
-  const [parcours, l] = await Promise.all([getJSON("apprendre/parcours.json"), getJSON(`apprendre/lecons/${id}.json`)]);
+  const [parcours, l] = await Promise.all([getJSON("apprendre/parcours.json"), getJSON(`apprendre/lecons/${id}.json`), chargerMonde()]);
   const toutes = parcours.modules.flatMap((m) => m.lecons.map((x) => ({ ...x, module: m })));
   const i = toutes.findIndex((x) => x.id === id);
   const info = toutes[i];
@@ -431,7 +433,7 @@ async function viewLecon(id) {
 
   const slides = [];
   slides.push(`<div class="slide intro"><p class="dateline">${esc(info?.module.titre || "")}</p><h1>${esc(l.titre)}</h1><p class="lead">${esc(l.accroche)}</p><p class="meta">⏱️ ${esc(l.temps_lecture || 5)} min · ${l.quiz?.length || 0} questions</p></div>`);
-  (l.sections || []).forEach((s) => slides.push(`<div class="slide"><h2>${esc(s.titre)}</h2>${paras(s.texte)}</div>`));
+  (l.sections || []).forEach((s) => slides.push(`<div class="slide"><h2>${esc(s.titre)}</h2>${paras(s.texte)}${illustrations(s)}</div>`));
   if ((l.chiffres || []).length)
     slides.push(`<div class="slide"><h2>🔢 En chiffres</h2>${l.chiffres
       .map((c) => `<div class="fig2"><b>${esc(c.valeur)}</b><div><div>${esc(c.legende)}</div>${c.sens ? `<div class="sens">→ ${esc(c.sens)}</div>` : ""}</div></div>`)
@@ -925,6 +927,152 @@ async function carteHtml(code, carte) {
   return `<section class="block"><h2>🗺️ Où est-ce ?</h2>${monde_svg}${legende}${zoom}</section>`;
 }
 
+/* ---------- Illustrations : cartes thématiques et images (briefings et leçons) ---------- */
+// Une carte se décrit en JSON (voir PROMPT.md) : l'app la dessine à partir de pays/monde.json,
+// sans image externe. Champs : titre, projection, bbox ou centre, groupes, points, fleches, legende, source.
+let MONDE = null;
+async function chargerMonde() {
+  if (!MONDE) MONDE = await getJSON("pays/monde.json").catch(() => ({}));
+  return MONDE;
+}
+
+// Les tracés de monde.json sont en projection équirectangulaire (10 unités par degré). Les projections proposées
+// sont toutes cylindriques : x reste le même, seule la hauteur y dépend de la projection.
+const PROJS = {
+  equi: { nom: "Projection équirectangulaire", y: (lat) => (90 - lat) * 10 },
+  mercator: {
+    nom: "Projection de Mercator (1569) : les angles sont justes, les surfaces gonflent vers les pôles",
+    y: (lat) => {
+      const p = (Math.max(-85, Math.min(85, lat)) * Math.PI) / 180;
+      return 900 - (Math.log(Math.tan(Math.PI / 4 + p / 2)) * 1800) / Math.PI;
+    },
+  },
+  peters: {
+    nom: "Projection de Gall-Peters (1855, 1973) : les surfaces sont justes, les formes s'étirent",
+    y: (lat) => 900 - (3600 / Math.PI) * Math.sin((lat * Math.PI) / 180),
+  },
+};
+const tracesCache = {};
+function traces(proj) {
+  if (tracesCache[proj]) return tracesCache[proj];
+  const fy = PROJS[proj].y, out = {};
+  for (const [k, d] of Object.entries(MONDE || {})) {
+    if (proj === "equi") { out[k] = d; continue; }
+    const t = d.match(/[MLlz]|-?\d+(?:\.\d+)?/g) || [];
+    let x = 0, y = 0, x0 = 0, y0 = 0, cmd = "M", s = "", i = 0;
+    while (i < t.length) {
+      const v = t[i];
+      if (v === "M" || v === "l" || v === "L") { cmd = v; i++; continue; }
+      if (v === "z") { s += "z"; x = x0; y = y0; i++; continue; }
+      const a = +t[i], b = +t[i + 1];
+      i += 2;
+      if (cmd === "l") { x += a; y += b; } else { x = a; y = b; }
+      if (cmd === "M") { x0 = x; y0 = y; }
+      s += `${cmd === "M" ? "M" : "L"}${x} ${Math.round(fy(90 - y / 10) * 10) / 10}`;
+      if (cmd === "M") cmd = "L";
+    }
+    out[k] = s;
+  }
+  return (tracesCache[proj] = out);
+}
+
+let numCarte = 0;
+function svgCarte(c, cls = "map") {
+  const proj = PROJS[c.projection] ? c.projection : "equi";
+  const fy = PROJS[proj].y;
+  const ctr = typeof c.centre === "number" ? c.centre : 0;
+  let [lo1, la1, lo2, la2] = Array.isArray(c.bbox) && c.bbox.length === 4 ? c.bbox : [ctr - 180, -58, ctr + 180, 84];
+  if (lo2 <= lo1) lo2 += 360; // zone à cheval sur l'antiméridien (Pacifique)
+  const x1 = (lo1 + 180) * 10, x2 = (lo2 + 180) * 10, y1 = fy(la2), y2 = fy(la1);
+  const w = x2 - x1, h = y2 - y1;
+  const groupe = {};
+  (c.groupes || []).forEach((g, i) => (g.pays || []).forEach((k) => (groupe[k] = i % 4)));
+  const t = traces(proj);
+  const copies = [0];
+  if (x1 < 0) copies.push(-3600);
+  if (x2 > 3600) copies.push(3600);
+  const terres = copies
+    .map((dx) => `<g${dx ? ` transform="translate(${dx} 0)"` : ""}>${Object.entries(t)
+      .map(([k, d]) => `<path d="${d}" class="land${k in groupe ? " g" + groupe[k] : ""}" vector-effect="non-scaling-stroke"/>`)
+      .join("")}</g>`)
+    .join("");
+  const P = (lat, lon) => {
+    let x = (lon + 180) * 10;
+    if (x < x1) x += 3600;
+    if (x > x2) x -= 3600;
+    return [x, fy(lat)];
+  };
+  const id = "fl" + ++numCarte;
+  const sw = w / 260;
+  const fleches = (c.fleches || [])
+    .map((f) => {
+      if (!Array.isArray(f.de) || !Array.isArray(f.vers)) return "";
+      const [ax, ay] = P(f.de[0], f.de[1]), [bx, by] = P(f.vers[0], f.vers[1]);
+      const mx = (ax + bx) / 2 - (by - ay) * 0.18, my = (ay + by) / 2 + (bx - ax) * 0.18;
+      return `<path class="arrow" d="M${ax} ${ay}Q${mx} ${my} ${bx} ${by}" stroke-width="${sw}" marker-end="url(#${id})"/>`;
+    })
+    .join("");
+  const pts = c.points || [];
+  const numerotes = w > 1500; // carte très large : pastilles numérotées + légende, sinon étiquettes sur la carte
+  const fs = numerotes ? w / 38 : w / 30;
+  const pins = pts
+    .map((p, i) => {
+      const [x, y] = P(p.lat, p.lon);
+      if (numerotes)
+        return `<g class="pin"><circle cx="${x}" cy="${y}" r="${fs * 0.75}"/><text x="${x}" y="${y + fs * 0.35}" font-size="${fs}">${i + 1}</text></g>`;
+      const gauche = p.cote ? p.cote === "gauche" : x > x1 + w * 0.68;
+      return `<g class="pin"><circle cx="${x}" cy="${y}" r="${fs / 3}"/><text class="lbl${gauche ? " end" : ""}" x="${gauche ? x - fs / 2 : x + fs / 2}" y="${y + fs / 3}" font-size="${fs}">${esc(p.nom)}</text></g>`;
+    })
+    .join("");
+  return `<svg class="${cls}" viewBox="${x1} ${y1} ${w} ${h}" role="img" aria-label="${esc(c.titre || "Carte")}">
+    <defs><marker id="${id}" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arrowhead"/></marker></defs>
+    <rect x="${x1}" y="${y1}" width="${w}" height="${h}" class="sea"/>${terres}${fleches}${pins}</svg>`;
+}
+
+function legendeCarte(c) {
+  const groupes = (c.groupes || []).filter((g) => g.nom);
+  const pts = c.points || [];
+  const large = (() => {
+    const b = c.bbox;
+    if (!Array.isArray(b) || b.length !== 4) return true;
+    let w = b[2] - b[0];
+    if (w <= 0) w += 360;
+    return w * 10 > 1500;
+  })();
+  const fl = (c.fleches || []).filter((f) => f.nom);
+  return `${groupes.length ? `<ul class="mapkey">${groupes.map((g, i) => `<li><i class="sw g${i % 4}"></i>${esc(g.nom)}</li>`).join("")}</ul>` : ""}
+    ${fl.length ? `<ul class="mapkey">${fl.map((f) => `<li><i class="sw arr"></i>${esc(f.nom)}</li>`).join("")}</ul>` : ""}
+    ${large && pts.length ? `<ol class="maplegend">${pts.map((p) => `<li>${esc(p.nom)}</li>`).join("")}</ol>` : ""}
+    ${c.legende ? `<p class="figcap">👁️ ${esc(c.legende)}</p>` : ""}
+    ${c.source ? `<p class="figsrc">Source : ${esc(c.source)}</p>` : ""}`;
+}
+
+function carteFig(c) {
+  if (!c || !MONDE || !Object.keys(MONDE).length) return "";
+  const titre = c.titre ? `<p class="figtitle">${esc(c.titre)}</p>` : "";
+  if (c.projection === "comparer")
+    return `<figure class="fig">${titre}${["mercator", "peters"]
+      .map((p) => `<p class="maptitle">${esc(PROJS[p].nom)}</p>${svgCarte({ ...c, projection: p })}`)
+      .join("")}${legendeCarte(c)}</figure>`;
+  return `<figure class="fig">${titre}${svgCarte(c)}${legendeCarte(c)}</figure>`;
+}
+
+// Images : uniquement des fichiers libres de Wikimedia Commons, avec leur crédit.
+const safeImg = (u) => (/^https:\/\/upload\.wikimedia\.org\//.test(u || "") ? u : "");
+function imageFig(im) {
+  const u = safeImg(im && im.url);
+  if (!u) return "";
+  const credit = im.credit
+    ? `<small>${im.source ? `<a href="${esc(safeUrl(im.source))}" target="_blank" rel="noopener">${esc(im.credit)}</a>` : esc(im.credit)}</small>`
+    : "";
+  return `<figure class="fig"><img src="${esc(u)}" alt="${esc(im.alt || im.legende || "")}" loading="lazy">${
+    im.legende || credit ? `<figcaption>${esc(im.legende || "")} ${credit}</figcaption>` : ""
+  }</figure>`;
+}
+
+const illustrations = (o) => (o ? carteFig(o.carte) + imageFig(o.image) : "");
+const vignette = (item) => (item.carte && MONDE && Object.keys(MONDE).length ? `<div class="thumb">${svgCarte({ ...item.carte, projection: item.carte.projection === "comparer" ? "mercator" : item.carte.projection, points: (item.carte.points || []).map((p) => ({ ...p, nom: "" })) }, "map mini")}</div>` : "");
+
 function quizHtml(quiz) {
   if (!(quiz || []).length) return "";
   return `<section class="block quiz"><h2>🧠 Testez-vous</h2>${quiz
@@ -992,16 +1140,122 @@ async function serieGeo(prefix = "geo", dossier = "apprendre/lecons", retour = "
   lancerSerie("Révisions", shuffle(qs), retour);
 }
 
+/* ---------- Schémas de grammaire et d'orthographe (rendus par l'app, sans image) ---------- */
+// Une règle d'orthographe ou une notion de grammaire porte des `schema` sur ses cartes (voir PROMPT.md).
+// Types : phrase (mots colorés selon leur nature, flèches « remplace »), tableau, arbre (un test qui oriente),
+// etapes (une méthode pas à pas), manip (une manipulation : avant → après).
+const NATURES = {
+  nom: "Nom", determinant: "Déterminant", adjectif: "Adjectif", pronom: "Pronom", verbe: "Verbe",
+  adverbe: "Adverbe", preposition: "Préposition", conjonction: "Conjonction", auxiliaire: "Auxiliaire",
+};
+const natKey = (n) => String(n || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
+const natCls = (n) => (NATURES[natKey(n)] ? ` nat-${natKey(n)}` : "");
+// *mot* = mot mis en valeur ; {pronom:leur} = mot coloré selon sa nature.
+const marque = (s) =>
+  esc(s)
+    .replace(/\{([a-zéèêàâîôûç]+):([^}]+)\}/gi, (m, n, t) => `<b class="nat${natCls(n)}">${t}</b>`)
+    .replace(/\*([^*]+)\*/g, "<mark>$1</mark>");
+
+function schemaPhrase(s) {
+  const lignes = Array.isArray(s.phrases) ? s.phrases : [s.mots || []];
+  const liens = (s.liens || []).filter((l) => l.de && l.vers);
+  const html = lignes
+    .map((mots) => `<p class="ph">${(mots || [])
+      .map((m) => {
+        if (typeof m === "string") return `<span class="w">${esc(m)}</span>`;
+        const lbl = m.etiquette || m.fonction || NATURES[natKey(m.nature)] || "";
+        return `<span class="w wtag${natCls(m.nature)}"${m.id ? ` data-id="${esc(m.id)}"` : ""}><span class="wt">${esc(m.t)}</span>${lbl ? `<small>${esc(lbl)}</small>` : ""}</span>`;
+      })
+      .join(" ")}</p>`)
+    .join("");
+  return `<div class="phrases${liens.length ? " avec-liens" : ""}" data-liens="${esc(JSON.stringify(liens))}">${html}</div>`;
+}
+
+function schemaTableau(s) {
+  const cols = s.colonnes || [];
+  return `<div class="tabwrap"><table class="tab">${cols.length ? `<thead><tr>${cols.map((c) => `<th>${marque(c)}</th>`).join("")}</tr></thead>` : ""}<tbody>${(s.lignes || [])
+    .map((l) => `<tr>${(l || []).map((c, i) => (i === 0 && s.entete_ligne !== false ? `<th>${marque(c)}</th>` : `<td>${marque(c)}</td>`)).join("")}</tr>`)
+    .join("")}</tbody></table></div>`;
+}
+
+function schemaArbre(s) {
+  const b = s.branches || [];
+  return `<div class="arbre"><div class="q">❓ ${marque(s.question)}</div><div class="branches n${b.length}">${b
+    .map((x) => `<div class="br${natCls(x.nature)}"><div class="si">${marque(x.si)}</div><div class="alors">${marque(x.alors)}</div>${(x.exemples || []).length ? `<ul>${x.exemples.map((e) => `<li>${marque(e)}</li>`).join("")}</ul>` : ""}${x.note ? `<p class="note">${marque(x.note)}</p>` : ""}</div>`)
+    .join("")}</div></div>`;
+}
+
+function schemaEtapes(s) {
+  return `<ol class="etapes">${(s.etapes || [])
+    .map((e) => `<li><div class="q">${marque(e.question)}</div>${e.oui ? `<div class="oui${natCls(e.nature)}"><span>Oui →</span> ${marque(e.oui)}</div>` : ""}${e.non ? `<div class="non"><span>Non ↓</span> ${marque(e.non)}</div>` : ""}</li>`)
+    .join("")}</ol>${s.fin ? `<p class="fin">🏁 ${marque(s.fin)}</p>` : ""}`;
+}
+
+function schemaManip(s) {
+  return `<div class="manips">${(s.lignes || [])
+    .map((l) => `<div class="manip${l.ok === false ? " ko" : ""}"><div class="av">${marque(l.avant)}</div><div class="fl">${esc(l.geste || "")}</div><div class="ap">${marque(l.apres)}</div>${l.verdict ? `<div class="vd">${l.ok === false ? "✗" : "✓"} ${marque(l.verdict)}</div>` : ""}</div>`)
+    .join("")}</div>`;
+}
+
+const SCHEMAS = { phrase: schemaPhrase, tableau: schemaTableau, arbre: schemaArbre, etapes: schemaEtapes, manip: schemaManip };
+
+function schemaFig(s) {
+  if (!s || !SCHEMAS[s.type]) return "";
+  return `<figure class="fig schema s-${s.type}">${s.titre ? `<p class="figtitle">${esc(s.titre)}</p>` : ""}${SCHEMAS[s.type](s)}${
+    s.legende ? `<p class="figcap">👁️ ${esc(s.legende)}</p>` : ""
+  }</figure>`;
+}
+const schemas = (o) => (o ? [].concat(o.schema || []).map(schemaFig).join("") : "");
+
+// Flèches « remplace » : dessinées une fois la page affichée, d'après la position réelle des mots.
+function dessinerLiens(root = document) {
+  root.querySelectorAll(".phrases.avec-liens").forEach((box) => {
+    box.querySelector("svg.liens")?.remove();
+    let liens = [];
+    try { liens = JSON.parse(box.dataset.liens || "[]"); } catch (e) {}
+    const r0 = box.getBoundingClientRect();
+    const ns = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("class", "liens");
+    svg.setAttribute("width", r0.width);
+    svg.setAttribute("height", r0.height);
+    const mid = "fl-" + Math.random().toString(36).slice(2, 8);
+    svg.innerHTML = `<defs><marker id="${mid}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs>`;
+    liens.forEach((l) => {
+      const a = box.querySelector(`[data-id="${CSS.escape(l.de)}"] .wt`), b = box.querySelector(`[data-id="${CSS.escape(l.vers)}"] .wt`);
+      if (!a || !b) return;
+      const ra = a.getBoundingClientRect(), rb = b.getBoundingClientRect();
+      const ax = ra.left + ra.width / 2 - r0.left, ay = ra.top - r0.top - 2;
+      const bx = rb.left + rb.width / 2 - r0.left, by = rb.top - r0.top - 2;
+      const haut = Math.min(ay, by) - Math.min(26, 10 + Math.abs(bx - ax) / 8);
+      const p = document.createElementNS(ns, "path");
+      p.setAttribute("d", `M${ax} ${ay}C${ax} ${haut} ${bx} ${haut} ${bx} ${by}`);
+      p.setAttribute("marker-end", `url(#${mid})`);
+      svg.appendChild(p);
+      if (l.nom) {
+        const t = document.createElementNS(ns, "text");
+        t.setAttribute("x", (ax + bx) / 2);
+        t.setAttribute("y", haut + 6);
+        t.textContent = l.nom;
+        svg.appendChild(t);
+      }
+    });
+    box.appendChild(svg);
+  });
+}
+let liensTimer;
+window.addEventListener("resize", () => { clearTimeout(liensTimer); liensTimer = setTimeout(() => dessinerLiens(), 150); });
+
 /* ---------- Modules « règle + séries d'exercices » : orthographe et rhétorique ---------- */
 
 const MODULES = {
   ortho: {
-    id: "ortho", dir: "orthographe/regles", key: "briefing-ortho", titre: "Orthographe", ico: "✍️",
+    id: "ortho", dir: "orthographe/regles", key: "briefing-ortho", titre: "Orthographe", ico: "✍️", programme: "orthographe/programme.json",
     unite: "règle", enCours: "Règle en cours", vues: "Règles déjà vues", badge: "ortho1",
     intro: "Une nouvelle règle le lundi, le mercredi et le vendredi. Exercices et entraînement sans limite, et les anciennes règles reviennent en rappel pour bien s'ancrer.",
   },
   gram: {
-    id: "gram", dir: "grammaire/regles", key: "briefing-gram", titre: "Grammaire", ico: "🧩",
+    id: "gram", dir: "grammaire/regles", key: "briefing-gram", titre: "Grammaire", ico: "🧩", programme: "grammaire/programme.json",
     unite: "notion", enCours: "Notion en cours", vues: "Notions déjà vues", badge: "gram1",
     intro: "En parallèle de l'orthographe : une nouvelle notion le mardi, le jeudi et le samedi pour reconnaître la nature et la fonction des mots. Exercices sans limite, et les anciennes notions reviennent en rappel.",
   },
@@ -1053,6 +1307,47 @@ async function rappelsMod(M, idActuelle, n = 2) {
   }
 }
 
+// Le parcours en chemin, comme la géopolitique : unités en bandeaux, une pastille par règle ou notion.
+// Terminée = toutes ses séries faites ; l'étoile = la première publiée pas encore terminée ; cadenas = pas encore publiée.
+async function cheminMod(M, idx, et) {
+  let prog;
+  try { prog = await getJSON(M.programme); } catch (e) { return ""; }
+  const titres = Object.fromEntries((prog.regles || []).map((r) => [r.id, r.titre]));
+  const unites = (prog.unites || []).map((u) => ({ ...u, regles: [...u.regles] }));
+  const ranges = new Set(unites.flatMap((u) => u.regles));
+  const reste = (prog.regles || []).map((r) => r.id).filter((id) => !ranges.has(id));
+  const publiees = new Map(idx.regles.map((a) => [a.id, a]));
+  // Une notion publiée qui n'est pas au programme (découpe, demande d'Axel) rejoint la fin.
+  idx.regles.forEach((a) => { if (!ranges.has(a.id) && !reste.includes(a.id)) { reste.push(a.id); titres[a.id] = a.titre; } });
+  if (reste.length) unites.push({ titre: `${unites.length + 1}. La suite`, description: "Les prochaines au programme.", regles: reste });
+  const fichiers = await Promise.all([...publiees.keys()].map((id) => getJSON(`${M.dir}/${id}.json`).then((r) => [id, r]).catch(() => [id, null])));
+  const series = Object.fromEntries(fichiers.map(([id, r]) => [id, r ? r.exercices.map((ex) => ex.jour) : []]));
+  const faites = (id) => series[id].filter((j) => et.fait[`${id}:${j}`]).length;
+  const finie = (id) => publiees.has(id) && series[id].length > 0 && faites(id) === series[id].length;
+  const ordre = unites.flatMap((u) => u.regles);
+  const suivante = ordre.find((id) => publiees.has(id) && !finie(id));
+  let k = 0;
+  return unites
+    .map((u) => {
+      const n = u.regles.filter(finie).length;
+      return `<section class="unit u-${M.id}">
+        <div class="unithead"><div><b>${esc(u.titre)}</b><small>${esc(u.description || "")}</small></div><span class="mcount">${n}/${u.regles.length}</span></div>
+        <div class="path">${u.regles
+          .map((id) => {
+            const pub = publiees.has(id);
+            const etat = finie(id) ? "lue" : id === suivante ? "actuelle" : pub ? "dispo" : "bientot";
+            const pos = ["c", "r", "c", "l"][k++ % 4];
+            const ico = etat === "lue" ? "✓" : etat === "bientot" ? "🔒" : etat === "actuelle" ? "★" : "●";
+            const f = pub ? faites(id) : 0, tot = pub ? series[id].length : 0;
+            const sous = etat === "bientot" ? "Bientôt" : etat === "lue" ? `Terminée · ${f}/${tot}` : etat === "actuelle" ? (f ? `En cours · ${f}/${tot}` : "À toi de jouer !") : f ? `En cours · ${f}/${tot}` : "Disponible";
+            const inner = `<span class="node ${etat}">${ico}</span><span class="nodelabel">${esc(titres[id] || id)}<small>${sous}</small></span>`;
+            return pub ? `<a class="step ${pos}" href="#/${M.id}/regle/${id}">${inner}</a>` : `<div class="step ${pos}">${inner}</div>`;
+          })
+          .join("")}</div></section>${u.regles.includes(idx.regles[0]?.id) ? "<!--en-cours-->" : ""}`;
+    })
+    .join("");
+}
+
 async function viewMod(M) {
   let idx = { regles: [] };
   try { idx = await getJSON(`${M.dir}/index.json`); } catch (e) {}
@@ -1079,20 +1374,23 @@ async function viewMod(M) {
         .join("")}</div>
       <a class="revcard" href="#/${M.id}/entrainement/${r.id}"><span>🎯</span><div><b>Entraînement libre</b><small>10 questions tirées au hasard, autant de fois que tu veux</small></div><span>›</span></a>`;
   }
+  const chemin = M.programme ? await cheminMod(M, idx, et) : "";
   app.innerHTML = `
     <a class="back" href="#/">← Accueil</a>
     <h1>${M.titre}</h1>
     <p class="meta">${M.intro}</p>
     ${rev ? `<a class="revcard" href="#/${M.id}/revision"><span>🔁</span><div><b>${rev} question${rev > 1 ? "s" : ""} à réviser</b><small>Les ${M.unite}s déjà vues reviennent au bon moment</small></div><span>›</span></a>` : ""}
-    ${bloc || `<p class="empty">La première ${M.unite} arrive bientôt.</p>`}
+    ${chemin.includes("<!--en-cours-->") ? chemin.replace("<!--en-cours-->", `<div class="encours">${bloc}</div>`) : `${chemin}${bloc || `<p class="empty">La première ${M.unite} arrive bientôt.</p>`}`}
     ${
-      anciennes.length
+      !chemin && anciennes.length
         ? `<h2 class="section-title">${M.vues}</h2><ul class="lessons">${anciennes
             .map((a) => `<li><a class="lesson" href="#/${M.id}/regle/${a.id}"><span class="ico lue">✓</span><span><b>${esc(a.titre)}</b><br><small>Vue le ${esc(fmtDate(a.debut))}</small></span></a></li>`)
             .join("")}</ul>`
         : ""
     }`;
-  window.scrollTo(0, 0);
+  const cur = chemin && app.querySelector(".node.actuelle");
+  if (cur) setTimeout(() => cur.scrollIntoView({ block: "center", behavior: "smooth" }), 150);
+  else window.scrollTo(0, 0);
 }
 
 async function viewRegleMod(M, id) {
@@ -1106,7 +1404,7 @@ async function viewRegleMod(M, id) {
     <p class="dateline">${M.titre}</p>
     <h1>${esc(r.titre)}</h1>
     <p class="lead">${esc(r.accroche)}</p>
-    ${(r.regle || []).map((s) => `<section class="block"><h2>${esc(s.titre)}</h2>${paras(s.texte)}</section>`).join("")}
+    ${(r.regle || []).map((s) => `<section class="block"><h2>${esc(s.titre)}</h2>${paras(s.texte)}${schemas(s)}</section>`).join("")}
     ${
       (r.exemples || []).length
         ? `<section class="block"><h2>✅ Exemples</h2>${r.exemples
@@ -1119,6 +1417,7 @@ async function viewRegleMod(M, id) {
       .map((s) => `<li><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.nom)}${s.titre ? " : " + esc(s.titre) : ""}</a></li>`)
       .join("")}</ul></details>
   </article>`;
+  dessinerLiens(app);
   window.scrollTo(0, 0);
 }
 

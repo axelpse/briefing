@@ -6,11 +6,81 @@
  "regle": [
   {
    "titre": "📌 La règle",
-   "texte": "Avec l'auxiliaire être, le participe passé s'accorde en genre et en nombre avec le sujet du verbe, comme un adjectif.\n\nIl est arrivé. Elle est arrivée. Ils sont arrivés. Elles sont arrivées.\n\nC'est vrai aux temps composés (elle est partie, elles étaient venues) et à la voix passive, y compris avec « a été », « sera », « avait été » : la frontière a été fermée, les accords seront signés."
+   "texte": "Avec l'auxiliaire être, le participe passé s'accorde en genre et en nombre avec le sujet du verbe, comme un adjectif.\n\nIl est arrivé. Elle est arrivée. Ils sont arrivés. Elles sont arrivées.\n\nC'est vrai aux temps composés (elle est partie, elles étaient venues) et à la voix passive, y compris avec « a été », « sera », « avait été » : la frontière a été fermée, les accords seront signés.",
+   "schema": {
+    "type": "tableau",
+    "titre": "Avec être, le participe suit le sujet",
+    "colonnes": [
+     "Sujet",
+     "Être",
+     "Participe"
+    ],
+    "lignes": [
+     [
+      "Il",
+      "est",
+      "arrivé"
+     ],
+     [
+      "Elle",
+      "est",
+      "arrivé*e*"
+     ],
+     [
+      "Ils",
+      "sont",
+      "arrivé*s*"
+     ],
+     [
+      "Elles",
+      "sont",
+      "arrivé*es*"
+     ]
+    ],
+    "legende": "Le participe prend le genre et le nombre du sujet, comme un adjectif."
+   }
   },
   {
    "titre": "🔍 « A été » : le piège qui trompe tout le monde",
-   "texte": "Beaucoup de gens pensent que « a été » est une forme du verbe avoir qu'il faudrait accorder. En réalité, « été » est le participe passé du verbe être, et « a été » est simplement le verbe être au passé composé : l'auxiliaire avoir (a) + le participe passé du verbe être (été).\n\nRègle d'or : « été » ne s'accorde jamais. On n'écrit jamais « étée » ni « étés ». Elle a été malade. Elles ont été surprises. Ils avaient été prévenus.\n\nAlors, qu'est-ce qui s'accorde dans « la loi a été votée » ? Décomposons : a (avoir, auxiliaire) + été (être, invariable) + votée (le participe du verbe voter). C'est ce dernier participe, celui qui vient après « été », qui s'accorde avec le sujet, exactement comme avec « est ».\n\nL'astuce : remplace « a été » par « est » (ou « ont été » par « sont »). La loi est votée → votée. Les accords sont signés → signés. L'accord reste le même."
+   "texte": "Beaucoup de gens pensent que « a été » est une forme du verbe avoir qu'il faudrait accorder. En réalité, « été » est le participe passé du verbe être, et « a été » est simplement le verbe être au passé composé : l'auxiliaire avoir (a) + le participe passé du verbe être (été).\n\nRègle d'or : « été » ne s'accorde jamais. On n'écrit jamais « étée » ni « étés ». Elle a été malade. Elles ont été surprises. Ils avaient été prévenus.\n\nAlors, qu'est-ce qui s'accorde dans « la loi a été votée » ? Décomposons : a (avoir, auxiliaire) + été (être, invariable) + votée (le participe du verbe voter). C'est ce dernier participe, celui qui vient après « été », qui s'accorde avec le sujet, exactement comme avec « est ».\n\nL'astuce : remplace « a été » par « est » (ou « ont été » par « sont »). La loi est votée → votée. Les accords sont signés → signés. L'accord reste le même.",
+   "schema": {
+    "type": "phrase",
+    "titre": "Décomposer « la loi a été votée »",
+    "phrases": [
+     [
+      {
+       "t": "La loi",
+       "nature": "nom",
+       "etiquette": "sujet (fém. sing.)",
+       "id": "s"
+      },
+      {
+       "t": "a",
+       "nature": "auxiliaire",
+       "etiquette": "avoir"
+      },
+      {
+       "t": "été",
+       "nature": "verbe",
+       "etiquette": "être : invariable"
+      },
+      {
+       "t": "votée.",
+       "nature": "verbe",
+       "etiquette": "participe : accord",
+       "id": "p"
+      }
+     ]
+    ],
+    "liens": [
+     {
+      "de": "p",
+      "vers": "s",
+      "nom": "s'accorde avec"
+     }
+    ],
+    "legende": "« été » ne bouge jamais. C'est le participe placé après lui qui s'accorde avec le sujet."
+   }
   },
   {
    "titre": "💡 L'astuce",

@@ -6,7 +6,62 @@
  "regle": [
   {
    "titre": "📌 C'est quoi ?",
-   "texte": "L'ADJECTIF décrit un NOM : une crise GRAVE, des négociations LENTES, une île FRAGILE. Il s'accorde avec ce nom.\n\nL'ADVERBE précise un VERBE, un adjectif ou un autre adverbe : elles avancent LENTEMENT, TRÈS grave, BEAUCOUP trop. Il ne s'accorde JAMAIS."
+   "texte": "L'ADJECTIF décrit un NOM : une crise GRAVE, des négociations LENTES, une île FRAGILE. Il s'accorde avec ce nom.\n\nL'ADVERBE précise un VERBE, un adjectif ou un autre adverbe : elles avancent LENTEMENT, TRÈS grave, BEAUCOUP trop. Il ne s'accorde JAMAIS.",
+   "schema": {
+    "type": "phrase",
+    "titre": "L'adjectif décrit un nom, l'adverbe précise le reste",
+    "phrases": [
+     [
+      {
+       "t": "Des",
+       "nature": "determinant"
+      },
+      {
+       "t": "négociations",
+       "nature": "nom",
+       "id": "n"
+      },
+      {
+       "t": "lentes",
+       "nature": "adjectif",
+       "id": "a"
+      },
+      {
+       "t": "avancent",
+       "nature": "verbe",
+       "id": "v"
+      },
+      {
+       "t": "très",
+       "nature": "adverbe",
+       "id": "t"
+      },
+      {
+       "t": "lentement.",
+       "nature": "adverbe",
+       "id": "l"
+      }
+     ]
+    ],
+    "liens": [
+     {
+      "de": "a",
+      "vers": "n",
+      "nom": "décrit"
+     },
+     {
+      "de": "l",
+      "vers": "v",
+      "nom": "précise"
+     },
+     {
+      "de": "t",
+      "vers": "l",
+      "nom": "précise"
+     }
+    ],
+    "legende": "« lentes » décrit le nom et s'accorde avec lui. « lentement » précise le verbe, « très » précise l'adverbe : invariables."
+   }
   },
   {
    "titre": "🔍 Comment le reconnaître ?",
@@ -14,7 +69,26 @@
   },
   {
    "titre": "💡 L'astuce",
-   "texte": "Mets la phrase au féminin pluriel. Si le mot change, c'est un adjectif. S'il ne bouge pas, c'est un adverbe.\n\n« Un vent FORT » → « des tempêtes FORTES » : adjectif.\n\n« Il parle FORT » → « Elles parlent FORT » : adverbe, invariable."
+   "texte": "Mets la phrase au féminin pluriel. Si le mot change, c'est un adjectif. S'il ne bouge pas, c'est un adverbe.\n\n« Un vent FORT » → « des tempêtes FORTES » : adjectif.\n\n« Il parle FORT » → « Elles parlent FORT » : adverbe, invariable.",
+   "schema": {
+    "type": "manip",
+    "titre": "L'astuce : tout mettre au féminin pluriel",
+    "lignes": [
+     {
+      "avant": "Un vent *fort*",
+      "geste": "féminin pluriel",
+      "apres": "Des tempêtes *fortes*",
+      "verdict": "Le mot change : adjectif."
+     },
+     {
+      "avant": "Il parle *fort*",
+      "geste": "féminin pluriel",
+      "apres": "Elles parlent *fort*",
+      "verdict": "Le mot ne bouge pas : adverbe, invariable."
+     }
+    ],
+    "legende": "Même mot, deux natures : seul l'adjectif prend la marque du féminin et du pluriel."
+   }
   },
   {
    "titre": "⚠️ À quoi ça sert pour écrire ?",

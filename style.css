@@ -382,3 +382,99 @@ details.rd summary b { flex: 1; font-size: 15px; font-weight: 600; }
 .consigne { color: var(--muted); font-size: 14px; margin: 0 0 6px; }
 .t-gram { border-left-color: #3a8fc2; }
 .t-ia { border-left-color: #5c6bc2; }
+
+/* Illustrations : cartes thématiques et images */
+.fig { margin: 12px 0 4px; }
+.fig img { width: 100%; height: auto; display: block; border-radius: 10px; background: var(--soft); }
+.fig figcaption { font-size: 13.5px; color: var(--muted); margin-top: 6px; }
+.fig figcaption small { display: block; font-size: 12px; }
+.figtitle { font-weight: 700; margin: 0 0 4px; }
+.figcap { font-size: 14.5px; margin: 8px 0 0; padding: 8px 10px; background: var(--soft); border-radius: 10px; }
+.figsrc { font-size: 12px; color: var(--muted); margin: 4px 0 0; }
+.map .land.g0 { fill: var(--accent); }
+.map .land.g1 { fill: var(--eco); }
+.map .land.g2 { fill: var(--def); }
+.map .land.g3 { fill: #c98b2b; }
+.map .arrow { fill: none; stroke: #1c1d21; stroke-linecap: round; opacity: .85; }
+.map .arrowhead { fill: #1c1d21; }
+.map .pin text.lbl.end { text-anchor: end; }
+.mapkey { list-style: none; padding: 0; margin: 6px 0; display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13.5px; }
+.mapkey li { display: flex; align-items: center; gap: 6px; }
+.mapkey .sw { width: 14px; height: 14px; border-radius: 4px; display: inline-block; flex: none; }
+.sw.g0 { background: var(--accent); } .sw.g1 { background: var(--eco); } .sw.g2 { background: var(--def); } .sw.g3 { background: #c98b2b; }
+.sw.arr { height: 3px; border-radius: 2px; background: var(--ink); }
+.thumb { margin: -4px 0 10px; border-radius: 10px; overflow: hidden; background: color-mix(in srgb, var(--eco) 12%, var(--card)); }
+.map.mini { margin: 0 auto; max-height: 150px; border-radius: 0; }
+@media (prefers-color-scheme: dark) {
+  .map .arrow { stroke: #ecebe7; } .map .arrowhead { fill: #ecebe7; }
+}
+
+/* Schémas de grammaire et d'orthographe : une couleur par nature de mot, la même dans toutes les leçons */
+:root {
+  --n-nom: #2563a8; --n-determinant: #7a4fc0; --n-adjectif: #23845a; --n-pronom: #c2570c;
+  --n-verbe: #b3392f; --n-adverbe: #9a7a12; --n-preposition: #5f6670; --n-conjonction: #b03a7a; --n-auxiliaire: #8a4b3a;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --n-nom: #7fb0ea; --n-determinant: #b79af0; --n-adjectif: #6fcf9d; --n-pronom: #f39a5a;
+    --n-verbe: #ef8173; --n-adverbe: #dcc057; --n-preposition: #aab1bb; --n-conjonction: #ec88bf; --n-auxiliaire: #d79a86;
+  }
+}
+.nat-nom { --n: var(--n-nom); } .nat-determinant { --n: var(--n-determinant); } .nat-adjectif { --n: var(--n-adjectif); }
+.nat-pronom { --n: var(--n-pronom); } .nat-verbe { --n: var(--n-verbe); } .nat-adverbe { --n: var(--n-adverbe); }
+.nat-preposition { --n: var(--n-preposition); } .nat-conjonction { --n: var(--n-conjonction); } .nat-auxiliaire { --n: var(--n-auxiliaire); }
+.schema { background: var(--soft); border-radius: 12px; padding: 10px 12px; }
+.schema .figcap { background: var(--card); }
+.schema mark { background: color-mix(in srgb, var(--accent) 18%, transparent); color: inherit; border-radius: 4px; padding: 0 3px; font-weight: 700; }
+.schema b.nat { color: var(--n, var(--ink)); }
+/* phrase annotée */
+.phrases { position: relative; }
+.phrases .ph { margin: 0; padding: 6px 0 2px; line-height: 1.3; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 6px 4px; font-size: 16px; }
+.phrases.avec-liens .ph { padding-top: 30px; row-gap: 30px; }
+.phrases .w { display: inline-flex; flex-direction: column; align-items: center; }
+.phrases .wtag .wt { background: color-mix(in srgb, var(--n, var(--muted)) 16%, var(--card)); border-bottom: 3px solid var(--n, var(--muted)); border-radius: 6px 6px 2px 2px; padding: 1px 5px; font-weight: 600; }
+.phrases .wtag small { font-size: 11px; line-height: 1.2; margin-top: 2px; color: var(--n, var(--muted)); font-weight: 700; text-transform: uppercase; letter-spacing: .03em; max-width: 7.5em; text-align: center; }
+.phrases svg.liens { position: absolute; left: 0; top: 0; pointer-events: none; overflow: visible; }
+.phrases svg.liens path { fill: none; stroke: var(--n-pronom); stroke-width: 1.8; }
+.phrases svg.liens marker path { fill: var(--n-pronom); stroke: none; }
+.phrases svg.liens text { font-size: 11px; fill: var(--n-pronom); text-anchor: middle; font-weight: 700; paint-order: stroke; stroke: var(--soft); stroke-width: 4px; }
+/* tableau */
+.tabwrap { overflow-x: auto; }
+.tab { border-collapse: collapse; width: 100%; font-size: 14.5px; background: var(--card); border-radius: 8px; overflow: hidden; }
+.tab th, .tab td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.tab thead th { font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
+.tab tbody th { font-weight: 600; }
+.tab tr:last-child > * { border-bottom: none; }
+/* arbre : une question, deux ou trois réponses */
+.arbre .q, .etapes .q { background: var(--card); border: 2px solid var(--ink); border-radius: 10px; padding: 6px 10px; font-weight: 700; text-align: center; }
+.arbre .branches { display: grid; gap: 8px; margin-top: 18px; position: relative; }
+.arbre .branches.n2 { grid-template-columns: 1fr 1fr; } .arbre .branches.n3 { grid-template-columns: 1fr 1fr 1fr; }
+.arbre .branches::before { content: ""; position: absolute; top: -18px; left: 25%; right: 25%; height: 10px; border: 2px solid var(--muted); border-bottom: none; border-radius: 8px 8px 0 0; }
+.arbre .branches.n3::before { left: 16%; right: 16%; }
+.arbre .br { background: var(--card); border-top: 4px solid var(--n, var(--muted)); border-radius: 8px; padding: 6px 8px; font-size: 14.5px; }
+.arbre .si { color: var(--muted); font-size: 13px; }
+.arbre .alors { font-weight: 800; color: var(--n, var(--ink)); text-transform: uppercase; letter-spacing: .02em; }
+.arbre ul { margin: 4px 0 0; padding-left: 16px; } .arbre li { margin: 0; }
+.arbre .note { margin: 4px 0 0; font-size: 13px; }
+/* étapes : une méthode pas à pas */
+.etapes { list-style: none; padding: 0; margin: 0; counter-reset: et; }
+.etapes li { counter-increment: et; position: relative; padding-left: 30px; margin-bottom: 8px; }
+.etapes li::before { content: counter(et); position: absolute; left: 0; top: 4px; width: 22px; height: 22px; border-radius: 50%; background: var(--ink); color: var(--card); font-size: 13px; font-weight: 700; display: grid; place-items: center; }
+.etapes .q { text-align: left; font-size: 15px; border-width: 1px; border-color: var(--line); }
+.etapes .oui, .etapes .non { font-size: 14.5px; margin: 4px 0 0 10px; }
+.etapes .oui { color: var(--n, var(--ink)); font-weight: 700; }
+.etapes .oui span, .etapes .non span { color: var(--muted); font-weight: 600; }
+.schema .fin { margin: 6px 0 0; font-weight: 600; font-size: 15px; }
+/* manipulation : avant → après */
+.manip { display: grid; grid-template-columns: 1fr; gap: 2px; background: var(--card); border-radius: 8px; padding: 6px 8px; margin-bottom: 6px; font-size: 15px; }
+.manip .fl { color: var(--muted); font-size: 13px; }
+.manip .fl::before { content: "↓ "; }
+.manip .vd { margin-top: 2px; font-size: 13.5px; color: var(--n-adjectif); font-weight: 600; }
+.manip.ko .vd { color: var(--accent); }
+.manip.ko .ap { text-decoration: line-through; text-decoration-color: var(--accent); }
+
+/* Parcours orthographe et grammaire : même chemin que la géopolitique, couleur du module */
+.u-gram .unithead { background: #3a8fc2; }
+.u-ortho .unithead { background: #8a5cc2; }
+.encours { margin: 4px 0 18px; padding: 12px; border-radius: var(--radius); background: var(--soft); }
+.encours .section-title { margin-top: 12px; }

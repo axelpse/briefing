@@ -10,19 +10,170 @@
     },
     {
       "titre": "✏️ Qui a tracé les frontières ?",
-      "texte": "La frontière moderne, une ligne précise entre États souverains, est une invention européenne. Elle s'impose avec les traités de Westphalie en 1648, qui posent le principe que chaque État est maître chez lui.\n\nAu XIXe siècle, les puissances coloniales exportent ce modèle. Lors de la conférence de Berlin (1884-1885), les Européens fixent les règles du partage de l'Afrique, sans aucun Africain autour de la table. Beaucoup de frontières sont alors tracées en lignes droites, le long des méridiens et des parallèles, à travers des territoires que les négociateurs n'avaient souvent jamais vus. Des peuples sont coupés en deux, d'autres rivaux sont réunis dans un même pays.\n\nAu Moyen-Orient, l'accord secret Sykes-Picot de 1916 partage entre la France et le Royaume-Uni les terres de l'Empire ottoman. On en retrouve la trace dans les frontières de la Syrie, de l'Irak ou de la Jordanie."
+      "texte": "La frontière moderne, une ligne précise entre États souverains, est une invention européenne. Elle s'impose avec les traités de Westphalie en 1648, qui posent le principe que chaque État est maître chez lui.\n\nAu XIXe siècle, les puissances coloniales exportent ce modèle. Lors de la conférence de Berlin (1884-1885), les Européens fixent les règles du partage de l'Afrique, sans aucun Africain autour de la table. Beaucoup de frontières sont alors tracées en lignes droites, le long des méridiens et des parallèles, à travers des territoires que les négociateurs n'avaient souvent jamais vus. Des peuples sont coupés en deux, d'autres rivaux sont réunis dans un même pays.\n\nAu Moyen-Orient, l'accord secret Sykes-Picot de 1916 partage entre la France et le Royaume-Uni les terres de l'Empire ottoman. On en retrouve la trace dans les frontières de la Syrie, de l'Irak ou de la Jordanie.",
+      "carte": {
+        "titre": "Des frontières tracées à la règle",
+        "bbox": [
+          -20,
+          -36,
+          60,
+          40
+        ],
+        "groupes": [
+          {
+            "nom": "Pays africains aux longues frontières en ligne droite (exemples)",
+            "pays": [
+              "EG",
+              "LY",
+              "SD",
+              "DZ",
+              "ML",
+              "MR",
+              "NE",
+              "TD",
+              "NA",
+              "BW",
+              "EH"
+            ]
+          },
+          {
+            "nom": "Pays issus du partage Sykes-Picot (1916)",
+            "pays": [
+              "SY",
+              "IQ",
+              "JO",
+              "LB"
+            ]
+          }
+        ],
+        "legende": "Regarde le Sahara et le Moyen-Orient : de longues lignes droites suivent les méridiens et les parallèles. Elles ont été tirées sur des cartes en Europe, pas sur le terrain."
+      }
     },
     {
       "titre": "🤝 Pourquoi l'Afrique a gardé ces frontières",
-      "texte": "À l'indépendance, les nouveaux États africains auraient pu tout redessiner. Ils ont fait le choix inverse. En 1964, au Caire, l'Organisation de l'unité africaine (OUA, ancêtre de l'Union africaine) adopte le principe de l'intangibilité des frontières héritées de la colonisation : on garde les lignes telles qu'elles sont.\n\nLa raison est pragmatique : si chacun avait réclamé les terres de ses ancêtres, le continent aurait plongé dans des guerres sans fin. Les juristes appellent ce principe l'uti possidetis (« comme vous possédez ») : on hérite des limites administratives de l'ancienne colonie.\n\nLe principe a plutôt tenu, mais avec des exceptions : l'Érythrée s'est séparée de l'Éthiopie en 1993, le Soudan du Sud du Soudan en 2011. Et la Cour internationale de justice tranche régulièrement des différends, comme entre le Burkina Faso et le Niger en 2013."
+      "texte": "À l'indépendance, les nouveaux États africains auraient pu tout redessiner. Ils ont fait le choix inverse. En 1964, au Caire, l'Organisation de l'unité africaine (OUA, ancêtre de l'Union africaine) adopte le principe de l'intangibilité des frontières héritées de la colonisation : on garde les lignes telles qu'elles sont.\n\nLa raison est pragmatique : si chacun avait réclamé les terres de ses ancêtres, le continent aurait plongé dans des guerres sans fin. Les juristes appellent ce principe l'uti possidetis (« comme vous possédez ») : on hérite des limites administratives de l'ancienne colonie.\n\nLe principe a plutôt tenu, mais avec des exceptions : l'Érythrée s'est séparée de l'Éthiopie en 1993, le Soudan du Sud du Soudan en 2011. Et la Cour internationale de justice tranche régulièrement des différends, comme entre le Burkina Faso et le Niger en 2013.",
+      "carte": {
+        "titre": "Les rares frontières africaines qui ont changé",
+        "bbox": [
+          -10,
+          -2,
+          50,
+          24
+        ],
+        "groupes": [
+          {
+            "nom": "Érythrée, indépendante de l'Éthiopie en 1993",
+            "pays": [
+              "ER"
+            ]
+          },
+          {
+            "nom": "Soudan du Sud, indépendant du Soudan en 2011",
+            "pays": [
+              "SS"
+            ]
+          },
+          {
+            "nom": "Burkina Faso et Niger, différend tranché par la CIJ en 2013",
+            "pays": [
+              "BF",
+              "NE"
+            ]
+          }
+        ],
+        "legende": "En soixante ans, seuls deux nouveaux États sont nés d'une sécession sur le continent : le principe d'intangibilité des frontières a plutôt tenu."
+      }
     },
     {
       "titre": "🌊 Les frontières en mer",
-      "texte": "Les frontières ne s'arrêtent pas au rivage. La convention des Nations unies sur le droit de la mer, signée à Montego Bay (Jamaïque) en 1982, découpe les océans en zones.\n\nLa mer territoriale (12 milles marins, environ 22 km) est le prolongement du territoire : l'État y est souverain. Au-delà, la zone économique exclusive (ZEE) s'étend jusqu'à 200 milles (environ 370 km) : l'État y possède seul le droit de pêcher et d'exploiter le pétrole, le gaz ou les minerais.\n\nC'est pourquoi la moindre île compte : elle génère une immense ZEE. Grâce à ses outre-mer, la France possède le deuxième domaine maritime du monde, après les États-Unis. C'est aussi pourquoi les îles Malouines, disputées entre l'Argentine et le Royaume-Uni, valent si cher : leur sous-sol marin contient du pétrole."
+      "texte": "Les frontières ne s'arrêtent pas au rivage. La convention des Nations unies sur le droit de la mer, signée à Montego Bay (Jamaïque) en 1982, découpe les océans en zones.\n\nLa mer territoriale (12 milles marins, environ 22 km) est le prolongement du territoire : l'État y est souverain. Au-delà, la zone économique exclusive (ZEE) s'étend jusqu'à 200 milles (environ 370 km) : l'État y possède seul le droit de pêcher et d'exploiter le pétrole, le gaz ou les minerais.\n\nC'est pourquoi la moindre île compte : elle génère une immense ZEE. Grâce à ses outre-mer, la France possède le deuxième domaine maritime du monde, après les États-Unis. C'est aussi pourquoi les îles Malouines, disputées entre l'Argentine et le Royaume-Uni, valent si cher : leur sous-sol marin contient du pétrole.",
+      "carte": {
+        "titre": "La France, présente sur tous les océans",
+        "groupes": [
+          {
+            "nom": "France et outre-mer",
+            "pays": [
+              "FR",
+              "PF",
+              "NC",
+              "WF",
+              "PM",
+              "BL",
+              "MF",
+              "TF"
+            ]
+          },
+          {
+            "nom": "États-Unis, premier domaine maritime",
+            "pays": [
+              "US"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Mayotte",
+            "lat": -12.8,
+            "lon": 45.15
+          },
+          {
+            "nom": "Polynésie française",
+            "lat": -17.6,
+            "lon": -149.4
+          },
+          {
+            "nom": "Nouvelle-Calédonie",
+            "lat": -21.3,
+            "lon": 165.5
+          },
+          {
+            "nom": "Îles Kerguelen (Terres australes)",
+            "lat": -49.3,
+            "lon": 69.5
+          },
+          {
+            "nom": "Îles Malouines, disputées entre l'Argentine et le Royaume-Uni",
+            "lat": -51.7,
+            "lon": -59.5
+          }
+        ],
+        "legende": "Chaque île, même minuscule, donne droit à une zone de 370 km autour d'elle : c'est grâce à ses îles dispersées sur tous les océans que la France a le deuxième domaine maritime du monde."
+      }
     },
     {
       "titre": "🔥 Pourquoi on se bat encore pour les frontières",
-      "texte": "On distingue plusieurs types de conflits. Les conflits de souveraineté : deux États revendiquent le même territoire, comme l'Inde et le Pakistan au Cachemire, ou la Chine qui considère Taïwan comme sienne. Les conflits de ressources : on se dispute un gisement, une zone de pêche, un fleuve. Et les annexions par la force, comme celle de la Crimée par la Russie en 2014, qui violent le principe selon lequel on ne change pas une frontière par la guerre.\n\nLes frontières peuvent aussi se fermer. Après des années d'ouverture en Europe, avec l'espace Schengen, la tendance est au retour des murs et des contrôles : l'Estonie ferme tous ses postes-frontières avec la Russie à partir du 1er décembre 2026.\n\nEt chez nous ? Lors de l'indépendance des Comores en 1975, Mayotte a choisi par référendum de rester française. Les Comores revendiquent toujours l'île, et l'Assemblée générale de l'ONU leur a donné raison dans plusieurs résolutions, la France s'appuyant sur le choix des habitants. C'est un conflit de souveraineté bien vivant, au cœur des débats sur l'immigration entre Anjouan et Mayotte."
+      "texte": "On distingue plusieurs types de conflits. Les conflits de souveraineté : deux États revendiquent le même territoire, comme l'Inde et le Pakistan au Cachemire, ou la Chine qui considère Taïwan comme sienne. Les conflits de ressources : on se dispute un gisement, une zone de pêche, un fleuve. Et les annexions par la force, comme celle de la Crimée par la Russie en 2014, qui violent le principe selon lequel on ne change pas une frontière par la guerre.\n\nLes frontières peuvent aussi se fermer. Après des années d'ouverture en Europe, avec l'espace Schengen, la tendance est au retour des murs et des contrôles : l'Estonie ferme tous ses postes-frontières avec la Russie à partir du 1er décembre 2026.\n\nEt chez nous ? Lors de l'indépendance des Comores en 1975, Mayotte a choisi par référendum de rester française. Les Comores revendiquent toujours l'île, et l'Assemblée générale de l'ONU leur a donné raison dans plusieurs résolutions, la France s'appuyant sur le choix des habitants. C'est un conflit de souveraineté bien vivant, au cœur des débats sur l'immigration entre Anjouan et Mayotte.",
+      "carte": {
+        "titre": "Quelques frontières disputées aujourd'hui",
+        "points": [
+          {
+            "nom": "Cachemire (Inde, Pakistan)",
+            "lat": 34.1,
+            "lon": 74.8
+          },
+          {
+            "nom": "Taïwan (revendiqué par la Chine)",
+            "lat": 23.7,
+            "lon": 121.0
+          },
+          {
+            "nom": "Crimée (annexée par la Russie en 2014)",
+            "lat": 45.0,
+            "lon": 34.1
+          },
+          {
+            "nom": "Frontière Estonie-Russie (fermée)",
+            "lat": 59.4,
+            "lon": 28.2
+          },
+          {
+            "nom": "Mayotte (revendiquée par les Comores)",
+            "lat": -12.8,
+            "lon": 45.15
+          }
+        ],
+        "legende": "Conflits de souveraineté, annexions, frontières qui se ferment : les disputes de frontières se trouvent sur tous les continents, jusqu'à notre région."
+      }
     }
   ],
   "chiffres": [

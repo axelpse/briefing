@@ -1,6 +1,7 @@
 """Vérifie un briefing et met à jour briefings/index.json.
 Usage : python3 scripts/valider.py briefings/AAAA-MM-JJ.json"""
 import json, sys, os, re
+from illustrations import verifier_objet
 path = sys.argv[1]
 d = json.load(open(path, encoding="utf-8"))
 err = []
@@ -13,6 +14,7 @@ if len(d.get("signaux_faibles", [])) > 2: err.append("signaux faibles : 2 au max
 if len(d.get("a_surveiller", [])) < 2: err.append("à surveiller : 2 événements")
 ids = set()
 avert, toutes = [], []
+illustres = 0
 for sec in ("essentiel", "economie", "defense", "signaux_faibles"):
     for it in d.get(sec, []):
         for f in ("id", "titre", "faits", "pourquoi"):
@@ -33,6 +35,12 @@ for sec in ("essentiel", "economie", "defense", "signaux_faibles"):
         if len(it.get("sources", [])) < mini or len(pays) < 2:
             avert.append(f"{it.get('id')} : {len(it.get('sources', []))} source(s), {len(pays)} pays (objectif : {mini} sources, 2 pays)")
         toutes += [x.get("nom") for x in it.get("sources", [])]
+        e, a, illu = verifier_objet(it, f"{sec}/{it.get('id')}")
+        err += e; avert += a
+        if sec == "essentiel":
+            illustres += illu
+            if not illu: avert.append(f"{it.get('id')} : pas de carte ni d'image")
+if illustres < 3: err.append(f"L'essentiel : {illustres} sujet(s) illustré(s), au moins 3 sur 5 doivent avoir une carte ou une image")
 mots = sum(len(str(it.get(f, "")).split()) for sec in ("essentiel", "economie", "defense", "signaux_faibles") for it in d.get(sec, []) for f in ("titre", "faits", "pourquoi"))
 mots += sum(len((w.get("evenement", "") + " " + w.get("enjeu", "")).split()) for w in d["a_surveiller"])
 print(f"Mots dans le briefing : {mots}")

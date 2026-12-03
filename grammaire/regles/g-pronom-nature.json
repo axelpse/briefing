@@ -5,19 +5,148 @@
   "regle": [
     {
       "titre": "📌 C'est quoi ?",
-      "texte": "Le PRONOM remplace un nom (ou un groupe de mots) déjà cité, pour éviter de le répéter.\n\n« Les ministres arrivent. ILS vont signer. » → ils = les ministres.\n\nLes plus courants : je, tu, il, elle, on, nous, vous, ils, elles, me, te, se, le, la, les, lui, leur, en, y, celui-ci, qui, que, dont…"
+      "texte": "Le PRONOM remplace un nom (ou un groupe de mots) déjà cité, pour éviter de le répéter.\n\n« Les ministres arrivent. ILS vont signer. » → ils = les ministres.\n\nLes plus courants : je, tu, il, elle, on, nous, vous, ils, elles, me, te, se, le, la, les, lui, leur, en, y, celui-ci, qui, que, dont…",
+      "schema": {
+        "type": "phrase",
+        "titre": "Le pronom remplace un nom déjà cité",
+        "phrases": [
+          [
+            {
+              "t": "Les ministres",
+              "nature": "nom",
+              "id": "a"
+            },
+            "arrivent.",
+            {
+              "t": "Ils",
+              "nature": "pronom",
+              "id": "b"
+            },
+            "signent."
+          ],
+          [
+            {
+              "t": "Cette loi,",
+              "nature": "nom",
+              "id": "c"
+            },
+            "le",
+            "Conseil",
+            {
+              "t": "la",
+              "nature": "pronom",
+              "id": "d"
+            },
+            "censure."
+          ]
+        ],
+        "liens": [
+          {
+            "de": "b",
+            "vers": "a",
+            "nom": "remplace"
+          },
+          {
+            "de": "d",
+            "vers": "c",
+            "nom": "remplace"
+          }
+        ],
+        "legende": "La flèche part du pronom (orange) et remonte vers le nom qu'il remplace (bleu). C'est la question à se poser : « il remplace qui ou quoi ? »."
+      }
     },
     {
       "titre": "🔍 Comment le reconnaître ?",
-      "texte": "Pose-toi la question : « il remplace qui ou quoi ? ». Si tu trouves un nom, c'est un pronom.\n\nEt regarde son voisin : un pronom se place souvent devant un VERBE (je LE vois, elle LEUR parle). Un déterminant se place devant un NOM (LE pays, LEUR pays)."
+      "texte": "Pose-toi la question : « il remplace qui ou quoi ? ». Si tu trouves un nom, c'est un pronom.\n\nEt regarde son voisin : un pronom se place souvent devant un VERBE (je LE vois, elle LEUR parle). Un déterminant se place devant un NOM (LE pays, LEUR pays).",
+      "schema": {
+        "type": "manip",
+        "titre": "Le test : remettre le nom à la place du mot",
+        "lignes": [
+          {
+            "avant": "Le Conseil *la* censure.",
+            "geste": "la = ?",
+            "apres": "Le Conseil censure *la loi*.",
+            "verdict": "« la » remplace « la loi » : pronom."
+          },
+          {
+            "avant": "Je *leur* parle.",
+            "geste": "leur = ?",
+            "apres": "Je parle *aux élus*.",
+            "verdict": "« leur » remplace « aux élus » : pronom."
+          },
+          {
+            "avant": "*Leurs* armées avancent.",
+            "geste": "leurs = ?",
+            "apres": "*Les pays* armées avancent.",
+            "ok": false,
+            "verdict": "Impossible : « leurs » ne remplace rien, il annonce le nom armées. C'est un déterminant."
+          }
+        ],
+        "legende": "Si tu peux remettre un nom à la place du petit mot, c'est un pronom. Si la phrase devient absurde, c'est un déterminant."
+      }
     },
     {
       "titre": "💡 L'astuce",
-      "texte": "Les mots-jumeaux : le, la, les, leur.\n\nDevant un nom → déterminant : LA loi, LEURS armées.\n\nDevant un verbe → pronom : je LA vote, je LEUR parle.\n\n« Leur » pronom (devant un verbe) ne prend JAMAIS de s. « Leur » déterminant (devant un nom) prend un s si le nom est pluriel."
+      "texte": "Les mots-jumeaux : le, la, les, leur.\n\nDevant un nom → déterminant : LA loi, LEURS armées.\n\nDevant un verbe → pronom : je LA vote, je LEUR parle.\n\n« Leur » pronom (devant un verbe) ne prend JAMAIS de s. « Leur » déterminant (devant un nom) prend un s si le nom est pluriel.",
+      "schema": {
+        "type": "arbre",
+        "titre": "Le, la, les, leur : regarde le mot d'après",
+        "question": "Quel mot vient juste après ?",
+        "branches": [
+          {
+            "si": "Un nom (parfois avec un adjectif avant)",
+            "alors": "Déterminant",
+            "nature": "determinant",
+            "exemples": [
+              "{determinant:la} loi",
+              "{determinant:leurs} armées"
+            ],
+            "note": "Il s'accorde : leurs si le nom est pluriel."
+          },
+          {
+            "si": "Un verbe (ou l'auxiliaire ai, a, ont…)",
+            "alors": "Pronom",
+            "nature": "pronom",
+            "exemples": [
+              "je {pronom:la} vote",
+              "je {pronom:leur} ai dit"
+            ],
+            "note": "« leur » pronom : jamais de s."
+          }
+        ],
+        "legende": "Les mots-jumeaux s'écrivent pareil : c'est leur voisin qui dit ce qu'ils sont."
+      }
     },
     {
       "titre": "⚠️ À quoi ça sert pour écrire ?",
-      "texte": "« Je LEUR ai dit » : jamais « leurs ». C'est l'une des fautes les plus fréquentes.\n\nEt pour l'accord avec avoir, tu verras bientôt que le pronom placé avant le verbe compte : « Ces lois, je LES ai VOTÉES. » Savoir repérer le pronom, c'est la clé."
+      "texte": "« Je LEUR ai dit » : jamais « leurs ». C'est l'une des fautes les plus fréquentes.\n\nEt pour l'accord avec avoir, tu verras bientôt que le pronom placé avant le verbe compte : « Ces lois, je LES ai VOTÉES. » Savoir repérer le pronom, c'est la clé.",
+      "schema": {
+        "type": "tableau",
+        "titre": "Leur ou leurs ?",
+        "colonnes": [
+          "",
+          "Devant un verbe",
+          "Devant un nom"
+        ],
+        "lignes": [
+          [
+            "Nature",
+            "{pronom:Pronom}",
+            "{determinant:Déterminant}"
+          ],
+          [
+            "Accord",
+            "Jamais de s",
+            "s si le nom est pluriel"
+          ],
+          [
+            "Exemple",
+            "Je *leur* ai dit",
+            "*Leurs* propositions"
+          ]
+        ],
+        "legende": "Avant d'écrire « leur », regarde le mot suivant : derrière, un verbe (même « ai », « a », « ont ») = jamais de s."
+      }
     }
   ],
   "exemples": [

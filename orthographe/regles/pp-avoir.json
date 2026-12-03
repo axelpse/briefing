@@ -6,7 +6,61 @@
   "regle": [
     {
       "titre": "📌 La règle",
-      "texte": "Avec l'auxiliaire avoir, le participe passé ne s'accorde jamais avec le sujet.\n\nElle a voté. Ils ont voté. Les ministres ont signé.\n\nIl s'accorde seulement avec le complément d'objet direct (COD), et seulement si ce COD est placé avant le verbe.\n\nLe Parlement a voté les lois → le COD « les lois » est après : pas d'accord, voté.\nLes lois que le Parlement a votées → le COD « que » (mis pour « les lois ») est avant : accord, votées."
+      "texte": "Avec l'auxiliaire avoir, le participe passé ne s'accorde jamais avec le sujet.\n\nElle a voté. Ils ont voté. Les ministres ont signé.\n\nIl s'accorde seulement avec le complément d'objet direct (COD), et seulement si ce COD est placé avant le verbe.\n\nLe Parlement a voté les lois → le COD « les lois » est après : pas d'accord, voté.\nLes lois que le Parlement a votées → le COD « que » (mis pour « les lois ») est avant : accord, votées.",
+      "schema": {
+        "type": "phrase",
+        "titre": "Le COD placé avant décide de l'accord",
+        "phrases": [
+          [
+            "Il",
+            "a",
+            {
+              "t": "voté",
+              "nature": "verbe",
+              "etiquette": "sans accord"
+            },
+            {
+              "t": "les lois.",
+              "nature": "nom",
+              "etiquette": "COD après"
+            }
+          ],
+          [
+            {
+              "t": "Les lois",
+              "nature": "nom",
+              "id": "l"
+            },
+            {
+              "t": "qu'",
+              "nature": "pronom",
+              "etiquette": "COD avant",
+              "id": "q"
+            },
+            "il",
+            "a",
+            {
+              "t": "votées.",
+              "nature": "verbe",
+              "etiquette": "accord",
+              "id": "v"
+            }
+          ]
+        ],
+        "liens": [
+          {
+            "de": "q",
+            "vers": "l",
+            "nom": "mis pour"
+          },
+          {
+            "de": "v",
+            "vers": "q",
+            "nom": "s'accorde avec"
+          }
+        ],
+        "legende": "Même verbe, même sujet : seule la place du COD change. Avant le verbe, il commande l'accord."
+      }
     },
     {
       "titre": "🔍 « Avec avoir, on n'accorde jamais » : faux !",
@@ -14,7 +68,28 @@
     },
     {
       "titre": "💡 L'astuce pour ne plus se tromper",
-      "texte": "1. Trouve le participe et vérifie l'auxiliaire : avoir (a, ont, avait…).\n2. Pose la question « … quoi ? » ou « … qui ? » juste après le participe : « Le Parlement a voté quoi ? »\n3. Si la réponse arrive après le verbe, ou s'il n'y en a pas, on n'accorde pas.\n4. Si la réponse est déjà écrite avant le verbe (que, la, les, l', nous, me…), on accorde avec ce mot.\n\nPour entendre l'accord, remplace par un participe dont le féminin s'entend : pris/prise, fait/faite, mis/mise, écrit/écrite. « Les mesures qu'il a (prises) » s'entend : donc « les mesures qu'il a décidées »."
+      "texte": "1. Trouve le participe et vérifie l'auxiliaire : avoir (a, ont, avait…).\n2. Pose la question « … quoi ? » ou « … qui ? » juste après le participe : « Le Parlement a voté quoi ? »\n3. Si la réponse arrive après le verbe, ou s'il n'y en a pas, on n'accorde pas.\n4. Si la réponse est déjà écrite avant le verbe (que, la, les, l', nous, me…), on accorde avec ce mot.\n\nPour entendre l'accord, remplace par un participe dont le féminin s'entend : pris/prise, fait/faite, mis/mise, écrit/écrite. « Les mesures qu'il a (prises) » s'entend : donc « les mesures qu'il a décidées ».",
+      "schema": {
+        "type": "etapes",
+        "titre": "La méthode en 3 questions",
+        "etapes": [
+          {
+            "question": "L'auxiliaire est-il avoir (a, ont, avait…) ?",
+            "non": "Autre règle : avec être, accord avec le sujet."
+          },
+          {
+            "question": "Pose « … quoi ? » ou « … qui ? » juste après le participe : as-tu une réponse ?",
+            "non": "Pas d'accord (elle a voté)."
+          },
+          {
+            "question": "Cette réponse (le COD) est-elle écrite avant le verbe : que, la, les, l', nous… ?",
+            "oui": "Accord avec ce COD (les lois qu'il a votées)",
+            "nature": "verbe",
+            "non": "Pas d'accord (il a voté les lois)."
+          }
+        ],
+        "legende": "Le sujet n'intervient jamais avec avoir : seul compte le COD, et seulement s'il est avant."
+      }
     },
     {
       "titre": "⚠️ Les pièges",

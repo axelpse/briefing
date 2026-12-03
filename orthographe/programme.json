@@ -111,5 +111,68 @@
     "son / sont, on / ont",
     "ce ou se, c'est ou s'est ?",
     "ces, ses, c'est, s'est"
+  ],
+  "unites": [
+    {
+      "titre": "1. Le participe passé",
+      "description": "Avec être, avec avoir, et les verbes pronominaux.",
+      "regles": [
+        "pp-etre",
+        "pp-avoir",
+        "pp-pronominaux"
+      ]
+    },
+    {
+      "titre": "2. Les accords",
+      "description": "Adjectifs, pluriels, sujets piégeux, tout et même.",
+      "regles": [
+        "accord-adjectif",
+        "pluriel-noms",
+        "accord-sujet-verbe",
+        "tout-tous",
+        "meme-memes"
+      ]
+    },
+    {
+      "titre": "3. Les terminaisons des verbes",
+      "description": "-rai ou -rais, -ai ou -ais, subjonctif et concordance des temps.",
+      "regles": [
+        "futur-conditionnel",
+        "passe-simple-imparfait",
+        "subjonctif",
+        "apres-que",
+        "concordance-temps"
+      ]
+    },
+    {
+      "titre": "4. Les mots qui se ressemblent",
+      "description": "Homophones, paronymes et pléonasmes.",
+      "regles": [
+        "quel-quelle",
+        "leur-leurs",
+        "quelque-quel-que",
+        "paronymes",
+        "pleonasmes"
+      ]
+    },
+    {
+      "titre": "5. L'orthographe des mots",
+      "description": "Nombres, consonnes doubles, accents, majuscules, invariables.",
+      "regles": [
+        "nombres",
+        "doubles-consonnes",
+        "accents",
+        "invariables",
+        "majuscules"
+      ]
+    },
+    {
+      "titre": "6. La ponctuation",
+      "description": "Virgule, deux-points, point-virgule, guillemets.",
+      "regles": [
+        "virgule",
+        "ponctuation"
+      ]
+    }
   ]
 }

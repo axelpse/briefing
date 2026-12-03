@@ -1,6 +1,7 @@
 """Vérifie une leçon et met à jour apprendre/lecons/index.json.
 Usage : python3 scripts/valider_lecon.py apprendre/lecons/ID.json"""
 import json, sys, os
+from illustrations import verifier_objet
 path = sys.argv[1]
 l = json.load(open(path, encoding="utf-8"))
 parcours = json.load(open("apprendre/parcours.json", encoding="utf-8"))
@@ -18,6 +19,12 @@ medias = {s.get("nom") for s in l.get("sources", [])}
 if len(medias) < 3: err.append("au moins 3 sources de médias ou institutions différents")
 for s in l.get("sources", []):
     if not str(s.get("url", "")).startswith("https://"): err.append(f"lien invalide : {s}")
+illus = 0
+for i, s in enumerate(l.get("sections", [])):
+    e, a, illu = verifier_objet(s, f"section {i + 1}")
+    err += e; illus += illu
+    for x in a: print("AVERTISSEMENT : " + x)
+if illus < 1: err.append("au moins une section doit avoir une carte (ou une image)")
 mots = sum(len(s.get("texte", "").split()) for s in l.get("sections", []))
 print(f"Mots : {mots}")
 if mots > 1100: err.append("leçon trop longue (> 1100 mots)")

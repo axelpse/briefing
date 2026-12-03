@@ -5,15 +5,85 @@
  "regle": [
   {
    "titre": "📌 C'est quoi ?",
-   "texte": "La PRÉPOSITION relie un mot à son complément : à, de, dans, par, pour, sans, avec, sur, sous, vers, chez, entre, contre, depuis, pendant… « Il part POUR Moroni. »\n\nLa CONJONCTION relie deux mots ou deux morceaux de phrase.\n\nDe coordination : mais, ou, et, donc, or, ni, car (la phrase-astuce : « Mais où est donc Ornicar ? »).\n\nDe subordination : que, quand, comme, si, parce que, puisque, lorsque, bien que…"
+   "texte": "La PRÉPOSITION relie un mot à son complément : à, de, dans, par, pour, sans, avec, sur, sous, vers, chez, entre, contre, depuis, pendant… « Il part POUR Moroni. »\n\nLa CONJONCTION relie deux mots ou deux morceaux de phrase.\n\nDe coordination : mais, ou, et, donc, or, ni, car (la phrase-astuce : « Mais où est donc Ornicar ? »).\n\nDe subordination : que, quand, comme, si, parce que, puisque, lorsque, bien que…",
+   "schema": {
+    "type": "tableau",
+    "titre": "Les mots qui relient",
+    "colonnes": [
+     "Famille",
+     "Les mots"
+    ],
+    "lignes": [
+     [
+      "{preposition:Prépositions}",
+      "à, de, dans, par, pour, sans, avec, sur, sous, vers, chez, entre…"
+     ],
+     [
+      "{conjonction:Conjonctions de coordination}",
+      "mais, ou, et, donc, or, ni, car"
+     ],
+     [
+      "{conjonction:Conjonctions de subordination}",
+      "que, quand, comme, si, parce que, puisque, lorsque…"
+     ]
+    ],
+    "legende": "Tous ces mots sont invariables. Pour la coordination : « Mais où est donc Ornicar ? »"
+   }
   },
   {
    "titre": "🔍 Comment le reconnaître ?",
-   "texte": "PRÉPOSITION : elle est suivie d'un nom, d'un pronom ou d'un infinitif (pour LA PAIX, sans PRÉVENIR, avec EUX).\n\nCONJONCTION : elle est suivie d'un morceau de phrase avec son propre verbe conjugué (parce que le président ÉTAIT malade), ou elle relie deux éléments de même nature (Mayotte ET La Réunion)."
+   "texte": "PRÉPOSITION : elle est suivie d'un nom, d'un pronom ou d'un infinitif (pour LA PAIX, sans PRÉVENIR, avec EUX).\n\nCONJONCTION : elle est suivie d'un morceau de phrase avec son propre verbe conjugué (parce que le président ÉTAIT malade), ou elle relie deux éléments de même nature (Mayotte ET La Réunion).",
+   "schema": {
+    "type": "arbre",
+    "titre": "Préposition ou conjonction ?",
+    "question": "Qu'est-ce qui vient après le mot qui relie ?",
+    "branches": [
+     {
+      "si": "Un nom, un pronom ou un infinitif",
+      "alors": "Préposition",
+      "nature": "preposition",
+      "exemples": [
+       "{preposition:pour} la paix",
+       "{preposition:sans} prévenir",
+       "{preposition:avec} eux"
+      ]
+     },
+     {
+      "si": "Un morceau de phrase avec son verbe conjugué, ou un mot de même nature",
+      "alors": "Conjonction",
+      "nature": "conjonction",
+      "exemples": [
+       "{conjonction:parce que} le président était malade",
+       "Mayotte {conjonction:et} La Réunion"
+      ]
+     }
+    ],
+    "legende": "La préposition introduit un complément ; la conjonction relie deux éléments de même rang ou une phrase entière."
+   }
   },
   {
    "titre": "💡 L'astuce",
-   "texte": "Pour « Mais où est donc Ornicar ? » : attention, le « où » de la phrase-astuce est en fait « ou » sans accent (le choix : ceci OU cela). Le « où » avec accent indique un lieu ou un moment.\n\nPour « a » ou « à » : si tu peux remplacer par « avait », c'est le verbe avoir (a). Sinon, c'est la préposition (à). « Il a voté » → il avait voté. « Il va à Paris » → impossible : à."
+   "texte": "Pour « Mais où est donc Ornicar ? » : attention, le « où » de la phrase-astuce est en fait « ou » sans accent (le choix : ceci OU cela). Le « où » avec accent indique un lieu ou un moment.\n\nPour « a » ou « à » : si tu peux remplacer par « avait », c'est le verbe avoir (a). Sinon, c'est la préposition (à). « Il a voté » → il avait voté. « Il va à Paris » → impossible : à.",
+   "schema": {
+    "type": "manip",
+    "titre": "a ou à ? Le test de « avait »",
+    "lignes": [
+     {
+      "avant": "Il *a* voté.",
+      "geste": "→ avait",
+      "apres": "Il *avait* voté.",
+      "verdict": "Ça marche : verbe avoir, on écrit a."
+     },
+     {
+      "avant": "Il va *à* Paris.",
+      "geste": "→ avait",
+      "apres": "Il va *avait* Paris.",
+      "ok": false,
+      "verdict": "Impossible : c'est la préposition, on écrit à."
+     }
+    ],
+    "legende": "Si « avait » passe, c'est le verbe avoir (a). Sinon, c'est la préposition (à)."
+   }
   },
   {
    "titre": "⚠️ À quoi ça sert pour écrire ?",

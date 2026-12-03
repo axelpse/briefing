@@ -92,5 +92,58 @@
       "id": "g-negation",
       "titre": "La phrase négative : ne… pas, ne… que, ne explétif"
     }
+  ],
+  "unites": [
+    {
+      "titre": "1. Les natures de mots",
+      "description": "Reconnaître ce qu'est chaque mot : la base de tous les accords.",
+      "regles": [
+        "g-nom-determinant",
+        "g-verbe-nature",
+        "g-adjectif-adverbe",
+        "g-pronom-nature",
+        "g-liaison",
+        "g-natures-bilan"
+      ]
+    },
+    {
+      "titre": "2. Approfondir les natures",
+      "description": "Les formes du verbe, les pronoms et le groupe nominal en détail.",
+      "regles": [
+        "g-adjectif",
+        "g-verbe",
+        "g-pronoms",
+        "g-groupe-nominal"
+      ]
+    },
+    {
+      "titre": "3. Les fonctions dans la phrase",
+      "description": "Qui fait quoi : sujet, COD, COI, attribut, compléments.",
+      "regles": [
+        "g-sujet",
+        "g-cod-coi",
+        "g-attribut",
+        "g-complements-circ"
+      ]
+    },
+    {
+      "titre": "4. La phrase et le verbe",
+      "description": "Phrases complexes, voix passive, modes et temps.",
+      "regles": [
+        "g-propositions",
+        "g-voix-passive",
+        "g-modes-temps",
+        "g-verbes-pronominaux"
+      ]
+    },
+    {
+      "titre": "5. Écrire comme un journaliste",
+      "description": "Relatives, discours rapporté et négation sans faute.",
+      "regles": [
+        "g-relatives",
+        "g-discours-rapporte",
+        "g-negation"
+      ]
+    }
   ]
 }
