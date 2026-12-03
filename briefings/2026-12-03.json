@@ -1,0 +1,769 @@
+{
+  "date": "2026-12-03",
+  "titre_du_jour": "L'OTAN hésite à défendre le ciel ukrainien, Israël cale, le climat franchit les 2 °C",
+  "temps_lecture": 3,
+  "essentiel": [
+    {
+      "id": "otan-missiles-russes",
+      "titre": "Ukraine : l'OTAN divisée sur l'idée d'abattre les missiles russes",
+      "faits": "Les frappes russes ont tué une vingtaine de personnes, surtout à Kiev et Kharkiv, et endommagé l'ambassade d'Allemagne. À Bruxelles, la Pologne a demandé à l'OTAN d'abattre missiles et drones russes au-dessus de l'Ukraine, avant qu'ils n'atteignent l'Alliance. Mark Rutte, son secrétaire général, admet qu'il n'y a « pas de consensus ».",
+      "pourquoi": "Ce serait faire de l'OTAN un acteur direct de la guerre, la ligne rouge évitée depuis 2022.",
+      "non_confirme": "Le bilan varie : 24 morts selon l'AFP et RFI, 25 selon la BBC, 19 selon Reuters. Marco Rubio, chef de la diplomatie américaine, ne juge pas l'idée polonaise « controversée » selon Euronews, tout en avertissant, selon AP et la BBC, contre le risque d'une guerre qui déborde sur d'autres pays : sa position exacte reste ambiguë.",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "souligne que l'Italie met en garde contre une escalade, et se demande comment l'OTAN pourrait être entraînée dans la guerre."
+        },
+        {
+          "media": "Süddeutsche Zeitung (Allemagne)",
+          "angle": "s'inquiète d'une Alliance qui craint de ne plus pouvoir dissuader la Russie."
+        },
+        {
+          "media": "BBC (Royaume-Uni)",
+          "angle": "met en avant les mots de Zelensky : une terreur russe « délibérée »."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "La Pologne, voisine de l'Ukraine et membre de l'OTAN, a vu plusieurs missiles et drones russes entrer dans son espace aérien ces derniers mois. Elle propose de les intercepter plus tôt, au-dessus de l'ouest de l'Ukraine, avec ses propres avions ou batteries antiaériennes. L'OTAN est une alliance militaire de 32 pays dont la règle d'or, l'article 5, prévoit qu'une attaque contre un membre est une attaque contre tous. Mais l'Ukraine n'en est pas membre : y abattre un missile russe, c'est intervenir dans une guerre entre deux pays tiers.",
+        "racines": {
+          "origines": "Depuis l'invasion de février 2022, les pays de l'OTAN arment l'Ukraine mais refusent d'engager leurs propres soldats ou avions, par peur d'une guerre directe avec une puissance nucléaire. Les incursions répétées de drones et de missiles russes en Pologne, en Roumanie ou dans les pays baltes ont rendu cette prudence de plus en plus difficile à tenir.",
+          "dates_cles": [
+            {
+              "date": "1949",
+              "fait": "Création de l'OTAN et de son article 5 de défense mutuelle."
+            },
+            {
+              "date": "1999",
+              "fait": "La Pologne rejoint l'OTAN."
+            },
+            {
+              "date": "Février 2022",
+              "fait": "La Russie envahit l'Ukraine ; l'OTAN refuse une zone d'exclusion aérienne."
+            },
+            {
+              "date": "Novembre 2022",
+              "fait": "Un missile tombe à Przewodów, en Pologne, et tue deux personnes (un tir antiaérien ukrainien, selon l'enquête)."
+            },
+            {
+              "date": "Septembre 2025",
+              "fait": "Des avions de l'OTAN abattent pour la première fois des drones russes au-dessus de la Pologne."
+            },
+            {
+              "date": "Décembre 2026",
+              "fait": "Varsovie demande d'intercepter les missiles avant qu'ils n'entrent dans le ciel de l'Alliance."
+            }
+          ],
+          "precedent": "En 1994-1995, l'OTAN avait fait respecter une zone d'exclusion aérienne au-dessus de la Bosnie, pays non membre, puis bombardé les forces serbes. Mais l'adversaire n'avait pas l'arme nucléaire : face à la Russie, le risque d'escalade change tout."
+        },
+        "pourquoi_maintenant": "Les frappes russes s'intensifient sur les villes ukrainiennes et touchent désormais des ambassades occidentales. Les incidents se multiplient aux frontières (Estonie, Pologne, mer Baltique). Et l'administration Trump pousse les Européens à prendre en charge leur propre sécurité, ce qui oblige les pays du front est à proposer eux-mêmes des réponses.",
+        "gagnants": [
+          "L'Ukraine, si ses voisins acceptent de protéger une partie de son ciel",
+          "La Pologne, qui s'impose comme leader militaire du flanc est de l'OTAN"
+        ],
+        "perdants": [
+          "Les civils ukrainiens, toujours exposés tant que rien n'est décidé",
+          "L'unité de l'OTAN, partagée entre pays de l'est et pays plus prudents comme l'Italie",
+          "La Russie, si l'interception devient la règle : ses frappes perdraient en efficacité"
+        ],
+        "liens": [
+          {
+            "sujet": "Estonie",
+            "explication": "La fermeture de la frontière estonienne avec la Russie (briefing du 1er décembre) traduit la même montée de tension sur le flanc est."
+          },
+          {
+            "sujet": "Zaporijjia",
+            "explication": "La trêve locale proposée par Moscou autour de la centrale (briefing du 2 décembre) doit commencer samedi : un test de ses intentions."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. En France, la question touche au budget et au rôle de l'armée : des Rafale français participent déjà à la surveillance du ciel de l'Est européen, et toute escalade aurait un coût pour la défense et l'énergie.",
+        "a_retenir": "Abattre un missile, c'est un geste défensif ; l'abattre au-dessus de l'Ukraine, c'est un choix politique qui peut changer la nature de la guerre."
+      },
+      "sources": [
+        {
+          "nom": "AFP",
+          "pays": "France",
+          "titre": "Ukraine : 24 morts dans des frappes russes, l'ambassade allemande endommagée à Kiev",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdlNXdzVnejFnRWdZTENUVVVoLTg2WDRGUWpCZXVoa3hBNERpMHY2aUpsX05GbXhVbW5DM1FPNnZONXVOOUstRGpRRjM2MGFXdHI1eEpaeXlHaGRtV0JoUU9NXzBuelVLcGNmOWV3cE5HLTJRNnk4SmdjSzJYSk1Mam5qVjRIbzVTN3pQOW1BQjQtZW9XX3E0VG5lc2czU1A3aHpBOVp1NGwxN2F3bzlyTGxBMnBpN01LNG1hTzhOWFlodFRxT2lNY2IzUGIzMkFyWWc?oc=5"
+        },
+        {
+          "nom": "BBC",
+          "pays": "Royaume-Uni",
+          "titre": "L'ambassade d'Allemagne à Kiev endommagée, 25 morts dans des attaques russes à travers l'Ukraine",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "nom": "AP",
+          "pays": "États-Unis",
+          "titre": "Rubio met en garde contre un élargissement de la guerre, la Pologne demande d'abattre des missiles",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOFM0NExsd29HS0dpaGpjNFFGN242T3lIZDZnb3RJVy1zMEhfcExKMG9HNHlNRm4tUmhybUtXeW5LOERnZlVVOGp0UUZVUjcxRHlqMUNlTzMxaTZ5ZWVOTVFRTlAxTWxSSXk5LVg5ZnRuM1BZNWpKV2I5VHRXOHNleFAwOGNobkZfb01qR2tlanp2cHBUT2YtZUVHYzVRSU9wOVVYTlNrdU4xdw?oc=5"
+        },
+        {
+          "nom": "Deutsche Welle",
+          "pays": "Allemagne",
+          "titre": "OTAN : « pas de consensus » sur l'interception des missiles russes au-dessus de l'Ukraine",
+          "url": "https://www.dw.com/en/nato-no-consensus-on-shooting-down-russian-missiles-over-ukraine/live-80113178?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "nom": "Le Temps",
+          "pays": "Suisse",
+          "titre": "Intercepter des missiles russes menaçants au-dessus de l'Ukraine ? La Pologne y songe, le débat agite l'OTAN",
+          "url": "https://www.letemps.ch/monde/europe/intercepter-des-missiles-russes-menacants-au-dessus-de-l-ukraine-varsovie-y-songe-le-debat-agite-l-otan"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Alors que Rubio avertit que la guerre pourrait s'étendre, comment l'OTAN pourrait-elle être entraînée ?",
+          "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss"
+        },
+        {
+          "nom": "Euronews",
+          "pays": "Europe",
+          "titre": "Rubio rencontre les ministres de l'OTAN sur fond de divisions croissantes face à la Russie",
+          "url": "https://www.euronews.com/2026/12/02/rubio-meets-nato-ministers-amid-deepening-divisions-over-russia"
+        }
+      ]
+    },
+    {
+      "id": "israel-eisenkot-bennett",
+      "titre": "Israël : la coalition anti-Nétanyahou se fissure au dernier moment",
+      "faits": "Gadi Eisenkot, chargé de former un gouvernement après les élections d'octobre, semblait près du but. Mais son allié Naftali Bennett refuse un gouvernement minoritaire dépendant du principal parti arabe. Eisenkot se dit toujours déterminé.",
+      "pourquoi": "De ce gouvernement dépendent la suite au Liban, face à l'Iran et à Gaza.",
+      "non_confirme": "Selon The Hindu (reprenant Reuters), le parti de Bennett pèse 12 sièges, un quart de la coalition. Libération évoque des négociations avec le parti ultraorthodoxe Judaïsme unifié de la Torah, que d'autres sources ne confirment pas comme issue possible.",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "insiste sur le veto contre les partis arabes, révélateur de leur exclusion du pouvoir."
+        },
+        {
+          "media": "Libération (France)",
+          "angle": "décrit un Nétanyahou qui « s'accroche par tous les moyens » à un pouvoir qui lui échappe."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Israël est une démocratie parlementaire : le Parlement (la Knesset) compte 120 sièges et aucun parti n'a jamais eu seul la majorité de 61. Après chaque élection, le président confie à un député la mission de former une coalition. Après le scrutin serré du 27 octobre, Isaac Herzog a choisi Gadi Eisenkot, centriste, ancien chef de l'armée. Son « bloc du changement » ne réunit que 48 sièges : il lui faut donc des soutiens extérieurs, soit les partis arabes, soit les ultraorthodoxes.",
+        "racines": {
+          "origines": "Les citoyens arabes représentent environ un cinquième de la population d'Israël, mais leurs partis n'ont presque jamais participé à un gouvernement : une grande partie de la droite les juge hostiles à l'État juif. Les ultraorthodoxes, eux, exigent d'être exemptés du service militaire, ce que la Cour suprême a jugé illégal.",
+          "dates_cles": [
+            {
+              "date": "1948",
+              "fait": "Création d'Israël ; les Arabes restés sur place deviennent citoyens."
+            },
+            {
+              "date": "1992",
+              "fait": "Le gouvernement d'Yitzhak Rabin s'appuie sur des partis arabes, sans les inclure, pour signer les accords d'Oslo."
+            },
+            {
+              "date": "2021",
+              "fait": "Bennett forme un gouvernement anti-Nétanyahou avec, pour la première fois, un parti arabe (Raam)."
+            },
+            {
+              "date": "2022",
+              "fait": "Chute de ce gouvernement, retour de Nétanyahou."
+            },
+            {
+              "date": "Octobre 2026",
+              "fait": "Élections serrées : Eisenkot chargé de former un gouvernement."
+            }
+          ],
+          "precedent": "En 2021, Bennett lui-même avait fait tomber Nétanyahou grâce à une coalition hétéroclite incluant un parti arabe ; elle n'avait tenu qu'un an. Cette fois, c'est lui qui pose son veto, signe que l'alliance avec les partis arabes reste un tabou politique."
+        },
+        "pourquoi_maintenant": "Eisenkot venait de signer des accords avec tous ses partenaires et pensait présenter son gouvernement rapidement. Bennett, qui a une base électorale de droite, refuse d'apparaître comme dépendant des voix arabes, d'autant que Nétanyahou mène campagne sur ce thème.",
+        "gagnants": [
+          "Benyamin Nétanyahou, qui gagne du temps",
+          "Les partis ultraorthodoxes, devenus indispensables et en position de force"
+        ],
+        "perdants": [
+          "Gadi Eisenkot, dont la coalition est fragilisée",
+          "Les citoyens arabes d'Israël, à nouveau écartés du pouvoir"
+        ],
+        "liens": [
+          {
+            "sujet": "Iran",
+            "explication": "Le 2 décembre, Nétanyahou avait renoncé à frapper l'Iran faute de feu vert américain : Washington attend le nouveau gouvernement."
+          },
+          {
+            "sujet": "Liban",
+            "explication": "Le rapport de l'ONU sur les crimes au Liban (briefing du 2 décembre) pèsera sur le prochain gouvernement."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. Mais l'instabilité israélienne prolonge la tension au Moyen-Orient, donc le risque sur le pétrole et les routes maritimes de l'océan Indien.",
+        "a_retenir": "En Israël, on ne gagne pas une élection : on gagne une coalition, et les petits partis en fixent le prix."
+      },
+      "sources": [
+        {
+          "nom": "RFI",
+          "pays": "France",
+          "titre": "Israël : une crise de dernière minute complique la voie d'Eisenkot vers un gouvernement",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261202-isra%C3%ABl-une-crise-de-derni%C3%A8re-minute-complique-la-voie-d-eisenkot-vers-un-gouvernement"
+        },
+        {
+          "nom": "Deutsche Welle",
+          "pays": "Allemagne",
+          "titre": "L'ex-Premier ministre Naftali Bennett rejette un gouvernement dépendant d'un bloc arabe",
+          "url": "https://www.dw.com/en/former-israeli-prime-minister-naftali-bennett-rejects-a-government-reliant-on-an-arab-led-bloc-complicating-gadi-eisenkot-s-bid-to-oust-netanyahu/a-80124488?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Bennett rejette un gouvernement Eisenkot soutenu par des partis arabes",
+          "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties?traffic_source=rss"
+        },
+        {
+          "nom": "The Hindu",
+          "pays": "Inde",
+          "titre": "La voie d'Eisenkot pour évincer Nétanyahou se rétrécit après une nouvelle exigence d'un allié",
+          "url": "https://www.thehindu.com/news/international/eisenkots-path-to-ousting-netanyahu-narrows-as-coalition-ally-sets-new-demand/article71771698.ece"
+        },
+        {
+          "nom": "Libération",
+          "pays": "France",
+          "titre": "Nétanyahou s'accroche par tous les moyens à un pouvoir qui lui échappe",
+          "url": "https://www.liberation.fr/international/moyen-orient/netanyahou-saccroche-par-tous-les-moyens-a-un-pouvoir-qui-lui-echappe-20261202_L7RLYTA6RZAEVGFRVJL677K2TA/"
+        },
+        {
+          "nom": "Libération",
+          "pays": "France",
+          "titre": "En Israël, la question du service militaire des ultraorthodoxes complique la quête de majorité d'Eisenkot",
+          "url": "https://www.liberation.fr/international/moyen-orient/en-israel-la-question-du-service-militaire-des-ultraorthodoxes-complique-la-quete-de-majorite-deisenkot-20261202_AAT5J3W2VREQBD62GMYQRICQSA/"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-puces-chine",
+      "titre": "États-Unis : le patron de Nvidia admet que des puces sont parties en Chine",
+      "faits": "Jensen Huang, patron de Nvidia, leader mondial des puces d'IA, a été interrogé près de 12 heures à huis clos par le Congrès. Selon des élus, il a reconnu que des puces avaient été détournées vers la Chine malgré l'interdiction. Des républicains dénoncent son « aveuglement volontaire ».",
+      "pourquoi": "Les puces d'IA sont l'arme clé de la rivalité sino-américaine : chaque fuite aide Pékin.",
+      "non_confirme": "Les aveux de Huang sont rapportés par des élus, l'audition étant à huis clos. Selon la BBC, il dit ne pas croire avoir transmis d'informations sensibles à une femme soupçonnée d'espionnage pour la Chine, présentée par Radio-Canada comme sa maîtresse. Selon The Guardian, le directeur juridique de Nvidia l'a « absolument » contredit sur certains points.",
+      "regards": [
+        {
+          "media": "AP (États-Unis)",
+          "angle": "rappelle que Huang défend depuis longtemps les ventes à la Chine comme bonnes pour l'Amérique."
+        },
+        {
+          "media": "Radio-Canada (Canada)",
+          "angle": "insiste sur le volet personnel et un patron jugé « très naïf »."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Nvidia, entreprise californienne, conçoit les processeurs graphiques (GPU) qui font tourner presque toute l'IA moderne, de ChatGPT aux systèmes militaires. C'est devenu l'une des entreprises les plus chères du monde. Depuis 2022, Washington interdit d'exporter ses puces les plus puissantes vers la Chine. Mais elles circulent par des pays tiers (Singapour, Malaisie, Émirats) et des sociétés écrans.",
+        "racines": {
+          "origines": "Les États-Unis contrôlent la technologie des semi-conducteurs depuis la guerre froide, quand ils limitaient déjà les exportations vers l'URSS. Avec l'essor de l'IA, la puissance de calcul est devenue une ressource stratégique, comme le pétrole au XXe siècle.",
+          "dates_cles": [
+            {
+              "date": "1993",
+              "fait": "Fondation de Nvidia par Jensen Huang, né à Taïwan."
+            },
+            {
+              "date": "Octobre 2022",
+              "fait": "Washington interdit l'exportation des puces d'IA avancées vers la Chine."
+            },
+            {
+              "date": "2023-2024",
+              "fait": "Les règles sont durcies ; Nvidia crée des versions bridées pour le marché chinois."
+            },
+            {
+              "date": "Fin 2025",
+              "fait": "L'administration Trump autorise sous conditions la vente de certaines puces à la Chine."
+            },
+            {
+              "date": "Décembre 2026",
+              "fait": "Huang auditionné par le Congrès sur des détournements vers la Chine."
+            }
+          ],
+          "precedent": "Dans les années 1980, le Japonais Toshiba avait vendu à l'URSS des machines permettant de rendre ses sous-marins plus silencieux ; le Congrès américain avait sanctionné l'entreprise. Aujourd'hui, c'est une entreprise américaine elle-même qui est sur le banc."
+        },
+        "pourquoi_maintenant": "Une affaire d'espionnage présumé visant une proche de Huang a déclenché l'enquête. Elle tombe alors que le Congrès, y compris des républicains, critique la politique plus souple de Donald Trump sur les ventes de puces à la Chine.",
+        "gagnants": [
+          "Les concurrents chinois de Nvidia (Huawei notamment), qui profitent de toute restriction supplémentaire",
+          "Les élus partisans d'une ligne dure face à Pékin"
+        ],
+        "perdants": [
+          "Nvidia, dont l'action a reculé et la réputation est entamée",
+          "La crédibilité des contrôles américains à l'exportation"
+        ],
+        "liens": [
+          {
+            "sujet": "Chine",
+            "explication": "Le Pentagone accuse Pékin d'avoir testé une arme antisatellite (briefing du 2 décembre) : la rivalité technologique touche aussi l'espace."
+          },
+          {
+            "sujet": "IA en Europe",
+            "explication": "L'Élysée a réuni mercredi huit industriels européens pour une « équipe d'Europe » de l'IA face au duo sino-américain (Le Monde, RTBF)."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. En France, l'affaire rappelle la dépendance européenne aux puces américaines : sans Nvidia, pas de grands modèles d'IA, ce qui pousse Paris à financer ses propres capacités.",
+        "a_retenir": "Au XXIe siècle, la puissance se mesure aussi en puces : qui contrôle le calcul contrôle l'IA."
+      },
+      "sources": [
+        {
+          "nom": "Le Temps",
+          "pays": "Suisse",
+          "titre": "Jensen Huang a admis le détournement de puces Nvidia vers la Chine",
+          "url": "https://www.letemps.ch/cyber/jensen-huang-a-admis-le-detournement-de-puces-nvidia-vers-la-chine"
+        },
+        {
+          "nom": "BBC",
+          "pays": "Royaume-Uni",
+          "titre": "Pour les républicains, Huang a été évasif et a fait preuve d'« aveuglement volontaire »",
+          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "nom": "The Guardian",
+          "pays": "Royaume-Uni",
+          "titre": "Le directeur juridique de Nvidia a « absolument » contredit Huang, selon des élus",
+          "url": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang"
+        },
+        {
+          "nom": "Radio-Canada",
+          "pays": "Canada",
+          "titre": "Jensen Huang jugé « très naïf » et peu transparent lors de son audition au Congrès",
+          "url": "https://ici.radio-canada.ca/article/info/2304212/jensen-huang-informations-sensibles-maitresse-chinoise"
+        },
+        {
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "Affaire Nvidia : le ministre du commerce américain sera auditionné par le Congrès",
+          "url": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-le-ministre-du-commerce-americain-sera-auditionne-par-le-congres_6817705_3210.html"
+        },
+        {
+          "nom": "AP",
+          "pays": "États-Unis",
+          "titre": "Jensen Huang affirme que vendre des puces à la Chine aide les États-Unis. Tout le monde n'est pas d'accord",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeDFNTmIxNHRWc21NU0VHVHhLbnhaUWdFaWY1TVdWWEFlR284N2ZmSlBNM3hpd01ubjZjQUppUVhJVjl1YXNyMFpBWUV5cU5CajIyVC1SR29jSVE0YjRfZTNCS3AxOEJwNFlVUjdMTkMtSmtqeV9JeUhmN2FCOFd6dFZnRHc2VjZYaUlRbnVQRk9fRFBfSHpIZlJ5Q0RFWUNCOHc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "climat-2-degres",
+      "titre": "Climat : pour la première fois, un mois au-dessus de +2 °C",
+      "faits": "Selon le service européen Copernicus, novembre 2026 a été 2,05 °C plus chaud que l'ère préindustrielle : une première pour un mois entier. En cause, les énergies fossiles, amplifiées par un El Niño très puissant.",
+      "pourquoi": "C'est le seuil que l'accord de Paris voulait éviter : le monde s'en approche plus vite que prévu.",
+      "non_confirme": "AP affirme que ce niveau n'était pas attendu avant les années 2030 ; selon ABC (Australie), des climatologues rappellent que l'accord de Paris vise des moyennes sur plusieurs décennies, donc qu'il n'est pas encore officiellement dépassé.",
+      "regards": [
+        {
+          "media": "Le Temps (Suisse)",
+          "angle": "rappelle que l'ONU jugeait dès septembre l'objectif de 1,5 °C hors de portée."
+        },
+        {
+          "media": "ABC (Australie)",
+          "angle": "relie le record à la canicule qui frappe tout le pays et aux feux en Indonésie."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "La température moyenne de la Terre est comparée à celle de 1850-1900, avant l'essor massif du charbon et du pétrole. Brûler ces énergies rejette du CO2 qui retient la chaleur. El Niño est un réchauffement naturel et périodique des eaux du Pacifique, qui ajoute quelques dixièmes de degré à la moyenne mondiale pendant un ou deux ans.",
+        "racines": {
+          "origines": "Le lien entre CO2 et réchauffement est connu depuis le XIXe siècle. La communauté internationale s'est fixé des limites avec l'accord de Paris, mais les émissions mondiales n'ont pas encore commencé à baisser nettement.",
+          "dates_cles": [
+            {
+              "date": "1896",
+              "fait": "Le Suédois Svante Arrhenius calcule l'effet du CO2 sur le climat."
+            },
+            {
+              "date": "1992",
+              "fait": "Convention de l'ONU sur le climat, signée à Rio."
+            },
+            {
+              "date": "2015",
+              "fait": "Accord de Paris : rester bien en dessous de +2 °C, viser +1,5 °C."
+            },
+            {
+              "date": "2024",
+              "fait": "Première année entière au-dessus de +1,5 °C."
+            },
+            {
+              "date": "Novembre 2026",
+              "fait": "Premier mois au-dessus de +2 °C."
+            }
+          ],
+          "precedent": "En 2016, un El Niño puissant avait aussi fait exploser les records, avant un léger reflux. La différence : le niveau de départ est aujourd'hui bien plus élevé, donc chaque El Niño pousse le thermomètre plus haut."
+        },
+        "pourquoi_maintenant": "Un El Niño parmi les plus forts jamais mesurés s'ajoute à la tendance de fond. Une étude citée par ABC estime que le changement climatique a rendu cet épisode environ six fois plus probable.",
+        "gagnants": [
+          "Les filières des énergies renouvelables et de l'adaptation (climatisation, digues, assurance)",
+          "Quelques régions froides, aux saisons agricoles allongées"
+        ],
+        "perdants": [
+          "Les petites îles et les littoraux, exposés à la montée des eaux et aux cyclones",
+          "Les pays agricoles du Sud, frappés par sécheresses et inondations",
+          "Les récifs coralliens, qui blanchissent avec la chaleur de l'eau"
+        ],
+        "liens": [
+          {
+            "sujet": "Énergie en Europe",
+            "explication": "Au même moment, la Commission assouplit les obligations de stockage de gaz (point Économie) : sécurité d'approvisionnement et climat tirent dans des directions différentes."
+          },
+          {
+            "sujet": "Famine en Afrique de l'Est",
+            "explication": "El Niño perturbe les pluies en Somalie et en Éthiopie, où l'ONU alerte sur la faim (sujet Soudan)."
+          }
+        ],
+        "pour_moi": "Mayotte est en première ligne : eau de mer plus chaude, donc risque accru de cyclones intenses comme Chido en 2024, blanchissement du lagon et sécheresses qui aggravent la crise de l'eau. En métropole, ce sont les canicules et les maisons fissurées par la sécheresse des sols.",
+        "a_retenir": "Un mois à +2 °C n'est pas encore l'échec de l'accord de Paris, mais c'est un aperçu du climat qui vient."
+      },
+      "sources": [
+        {
+          "nom": "AFP",
+          "pays": "France",
+          "titre": "Climat : le monde s'est réchauffé de plus de 2 °C en novembre par rapport à l'ère préindustrielle, une première",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaGI2YnBzTVR4REVSclp1SU1SdHNuR1cxM1B0MjI0Z2c3bnB3VFNTTVlFa19FY2o2dHpHWV94X1haTkhqUXZ5QmJvQVRmcWpVcThiaGJSOVphSDFtS19FSW50U0gwVHJxS2VucGhHNE1vZTlSZFpLOFYxdEo0RUxyblN3eFFLbnlfeHVRSFNIVElVXzdhNHdaZ2NHcWNVRUc2WlREdkZZSGFHNHhxcTlqZUxCdHUwSW9CUzE5Q0dMM1BKb3MweG1qRzlKREpmU2FBWEV1TTJuTnlLaVNoTXF6UHE3TWFXZGpoaGxBbnNTbFhBdw?oc=5"
+        },
+        {
+          "nom": "Le Temps",
+          "pays": "Suisse",
+          "titre": "En novembre 2026, le monde a franchi pour la première fois la barre des 2 °C de réchauffement climatique",
+          "url": "https://www.letemps.ch/sciences/environnement/en-novembre-2026-le-monde-a-franchi-pour-la-premiere-fois-la-barre-des-2-c-de-rechauffement-climatique"
+        },
+        {
+          "nom": "AP",
+          "pays": "États-Unis",
+          "titre": "Un record de chaleur « fou » en novembre, à un niveau qui n'était pas attendu avant les années 2030",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNGZMUXZWclVIdHdBT2VpZXNLQ2xxU1dpN1o3MndaMHd2c0h6bGF2c0IyTWo0VGdHSy1mMUpZdDlpcEhDR3N0ZlI4VmdwbEIycHRRdkJMdldmM3JOTEhzejAyekJGYkhRZ21mSTlMOFc4TkFCRjlEQ2dmb0tBQXIxSV9nV1NpUHFWeXltQzdkMnZBdlNNQ2Rfb1AwOE9lSXNRLXpkOURUZw?oc=5"
+        },
+        {
+          "nom": "ABC",
+          "pays": "Australie",
+          "titre": "Les températures mondiales de novembre franchissent pour la première fois le seuil de 2 °C",
+          "url": "https://www.abc.net.au/news/2026-12-03/world-breaches-2c-for-first-time-ever/107455224"
+        }
+      ]
+    },
+    {
+      "id": "soudan-quad-famine",
+      "titre": "Soudan : les Émirats quittent la médiation, l'ONU alerte sur la famine",
+      "faits": "Les Émirats quittent le « Quad », groupe de médiation sur la guerre au Soudan formé avec l'Arabie saoudite, l'Égypte et les États-Unis : leur appel à un cessez-le-feu immédiat ne faisait pas consensus, disent-ils. L'ONU alerte sur des risques de famine au Soudan, au Soudan du Sud et en Somalie.",
+      "pourquoi": "Sans médiation, aucune issue en vue pour la pire crise humanitaire du monde.",
+      "non_confirme": "Selon The Guardian, ce retrait viserait aussi à obtenir que Londres lève son veto contre la candidature d'une diplomate émiratie, Lana Nusseibeh, au poste de secrétaire général de l'ONU. Abou Dhabi ne l'a pas dit.",
+      "regards": [
+        {
+          "media": "RFI (France)",
+          "angle": "insiste sur l'affaiblissement de l'un des principaux cadres de négociation."
+        },
+        {
+          "media": "The Guardian (Royaume-Uni)",
+          "angle": "y voit une manœuvre diplomatique liée à la succession de Guterres à l'ONU."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Depuis avril 2023, le Soudan est déchiré par une guerre entre l'armée régulière du général Abdel Fattah al-Burhane et les Forces de soutien rapide (FSR), une puissante milice dirigée par le général Hemedti. Les deux camps ont été accusés d'atrocités ; l'ONU et des ONG documentent des massacres ethniques au Darfour. Des millions de personnes ont fui, et la faim s'étend.",
+        "racines": {
+          "origines": "Les FSR sont issues des milices janjawid, armées par le régime d'Omar el-Béchir pour réprimer la rébellion du Darfour dans les années 2000. Après la chute de Béchir, l'armée et les FSR ont partagé le pouvoir avant de se retourner l'une contre l'autre. Le Soudan est aussi convoité pour son or et sa côte sur la mer Rouge.",
+          "dates_cles": [
+            {
+              "date": "2003",
+              "fait": "Guerre du Darfour : les janjawid sèment la terreur, des centaines de milliers de morts."
+            },
+            {
+              "date": "2011",
+              "fait": "Indépendance du Soudan du Sud, qui emporte l'essentiel du pétrole."
+            },
+            {
+              "date": "2019",
+              "fait": "Chute d'Omar el-Béchir après des mois de manifestations."
+            },
+            {
+              "date": "Octobre 2021",
+              "fait": "Coup d'État conjoint de l'armée et des FSR."
+            },
+            {
+              "date": "Avril 2023",
+              "fait": "Début de la guerre entre l'armée et les FSR."
+            }
+          ],
+          "precedent": "Pendant la guerre du Darfour, de multiples médiations (Union africaine, Qatar) avaient échoué tant que les parrains extérieurs continuaient d'armer les belligérants. Le même schéma se répète, avec de nouveaux acteurs du Golfe."
+        },
+        "pourquoi_maintenant": "Les négociations piétinent depuis des mois. Les Émirats, accusés par l'armée soudanaise et des experts de l'ONU de soutenir les FSR (ce qu'ils démentent), cherchent à soigner leur image internationale.",
+        "gagnants": [
+          "L'Égypte et l'Arabie saoudite, qui gardent la main sur la médiation, proches de l'armée soudanaise",
+          "Les belligérants qui préfèrent la victoire militaire à un compromis"
+        ],
+        "perdants": [
+          "Les civils soudanais, menacés par la famine",
+          "La diplomatie américaine, qui perd un cadre de négociation"
+        ],
+        "liens": [
+          {
+            "sujet": "Mer Rouge et Yémen",
+            "explication": "Le Golfe se dispute l'influence sur les deux rives de la mer Rouge, du Soudan au Yémen (point Défense sur les Houthis)."
+          },
+          {
+            "sujet": "Climat",
+            "explication": "Sécheresses et inondations aggravées par El Niño amplifient la faim en Afrique de l'Est."
+          }
+        ],
+        "pour_moi": "Les famines en Somalie et au Soudan poussent des populations sur les routes migratoires de l'Afrique de l'Est, dont une partie passe par les Comores vers Mayotte. Pour la France, l'enjeu est aussi la stabilité de la mer Rouge, route de son commerce avec l'Asie.",
+        "a_retenir": "Au Soudan, la guerre est aussi une guerre par procuration entre puissances du Golfe : sans elles, pas de paix."
+      },
+      "sources": [
+        {
+          "nom": "RFI",
+          "pays": "France",
+          "titre": "Guerre au Soudan : les Émirats arabes unis se retirent du « Quad »",
+          "url": "https://www.rfi.fr/fr/afrique/20261202-guerre-au-soudan-les-%C3%A9mirats-arabes-unis-se-retirent-du-quad"
+        },
+        {
+          "nom": "Deutsche Welle",
+          "pays": "Allemagne",
+          "titre": "Les Émirats quittent le groupe de médiation « Quad » sur le Soudan",
+          "url": "https://www.dw.com/en/uae-pulls-out-of-sudan-quad-mediation-group/a-80115079?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "nom": "The Guardian",
+          "pays": "Royaume-Uni",
+          "titre": "Les Émirats quittent l'alliance sur le Soudan en espérant que Londres lève son veto contre une candidate au secrétariat général de l'ONU",
+          "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Les signaux de famine « au rouge » en Somalie, au Soudan du Sud et au Soudan, selon l'ONU",
+          "url": "https://www.aljazeera.com/news/2026/12/3/famine-signs-flashing-red-in-somalia-south-sudan-and-sudan-un-says?traffic_source=rss"
+        },
+        {
+          "nom": "France Info",
+          "pays": "France",
+          "titre": "Somalie : au cœur d'un pays ravagé par la guerre, le combat quotidien des familles pour se nourrir",
+          "url": "https://www.franceinfo.fr/monde/afrique/somalie/somalie-au-c-ur-d-un-pays-ravage-par-la-guerre-le-combat-quotidien-des-familles-pour-se-nourrir-en-pleine-famine_8311773.html#xtor=RSS-3-%5Bmonde%5D"
+        }
+      ]
+    }
+  ],
+  "economie": [
+    {
+      "id": "ue-gaz-securite",
+      "titre": "Énergie : Bruxelles assouplit les stocks de gaz, l'Europe achète du GNL russe",
+      "faits": "La Commission propose de supprimer les objectifs obligatoires de stockage de gaz instaurés en 2022. Selon El País, les Européens ont versé un record de plus de 10 milliards d'euros cette année au site russe Yamal LNG, à un mois de l'embargo.",
+      "pourquoi": "L'Europe veut sortir du gaz russe mais en achète toujours avant l'embargo.",
+      "non_confirme": "Le montant record des achats de gaz liquéfié russe vient d'El País ; les autres sources ne le chiffrent pas.",
+      "sources": [
+        {
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "Sécurité énergétique : la Commission veut réviser la stratégie européenne et alerte sur les attaques physiques et les cybermenaces",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/02/nous-devons-mieux-proteger-nos-infrastructures-contre-les-attaques-physiques-mais-aussi-contre-les-cybermenaces-alerte-le-commissaire-europeen-a-l-energie-dan-jorgensen_6817562_3234.html"
+        },
+        {
+          "nom": "Euronews",
+          "pays": "Europe",
+          "titre": "L'UE va supprimer les objectifs obligatoires de stockage de gaz",
+          "url": "https://www.euronews.com/2026/12/02/eu-to-scrap-mandatory-gas-storage-targets-in-energy-security-overhaul"
+        },
+        {
+          "nom": "El País",
+          "pays": "Espagne",
+          "titre": "L'Europe augmente ses achats de gaz liquéfié russe à un mois de l'interdiction totale",
+          "url": "https://elpais.com/internacional/2026-12-02/europa-aumenta-las-compras-de-gas-licuado-ruso-al-filo-de-la-prohibicion-total.html"
+        }
+      ]
+    },
+    {
+      "id": "bresil-recession",
+      "titre": "Brésil : l'économie recule pour la première fois depuis 2021",
+      "faits": "Le PIB brésilien a reculé de 0,4 % au troisième trimestre, plombé par des taux d'intérêt très élevés. Lula a nommé un banquier, Luiz Carlos Trabuco, aux Finances.",
+      "pourquoi": "Le géant agricole qui ralentit pèse sur les matières premières et les BRICS.",
+      "sources": [
+        {
+          "nom": "Reuters",
+          "pays": "Royaume-Uni",
+          "titre": "L'économie brésilienne se contracte pour la première fois depuis 2021 sous l'effet des taux élevés",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQU90ZTF4c1U2dGhaNTUyQ1A4VWY3OFgtWmlPTjVBY3pkS0ZCV2ZPc1UtMnRSZXNVMTE0TEtvYzMybllNYl9XdTZOVTV2RVN1X0tReFp6SUVBYktmTVNLa2tWdFk0dmE1R05xMnkyVTR0aW9QMExoZ3dmYnlDRHpaMTJJSUFiZkgzZ1RFb1BkWUozX0lwQ21HX18yX3l1M1l3UUUxOHlPX2liQy1Cdkk4cC15QUlzT0RReVNR?oc=5"
+        },
+        {
+          "nom": "Euronews",
+          "pays": "Europe",
+          "titre": "L'économie brésilienne recule de 0,4 %, première contraction trimestrielle en cinq ans",
+          "url": "https://www.euronews.com/2026/12/02/brazils-economy-shrinks-04-in-its-first-quarterly-contraction-in-five-years"
+        },
+        {
+          "nom": "The Hindu",
+          "pays": "Inde",
+          "titre": "Lula choisit le banquier Trabuco pour concilier rigueur budgétaire et dépenses sociales",
+          "url": "https://www.thehindu.com/news/international/lula-picks-banker-trabuco-to-balance-fiscal-discipline-with-social-spending/article71764712.ece"
+        }
+      ]
+    },
+    {
+      "id": "mort-warren-buffett",
+      "titre": "Mort de Warren Buffett, l'investisseur le plus célèbre du monde",
+      "faits": "Warren Buffett, patron pendant six décennies du conglomérat Berkshire Hathaway, est mort à 96 ans. Septième fortune mondiale selon Forbes, il avait promis de donner l'essentiel de ses biens.",
+      "pourquoi": "Il incarnait l'investissement patient, à rebours de la spéculation.",
+      "sources": [
+        {
+          "nom": "AP",
+          "pays": "États-Unis",
+          "titre": "Warren Buffett, « l'oracle d'Omaha » et philanthrope milliardaire, est mort à 96 ans",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlhFV1ltakM5OWtsNW5SVVV1LXlaMXhmN25wczl2SlFtVU5oeDVtaFA1azlYYi11emk4SnB1MkhJTlBUem5ubkJveXYxVDlKd0lqZGwyNFVIQVgtbXhKOHpqTGFoQ3AtbGFobV9GMzlqeHZIZFhfT0ZPUlcyZDJ5TG9LVmxMMk4zR1ZmNWxDOHdrMTI4VDFZVnpQd09BRUFfMUFEYzNlWl81LWtYVHByUDFWLVhUZldU?oc=5"
+        },
+        {
+          "nom": "BBC",
+          "pays": "Royaume-Uni",
+          "titre": "Obama et Clinton en tête des hommages après la mort de Warren Buffett",
+          "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "nom": "Deutsche Welle",
+          "pays": "Allemagne",
+          "titre": "Warren Buffett, l'oracle d'Omaha, est mort",
+          "url": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "nom": "Le Temps",
+          "pays": "Suisse",
+          "titre": "Les citations cultes de Warren Buffett",
+          "url": "https://www.letemps.ch/economie/finance/c-est-quand-la-mer-se-retire-qu-on-voit-ceux-qui-nageaient-sans-maillot-les-citations-cultes-de-warren-buffett"
+        }
+      ]
+    }
+  ],
+  "defense": [
+    {
+      "id": "atalanta-flotte-fantome",
+      "titre": "Océan Indien : l'UE arraisonne un pétrolier de la « flotte fantôme » russe",
+      "faits": "Une frégate espagnole de l'opération européenne Atalanta a inspecté en mer d'Arabie le Soufia 1, pétrolier sans pavillon soupçonné de transporter du pétrole russe malgré les sanctions. Une première pour l'UE.",
+      "pourquoi": "La traque des pétroliers russes s'étend jusqu'à notre région.",
+      "non_confirme": "Selon une analyse de la BBC, le navire a aussi des liens anciens avec l'Iran ; non confirmé par l'UE.",
+      "sources": [
+        {
+          "nom": "AP",
+          "pays": "États-Unis",
+          "titre": "La force navale de l'UE arraisonne un navire dans l'océan Indien et resserre l'étau sur la flotte fantôme russe",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLW1kQ1NKVHJiNVVzak9CUWp6VzlGbmxwWXBOeFNxSFY3c3VOSmdUdzMybnFLXzNWWDR2c2FkYThiMVpJSmVBVXpiNlc5cDRHUEltNEdMQ3pmX2xoVkhFLVRGRWdIZG5fWUZLUUwzQURnNVRMMU9PLURGSXhOa3pZYm1MWF82S2Ywb3VYcXBiQnNac2x4MFdZcWdJbHZuYjBWcUtrQkxR?oc=5"
+        },
+        {
+          "nom": "BBC",
+          "pays": "Royaume-Uni",
+          "titre": "Une force de l'UE arraisonne un navire soupçonné d'appartenir à la flotte fantôme russe en mer d'Arabie",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "nom": "Euronews",
+          "pays": "Europe",
+          "titre": "Une frégate espagnole participe au premier arraisonnement par l'UE d'un pétrolier de la flotte fantôme",
+          "url": "https://www.euronews.com/2026/12/02/spanish-frigate-joins-eus-first-boarding-of-shadow-fleet-tanker"
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "La « flotte fantôme » désigne des centaines de vieux pétroliers aux propriétaires opaques qui transportent le pétrole russe malgré le plafonnement des prix imposé par l'Occident. L'opération Atalanta, lancée par l'UE en 2008 contre la piraterie somalienne, patrouille dans l'océan Indien, jusqu'au canal du Mozambique.",
+        "pourquoi_maintenant": "Après la Baltique et la Méditerranée, l'UE resserre l'étau partout. Un navire sans pavillon peut légalement être inspecté en haute mer.",
+        "gagnants": [
+          "L'Ukraine, si les revenus pétroliers russes baissent"
+        ],
+        "perdants": [
+          "La Russie et les armateurs opaques",
+          "La sécurité maritime, menacée par ces vieux navires mal assurés"
+        ],
+        "liens": [
+          {
+            "sujet": "Ukraine",
+            "explication": "Le pétrole finance la guerre que l'OTAN débat de contrer dans le ciel (sujet du jour)."
+          }
+        ],
+        "pour_moi": "Atalanta patrouille aussi au large de l'Afrique de l'Est ; la marine française basée à La Réunion et à Mayotte y contribue. Un vieux pétrolier en détresse dans la région serait une menace directe pour les lagons.",
+        "a_retenir": "Les sanctions se jouent aussi en mer, à des milliers de kilomètres du front."
+      }
+    },
+    {
+      "id": "syrie-aide-militaire-usa",
+      "titre": "Syrie : Washington ouvre l'aide militaire, Paris arrête un général d'Assad",
+      "faits": "Donald Trump a déclaré la Syrie d'Ahmed al-Charaa éligible à l'aide militaire américaine. En France, l'ex-général Bassam al-Hassan, extradé du Liban, est détenu pour l'attaque chimique de la Ghouta en 2013.",
+      "pourquoi": "Damas passe dans l'orbite américaine, la justice poursuit l'ancien régime.",
+      "non_confirme": "Al Jazeera évoque 1 400 morts dans les attaques au sarin de 2013 ; les bilans varient selon les sources.",
+      "sources": [
+        {
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "Donald Trump autorise l'aide militaire américaine à la Syrie",
+          "url": "https://www.lemonde.fr/international/article/2026/12/02/donald-trump-autorise-l-aide-militaire-americaine-a-la-syrie-nouvelle-etape-dans-le-retablissement-des-relations-entre-les-deux-pays_6817610_3210.html"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Trump déclare la Syrie éligible à l'aide militaire américaine",
+          "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance?traffic_source=rss"
+        },
+        {
+          "nom": "RFI",
+          "pays": "France",
+          "titre": "Syrie : un ancien général du régime Assad extradé vers la France depuis le Liban",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261202-syrie-un-ancien-g%C3%A9n%C3%A9ral-du-r%C3%A9gime-assad-extrad%C3%A9-vers-la-france-depuis-le-liban"
+        },
+        {
+          "nom": "The Guardian",
+          "pays": "Royaume-Uni",
+          "titre": "Un ex-général syrien accusé d'usage d'armes chimiques détenu en France",
+          "url": "https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan"
+        }
+      ]
+    },
+    {
+      "id": "houthis-riyad",
+      "titre": "Yémen : un missile houthi touche Riyad",
+      "faits": "Quatre personnes ont été blessées jeudi à Riyad par les débris d'un missile houthi intercepté, selon la défense civile saoudienne.",
+      "pourquoi": "La guerre relancée cette semaine atteint la capitale saoudienne.",
+      "non_confirme": "Les frappes saoudiennes sur des villes yéménites sont rapportées par les médias houthis ; la coalition ne les a pas confirmées (The Hindu).",
+      "sources": [
+        {
+          "nom": "South China Morning Post",
+          "pays": "Hong Kong",
+          "titre": "Une tour de bureaux endommagée à Riyad, 4 blessés dans une nouvelle attaque de missile houthi",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3376649/riyadh-office-tower-damaged-4-injured-latest-houthi-missile-attack"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Les débris d'un missile houthi touchent une tour de bureaux à Riyad, quatre blessés",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss"
+        },
+        {
+          "nom": "The Hindu",
+          "pays": "Inde",
+          "titre": "Les médias houthis font état de frappes saoudiennes sur plusieurs villes du Yémen",
+          "url": "https://www.thehindu.com/news/international/houthi-media-report-saudi-strikes-on-several-cities-in-yemen/article71768041.ece"
+        }
+      ]
+    }
+  ],
+  "signaux_faibles": [
+    {
+      "id": "ethiopie-erythree",
+      "titre": "L'armée éthiopienne se masse à la frontière érythréenne",
+      "faits": "Selon El País, l'armée éthiopienne approche de la frontière érythréenne. Addis-Abeba accuse Asmara d'aider les rebelles du Tigré.",
+      "pourquoi": "Une guerre embraserait la Corne de l'Afrique, déjà affamée.",
+      "non_confirme": "Seul El País rapporte ces mouvements de troupes dans la collecte du jour ; à confirmer.",
+      "sources": [
+        {
+          "nom": "El País",
+          "pays": "Espagne",
+          "titre": "L'armée éthiopienne s'approche de la frontière avec l'Érythrée dans un climat d'avant-guerre",
+          "url": "https://elpais.com/internacional/2026-12-02/el-ejercito-de-etiopia-se-acerca-a-la-frontera-con-eritrea-en-un-clima-prebelico.html"
+        }
+      ]
+    },
+    {
+      "id": "comores-ambassadeur-russe",
+      "titre": "Comores : la Russie vante l'intérêt stratégique de l'archipel",
+      "faits": "Le nouvel ambassadeur russe à Moroni, Vadim Barabanov, a souligné l'intérêt géostratégique des Comores.",
+      "pourquoi": "Moscou avance ses pions à 70 km de Mayotte.",
+      "non_confirme": "Information rapportée par le seul Journal de Mayotte.",
+      "sources": [
+        {
+          "nom": "Le Journal de Mayotte",
+          "pays": "Mayotte",
+          "titre": "Comores : un nouvel ambassadeur russe accrédité officiellement à Moroni",
+          "url": "https://lejournaldemayotte.yt/articles/comores-un-nouvel-ambassadeur-russe-accredite-officiellement-a-moroni"
+        }
+      ]
+    }
+  ],
+  "a_surveiller": [
+    {
+      "quand": "Jeudi 10 déc.",
+      "evenement": "Remise du prix Nobel de la paix à Oslo",
+      "enjeu": "Le président du comité vient d'être évincé, une première en 125 ans."
+    },
+    {
+      "quand": "Jeudi 17 déc.",
+      "evenement": "Le ministre américain du Commerce auditionné sur l'affaire Nvidia",
+      "enjeu": "Comprendre comment des puces d'IA ont filé en Chine."
+    }
+  ]
+}
