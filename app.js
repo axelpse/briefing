@@ -1250,12 +1250,12 @@ window.addEventListener("resize", () => { clearTimeout(liensTimer); liensTimer =
 
 const MODULES = {
   ortho: {
-    id: "ortho", dir: "orthographe/regles", key: "briefing-ortho", titre: "Orthographe", ico: "✍️",
+    id: "ortho", dir: "orthographe/regles", key: "briefing-ortho", titre: "Orthographe", ico: "✍️", programme: "orthographe/programme.json",
     unite: "règle", enCours: "Règle en cours", vues: "Règles déjà vues", badge: "ortho1",
     intro: "Une nouvelle règle le lundi, le mercredi et le vendredi. Exercices et entraînement sans limite, et les anciennes règles reviennent en rappel pour bien s'ancrer.",
   },
   gram: {
-    id: "gram", dir: "grammaire/regles", key: "briefing-gram", titre: "Grammaire", ico: "🧩",
+    id: "gram", dir: "grammaire/regles", key: "briefing-gram", titre: "Grammaire", ico: "🧩", programme: "grammaire/programme.json",
     unite: "notion", enCours: "Notion en cours", vues: "Notions déjà vues", badge: "gram1",
     intro: "En parallèle de l'orthographe : une nouvelle notion le mardi, le jeudi et le samedi pour reconnaître la nature et la fonction des mots. Exercices sans limite, et les anciennes notions reviennent en rappel.",
   },
@@ -1307,6 +1307,47 @@ async function rappelsMod(M, idActuelle, n = 2) {
   }
 }
 
+// Le parcours en chemin, comme la géopolitique : unités en bandeaux, une pastille par règle ou notion.
+// Terminée = toutes ses séries faites ; l'étoile = la première publiée pas encore terminée ; cadenas = pas encore publiée.
+async function cheminMod(M, idx, et) {
+  let prog;
+  try { prog = await getJSON(M.programme); } catch (e) { return ""; }
+  const titres = Object.fromEntries((prog.regles || []).map((r) => [r.id, r.titre]));
+  const unites = (prog.unites || []).map((u) => ({ ...u, regles: [...u.regles] }));
+  const ranges = new Set(unites.flatMap((u) => u.regles));
+  const reste = (prog.regles || []).map((r) => r.id).filter((id) => !ranges.has(id));
+  const publiees = new Map(idx.regles.map((a) => [a.id, a]));
+  // Une notion publiée qui n'est pas au programme (découpe, demande d'Axel) rejoint la fin.
+  idx.regles.forEach((a) => { if (!ranges.has(a.id) && !reste.includes(a.id)) { reste.push(a.id); titres[a.id] = a.titre; } });
+  if (reste.length) unites.push({ titre: `${unites.length + 1}. La suite`, description: "Les prochaines au programme.", regles: reste });
+  const fichiers = await Promise.all([...publiees.keys()].map((id) => getJSON(`${M.dir}/${id}.json`).then((r) => [id, r]).catch(() => [id, null])));
+  const series = Object.fromEntries(fichiers.map(([id, r]) => [id, r ? r.exercices.map((ex) => ex.jour) : []]));
+  const faites = (id) => series[id].filter((j) => et.fait[`${id}:${j}`]).length;
+  const finie = (id) => publiees.has(id) && series[id].length > 0 && faites(id) === series[id].length;
+  const ordre = unites.flatMap((u) => u.regles);
+  const suivante = ordre.find((id) => publiees.has(id) && !finie(id));
+  let k = 0;
+  return unites
+    .map((u) => {
+      const n = u.regles.filter(finie).length;
+      return `<section class="unit u-${M.id}">
+        <div class="unithead"><div><b>${esc(u.titre)}</b><small>${esc(u.description || "")}</small></div><span class="mcount">${n}/${u.regles.length}</span></div>
+        <div class="path">${u.regles
+          .map((id) => {
+            const pub = publiees.has(id);
+            const etat = finie(id) ? "lue" : id === suivante ? "actuelle" : pub ? "dispo" : "bientot";
+            const pos = ["c", "r", "c", "l"][k++ % 4];
+            const ico = etat === "lue" ? "✓" : etat === "bientot" ? "🔒" : etat === "actuelle" ? "★" : "●";
+            const f = pub ? faites(id) : 0, tot = pub ? series[id].length : 0;
+            const sous = etat === "bientot" ? "Bientôt" : etat === "lue" ? `Terminée · ${f}/${tot}` : etat === "actuelle" ? (f ? `En cours · ${f}/${tot}` : "À toi de jouer !") : f ? `En cours · ${f}/${tot}` : "Disponible";
+            const inner = `<span class="node ${etat}">${ico}</span><span class="nodelabel">${esc(titres[id] || id)}<small>${sous}</small></span>`;
+            return pub ? `<a class="step ${pos}" href="#/${M.id}/regle/${id}">${inner}</a>` : `<div class="step ${pos}">${inner}</div>`;
+          })
+          .join("")}</div></section>${u.regles.includes(idx.regles[0]?.id) ? "<!--en-cours-->" : ""}`;
+    })
+    .join("");
+}
+
 async function viewMod(M) {
   let idx = { regles: [] };
   try { idx = await getJSON(`${M.dir}/index.json`); } catch (e) {}
@@ -1333,20 +1374,23 @@ async function viewMod(M) {
         .join("")}</div>
       <a class="revcard" href="#/${M.id}/entrainement/${r.id}"><span>🎯</span><div><b>Entraînement libre</b><small>10 questions tirées au hasard, autant de fois que tu veux</small></div><span>›</span></a>`;
   }
+  const chemin = M.programme ? await cheminMod(M, idx, et) : "";
   app.innerHTML = `
     <a class="back" href="#/">← Accueil</a>
     <h1>${M.titre}</h1>
     <p class="meta">${M.intro}</p>
     ${rev ? `<a class="revcard" href="#/${M.id}/revision"><span>🔁</span><div><b>${rev} question${rev > 1 ? "s" : ""} à réviser</b><small>Les ${M.unite}s déjà vues reviennent au bon moment</small></div><span>›</span></a>` : ""}
-    ${bloc || `<p class="empty">La première ${M.unite} arrive bientôt.</p>`}
+    ${chemin.includes("<!--en-cours-->") ? chemin.replace("<!--en-cours-->", `<div class="encours">${bloc}</div>`) : `${chemin}${bloc || `<p class="empty">La première ${M.unite} arrive bientôt.</p>`}`}
     ${
-      anciennes.length
+      !chemin && anciennes.length
         ? `<h2 class="section-title">${M.vues}</h2><ul class="lessons">${anciennes
             .map((a) => `<li><a class="lesson" href="#/${M.id}/regle/${a.id}"><span class="ico lue">✓</span><span><b>${esc(a.titre)}</b><br><small>Vue le ${esc(fmtDate(a.debut))}</small></span></a></li>`)
             .join("")}</ul>`
         : ""
     }`;
-  window.scrollTo(0, 0);
+  const cur = chemin && app.querySelector(".node.actuelle");
+  if (cur) setTimeout(() => cur.scrollIntoView({ block: "center", behavior: "smooth" }), 150);
+  else window.scrollTo(0, 0);
 }
 
 async function viewRegleMod(M, id) {

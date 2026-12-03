@@ -294,6 +294,11 @@ Dans les textes des schémas, `*mot*` met un mot en valeur et `{pronom:leur}` le
 étiquette de nature ou de fonction doit être juste sans discussion. Exemples à suivre : `grammaire/regles/g-pronom-nature.json`
 et `orthographe/regles/pp-avoir.json`. Lance `python3 scripts/valider_regle.py CHEMIN.json` jusqu'à OK avant de pousser.
 
+**Le parcours** : dans l'app, l'orthographe et la grammaire s'affichent en chemin, comme la géopolitique, avec des unités
+(`unites` dans `orthographe/programme.json` et `grammaire/programme.json` : `titre`, `description`, liste d'`id` dans l'ordre).
+Quand tu ajoutes une entrée au programme (découpe d'une notion trop vaste, demande d'Axel), ajoute aussi son `id` dans la
+bonne unité, juste après la notion d'origine ; sinon elle tombe dans une unité « La suite » en fin de parcours.
+
 # Lundi, mercredi et vendredi : une nouvelle règle d'orthographe
 
 **Uniquement si on est lundi, mercredi ou vendredi (heure de Mayotte) et que la règle la plus récente**

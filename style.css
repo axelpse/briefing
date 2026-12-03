@@ -472,3 +472,9 @@ details.rd summary b { flex: 1; font-size: 15px; font-weight: 600; }
 .manip .vd { margin-top: 2px; font-size: 13.5px; color: var(--n-adjectif); font-weight: 600; }
 .manip.ko .vd { color: var(--accent); }
 .manip.ko .ap { text-decoration: line-through; text-decoration-color: var(--accent); }
+
+/* Parcours orthographe et grammaire : même chemin que la géopolitique, couleur du module */
+.u-gram .unithead { background: #3a8fc2; }
+.u-ortho .unithead { background: #8a5cc2; }
+.encours { margin: 4px 0 18px; padding: 12px; border-radius: var(--radius); background: var(--soft); }
+.encours .section-title { margin-top: 12px; }
