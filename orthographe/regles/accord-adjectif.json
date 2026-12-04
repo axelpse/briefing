@@ -1,0 +1,575 @@
+{
+ "id": "accord-adjectif",
+ "titre": "L'accord de l'adjectif",
+ "debut": "2026-12-04",
+ "accroche": "« Des investissements et des réformes urgentes » ou « urgents » ? « Les négociations semblent bloqué » ou « bloquées » ? L'adjectif se colle à son nom comme une ombre… même quand il s'en éloigne.",
+ "regle": [
+  {
+   "titre": "📌 La règle",
+   "texte": "L'adjectif qualificatif donne une qualité à un nom (ou à un pronom). Il s'accorde toujours en genre (masculin ou féminin) et en nombre (singulier ou pluriel) avec ce nom.\n\nC'est vrai quelle que soit sa place :\n- collé au nom (épithète) : une décision importante, des eaux chaudes ;\n- après un verbe d'état comme être, sembler, paraître, devenir, rester (attribut) : les négociations semblent bloquées ;\n- détaché par une virgule (apposé) : inquiètes, les agricultrices demandent de l'aide.\n\nQuand l'adjectif qualifie plusieurs noms, il se met au pluriel. Si au moins un de ces noms est masculin, l'adjectif est au masculin pluriel : la Chine et le Japon restent méfiants.",
+   "schema": {
+    "type": "phrase",
+    "titre": "L'adjectif suit son nom partout",
+    "phrases": [
+     [
+      {
+       "t": "Les eaux",
+       "nature": "nom",
+       "etiquette": "fém. pluriel",
+       "id": "n1"
+      },
+      "du Pacifique sont",
+      {
+       "t": "chaudes.",
+       "nature": "adjectif",
+       "etiquette": "attribut",
+       "id": "a1"
+      }
+     ],
+     [
+      {
+       "t": "Une",
+       "nature": "determinant"
+      },
+      {
+       "t": "décision",
+       "nature": "nom",
+       "etiquette": "fém. singulier",
+       "id": "n2"
+      },
+      {
+       "t": "importante.",
+       "nature": "adjectif",
+       "etiquette": "épithète",
+       "id": "a2"
+      }
+     ]
+    ],
+    "liens": [
+     {
+      "de": "a1",
+      "vers": "n1",
+      "nom": "s'accorde avec"
+     },
+     {
+      "de": "a2",
+      "vers": "n2",
+      "nom": "s'accorde avec"
+     }
+    ],
+    "legende": "Que l'adjectif soit collé au nom ou séparé par un verbe, il prend le genre et le nombre du nom qu'il qualifie."
+   }
+  },
+  {
+   "titre": "🔍 « L'adjectif s'accorde avec le mot le plus proche » : faux !",
+   "texte": "Beaucoup de gens accordent l'adjectif avec le dernier nom entendu. Ils écrivent « des investissements et des réformes urgentes » parce que « réformes » est juste avant. C'est une faute : ce sont les investissements ET les réformes qui sont urgents.\n\nDécomposons : des investissements (masculin pluriel) + et + des réformes (féminin pluriel) + urgents. L'adjectif qualifie les deux noms ensemble. Il y a un masculin dans le lot : masculin pluriel, urgents.\n\nAutre croyance fausse : « après le verbe, l'adjectif ne s'accorde plus ». Dans « les négociations semblent bloquées », bloquées est loin de « négociations », séparé par un verbe, mais il le qualifie toujours : féminin pluriel.\n\nLe bon réflexe n'est donc pas de regarder le mot d'à côté, mais de chercher QUI a la qualité.",
+   "schema": {
+    "type": "phrase",
+    "titre": "Qui est urgent ?",
+    "phrases": [
+     [
+      {
+       "t": "des investissements",
+       "nature": "nom",
+       "etiquette": "masc. pluriel",
+       "id": "i"
+      },
+      "et",
+      {
+       "t": "des réformes",
+       "nature": "nom",
+       "etiquette": "fém. pluriel",
+       "id": "r"
+      },
+      {
+       "t": "urgents",
+       "nature": "adjectif",
+       "etiquette": "masc. pluriel",
+       "id": "u"
+      }
+     ]
+    ],
+    "liens": [
+     {
+      "de": "u",
+      "vers": "r",
+      "nom": "qualifie"
+     },
+     {
+      "de": "u",
+      "vers": "i",
+      "nom": "qualifie aussi"
+     }
+    ],
+    "legende": "L'adjectif qualifie les deux noms : un masculin suffit pour mettre l'adjectif au masculin pluriel, même si le nom le plus proche est féminin."
+   }
+  },
+  {
+   "titre": "💡 L'astuce pour ne plus se tromper",
+   "texte": "1. Trouve le nom qualifié en posant la question « Qui est-ce qui est + adjectif ? ». « Les négociations semblent bloqu… » : qu'est-ce qui est bloqué ? Les négociations.\n2. Regarde son genre et son nombre (au besoin, mets un déterminant devant : « les négociations », féminin pluriel).\n3. S'il y a plusieurs noms, compte-les : pluriel. Un seul masculin suffit pour le masculin.\n4. Un doute ? Remplace par un adjectif dont le féminin s'entend, comme « ouvert » : « les négociations semblent ouvertes », on entend le t. On écrit donc aussi « bloquées ».",
+   "schema": {
+    "type": "etapes",
+    "titre": "La méthode en 4 questions",
+    "etapes": [
+     {
+      "question": "Qui est-ce qui est + adjectif ?",
+      "oui": "Tu as trouvé le ou les noms qualifiés."
+     },
+     {
+      "question": "Ce nom est-il masculin ou féminin, singulier ou pluriel ?"
+     },
+     {
+      "question": "L'adjectif qualifie-t-il plusieurs noms ?",
+      "oui": "Pluriel ; masculin dès qu'un des noms est masculin.",
+      "nature": "adjectif"
+     },
+     {
+      "question": "Doute à l'oral ? Remplace par « ouvert », « grand » ou « petit » : on entend le féminin.",
+      "oui": "« les routes sont ouvertes » : donc « fermées »."
+     }
+    ],
+    "legende": "On ne regarde pas le mot d'à côté : on cherche qui possède la qualité."
+   }
+  },
+  {
+   "titre": "⚠️ Les pièges",
+   "texte": "Les couleurs. Un adjectif de couleur s'accorde (des casques bleus). Mais si la couleur est un nom de fruit, de fleur ou d'objet, elle reste invariable : des gilets orange, des yeux marron, des tenues kaki. Exceptions qui s'accordent : rose, mauve, fauve, écarlate, pourpre, incarnat (des drapeaux roses). Une couleur composée de deux mots est toujours invariable : des uniformes vert foncé, des toits bleu-gris.\n\nAdjectifs employés comme adverbes. Après certains verbes, l'adjectif modifie le verbe, pas un nom : il est invariable. Ces billets coûtent cher, elles parlent fort, ils volent bas.\n\nDemi et nu. Placés avant le nom avec un trait d'union, ils sont invariables : une demi-heure, nu-pieds. Après le nom, demi s'accorde en genre seulement (deux heures et demie) et nu s'accorde normalement (pieds nus).",
+   "schema": {
+    "type": "tableau",
+    "titre": "Les couleurs",
+    "colonnes": [
+     "Cas",
+     "Exemple",
+     "Accord ?"
+    ],
+    "lignes": [
+     [
+      "Vraie couleur",
+      "des casques *bleus*",
+      "Oui"
+     ],
+     [
+      "Nom d'objet, fruit, fleur",
+      "des gilets *orange*",
+      "Non"
+     ],
+     [
+      "Rose, mauve, fauve, écarlate, pourpre, incarnat",
+      "des drapeaux *roses*",
+      "Oui"
+     ],
+     [
+      "Couleur en deux mots",
+      "des uniformes *vert foncé*",
+      "Non"
+     ]
+    ],
+    "legende": "Si la couleur est d'abord une chose (une orange, un marron), elle ne s'accorde pas, sauf six exceptions comme rose."
+   }
+  }
+ ],
+ "exemples": [
+  {
+   "bon": "La Chine et le Japon restent méfiants l'un envers l'autre.",
+   "pourquoi": "Méfiants qualifie deux noms, dont un masculin (le Japon) : masculin pluriel."
+  },
+  {
+   "bon": "Les eaux du Pacifique sont anormalement chaudes.",
+   "pourquoi": "Qu'est-ce qui est chaud ? Les eaux, féminin pluriel, même si l'adjectif est séparé par le verbe être."
+  },
+  {
+   "bon": "Les manifestants portaient des gilets orange.",
+   "pourquoi": "Orange est d'abord un fruit : couleur invariable."
+  }
+ ],
+ "exercices": [
+  {
+   "jour": 1,
+   "titre": "Découverte : l'adjectif prend le genre et le nombre du nom",
+   "items": [
+    {
+     "phrase": "Les élections ___ auront lieu en mars à Mayotte.",
+     "choix": [
+      "municipal",
+      "municipaux",
+      "municipales"
+     ],
+     "reponse": 2,
+     "explication": "Qu'est-ce qui est municipal ? Les élections, féminin pluriel : municipales."
+    },
+    {
+     "phrase": "Une ___ délégation chinoise est arrivée à Paris.",
+     "choix": [
+      "grand",
+      "grande"
+     ],
+     "reponse": 1,
+     "explication": "La délégation, féminin singulier : grande."
+    },
+    {
+     "phrase": "Le gouvernement a pris des mesures ___.",
+     "choix": [
+      "urgent",
+      "urgentes",
+      "urgents"
+     ],
+     "reponse": 1,
+     "explication": "Qu'est-ce qui est urgent ? Les mesures, féminin pluriel : urgentes."
+    },
+    {
+     "phrase": "Les eaux du Pacifique sont anormalement ___.",
+     "choix": [
+      "chaud",
+      "chaudes",
+      "chauds"
+     ],
+     "reponse": 1,
+     "explication": "Qu'est-ce qui est chaud ? Les eaux, féminin pluriel : chaudes."
+    },
+    {
+     "phrase": "Une île ___ comme Mayotte dépend des importations.",
+     "choix": [
+      "isolé",
+      "isolée"
+     ],
+     "reponse": 1,
+     "explication": "Une île, féminin singulier : isolée."
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "titre": "Après le verbe, l'adjectif s'accorde toujours",
+   "items": [
+    {
+     "phrase": "Les négociations semblent ___ depuis des semaines.",
+     "choix": [
+      "bloqué",
+      "bloquées",
+      "bloqués"
+     ],
+     "reponse": 1,
+     "explication": "Qu'est-ce qui semble bloqué ? Les négociations, féminin pluriel. Le verbe sembler ne coupe pas l'accord."
+    },
+    {
+     "phrase": "La frontière entre l'Estonie et la Russie restera ___.",
+     "choix": [
+      "fermé",
+      "fermée"
+     ],
+     "reponse": 1,
+     "explication": "Qu'est-ce qui restera fermé ? La frontière, féminin singulier : fermée."
+    },
+    {
+     "phrase": "Les dirigeants européens paraissent ___ face à Moscou.",
+     "choix": [
+      "divisé",
+      "divisés",
+      "divisées"
+     ],
+     "reponse": 1,
+     "explication": "Qui paraît divisé ? Les dirigeants, masculin pluriel : divisés."
+    },
+    {
+     "phrase": "Cette décision, que beaucoup jugeaient ___, a finalement été prise.",
+     "choix": [
+      "impossible",
+      "impossibles"
+     ],
+     "reponse": 0,
+     "explication": "Qu'est-ce qu'on jugeait impossible ? La décision (que), au singulier : impossible."
+    },
+    {
+     "phrase": "Les réserves de pétrole du Venezuela sont ___.",
+     "choix": [
+      "immense",
+      "immenses"
+     ],
+     "reponse": 1,
+     "explication": "Qu'est-ce qui est immense ? Les réserves, pluriel : immenses. Pétrole et Venezuela ne sont que des compléments."
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "titre": "Plusieurs noms : pas le plus proche, tous !",
+   "items": [
+    {
+     "phrase": "Le pays a besoin d'investissements et de réformes ___.",
+     "choix": [
+      "urgentes",
+      "urgents"
+     ],
+     "reponse": 1,
+     "explication": "Les investissements ET les réformes sont urgents : un masculin dans le lot, masculin pluriel. Ne pas accorder avec le mot le plus proche."
+    },
+    {
+     "phrase": "La Chine et le Japon restent ___.",
+     "choix": [
+      "méfiant",
+      "méfiants",
+      "méfiantes"
+     ],
+     "reponse": 1,
+     "explication": "Deux noms, dont un masculin (le Japon) : masculin pluriel, méfiants."
+    },
+    {
+     "phrase": "La Suède et la Pologne sont ___ à signer.",
+     "choix": [
+      "prêts",
+      "prêtes"
+     ],
+     "reponse": 1,
+     "explication": "Deux noms féminins (la Suède, la Pologne) : féminin pluriel, prêtes."
+    },
+    {
+     "phrase": "Des hommes et des femmes ___ ont manifesté à Beyrouth.",
+     "choix": [
+      "déterminées",
+      "déterminés"
+     ],
+     "reponse": 1,
+     "explication": "Les hommes et les femmes sont déterminés : un masculin suffit, masculin pluriel, même si « femmes » est le plus proche."
+    },
+    {
+     "phrase": "Le climat et la mer sont ___ par le réchauffement.",
+     "choix": [
+      "déréglés",
+      "déréglées"
+     ],
+     "reponse": 0,
+     "explication": "Le climat (masculin) et la mer (féminin) : masculin pluriel, déréglés."
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "titre": "L'adjectif détaché ou loin de son nom",
+   "items": [
+    {
+     "phrase": "___ par la sécheresse, les agricultrices sud-africaines demandent de l'aide.",
+     "choix": [
+      "Touché",
+      "Touchées",
+      "Touchés"
+     ],
+     "reponse": 1,
+     "explication": "Qui est touché ? Les agricultrices, féminin pluriel : touchées. L'adjectif placé en tête se rapporte au sujet."
+    },
+    {
+     "phrase": "Malgré les frappes, les habitantes de Kiev sont restées ___.",
+     "choix": [
+      "calme",
+      "calmes"
+     ],
+     "reponse": 1,
+     "explication": "Qui est resté calme ? Les habitantes, pluriel : calmes."
+    },
+    {
+     "phrase": "Nous, les habitantes de Mamoudzou, sommes ___ des coupures d'eau.",
+     "choix": [
+      "lassés",
+      "lassées"
+     ],
+     "reponse": 1,
+     "explication": "Nous désigne ici les habitantes : féminin pluriel, lassées."
+    },
+    {
+     "phrase": "Les Comores, très ___ de Mayotte, partagent sa langue et son histoire.",
+     "choix": [
+      "proche",
+      "proches"
+     ],
+     "reponse": 1,
+     "explication": "Qu'est-ce qui est proche ? Les Comores, pluriel : proches."
+    },
+    {
+     "phrase": "De toutes les régions du monde, l'Afrique australe sera la plus ___ à la sécheresse.",
+     "choix": [
+      "exposé",
+      "exposée"
+     ],
+     "reponse": 1,
+     "explication": "Qu'est-ce qui sera exposé ? L'Afrique australe, féminin singulier : exposée."
+    }
+   ]
+  },
+  {
+   "jour": 5,
+   "titre": "Les couleurs",
+   "items": [
+    {
+     "phrase": "Les manifestants portaient des gilets ___.",
+     "choix": [
+      "orange",
+      "oranges"
+     ],
+     "reponse": 0,
+     "explication": "Orange est d'abord un fruit : couleur invariable."
+    },
+    {
+     "phrase": "Les casques ___ de l'ONU patrouillent au Sud-Liban.",
+     "choix": [
+      "bleu",
+      "bleus"
+     ],
+     "reponse": 1,
+     "explication": "Bleu est une vraie couleur : il s'accorde avec casques, bleus."
+    },
+    {
+     "phrase": "Les soldats portaient des uniformes ___.",
+     "choix": [
+      "vert foncé",
+      "verts foncés",
+      "verts foncé"
+     ],
+     "reponse": 0,
+     "explication": "Couleur composée de deux mots : toujours invariable, vert foncé."
+    },
+    {
+     "phrase": "Des drapeaux ___ flottaient sur le cortège.",
+     "choix": [
+      "rose",
+      "roses"
+     ],
+     "reponse": 1,
+     "explication": "Rose fait partie des six exceptions (rose, mauve, fauve, écarlate, pourpre, incarnat) : il s'accorde, roses."
+    },
+    {
+     "phrase": "Les douaniers ont saisi des valises ___.",
+     "choix": [
+      "marron",
+      "marrons"
+     ],
+     "reponse": 0,
+     "explication": "Marron est d'abord un fruit (la châtaigne) : couleur invariable."
+    }
+   ]
+  },
+  {
+   "jour": 6,
+   "titre": "Les faux adjectifs : cher, fort, demi, nu",
+   "items": [
+    {
+     "phrase": "Ces billets d'avion pour La Réunion coûtent ___.",
+     "choix": [
+      "cher",
+      "chers"
+     ],
+     "reponse": 0,
+     "explication": "Cher dit comment ils coûtent : il modifie le verbe, c'est un adverbe, invariable."
+    },
+    {
+     "phrase": "La réunion de crise a duré une ___-heure.",
+     "choix": [
+      "demi",
+      "demie"
+     ],
+     "reponse": 0,
+     "explication": "Demi placé avant le nom avec un trait d'union : invariable, une demi-heure."
+    },
+    {
+     "phrase": "Le sommet a duré deux heures et ___.",
+     "choix": [
+      "demi",
+      "demie",
+      "demies"
+     ],
+     "reponse": 1,
+     "explication": "Demi après le nom s'accorde en genre seulement : heure est féminin, demie (sans s)."
+    },
+    {
+     "phrase": "Les manifestantes ont parlé ___ et clair.",
+     "choix": [
+      "fort",
+      "fortes"
+     ],
+     "reponse": 0,
+     "explication": "Fort dit comment elles ont parlé : adverbe, invariable."
+    },
+    {
+     "phrase": "Les enfants marchaient ___-pieds sur la plage de Moya.",
+     "choix": [
+      "nu",
+      "nus"
+     ],
+     "reponse": 0,
+     "explication": "Nu placé avant le nom avec un trait d'union : invariable, nu-pieds (mais : pieds nus)."
+    }
+   ]
+  },
+  {
+   "jour": 7,
+   "titre": "Bilan : deux trous et rappels",
+   "items": [
+    {
+     "phrase": "Les eaux sont ___ et les coraux semblent ___.",
+     "choix": [
+      "chauds / menacées",
+      "chaudes / menacés",
+      "chaudes / menacées"
+     ],
+     "reponse": 1,
+     "explication": "Les eaux, féminin pluriel : chaudes. Les coraux, masculin pluriel : menacés."
+    },
+    {
+     "phrase": "La France et le Danemark se sont ___, ___ par la menace russe.",
+     "choix": [
+      "rapprochés / inquiets",
+      "rapproché / inquiets",
+      "rapprochées / inquiètes"
+     ],
+     "reponse": 0,
+     "explication": "Rappel des verbes pronominaux : ils ont rapproché qui ? se, placé avant : rapprochés. Inquiets qualifie la France et le Danemark : un masculin, masculin pluriel."
+    },
+    {
+     "phrase": "Les sanctions que Washington a ___ sont ___.",
+     "choix": [
+      "décidé / sévères",
+      "décidés / sévère",
+      "décidées / sévères"
+     ],
+     "reponse": 2,
+     "explication": "Rappel du participe avec avoir : décidé quoi ? que, mis pour les sanctions, placé avant : décidées. Les sanctions sont sévères : pluriel."
+    },
+    {
+     "phrase": "Des drapeaux ___ et des banderoles ___ ont envahi la place.",
+     "choix": [
+      "oranges / blanches",
+      "orange / blanches",
+      "orange / blancs"
+     ],
+     "reponse": 1,
+     "explication": "Orange, nom de fruit : invariable. Blanc qualifie les banderoles, féminin pluriel : blanches."
+    },
+    {
+     "phrase": "Les négociatrices sont ___ hier soir, ___ mais confiantes.",
+     "choix": [
+      "arrivées / fatiguées",
+      "arrivés / fatiguées",
+      "arrivé / fatigués"
+     ],
+     "reponse": 0,
+     "explication": "Rappel du participe avec être : accord avec le sujet, arrivées. Fatiguées qualifie les négociatrices : féminin pluriel."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Académie française",
+   "titre": "Dire, ne pas dire",
+   "url": "https://www.academie-francaise.fr/dire-ne-pas-dire"
+  },
+  {
+   "nom": "Projet Voltaire",
+   "titre": "Ressources orthographe",
+   "url": "https://www.projet-voltaire.fr/"
+  },
+  {
+   "nom": "Bescherelle",
+   "titre": "Grammaire et conjugaison",
+   "url": "https://www.bescherelle.com/"
+  }
+ ]
+}

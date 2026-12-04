@@ -1,6 +1,11 @@
 {
   "regles": [
     {
+      "id": "accord-adjectif",
+      "titre": "L'accord de l'adjectif",
+      "debut": "2026-12-04"
+    },
+    {
       "id": "pp-pronominaux",
       "titre": "Participe passé des verbes pronominaux",
       "debut": "2026-12-02"
