@@ -1,0 +1,945 @@
+{
+  "date": "2026-12-04",
+  "titre_du_jour": "Moscou vise les ambassades à Kiev, Copenhague se range sous le parapluie nucléaire français, le Liban ose juger le Hezbollah",
+  "temps_lecture": 3,
+  "essentiel": [
+    {
+      "id": "kiev-ambassade-allemagne",
+      "titre": "Ukraine : Kiev frappée trois jours de suite, l'ambassade d'Allemagne touchée",
+      "faits": "Pour le troisième jour consécutif, la Russie a frappé Kiev en plein jour : après l'Opéra national et le centre historique mercredi, un centre commercial jeudi (au moins quatre morts). L'ambassade d'Allemagne a été endommagée, sans blessé parmi son personnel. Berlin a convoqué l'ambassadeur russe.",
+      "pourquoi": "En touchant des ambassades, Moscou teste jusqu'où les Européens restent présents, et solidaires, à Kiev.",
+      "non_confirme": "Les bilans varient : Meduza compte au moins 20 morts en trois jours ; l'AFP parle de 24 morts pour la seule journée de mercredi à l'échelle du pays. Le chef de la diplomatie allemande promet une « réponse proportionnée », sans dire laquelle.",
+      "regards": [
+        {
+          "media": "Reuters (agence)",
+          "angle": "met en avant le mot du ministre allemand de la Défense : un incident au « potentiel d'escalade »."
+        },
+        {
+          "media": "Meduza (média russe en exil, Lettonie)",
+          "angle": "souligne que Moscou avait appelé les diplomates étrangers à quitter Kiev quelques heures avant la frappe."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Depuis février 2022, la Russie mène une guerre d'invasion contre l'Ukraine. Kiev, la capitale, est protégée par une défense antiaérienne fournie en grande partie par les Occidentaux (missiles Patriot américains, IRIS-T allemands), mais elle manque de munitions. Les ambassades sont protégées par la convention de Vienne de 1961 : les viser, même indirectement, est un signal politique fort. L'Allemagne est le deuxième soutien militaire de l'Ukraine après les États-Unis.",
+        "racines": {
+          "origines": "Moscou considère l'Ukraine comme faisant partie de sa sphère d'influence depuis la fin de l'URSS. Le rapprochement de Kiev avec l'Union européenne et l'OTAN, accéléré après 2014, est vu par le Kremlin comme une menace. Les frappes sur les villes visent à épuiser la population et à décourager ses alliés.",
+          "dates_cles": [
+            {
+              "date": "1961",
+              "fait": "La convention de Vienne rend les ambassades inviolables."
+            },
+            {
+              "date": "1991",
+              "fait": "Indépendance de l'Ukraine à la dislocation de l'URSS."
+            },
+            {
+              "date": "2014",
+              "fait": "Annexion de la Crimée par la Russie et début de la guerre dans le Donbass."
+            },
+            {
+              "date": "Février 2022",
+              "fait": "Invasion à grande échelle de l'Ukraine."
+            },
+            {
+              "date": "Décembre 2026",
+              "fait": "Trois jours de frappes diurnes sur Kiev ; l'ambassade d'Allemagne endommagée."
+            }
+          ],
+          "precedent": "En août 2025, une frappe russe avait déjà endommagé la délégation de l'Union européenne à Kiev, et Bruxelles avait convoqué l'envoyé russe. Les Européens étaient restés. La différence aujourd'hui : Moscou appelle ouvertement les diplomates à partir, ce qui ressemble à une pression délibérée."
+        },
+        "pourquoi_maintenant": "La Russie intensifie ses frappes à l'entrée de l'hiver, comme les années précédentes, pour casser l'énergie et le moral. Elle le fait au moment où l'OTAN se divise sur l'idée d'abattre elle-même les missiles russes et où 60 intercepteurs Patriot attendent encore le feu vert de Washington.",
+        "gagnants": [
+          "Le Kremlin, s'il pousse les ambassades à quitter Kiev : un isolement symbolique de l'Ukraine",
+          "Les partisans d'une défense aérienne européenne renforcée, dont l'argument se trouve renforcé"
+        ],
+        "perdants": [
+          "Les civils de Kiev, frappés en pleine journée",
+          "L'Allemagne, mise au défi de répondre sans provoquer d'escalade"
+        ],
+        "liens": [
+          {
+            "sujet": "OTAN et ciel ukrainien (briefing d'hier)",
+            "explication": "Ces frappes relancent le débat sur une protection aérienne directe de l'Ukraine par des pays de l'OTAN."
+          },
+          {
+            "sujet": "Dissuasion nucléaire européenne",
+            "explication": "La peur de la Russie pousse le Danemark vers la dissuasion française (sujet suivant)."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. En France, chaque escalade pèse sur le budget de la défense et sur le débat sur l'aide à l'Ukraine. Les prix de l'énergie en Europe restent sensibles aux frappes sur les infrastructures ukrainiennes.",
+        "a_retenir": "Frapper près des ambassades, c'est envoyer un message aux alliés de Kiev, pas seulement aux Ukrainiens."
+      },
+      "sources": [
+        {
+          "nom": "Reuters",
+          "pays": "International",
+          "titre": "Pour le ministre allemand de la Défense, l'incident de drone à Kiev comporte un risque d'escalade",
+          "url": "https://www.reuters.com/world/europe/kyiv-drone-incident-has-potential-escalation-german-defence-minister-says-2026-12-03/"
+        },
+        {
+          "nom": "Public Sénat (avec AFP)",
+          "pays": "France",
+          "titre": "Guerre en Ukraine : la Russie intensifie ses frappes, l'ambassade d'Allemagne à Kiev endommagée",
+          "url": "https://www.publicsenat.fr/actualites/international/guerre-en-ukraine-la-russie-intensifie-ses-frappes-lambassade-dallemagne-a-kiev-endommagee"
+        },
+        {
+          "nom": "Meduza",
+          "pays": "Lettonie",
+          "titre": "La Russie frappe Kiev en plein jour pour le troisième jour d'affilée : un centre commercial, l'Opéra national, une bibliothèque et l'ambassade d'Allemagne touchés",
+          "url": "https://meduza.io/en/feature/2026/12/04/russia-strikes-kyiv-in-daylight-for-a-third-straight-day-hitting-a-mall-the-national-opera-a-library-and-the-german-embassy"
+        },
+        {
+          "nom": "La Libre Belgique",
+          "pays": "Belgique",
+          "titre": "L'ambassadeur russe convoqué à Berlin après une frappe sur l'ambassade allemande à Kiev",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/03/invasion-de-lukraine-lambassadeur-russe-convoque-a-berlin-apres-une-frappe-sur-lambassade-allemande-a-kiev-NGEEWKSRXBELVJ2MIEPYSKD7M4/"
+        }
+      ],
+      "carte": {
+        "titre": "Kiev, à portée des frappes russes",
+        "bbox": [
+          12,
+          44,
+          42,
+          58
+        ],
+        "groupes": [
+          {
+            "nom": "Russie (et la Biélorussie, son alliée)",
+            "pays": [
+              "RU",
+              "BY"
+            ]
+          },
+          {
+            "nom": "Ukraine",
+            "pays": [
+              "UA"
+            ]
+          },
+          {
+            "nom": "Allemagne, dont l'ambassade a été touchée",
+            "pays": [
+              "DE"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Kiev",
+            "lat": 50.45,
+            "lon": 30.52
+          },
+          {
+            "nom": "Berlin",
+            "lat": 52.52,
+            "lon": 13.4
+          },
+          {
+            "nom": "Moscou",
+            "lat": 55.75,
+            "lon": 37.62
+          },
+          {
+            "nom": "Kharkiv",
+            "lat": 49.99,
+            "lon": 36.23,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Kiev est à moins de 800 km de Moscou et à environ 1 200 km de Berlin : la capitale ukrainienne, où siègent les ambassades, reste à portée des drones et missiles russes."
+      }
+    },
+    {
+      "id": "danemark-dissuasion-france",
+      "titre": "Le Danemark se rapproche de la dissuasion nucléaire française",
+      "faits": "Mette Frederiksen et Emmanuel Macron ont signé jeudi à Paris une déclaration de coopération sur la « dissuasion avancée ». Elle prévoit un dialogue stratégique et des coopérations entre armées, sans arme nucléaire sur le sol danois. Le Danemark rejoint une dizaine d'alliés, dont l'Allemagne, la Pologne et la Suède.",
+      "pourquoi": "Face à une Amérique moins fiable, l'Europe commence à compter sur les bombes françaises pour se protéger de la Russie.",
+      "non_confirme": "Selon Reuters, Paris a proposé des exercices communs et un possible déploiement temporaire d'avions capables d'emporter l'arme nucléaire chez des alliés ; la déclaration publiée par l'Élysée ne mentionne ni l'un ni l'autre.",
+      "regards": [
+        {
+          "media": "Reuters (agence)",
+          "angle": "lit l'accord comme le signe d'une confiance qui s'effrite envers les États-Unis de Donald Trump."
+        },
+        {
+          "media": "Élysée (France)",
+          "angle": "insiste au contraire sur la complémentarité avec l'OTAN et sur l'indépendance de la décision française."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "La dissuasion nucléaire consiste à décourager une attaque par la menace d'une riposte nucléaire insupportable. La France possède environ 290 têtes nucléaires, sur sous-marins et avions Rafale, quatrième arsenal mondial, loin derrière la Russie et les États-Unis (plus de 5 000 chacun). Seul le président français peut décider de leur emploi. La « dissuasion avancée », présentée par Macron en mars 2026, associe des partenaires européens à cette protection sans leur en confier la décision.",
+        "racines": {
+          "origines": "Depuis 1949, l'Europe de l'Ouest vit sous le « parapluie » nucléaire américain de l'OTAN. De Gaulle a voulu une force française indépendante, par méfiance envers une garantie américaine jugée incertaine. Les doutes sur l'engagement de Washington depuis le retour de Trump redonnent vie à cette vieille question : qui protégera l'Europe ?",
+          "dates_cles": [
+            {
+              "date": "1949",
+              "fait": "Création de l'OTAN, sous protection nucléaire américaine."
+            },
+            {
+              "date": "1960",
+              "fait": "Premier essai nucléaire français dans le Sahara algérien."
+            },
+            {
+              "date": "1966",
+              "fait": "De Gaulle quitte le commandement intégré de l'OTAN pour préserver l'autonomie française."
+            },
+            {
+              "date": "2020",
+              "fait": "Macron propose un dialogue stratégique aux Européens sur la dissuasion."
+            },
+            {
+              "date": "Mars 2026",
+              "fait": "Discours de l'Île Longue : la France élargit son arsenal et lance la « dissuasion avancée »."
+            },
+            {
+              "date": "3 déc. 2026",
+              "fait": "Déclaration franco-danoise."
+            }
+          ],
+          "precedent": "Pendant la guerre froide, l'Allemagne de l'Ouest accueillait des armes nucléaires américaines dans le cadre du « partage nucléaire » de l'OTAN. La différence : la France ne partage pas ses bombes, elle partage la réflexion et les exercices, la décision restant à Paris."
+        },
+        "pourquoi_maintenant": "La guerre en Ukraine, les sabotages et cyberattaques attribués à la Russie en Europe, et les tensions avec Washington poussent les petits pays du Nord à chercher une assurance supplémentaire. Frederiksen parle d'une « nouvelle réalité ».",
+        "gagnants": [
+          "La France, qui devient le pilier nucléaire de l'Europe et gagne en influence",
+          "Le Danemark, qui obtient une garantie de plus sans arme sur son sol"
+        ],
+        "perdants": [
+          "La Russie, face à une Europe plus soudée",
+          "Les opposants au nucléaire militaire, dans des pays traditionnellement prudents"
+        ],
+        "liens": [
+          {
+            "sujet": "Ukraine",
+            "explication": "Les frappes sur Kiev entretiennent la peur de la Russie qui motive ces accords."
+          },
+          {
+            "sujet": "États-Unis",
+            "explication": "Plus Washington semble se détourner de l'Europe, plus le parapluie français attire."
+          }
+        ],
+        "pour_moi": "Pour la France, c'est un poids diplomatique accru, mais aussi un coût : la dissuasion coûte environ 5,6 milliards d'euros par an, payés par le contribuable. Pas d'effet direct à Mayotte, sinon que la Marine nationale, présente dans l'océan Indien, fait partie de la même stratégie de défense.",
+        "a_retenir": "La France protège désormais, en partie, l'Europe avec ses armes nucléaires, mais garde seule le doigt sur le bouton."
+      },
+      "sources": [
+        {
+          "nom": "Reuters",
+          "pays": "International",
+          "titre": "Le Danemark rejoint la dissuasion nucléaire française alors que les liens avec les États-Unis se distendent",
+          "url": "https://www.yahoo.com/news/articles/denmark-says-sign-nuclear-deterrence-062028758.html"
+        },
+        {
+          "nom": "Élysée",
+          "pays": "France",
+          "titre": "Déclaration conjointe sur le renforcement de la coopération franco-danoise en matière de dissuasion avancée",
+          "url": "https://www.elysee.fr/emmanuel-macron/2026/12/03/declaration-conjointe-sur-le-renforcement-de-la-cooperation-franco-danoise-en-matiere-de-dissuasion-avancee"
+        },
+        {
+          "nom": "France 24",
+          "pays": "France",
+          "titre": "Le Danemark et la France signent un accord de coopération en matière de dissuasion nucléaire",
+          "url": "https://www.france24.com/fr/europe/20261203-danemark-france-signent-accord-coop%C3%A9ration-dissuasion-nucl%C3%A9aire-frederiksen-macron"
+        }
+      ],
+      "carte": {
+        "titre": "Les alliés européens associés à la dissuasion française",
+        "bbox": [
+          -12,
+          34,
+          32,
+          64
+        ],
+        "groupes": [
+          {
+            "nom": "France, seule puissance nucléaire de l'UE",
+            "pays": [
+              "FR"
+            ]
+          },
+          {
+            "nom": "Danemark, signataire jeudi",
+            "pays": [
+              "DK"
+            ]
+          },
+          {
+            "nom": "Autres alliés déjà associés (cités par Reuters)",
+            "pays": [
+              "DE",
+              "GR",
+              "PL",
+              "NL",
+              "BE",
+              "SE"
+            ]
+          },
+          {
+            "nom": "Russie",
+            "pays": [
+              "RU"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Paris",
+            "lat": 48.86,
+            "lon": 2.35
+          },
+          {
+            "nom": "Copenhague",
+            "lat": 55.68,
+            "lon": 12.57
+          },
+          {
+            "nom": "Île Longue (sous-marins nucléaires)",
+            "lat": 48.3,
+            "lon": -4.52,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Les pays qui se rapprochent de la dissuasion française sont surtout ceux du Nord et de l'Est, les plus proches de la Russie. La liste de Reuters n'est pas exhaustive (« une dizaine d'alliés »)."
+      }
+    },
+    {
+      "id": "liban-hezbollah-justice",
+      "titre": "Liban : l'État traîne le Hezbollah devant sa plus haute cour, la rue chiite gronde",
+      "faits": "Le gouvernement a renvoyé devant le Conseil de justice, plus haute juridiction pour la sécurité nationale, 13 personnes liées au Hezbollah, poursuivies pour un transport d'explosifs saisi en octobre. Depuis, des partisans du mouvement bloquent des routes de Beyrouth et affrontent l'armée ; un soldat a été tué, renversé par une voiture.",
+      "pourquoi": "C'est la première fois que l'État libanais s'attaque en justice à l'appareil militaire du Hezbollah, longtemps intouchable.",
+      "non_confirme": "Les quantités diffèrent : Al Jazeera parle de 780 kg d'explosifs, The National d'une demi-tonne. Selon une source sécuritaire citée par AP, le conducteur qui a tué le soldat fuyait un barrage et était recherché pour une autre affaire, sans lien établi avec le Hezbollah.",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "donne la parole au Hezbollah, qui parle d'une décision « américano-israélienne » et de « haute trahison »."
+        },
+        {
+          "media": "The National (Émirats)",
+          "angle": "y voit la fin de l'immunité politique du mouvement et un précédent qui peut mener à d'autres arrestations."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Le Hezbollah (« parti de Dieu ») est à la fois un parti chiite représenté au gouvernement et une milice armée soutenue par l'Iran. Le Liban, petit pays de 5 à 6 millions d'habitants, partage le pouvoir entre communautés religieuses : un président chrétien (Joseph Aoun), un Premier ministre sunnite (Nawaf Salam), un président du Parlement chiite. Le Conseil de justice juge les crimes contre la sécurité de l'État, et ses décisions sont sans appel.",
+        "racines": {
+          "origines": "Le Hezbollah est né en 1982, pendant l'invasion israélienne du Liban, avec l'aide des Gardiens de la révolution iraniens. À la fin de la guerre civile, il a été la seule milice autorisée à garder ses armes, au nom de la « résistance » contre Israël. Les guerres avec Israël, la dernière en 2026, l'ont affaibli, et Washington conditionne le retrait israélien du Sud-Liban à son désarmement.",
+          "dates_cles": [
+            {
+              "date": "1975-1990",
+              "fait": "Guerre civile libanaise."
+            },
+            {
+              "date": "1982",
+              "fait": "Invasion israélienne et naissance du Hezbollah."
+            },
+            {
+              "date": "2006",
+              "fait": "Guerre de 33 jours entre Israël et le Hezbollah."
+            },
+            {
+              "date": "Mars 2026",
+              "fait": "Le gouvernement interdit les activités militaires du Hezbollah."
+            },
+            {
+              "date": "Juin 2026",
+              "fait": "Accord-cadre Israël-Liban parrainé par Washington : désarmement contre retrait."
+            },
+            {
+              "date": "Octobre 2026",
+              "fait": "Saisie d'explosifs à Dahr el-Baidar, à l'est de Beyrouth."
+            }
+          ],
+          "precedent": "En mai 2008, le gouvernement avait voulu démanteler le réseau de télécommunications du Hezbollah : la milice avait pris le contrôle de Beyrouth-Ouest en quelques jours et obtenu le retrait de la décision. Cette fois, le Hezbollah est affaibli militairement et l'armée tient la rue."
+        },
+        "pourquoi_maintenant": "Israël occupe environ 6 % du territoire libanais et refuse de partir tant que le Hezbollah n'est pas désarmé. L'armée libanaise n'a ni les moyens ni la volonté de le désarmer par la force : l'État avance donc par la voie judiciaire et le contrôle des trafics.",
+        "gagnants": [
+          "Le gouvernement Salam, qui affirme l'autorité de l'État",
+          "Israël et les États-Unis, qui réclament ce désarmement"
+        ],
+        "perdants": [
+          "Le Hezbollah, menacé de poursuites contre ses cadres",
+          "Les habitants de Beyrouth et l'économie, à l'approche des fêtes"
+        ],
+        "liens": [
+          {
+            "sujet": "Liban et Israël (briefing du 2 déc.)",
+            "explication": "L'ONU accusait Israël de probables crimes contre l'humanité au Liban : le pays est pris entre l'occupation israélienne et la milice."
+          },
+          {
+            "sujet": "Iran",
+            "explication": "Le Hezbollah est le principal allié armé de Téhéran, lui-même sous pression à Ormuz."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. La France, ancienne puissance mandataire, a une importante communauté franco-libanaise et des soldats dans la Finul, la force de l'ONU au Sud-Liban : toute instabilité les concerne.",
+        "a_retenir": "Le Liban tente de désarmer le Hezbollah par les tribunaux plutôt que par les armes, un pari risqué."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Les rues de Beyrouth rouvertes après les manifestations du Hezbollah contre le renvoi de l'affaire des armes",
+          "url": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council"
+        },
+        {
+          "nom": "The National",
+          "pays": "Émirats arabes unis",
+          "titre": "Pourquoi les partisans du Hezbollah manifestent-ils au Liban, et quel est l'enjeu ?",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/03/why-are-hezbollah-supporters-protesting-in-lebanon-and-what-is-at-stake/"
+        },
+        {
+          "nom": "AP (via PBS)",
+          "pays": "États-Unis",
+          "titre": "Un général américain annonce 500 soldats à Gaza d'ici 60 jours, et autres nouvelles du Moyen-Orient",
+          "url": "https://www.pbs.org/newshour/world/u-s-general-says-500-troops-could-deploy-to-gaza-within-60-days-and-other-middle-east-news"
+        },
+        {
+          "nom": "France 24",
+          "pays": "France",
+          "titre": "Le Liban durcit sa position sur le Hezbollah dont les partisans bloquent des routes à Beyrouth",
+          "url": "https://www.france24.com/fr/moyen-orient/20261201-le-liban-durcit-sa-position-sur-le-hezbollah-ses-partisans-bloquent-les-routes-%C3%A0-beyrouth"
+        }
+      ],
+      "carte": {
+        "titre": "Le Liban, entre Israël et la Syrie",
+        "bbox": [
+          33.6,
+          32.6,
+          37.4,
+          34.8
+        ],
+        "groupes": [
+          {
+            "nom": "Liban",
+            "pays": [
+              "LB"
+            ]
+          },
+          {
+            "nom": "Israël, qui occupe une partie du Sud-Liban",
+            "pays": [
+              "IL"
+            ]
+          },
+          {
+            "nom": "Syrie",
+            "pays": [
+              "SY"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Beyrouth",
+            "lat": 33.89,
+            "lon": 35.5,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Dahr el-Baidar (saisie d'explosifs)",
+            "lat": 33.81,
+            "lon": 35.77,
+            "cote": "droite"
+          }
+        ],
+        "legende": "La saisie a eu lieu sur la route de montagne qui relie Beyrouth à la Syrie, ancien axe de ravitaillement du Hezbollah. Emplacement de Dahr el-Baidar approximatif."
+      }
+    },
+    {
+      "id": "gaza-force-internationale",
+      "titre": "Gaza : une force internationale de 500 soldats annoncée d'ici deux mois",
+      "faits": "Le général américain Jasper Jeffers, qui commande la Force internationale de stabilisation, prévoit d'y déployer jusqu'à 500 soldats d'ici 60 jours, d'abord à Rafah. Le Maroc, le Kosovo et l'Albanie ont signé ; aucun soldat américain n'ira à Gaza. La troupe se défendra mais évitera tout affrontement avec l'armée israélienne.",
+      "pourquoi": "C'est la première étape concrète du plan Trump pour l'après-guerre, mais rien n'est réglé sur le désarmement du Hamas.",
+      "non_confirme": "Selon Reuters, le ministère israélien des Affaires étrangères estime que la seule mission de la force est de désarmer le Hamas, alors que le mandat de l'ONU prévoit aussi l'aide humanitaire et la formation d'une police palestinienne. Le général n'a pas dit ce qu'Israël a accepté.",
+      "regards": [
+        {
+          "media": "AP (agence)",
+          "angle": "rappelle l'urgence humanitaire : la station centrale d'ambulances de Gaza n'a plus de gazole."
+        },
+        {
+          "media": "Reuters (agence)",
+          "angle": "insiste sur le désaccord entre Israël et le Hamas sur l'ordre des étapes : désarmement d'abord ou retrait d'abord."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "La bande de Gaza est un territoire palestinien de 365 km² où vivent plus de deux millions de personnes. Depuis le cessez-le-feu d'octobre 2025, Israël en contrôle environ les deux tiers et le Hamas le reste, où vit l'essentiel de la population. Le plan en 20 points de Donald Trump prévoit un « Conseil de la paix », une force internationale et le désarmement du Hamas en échange de retraits israéliens.",
+        "racines": {
+          "origines": "Gaza est occupée par Israël en 1967, qui s'en retire en 2005. Le Hamas, mouvement islamiste, y prend le pouvoir par la force en 2007, et Israël impose un blocus. L'attaque du Hamas du 7 octobre 2023 déclenche une guerre dévastatrice. La question de qui assure la sécurité après la guerre n'a jamais été tranchée.",
+          "dates_cles": [
+            {
+              "date": "1967",
+              "fait": "Israël occupe Gaza pendant la guerre des Six Jours."
+            },
+            {
+              "date": "2005",
+              "fait": "Retrait israélien de Gaza."
+            },
+            {
+              "date": "2007",
+              "fait": "Le Hamas prend le contrôle de Gaza."
+            },
+            {
+              "date": "7 oct. 2023",
+              "fait": "Attaque du Hamas en Israël, début de la guerre."
+            },
+            {
+              "date": "Oct. 2025",
+              "fait": "Cessez-le-feu dans le cadre du plan Trump."
+            }
+          ],
+          "precedent": "Au Liban, la Finul, force de l'ONU présente depuis 1978, n'a jamais pu empêcher les guerres entre Israël et le Hezbollah ni désarmer ce dernier. Une force sans mandat clair ni accord des belligérants peine à faire mieux qu'observer."
+        },
+        "pourquoi_maintenant": "La reconstruction et le reste du plan sont bloqués. Washington a besoin d'une avancée visible, et les premiers pays contributeurs ont enfin signé.",
+        "gagnants": [
+          "Washington, qui montre que son plan avance",
+          "Le Maroc, qui gagne en poids diplomatique auprès des États-Unis"
+        ],
+        "perdants": [
+          "Les civils de Gaza, tant que l'aide et le carburant manquent",
+          "Les soldats déployés, envoyés dans une mission jugée « incroyablement risquée »"
+        ],
+        "liens": [
+          {
+            "sujet": "Liban",
+            "explication": "Même casse-tête qu'avec le Hezbollah : comment désarmer un mouvement armé sans guerre ?"
+          },
+          {
+            "sujet": "Israël (briefing d'hier)",
+            "explication": "La coalition d'opposition qui veut renverser Nétanyahou se reforme : un changement de gouvernement pourrait changer la ligne israélienne."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. La France soutient le principe d'une force internationale mais n'y participe pas à ce stade.",
+        "a_retenir": "Une force de paix ne fonctionne que si ceux qui se battent acceptent ce qu'elle doit faire, ce qui n'est pas encore le cas à Gaza."
+      },
+      "sources": [
+        {
+          "nom": "Reuters (via Military Times)",
+          "pays": "International",
+          "titre": "Un général américain détaille le déploiement de 500 soldats de maintien de la paix à Gaza",
+          "url": "https://www.militarytimes.com/news/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/"
+        },
+        {
+          "nom": "AP (via PBS)",
+          "pays": "États-Unis",
+          "titre": "Un général américain annonce que 500 soldats pourraient être déployés à Gaza d'ici 60 jours, et autres nouvelles du Moyen-Orient",
+          "url": "https://www.pbs.org/newshour/world/u-s-general-says-500-troops-could-deploy-to-gaza-within-60-days-and-other-middle-east-news"
+        },
+        {
+          "nom": "Haaretz",
+          "pays": "Israël",
+          "titre": "Jusqu'à 500 soldats internationaux attendus à Gaza d'ici 60 jours, selon le commandant",
+          "url": "https://www.haaretz.com/gaza/2026-12-03/ty-article/.premium/up-to-500-international-troops-expected-in-gaza-within-60-days-commander-says/000001a2-3cc0-dc1c-a7ab-3fc131500000"
+        }
+      ],
+      "carte": {
+        "titre": "Rafah, porte d'entrée de la force internationale",
+        "bbox": [
+          33.6,
+          30.6,
+          35.4,
+          31.5
+        ],
+        "groupes": [
+          {
+            "nom": "Israël",
+            "pays": [
+              "IL"
+            ]
+          },
+          {
+            "nom": "Égypte, frontalière de Rafah",
+            "pays": [
+              "EG"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Gaza (ville)",
+            "lat": 31.5,
+            "lon": 34.47,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Rafah, première base de la force",
+            "lat": 31.29,
+            "lon": 34.25,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Rafah, au sud de la bande de Gaza, est collée à la frontière égyptienne et largement détruite ; elle est sous contrôle militaire israélien. La bande de Gaza mesure environ 40 km de long."
+      }
+    },
+    {
+      "id": "el-nino-record",
+      "titre": "Climat : El Niño, le plus fort jamais mesuré, durera jusqu'au printemps 2027",
+      "faits": "L'Organisation météorologique mondiale (OMM) confirme que l'épisode El Niño en cours est le plus puissant depuis le début des mesures modernes en 1950. Il devrait culminer en décembre-janvier et durer au moins jusqu'en mars 2027. L'Afrique de l'Est risque davantage de pluies et d'inondations, l'Afrique australe la sécheresse.",
+      "pourquoi": "Après un mois au-dessus de +2 °C, El Niño promet un début 2027 encore plus chaud, avec des récoltes menacées.",
+      "non_confirme": "Selon la FAO et le PAM cités par le Mail & Guardian, El Niño pourrait faire basculer 49 millions de personnes de plus dans l'insécurité alimentaire aiguë d'ici fin 2027 : une estimation, pas un constat.",
+      "regards": [
+        {
+          "media": "Mail & Guardian (Afrique du Sud)",
+          "angle": "se concentre sur la sécheresse attendue en Afrique australe et ses effets sur les cultures."
+        },
+        {
+          "media": "OMM (ONU)",
+          "angle": "insiste sur l'action anticipée déjà lancée au Sahel et en Afrique de l'Est, notamment en Somalie, au Soudan et au Soudan du Sud."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "El Niño (« l'enfant », en espagnol) est un réchauffement naturel et périodique des eaux de surface du Pacifique équatorial, qui revient tous les 2 à 7 ans. Il dérègle les vents et les pluies sur toute la planète : sécheresse en Australie ou en Afrique australe, pluies en Afrique de l'Est ou au Pérou. Cette fois, les eaux sont attendues 3,6 °C au-dessus de la normale, un record. Il s'ajoute au réchauffement climatique causé par l'humanité, d'où des records de température.",
+        "racines": {
+          "origines": "Le phénomène est connu des pêcheurs péruviens depuis des siècles : ils l'appelaient ainsi parce qu'il arrivait vers Noël. Les scientifiques ont compris dans les années 1960 le lien entre l'océan et l'atmosphère. Le réchauffement climatique ne crée pas El Niño, mais il en amplifie les effets.",
+          "dates_cles": [
+            {
+              "date": "1950",
+              "fait": "Début des séries de mesures modernes."
+            },
+            {
+              "date": "1997-1998",
+              "fait": "El Niño très fort : inondations meurtrières en Afrique de l'Est."
+            },
+            {
+              "date": "2015-2016",
+              "fait": "Autre épisode majeur, sécheresse en Afrique australe."
+            },
+            {
+              "date": "2023-2024",
+              "fait": "El Niño contribue aux années les plus chaudes jamais mesurées."
+            },
+            {
+              "date": "Déc. 2026",
+              "fait": "L'OMM confirme un épisode record jusqu'en mars 2027."
+            }
+          ],
+          "precedent": "En 1997-1998, El Niño avait provoqué des pluies diluviennes en Somalie et au Kenya, et un blanchissement massif des coraux. Aujourd'hui, la planète est plus chaude d'environ 0,5 °C : les mêmes mécanismes frappent plus fort."
+        },
+        "pourquoi_maintenant": "L'épisode s'est formé au milieu de 2026 et n'a cessé de se renforcer. L'OMM juge désormais quasi certain qu'il dure tout l'été austral.",
+        "gagnants": [
+          "Les pays qui ont préparé des plans d'action anticipée (stocks, alertes)",
+          "Certaines régions qui reçoivent des pluies bienvenues"
+        ],
+        "perdants": [
+          "L'Afrique australe et ses agriculteurs, menacés de sécheresse",
+          "La Somalie, le Soudan et le Soudan du Sud, jugés très vulnérables"
+        ],
+        "liens": [
+          {
+            "sujet": "Climat (briefing d'hier)",
+            "explication": "Le premier mois au-dessus de +2 °C s'explique en partie par cet El Niño."
+          },
+          {
+            "sujet": "Soudan",
+            "explication": "La famine qui menace le pays pourrait être aggravée par les aléas climatiques."
+          }
+        ],
+        "pour_moi": "Mayotte est dans l'océan Indien, entre l'Afrique de l'Est, plus pluvieuse, et l'Afrique australe, plus sèche : l'OMM ne donne pas de prévision précise pour l'archipel. Des eaux plus chaudes favorisent en général le blanchissement des coraux du lagon. Une crise alimentaire en Afrique de l'Est pourrait aussi peser sur les migrations régionales.",
+        "a_retenir": "El Niño est naturel, mais sur une planète réchauffée, il fait tomber les records les uns après les autres."
+      },
+      "sources": [
+        {
+          "nom": "OMM (ONU)",
+          "pays": "Suisse",
+          "titre": "L'épisode El Niño record devrait se poursuivre au moins jusqu'en mars 2027",
+          "url": "https://wmo.int/fr/media/news/lepisode-el-nino-record-devrait-se-poursuivre-au-moins-jusquen-mars-2027"
+        },
+        {
+          "nom": "franceinfo",
+          "pays": "France",
+          "titre": "L'épisode en cours d'El Niño est le plus puissant jamais observé, selon l'ONU",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/l-episode-en-cours-d-el-nino-est-le-plus-puissant-jamais-observe-selon-l-onu_8312643.html"
+        },
+        {
+          "nom": "Mail & Guardian",
+          "pays": "Afrique du Sud",
+          "titre": "L'El Niño le plus fort depuis 75 ans devrait influencer la météo jusque tard en 2027",
+          "url": "https://mg.co.za/the-green-guardian/2026-12-03-strongest-el-nino-in-75-years-expected-to-influence-weather-well-into-2027/"
+        },
+        {
+          "nom": "La Presse",
+          "pays": "Canada",
+          "titre": "El Niño est le plus puissant jamais observé, selon l'ONU",
+          "url": "https://www.lapresse.ca/actualites/environnement/2026-12-03/phenomene-climatique/el-nino-est-le-plus-puissant-jamais-observe-selon-l-onu.php"
+        }
+      ],
+      "carte": {
+        "titre": "Un réchauffement du Pacifique aux effets jusqu'en Afrique",
+        "centre": 60,
+        "groupes": [
+          {
+            "nom": "Afrique de l'Est : plus de pluies, risque d'inondations",
+            "pays": [
+              "KE",
+              "SO",
+              "ET",
+              "TZ"
+            ]
+          },
+          {
+            "nom": "Afrique australe : risque de sécheresse",
+            "pays": [
+              "ZA",
+              "BW",
+              "NA",
+              "ZW"
+            ]
+          },
+          {
+            "nom": "Pays jugés très vulnérables par l'OMM",
+            "pays": [
+              "SD",
+              "SS"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Pacifique équatorial, cœur d'El Niño (zone approximative)",
+            "lat": 0,
+            "lon": -145
+          },
+          {
+            "nom": "Mayotte",
+            "lat": -12.78,
+            "lon": 45.23
+          }
+        ],
+        "legende": "Le réchauffement naît au milieu du Pacifique, mais ses effets traversent la planète. Les groupes de pays sont indicatifs : l'OMM parle de « certaines parties » de ces régions."
+      }
+    }
+  ],
+  "economie": [
+    {
+      "id": "petrole-baisse-ormuz",
+      "titre": "Pétrole : les prix baissent malgré les mines à Ormuz",
+      "faits": "Le Brent a perdu 2,5 % mercredi, à 92,94 dollars le baril : la production américaine atteint un record de 14,09 millions de barils par jour et les stocks montent. Le même jour, les Gardiens de la révolution iraniens ont affirmé qu'un pétrolier escorté par les États-Unis avait heurté une mine en quittant le détroit d'Ormuz.",
+      "pourquoi": "Le pétrole américain abondant amortit le choc des attaques iraniennes, ce qui limite la hausse des carburants.",
+      "non_confirme": "L'explosion du pétrolier et l'escorte d'avions américains ne sont affirmées que par les Gardiens de la révolution ; AP souligne que ces affirmations ne sont pas vérifiées.",
+      "sources": [
+        {
+          "nom": "The Nation",
+          "pays": "Thaïlande",
+          "titre": "Le Brent recule de 2,5 % le 3 décembre, la production américaine à un record",
+          "url": "https://www.nationthailand.com/news/world/40074244"
+        },
+        {
+          "nom": "CNBC",
+          "pays": "États-Unis",
+          "titre": "Le pétrole recule, le marché pèse une offre croissante et les attaques de pétroliers dans le Golfe",
+          "url": "https://www.cnbc.com/2026/12/03/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries.html"
+        },
+        {
+          "nom": "Asharq Al-Awsat (Reuters)",
+          "pays": "Arabie saoudite",
+          "titre": "Les Gardiens de la révolution iraniens disent qu'un pétrolier a heurté une mine dans le détroit d'Ormuz",
+          "url": "https://english.aawsat.com/world/5348529-irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz"
+        }
+      ],
+      "carte": {
+        "titre": "Le détroit d'Ormuz",
+        "bbox": [
+          50,
+          22,
+          62,
+          29
+        ],
+        "groupes": [
+          {
+            "nom": "Iran, qui menace la navigation",
+            "pays": [
+              "IR"
+            ]
+          },
+          {
+            "nom": "Pays du Golfe exportateurs",
+            "pays": [
+              "AE",
+              "OM",
+              "SA"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Détroit d'Ormuz",
+            "lat": 26.57,
+            "lon": 56.25
+          }
+        ],
+        "legende": "Ormuz, large d'une cinquantaine de kilomètres, est le passage obligé d'une grande partie du pétrole du Golfe."
+      }
+    },
+    {
+      "id": "ubl-iran-sanctions",
+      "titre": "Washington veut couper du dollar une banque pakistanaise accusée d'aider l'Iran",
+      "faits": "Le Trésor américain propose d'interdire aux banques américaines toute relation avec les agences aux Émirats de United Bank Limited, une grande banque pakistanaise. Elles auraient traité plus de 775 millions de dollars depuis janvier 2024 pour des sociétés liées aux réseaux bancaires clandestins de l'Iran. Un employé de Dubaï est sanctionné.",
+      "pourquoi": "Sans accès au dollar, une banque internationale est quasiment paralysée : Washington frappe le financement de l'Iran à Dubaï.",
+      "non_confirme": "La mesure n'est qu'une proposition, soumise à 30 jours de consultation. La banque n'a pas répondu aux questions de Dawn.",
+      "sources": [
+        {
+          "nom": "Dawn",
+          "pays": "Pakistan",
+          "titre": "Les États-Unis s'en prennent aux agences émiraties d'une banque pour des transactions avec l'Iran",
+          "url": "https://www.dawn.com/news/2048692/us-moves-against-banks-uae-branches-over-iran-transactions"
+        },
+        {
+          "nom": "Al-Monitor (Reuters)",
+          "pays": "États-Unis",
+          "titre": "Le Trésor américain veut bloquer les agences émiraties de la United Bank Limited pakistanaise pour des transactions avec l'Iran",
+          "url": "https://www.al-monitor.com/originals/2026/12/exclusive-us-treasury-moves-block-uae-branches-pakistans-united-bank-limited-over"
+        },
+        {
+          "nom": "OCCRP",
+          "pays": "International",
+          "titre": "Les États-Unis veulent couper United Bank Limited aux Émirats pour ses liens avec la banque fantôme iranienne",
+          "url": "https://www.occrp.org/en/news/us-moves-to-cut-off-united-bank-limited-uae-over-iran-shadow-banking"
+        }
+      ]
+    }
+  ],
+  "defense": [
+    {
+      "id": "chine-japon-patrouilles",
+      "titre": "Chine-Japon : des bombardiers chinois en « patrouille de combat » près du Japon",
+      "faits": "Pékin dit avoir mené des patrouilles aériennes « de préparation au combat » en mer de Chine orientale, en réponse à des « provocations » japonaises. Tokyo a fait décoller ses chasseurs face à un bombardier H-6 passé à environ 150 km de son territoire, et promet de rester vigilant.",
+      "pourquoi": "La tension entre les deux premières puissances d'Asie, nourrie par la question de Taïwan, s'installe dans la durée.",
+      "non_confirme": "Pékin ne précise pas quelles « provocations » japonaises il vise ; selon Reuters, il accusait la semaine précédente Tokyo de renforcer sa présence militaire en mer de Chine méridionale.",
+      "sources": [
+        {
+          "nom": "Reuters (via Internazionale)",
+          "pays": "International",
+          "titre": "Le Japon restera vigilant après que la Chine a invoqué des « provocations » pour ses patrouilles aériennes",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/03/japan-says-it-will-stay-alert-after-china-cites-provocations-for-air-patrols"
+        },
+        {
+          "nom": "Jiji Press",
+          "pays": "Japon",
+          "titre": "La Chine mène une patrouille aérienne de préparation au combat en mer de Chine orientale",
+          "url": "https://jen.jiji.com/japan/politics/2026120300517/"
+        }
+      ],
+      "carte": {
+        "titre": "La mer de Chine orientale",
+        "bbox": [
+          115,
+          22,
+          140,
+          35
+        ],
+        "groupes": [
+          {
+            "nom": "Chine",
+            "pays": [
+              "CN"
+            ]
+          },
+          {
+            "nom": "Japon",
+            "pays": [
+              "JP"
+            ]
+          },
+          {
+            "nom": "Taïwan",
+            "pays": [
+              "TW"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Îles Senkaku / Diaoyu (disputées)",
+            "lat": 25.75,
+            "lon": 123.5,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Okinawa",
+            "lat": 26.21,
+            "lon": 127.68,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Les îles Senkaku, contrôlées par le Japon et revendiquées par la Chine, sont à environ 170 km de Taïwan : un même théâtre de tensions."
+      }
+    },
+    {
+      "id": "russie-libye-albanie",
+      "titre": "Méditerranée : Moscou accuse l'Albanie d'avoir servi de base aux drones ukrainiens",
+      "faits": "La Russie a convoqué les ambassadeurs d'Albanie et de Libye après l'attaque du 22 novembre contre ses navires à Benghazi, revendiquée par Kiev. Moscou affirme, sans preuve, que les drones marins sont partis de la côte albanaise. Tirana dément.",
+      "pourquoi": "La guerre navale entre Russie et Ukraine s'étend désormais jusqu'en Méditerranée, aux portes de l'Europe.",
+      "non_confirme": "L'Ukraine dit avoir coulé le navire de guerre russe Merkury à Benghazi grâce à un « navire-mère » ; l'origine exacte des drones n'est pas établie.",
+      "sources": [
+        {
+          "nom": "Reuters (via Investing.com)",
+          "pays": "International",
+          "titre": "La Russie affirme que l'Ukraine a utilisé la côte albanaise pour attaquer des navires russes au large de la Libye",
+          "url": "https://www.investing.com/news/world-news/russia-says-ukraine-used-albanian-coast-for-attacks-on-russian-vessels-off-libya-5062167"
+        },
+        {
+          "nom": "The New Arab",
+          "pays": "Royaume-Uni",
+          "titre": "La Russie dit que l'Ukraine a utilisé la côte albanaise pour l'attaque en Libye",
+          "url": "https://www.newarab.com/news/russia-says-ukraine-used-albanian-coast-libya-attack"
+        }
+      ],
+      "carte": {
+        "titre": "De l'Albanie à Benghazi",
+        "bbox": [
+          8,
+          29,
+          32,
+          43
+        ],
+        "groupes": [
+          {
+            "nom": "Albanie, accusée par Moscou",
+            "pays": [
+              "AL"
+            ]
+          },
+          {
+            "nom": "Libye, où étaient les navires russes",
+            "pays": [
+              "LY"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Benghazi",
+            "lat": 32.12,
+            "lon": 20.07
+          },
+          {
+            "nom": "Côte albanaise",
+            "lat": 41.32,
+            "lon": 19.45
+          }
+        ],
+        "fleches": [
+          {
+            "nom": "Trajet supposé des drones selon Moscou (non prouvé, schématique)",
+            "de": [
+              41.32,
+              19.45
+            ],
+            "vers": [
+              32.12,
+              20.07
+            ]
+          }
+        ],
+        "legende": "Environ 1 000 km séparent la côte albanaise de Benghazi : le trajet avancé par Moscou n'est pas démontré."
+      }
+    }
+  ],
+  "a_surveiller": [
+    {
+      "quand": "Mer. 9 déc.",
+      "evenement": "Le patron de Nvidia, Jensen Huang, invité devant la commission du renseignement de la Chambre américaine",
+      "enjeu": "Savoir qui, à Washington, savait que des puces partaient en Chine."
+    },
+    {
+      "quand": "Ven. 11 déc.",
+      "evenement": "Date limite de financement de l'État fédéral américain",
+      "enjeu": "Sans accord au Congrès, une paralysie budgétaire (« shutdown ») menace."
+    }
+  ]
+}
