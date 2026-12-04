@@ -1,6 +1,11 @@
 {
   "regles": [
     {
+      "id": "g-liaison",
+      "titre": "Les natures 5/6 : préposition et conjonction",
+      "debut": "2026-12-04"
+    },
+    {
       "id": "g-pronom-nature",
       "titre": "Les natures 4/6 : le pronom",
       "debut": "2026-12-03"
