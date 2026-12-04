@@ -1,0 +1,238 @@
+{
+ "id": "petrole",
+ "titre": "Le pétrole : l'or noir qui fait la géopolitique",
+ "temps_lecture": 5,
+ "accroche": "Ce matin, une mine a peut-être touché un pétrolier dans un détroit large d'une cinquantaine de kilomètres, et pourtant le prix du baril a baissé. Pourquoi un liquide noir vieux de millions d'années décide-t-il encore de guerres, d'alliances et du prix de ton plein à Mayotte ?",
+ "sections": [
+  {
+   "titre": "🛢️ Pourquoi le pétrole est partout",
+   "texte": "Le pétrole est un mélange d'hydrocarbures formé, en des millions d'années, à partir de restes d'organismes marins enfouis. On le raffine pour en tirer de l'essence, du gazole, du kérosène pour les avions, du fioul pour les navires, mais aussi des plastiques, des engrais ou des médicaments.\n\nSon atout est d'être dense en énergie, liquide et facile à transporter. C'est pour cela qu'il fait encore rouler presque tous les camions, voler tous les avions et naviguer presque tous les cargos. Selon le Statistical Review of World Energy publié par l'Energy Institute, le monde a consommé en 2025 environ 103 millions de barils par jour (un baril = 159 litres), un record, et les énergies fossiles (pétrole, gaz, charbon) assuraient encore 86 % de l'énergie consommée."
+  },
+  {
+   "titre": "🗺️ Qui en a, qui en manque",
+   "texte": "Le pétrole est très inégalement réparti. Les plus grandes réserves prouvées se trouvent au Venezuela (environ 303 milliards de barils), en Arabie saoudite (267), en Iran (209) et au Canada (164), selon les chiffres de 2023 repris par Al Jazeera. Les États-Unis, avec environ 55 milliards de barils, n'arrivent qu'au neuvième rang, mais ils sont aujourd'hui le premier producteur mondial grâce au pétrole de schiste, extrait en fracturant la roche.\n\nAvoir des réserves ne suffit pas : le Venezuela, premier en réserves, exporte peu, car son pétrole est très lourd et cher à extraire, sa compagnie nationale a été mal gérée et les sanctions américaines bloquent ses ventes. À l'inverse, les grands consommateurs manquent de pétrole chez eux : selon l'Energy Institute, l'Inde importe environ 86 % de ce qu'elle consomme, l'Europe 75 %, la Chine 73 %. Cette dépendance est au cœur de leur politique étrangère.",
+   "carte": {
+    "titre": "Les géants du pétrole",
+    "groupes": [
+     {
+      "nom": "Plus grandes réserves prouvées (Venezuela, Arabie saoudite, Iran, Canada)",
+      "pays": [
+       "VE",
+       "SA",
+       "IR",
+       "CA"
+      ]
+     },
+     {
+      "nom": "Premier producteur mondial (États-Unis)",
+      "pays": [
+       "US"
+      ]
+     },
+     {
+      "nom": "Grands importateurs (Chine, Inde)",
+      "pays": [
+       "CN",
+       "IN"
+      ]
+     }
+    ],
+    "legende": "Ceux qui ont le pétrole ne sont pas ceux qui en consomment le plus : l'Asie dépend massivement des importations venues du Golfe."
+   }
+  },
+  {
+   "titre": "🤝 L'OPEP, le club des producteurs",
+   "texte": "Le 14 septembre 1960, à Bagdad, cinq pays (Arabie saoudite, Irak, Iran, Koweït et Venezuela) fondent l'Organisation des pays exportateurs de pétrole, l'OPEP. Leur but : reprendre la main face aux grandes compagnies pétrolières occidentales qui fixaient alors les prix et contrôlaient la production. Aujourd'hui, l'OPEP compte douze membres et détient, selon l'Agence fédérale allemande pour l'éducation civique (bpb), environ 70 % des réserves prouvées pour 40 % de l'offre mondiale de brut.\n\nSon arme, c'est le robinet : en produisant moins, ses membres font monter les prix ; en produisant plus, ils les font baisser. Depuis 2016, l'OPEP s'est alliée à d'autres producteurs, dont la Russie, dans un groupe appelé « OPEP+ ». Mais le club est souvent divisé : chaque membre veut vendre davantage, comme l'Irak qui réclamait encore cette semaine des quotas plus élevés."
+  },
+  {
+   "titre": "⚓ Les détroits, talon d'Achille du monde",
+   "texte": "Le pétrole voyage surtout par la mer, et doit franchir quelques passages étroits. Le plus important est le détroit d'Ormuz, entre l'Iran et Oman. Selon l'Agence américaine d'information sur l'énergie (EIA), il a vu passer en 2024 environ 20 millions de barils par jour, soit un cinquième de la consommation mondiale, ainsi qu'un cinquième du gaz naturel liquéfié échangé dans le monde, surtout venu du Qatar. 84 % de ce pétrole partait vers l'Asie.\n\nLes oléoducs saoudiens et émiratis qui contournent le détroit ne pourraient absorber qu'environ 2,6 millions de barils par jour supplémentaires en cas de crise. C'est pourquoi l'Iran, en menaçant Ormuz de mines, tient une partie de l'économie mondiale en otage.",
+   "carte": {
+    "titre": "Ormuz, le robinet du Golfe",
+    "bbox": [
+     44,
+     20,
+     64,
+     31
+    ],
+    "groupes": [
+     {
+      "nom": "Iran, sur la rive nord du détroit",
+      "pays": [
+       "IR"
+      ]
+     },
+     {
+      "nom": "Exportateurs qui dépendent du détroit",
+      "pays": [
+       "SA",
+       "KW",
+       "IQ",
+       "QA",
+       "AE"
+      ]
+     },
+     {
+      "nom": "Oman, sur la rive sud",
+      "pays": [
+       "OM"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Détroit d'Ormuz",
+      "lat": 26.57,
+      "lon": 56.25
+     },
+     {
+      "nom": "Fujaïrah (oléoduc de contournement émirati)",
+      "lat": 25.12,
+      "lon": 56.33,
+      "cote": "droite"
+     }
+    ],
+    "fleches": [
+     {
+      "nom": "Route des pétroliers vers l'Asie (schématique)",
+      "de": [
+       27.5,
+       51.5
+      ],
+      "vers": [
+       24.5,
+       60.5
+      ]
+     }
+    ],
+    "legende": "Presque tout le pétrole du Golfe doit passer par ce goulet : un seul détroit pour un cinquième du pétrole consommé dans le monde."
+   }
+  },
+  {
+   "titre": "📍 Et nous, à Mayotte ?",
+   "texte": "La France ne produit presque pas de pétrole : elle l'importe, et le prix du baril se retrouve à la pompe, en métropole comme dans les outre-mer. À Mayotte, le lien est encore plus direct : l'essentiel de l'électricité de l'île est produit par des centrales qui brûlent du gazole importé par bateau. Une hausse durable du baril pèse donc sur le coût de l'électricité et des transports.\n\nC'est aussi pourquoi le briefing de ce matin est instructif : malgré les attaques dans le Golfe, le Brent a reculé à environ 93 dollars, parce que les États-Unis produisent à un niveau record. Comme on l'a vu dans la leçon sur la mondialisation, le monde est interdépendant : un pétrolier miné à Ormuz et un puits de schiste au Texas se répondent jusque dans l'océan Indien."
+  }
+ ],
+ "chiffres": [
+  {
+   "valeur": "≈ 103 millions de barils/jour",
+   "legende": "Consommation mondiale de pétrole (2025, Energy Institute)",
+   "sens": "Un record : malgré les énergies renouvelables, le monde n'a jamais autant brûlé de pétrole."
+  },
+  {
+   "valeur": "≈ 20 %",
+   "legende": "Part de la consommation mondiale de pétrole passée par Ormuz (2024, EIA)",
+   "sens": "Une crise dans ce seul détroit suffit à faire trembler l'économie mondiale."
+  },
+  {
+   "valeur": "≈ 70 %",
+   "legende": "Part des réserves prouvées détenues par les pays de l'OPEP (bpb)",
+   "sens": "Une poignée de pays garde un pouvoir durable sur le prix de l'énergie."
+  },
+  {
+   "valeur": "303 milliards de barils",
+   "legende": "Réserves prouvées du Venezuela, les premières du monde (2023, Al Jazeera)",
+   "sens": "Les réserves ne font pas la puissance : sans investissement ni stabilité, ce trésor reste sous terre."
+  }
+ ],
+ "racines": {
+  "origines": "Le pétrole devient stratégique au début du XXe siècle, quand les marines de guerre passent du charbon au fioul. Les puissances européennes se partagent alors les champs du Moyen-Orient, et les grandes compagnies occidentales dominent le marché jusqu'aux années 1970. Les nationalisations et la naissance de l'OPEP transfèrent ensuite le pouvoir aux pays producteurs.",
+  "dates_cles": [
+   {
+    "date": "1859",
+    "fait": "Premier puits de pétrole moderne en Pennsylvanie, aux États-Unis : le début de l'industrie pétrolière."
+   },
+   {
+    "date": "1908",
+    "fait": "Découverte de pétrole en Perse (l'Iran actuel), premier grand gisement du Moyen-Orient, exploité par une compagnie britannique."
+   },
+   {
+    "date": "1960",
+    "fait": "Création de l'OPEP à Bagdad par cinq pays producteurs qui veulent reprendre la main sur les prix."
+   },
+   {
+    "date": "1973",
+    "fait": "Premier choc pétrolier : les pays arabes réduisent leurs livraisons, le baril passe d'environ 3 à 12 dollars en un an et l'Occident entre en récession."
+   },
+   {
+    "date": "Années 2010",
+    "fait": "Boom du pétrole de schiste : les États-Unis redeviennent le premier producteur mondial."
+   },
+   {
+    "date": "2026",
+    "fait": "Guerre avec l'Iran : le détroit d'Ormuz est miné, mais la production américaine record amortit le choc."
+   }
+  ],
+  "precedent": "En 1973, l'embargo arabe avait quadruplé le prix du baril en quelques mois et provoqué une récession mondiale, car l'Occident n'avait pas d'alternative. Aujourd'hui, la production américaine et les oléoducs de contournement offrent une marge que le monde n'avait pas alors : c'est pourquoi le Brent peut baisser même quand un pétrolier saute à Ormuz."
+ },
+ "a_retenir": [
+  "Le pétrole reste la première source d'énergie du monde, et sa consommation bat encore des records.",
+  "Ceux qui ont les réserves (Golfe, Venezuela) ne sont pas ceux qui consomment le plus (Asie, Europe) : cette dépendance façonne la géopolitique.",
+  "Quelques détroits, à commencer par Ormuz, sont les points faibles de tout le système."
+ ],
+ "dans_l_actu": "Dans le briefing du 4 décembre, l'Iran affirme qu'un pétrolier escorté par les États-Unis a heurté une mine à la sortie d'Ormuz, mais le Brent recule de 2,5 % grâce à une production américaine record de 14,09 millions de barils par jour.",
+ "quiz": [
+  {
+   "question": "Quel pays possède les plus grandes réserves prouvées de pétrole ?",
+   "choix": [
+    "L'Arabie saoudite",
+    "Le Venezuela",
+    "Les États-Unis"
+   ],
+   "reponse": 1,
+   "explication": "Le Venezuela possède environ 303 milliards de barils, devant l'Arabie saoudite, mais il en exporte peu : pétrole lourd, mauvaise gestion et sanctions."
+  },
+  {
+   "question": "Quelle part de la consommation mondiale de pétrole passait par le détroit d'Ormuz en 2024 ?",
+   "choix": [
+    "Environ 5 %",
+    "Environ 20 %",
+    "Environ 50 %"
+   ],
+   "reponse": 1,
+   "explication": "Selon l'EIA, environ 20 millions de barils par jour, soit un cinquième de la consommation mondiale."
+  },
+  {
+   "question": "Comment l'OPEP agit-elle sur les prix ?",
+   "choix": [
+    "En fixant par la loi le prix à la pompe dans chaque pays",
+    "En augmentant ou en réduisant la production de ses membres",
+    "En achetant du pétrole aux États-Unis"
+   ],
+   "reponse": 1,
+   "explication": "Produire moins fait monter les prix, produire plus les fait baisser : c'est le « robinet » de l'OPEP."
+  },
+  {
+   "question": "Pourquoi le prix du baril a-t-il baissé le 3 décembre malgré une mine à Ormuz ?",
+   "choix": [
+    "Parce que l'Iran a rouvert le détroit",
+    "Parce que la production américaine a atteint un record",
+    "Parce que la Chine a cessé d'importer du pétrole"
+   ],
+   "reponse": 1,
+   "explication": "Une offre américaine record et des stocks en hausse ont pesé plus lourd que le risque géopolitique."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "EIA (Agence américaine d'information sur l'énergie)",
+   "titre": "Malgré le conflit régional, le détroit d'Ormuz reste un point de passage pétrolier critique (2025)",
+   "url": "https://eia.gov/todayinenergy/detail.php?id=65504"
+  },
+  {
+   "nom": "Energy Institute (via DieselNet)",
+   "titre": "L'Energy Institute publie l'édition 2026 du Statistical Review of World Energy",
+   "url": "https://dieselnet.com/news/2026/07energyreview.php"
+  },
+  {
+   "nom": "bpb (Agence fédérale allemande pour l'éducation civique)",
+   "titre": "Il y a 55 ans : la fondation de l'OPEP",
+   "url": "https://www.bpb.de/politik/hintergrund-aktuell/211990/1960-gruendung-der-opec"
+  },
+  {
+   "nom": "Al Jazeera",
+   "titre": "Le Venezuela a le plus de pétrole au monde : pourquoi n'en tire-t-il pas plus de ses exportations ?",
+   "url": "https://www.aljazeera.com/news/2025/9/4/venezuela-has-the-worlds-most-oil-why-doesnt-it-earn-more-from-exports"
+  }
+ ]
+}
