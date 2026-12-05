@@ -1,0 +1,292 @@
+{
+ "id": "gaz",
+ "titre": "Le gaz : gazoducs, GNL et dépendances",
+ "temps_lecture": 5,
+ "accroche": "L'un des plus gros investissements privés jamais lancés en Afrique est en chantier à un peu plus de 500 km de Mayotte. Il ne produit ni pétrole ni minerai, mais du gaz, refroidi à −162 °C pour traverser les océans. Pourquoi le gaz est-il devenu une arme, et pourquoi tout le monde se l'arrache ?",
+ "sections": [
+  {
+   "titre": "🔥 Le gaz, une énergie qui voyage mal",
+   "texte": "Le gaz naturel sert à trois grandes choses : produire de l'électricité dans des centrales, chauffer les logements, et alimenter l'industrie (engrais, chimie, acier, verre). Il émet moins de CO₂ que le charbon ou le pétrole quand on le brûle, ce qui en a fait l'énergie « de transition » préférée de nombreux pays.\n\nSon grand défaut : il est gazeux, donc encombrant. Contrairement au pétrole, qu'on met dans n'importe quel navire, le gaz ne voyage que de deux façons. Soit par gazoduc, un tuyau qui relie directement le producteur au client, sur des milliers de kilomètres. Soit sous forme de GNL (gaz naturel liquéfié) : on le refroidit à −162 °C, il devient liquide et occupe environ 600 fois moins de place, puis des méthaniers spécialisés le transportent vers des terminaux qui le regazéifient.\n\nCette différence technique a une conséquence géopolitique majeure : un gazoduc crée une dépendance mutuelle et durable entre deux pays, alors que le GNL se vend au plus offrant, partout dans le monde."
+  },
+  {
+   "titre": "🗺️ Qui a le gaz, qui l'achète",
+   "texte": "Les plus grandes réserves de gaz se trouvent en Russie, en Iran et au Qatar. L'Iran et le Qatar partagent même le plus grand gisement du monde, sous le golfe Persique (appelé South Pars côté iranien et North Dome côté qatari).\n\nMais avoir du gaz ne suffit pas : il faut pouvoir l'exporter. En 2025, selon l'agence américaine EIA, le commerce mondial de GNL a atteint un record, porté par les États-Unis, devenus le premier exportateur avec 26 % des volumes mondiaux grâce au gaz de schiste. Avec le Qatar et l'Australie, ils assurent près des deux tiers des exportations de GNL.\n\nDu côté des acheteurs, l'Asie (Chine, Japon, Corée du Sud, Inde) absorbe la majorité du GNL. L'Europe, elle, a augmenté ses achats de 29 % en 2025, car elle cherche à remplacer le gaz russe.",
+   "carte": {
+    "titre": "Les géants du gaz",
+    "groupes": [
+     {
+      "nom": "Plus grandes réserves (Russie, Iran, Qatar)",
+      "pays": [
+       "RU",
+       "IR",
+       "QA"
+      ]
+     },
+     {
+      "nom": "Grands exportateurs de GNL (États-Unis, Australie)",
+      "pays": [
+       "US",
+       "AU"
+      ]
+     },
+     {
+      "nom": "Grands acheteurs de GNL en Asie (Chine, Japon, Corée du Sud)",
+      "pays": [
+       "CN",
+       "JP",
+       "KR"
+      ]
+     }
+    ],
+    "legende": "Les détenteurs des plus grandes réserves ne sont pas forcément les premiers exportateurs : les États-Unis et l'Australie dominent le GNL grâce à leurs usines de liquéfaction."
+   }
+  },
+  {
+   "titre": "⛓️ L'Europe et le piège du gazoduc russe",
+   "texte": "Pendant des décennies, l'Europe a acheté son gaz à la Soviétique, puis à la Russie, par de grands gazoducs traversant l'Ukraine, la Biélorussie ou la mer Baltique (Nord Stream). Le gaz était bon marché, et l'Allemagne pensait que le commerce rendrait la guerre impossible. En 2021, plus de 40 % du gaz importé par l'Union européenne venait de Russie.\n\nEn 2022, après l'invasion de l'Ukraine, Moscou a réduit ses livraisons pour faire pression, et les prix ont explosé. En septembre 2022, les gazoducs Nord Stream ont été sabotés au fond de la Baltique. L'Europe a dû acheter en urgence du GNL américain et qatari, plus cher, et construire des terminaux en quelques mois.\n\nLe sevrage n'est pas terminé : en 2025, le gaz russe représentait encore environ 13 % des importations européennes, notamment sous forme de GNL. En janvier 2026, les Vingt-Sept ont adopté une interdiction progressive : plus de GNL russe début 2027, plus de gaz russe par gazoduc à l'automne 2027.",
+   "carte": {
+    "titre": "Les routes du gaz vers l'Europe",
+    "bbox": [
+     -12,
+     34,
+     60,
+     66
+    ],
+    "groupes": [
+     {
+      "nom": "Russie, ancien premier fournisseur",
+      "pays": [
+       "RU"
+      ]
+     },
+     {
+      "nom": "Norvège, premier fournisseur par gazoduc aujourd'hui",
+      "pays": [
+       "NO"
+      ]
+     },
+     {
+      "nom": "Ukraine, ancien pays de transit",
+      "pays": [
+       "UA"
+      ]
+     },
+     {
+      "nom": "Qatar, exportateur de GNL par Ormuz",
+      "pays": [
+       "QA"
+      ]
+     }
+    ],
+    "fleches": [
+     {
+      "nom": "Nord Stream (saboté en 2022, schématique)",
+      "de": [
+       59.9,
+       28.5
+      ],
+      "vers": [
+       54.1,
+       13.6
+      ]
+     },
+     {
+      "nom": "Transit par l'Ukraine (arrêté début 2025, schématique)",
+      "de": [
+       50.4,
+       36.2
+      ],
+      "vers": [
+       48.6,
+       22.3
+      ]
+     }
+    ],
+    "legende": "Les gazoducs russes passaient par la Baltique et l'Ukraine. Leur fermeture a poussé l'Europe vers la Norvège et le GNL venu par la mer."
+   }
+  },
+  {
+   "titre": "⚓ Ormuz et le Qatar : quand le GNL se bloque aussi",
+   "texte": "Le GNL a une faiblesse : ses routes maritimes passent par des détroits. Le Qatar, l'un des trois premiers exportateurs mondiaux, expédie tout son gaz par le détroit d'Ormuz. Selon l'EIA, la fermeture du détroit à partir du 28 février 2026, liée à la guerre avec l'Iran, a coupé environ 20 % de l'offre mondiale de GNL.\n\nRésultat : l'Europe et l'Asie se disputent les cargaisons restantes, et les pays qui produisent loin du Golfe, États-Unis, Australie, demain le Mozambique, deviennent encore plus précieux. Le gaz illustre une règle déjà vue avec le pétrole : la sécurité énergétique dépend autant des routes que des réserves."
+  },
+  {
+   "titre": "📍 Et nous, à Mayotte ?",
+   "texte": "Le gaz du Mozambique se trouve tout près de chez nous. Au large de la province de Cabo Delgado, dans le bassin de la Rovuma, des gisements géants ont été découverts au début des années 2010. Le projet Mozambique LNG, piloté par le groupe français TotalEnergies et estimé à 20 milliards de dollars, doit construire une usine de liquéfaction sur la péninsule d'Afungi, à un peu plus de 500 km de Mayotte.\n\nMais Cabo Delgado est en proie à une insurrection djihadiste depuis 2017. En 2021, une attaque contre la ville voisine de Palma a contraint TotalEnergies à suspendre le chantier (« force majeure »). Avec l'appui de soldats rwandais, les travaux ont repris en janvier 2026 ; le premier GNL est attendu en 2029.\n\nPour Mayotte, l'enjeu est double : la stabilité d'un voisin proche, dont l'insécurité pousse des réfugiés sur les routes de la région, et une présence française renforcée dans le canal du Mozambique, où passent aussi les méthaniers.",
+   "carte": {
+    "titre": "Le gaz du Mozambique, voisin de Mayotte",
+    "bbox": [
+     32,
+     -20,
+     52,
+     -6
+    ],
+    "groupes": [
+     {
+      "nom": "Mozambique, futur exportateur de GNL",
+      "pays": [
+       "MZ"
+      ]
+     },
+     {
+      "nom": "Tanzanie, voisine du bassin de la Rovuma",
+      "pays": [
+       "TZ"
+      ]
+     },
+     {
+      "nom": "Madagascar",
+      "pays": [
+       "MG"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Afungi (Mozambique LNG)",
+      "lat": -10.83,
+      "lon": 40.5,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Mayotte",
+      "lat": -12.78,
+      "lon": 45.23
+     },
+     {
+      "nom": "Moroni (Comores)",
+      "lat": -11.7,
+      "lon": 43.26
+     }
+    ],
+    "legende": "Le chantier d'Afungi, au nord du Mozambique, est à un peu plus de 500 km à l'ouest de Mayotte, de l'autre côté du canal du Mozambique."
+   }
+  }
+ ],
+ "chiffres": [
+  {
+   "valeur": "26 %",
+   "legende": "Part des États-Unis dans les exportations mondiales de GNL (2025, EIA)",
+   "sens": "Le gaz de schiste a fait des États-Unis le premier fournisseur, et un levier d'influence sur l'Europe et l'Asie."
+  },
+  {
+   "valeur": "≈ 13 %",
+   "legende": "Part du gaz russe dans les importations de l'UE (2025, Conseil de l'UE)",
+   "sens": "Contre plus de 40 % avant la guerre : l'Europe a presque fini son sevrage, à un prix élevé."
+  },
+  {
+   "valeur": "≈ 20 %",
+   "legende": "Part de l'offre mondiale de GNL coupée par la fermeture d'Ormuz (2026, EIA)",
+   "sens": "Un seul détroit peut priver le monde d'un cinquième de son gaz liquéfié."
+  },
+  {
+   "valeur": "20 milliards $",
+   "legende": "Coût estimé du projet Mozambique LNG (Offshore Technology)",
+   "sens": "L'un des plus gros investissements privés d'Afrique, à quelques centaines de kilomètres de Mayotte."
+  }
+ ],
+ "racines": {
+  "origines": "Le gaz a longtemps été un sous-produit gênant du pétrole, qu'on brûlait en torchère. Il devient une ressource clé après les chocs pétroliers des années 1970, quand l'Europe cherche à diversifier ses sources. L'URSS construit alors de grands gazoducs vers l'Ouest, malgré la guerre froide. Depuis les années 2000, la révolution du gaz de schiste aux États-Unis et l'essor du GNL ont transformé un marché régional en marché mondial.",
+  "dates_cles": [
+   {
+    "date": "1964",
+    "fait": "Premières livraisons commerciales de GNL, de l'Algérie vers le Royaume-Uni."
+   },
+   {
+    "date": "1973",
+    "fait": "Le gaz soviétique commence à arriver en Allemagne de l'Ouest."
+   },
+   {
+    "date": "2011",
+    "fait": "Mise en service du gazoduc Nord Stream sous la Baltique."
+   },
+   {
+    "date": "2022",
+    "fait": "Invasion de l'Ukraine, flambée des prix et sabotage de Nord Stream."
+   },
+   {
+    "date": "Janvier 2026",
+    "fait": "L'UE adopte l'interdiction progressive du gaz russe d'ici fin 2027."
+   },
+   {
+    "date": "Février 2026",
+    "fait": "La fermeture d'Ormuz coupe environ 20 % du GNL mondial."
+   }
+  ],
+  "precedent": "En janvier 2006 puis en janvier 2009, la Russie avait coupé le gaz à l'Ukraine en plein hiver, privant aussi plusieurs pays européens. L'Europe avait alors parlé de diversification, sans vraiment agir. La différence aujourd'hui : la rupture est assumée et inscrite dans la loi européenne."
+ },
+ "a_retenir": [
+  "Le gaz voyage par gazoduc (dépendance durable entre deux pays) ou en GNL (marché mondial, mais vulnérable aux détroits).",
+  "L'Europe est passée en quelques années du gaz russe au GNL américain et qatari, et interdira le gaz russe fin 2027.",
+  "Le Mozambique, voisin de Mayotte, pourrait devenir un grand exportateur à partir de 2029, si l'insurrection de Cabo Delgado reste contenue."
+ ],
+ "dans_l_actu": "Dans le briefing du 3 décembre, Bruxelles assouplissait ses règles de stockage de gaz tandis que l'Europe achetait encore du GNL russe. Et le 5 décembre, l'Iran affirme que trois pétroliers ont sauté sur des mines à Ormuz : le même détroit par lequel passe tout le gaz qatari.",
+ "quiz": [
+  {
+   "question": "Pourquoi liquéfie-t-on le gaz pour le transporter par bateau ?",
+   "choix": [
+    "Pour qu'il prenne environ 600 fois moins de place",
+    "Pour qu'il devienne moins polluant",
+    "Pour pouvoir le mélanger au pétrole"
+   ],
+   "reponse": 0,
+   "explication": "Refroidi à −162 °C, le gaz devient liquide et occupe environ 600 fois moins de volume : c'est ce qui rend le transport maritime rentable."
+  },
+  {
+   "question": "Quel pays est devenu le premier exportateur mondial de GNL ?",
+   "choix": [
+    "La Russie",
+    "Le Qatar",
+    "Les États-Unis"
+   ],
+   "reponse": 2,
+   "explication": "Grâce au gaz de schiste, les États-Unis assuraient 26 % des exportations mondiales de GNL en 2025."
+  },
+  {
+   "question": "Quand l'UE interdira-t-elle complètement le gaz russe par gazoduc ?",
+   "choix": [
+    "Fin 2025",
+    "À l'automne 2027",
+    "En 2035"
+   ],
+   "reponse": 1,
+   "explication": "Le règlement adopté en janvier 2026 prévoit la fin du GNL russe début 2027 et celle du gaz par gazoduc à l'automne 2027."
+  },
+  {
+   "question": "Pourquoi le chantier de Mozambique LNG a-t-il été suspendu en 2021 ?",
+   "choix": [
+    "Une chute des prix du gaz",
+    "Une attaque djihadiste à Palma, dans la province de Cabo Delgado",
+    "Un cyclone"
+   ],
+   "reponse": 1,
+   "explication": "L'insurrection djihadiste de Cabo Delgado a frappé la ville de Palma en 2021 ; TotalEnergies a déclaré la « force majeure » et n'a repris les travaux qu'en 2026."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "EIA (Agence américaine d'information sur l'énergie)",
+   "titre": "Le commerce mondial de GNL atteint un record en 2025, porté par la hausse des exportations américaines",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=67864"
+  },
+  {
+   "nom": "Service européen pour l'action extérieure (Conseil de l'UE)",
+   "titre": "Importations de gaz russe : le Conseil donne son feu vert final à une interdiction progressive",
+   "url": "https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en"
+  },
+  {
+   "nom": "World Oil",
+   "titre": "Mozambique LNG relance ses activités à terre et en mer après la levée de la force majeure",
+   "url": "https://worldoil.com/news/2026/1/29/mozambique-lng-restarts-onshore-offshore-activities-after-force-majeure-lift"
+  },
+  {
+   "nom": "Offshore Technology",
+   "titre": "TotalEnergies et le Mozambique relancent le projet Mozambique LNG à 20 milliards de dollars",
+   "url": "https://www.offshore-technology.com/news/totalenergies-and-mozambique-resume-activities-at-20bn-mozambique-lng-project/"
+  },
+  {
+   "nom": "Al Jazeera",
+   "titre": "Infographie : quelle part du gaz de votre pays vient de Russie ? (2022)",
+   "url": "https://www.aljazeera.com/news/2022/3/17/infographic-how-much-of-your-countrys-gas-comes-from-russia-interactive"
+  }
+ ]
+}
