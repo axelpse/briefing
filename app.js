@@ -385,6 +385,7 @@ async function viewParcours() {
   const p = prog();
   const suivante = parcours.modules.flatMap((m) => m.lecons).find((l) => ok.has(l.id) && !p.lues[l.id]);
   const rev = dues("geo:").length;
+  const flash = flashTuile("#/apprendre/flash", statsFlash(await paquetGeo()));
   let k = 0;
   app.innerHTML = `
     <a class="back" href="#/">← Accueil</a>
@@ -394,6 +395,7 @@ async function viewParcours() {
         ? `<a class="revcard" href="#/apprendre/revision"><span>🔁</span><div><b>${rev} question${rev > 1 ? "s" : ""} à réviser</b><small>Le bon moment pour ancrer ce que tu as appris · +5 points par bonne réponse</small></div><span>›</span></a>`
         : ""
     }
+    ${flash}
     ${parcours.modules
       .map((m) => {
         const lues = m.lecons.filter((l) => p.lues[l.id]).length;
@@ -1354,6 +1356,7 @@ async function viewMod(M) {
   const [actuelle, ...anciennes] = idx.regles;
   const et = modEtat(M);
   const rev = dues(M.id + ":").length;
+  const flash = idx.regles.length ? flashTuile(`#/${M.id}/flash`, statsFlash(await paquetMod(M))) : "";
   let bloc = "";
   if (actuelle) {
     const r = await getJSON(`${M.dir}/${actuelle.id}.json`);
@@ -1380,6 +1383,7 @@ async function viewMod(M) {
     <h1>${M.titre}</h1>
     <p class="meta">${M.intro}</p>
     ${rev ? `<a class="revcard" href="#/${M.id}/revision"><span>🔁</span><div><b>${rev} question${rev > 1 ? "s" : ""} à réviser</b><small>Les ${M.unite}s déjà vues reviennent au bon moment</small></div><span>›</span></a>` : ""}
+    ${flash}
     ${chemin.includes("<!--en-cours-->") ? chemin.replace("<!--en-cours-->", `<div class="encours">${bloc}</div>`) : `${chemin}${bloc || `<p class="empty">La première ${M.unite} arrive bientôt.</p>`}`}
     ${
       !chemin && anciennes.length
@@ -1413,6 +1417,7 @@ async function viewRegleMod(M, id) {
         : ""
     }
     ${prochaine ? `<a class="done" href="#/${M.id}/exercice/${r.id}/${prochaine.jour}">S'exercer : série ${prochaine.jour}</a>` : `<a class="done" href="#/${M.id}/entrainement/${r.id}">🎯 Entraînement libre</a>`}
+    <a class="done ghost" href="#/${M.id}/flash/${r.id}">🃏 Flash cards de cette ${M.unite}</a>
     <details class="srcs"><summary>📚 Pour aller plus loin</summary><ul>${(r.sources || [])
       .map((s) => `<li><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.nom)}${s.titre ? " : " + esc(s.titre) : ""}</a></li>`)
       .join("")}</ul></details>
@@ -1472,7 +1477,199 @@ async function routeMod(parts) {
   if (parts[1] === "exercice") return exerciceMod(M, parts[2], parts[3]);
   if (parts[1] === "entrainement") return entrainementMod(M, parts[2]);
   if (parts[1] === "revision") return revisionMod(M);
+  if (parts[1] === "flash") return flashMod(M, parts[2]);
   return viewMod(M);
+}
+
+/* ---------- Flash cards : recto / verso, « je savais » ou « à revoir » ---------- */
+// Les cartes sont tirées du contenu existant (exercices, exemples, quiz, chiffres) : chaque nouvelle fiche publiée en ajoute.
+// La progression passe par la même répétition espacée que les révisions, sous le préfixe « flash: ».
+
+const FLASH_N = 12;
+
+function cartesMod(M, r) {
+  const cartes = [];
+  poolMod(r).forEach(({ it, j, i }) => {
+    const bonne = it.choix[it.reponse];
+    const aTrou = /_{3,}/.test(it.phrase);
+    cartes.push({
+      id: `flash:${M.id}:${r.id}:${j}:${i}`,
+      theme: r.titre,
+      recto: `${it.consigne ? `<p class="consigne">${esc(it.consigne)}</p>` : aTrou ? `<p class="consigne">Complète la phrase</p>` : ""}<p class="fc-q">${trou(it.phrase)}</p>`,
+      verso: `${aTrou ? `<p class="fc-q">${esc(it.phrase).replace(/_{3,}/g, `<b class="fc-rep">${esc(bonne)}</b>`)}</p>` : `<p class="fc-big">${esc(bonne)}</p>`}${it.explication ? `<p class="fc-expl">${esc(it.explication)}</p>` : ""}`,
+    });
+  });
+  (r.exemples || []).forEach((e, k) => {
+    if (!e.pourquoi) return;
+    cartes.push({
+      id: `flash:${M.id}:${r.id}:ex:${k}`,
+      theme: r.titre,
+      recto: `<p class="consigne">Explique cet exemple</p><p class="fc-q">${esc(e.bon)}</p>`,
+      verso: `<p class="fc-q">${esc(e.bon)}</p><p class="fc-expl">${esc(e.pourquoi)}</p>`,
+    });
+  });
+  return cartes;
+}
+
+function cartesGeo(l) {
+  const cartes = [];
+  (l.quiz || []).forEach((q, k) =>
+    cartes.push({
+      id: `flash:geo:${l.id}:q:${k}`,
+      theme: l.titre,
+      recto: `<p class="fc-q">${esc(q.question)}</p>`,
+      verso: `<p class="fc-big">${esc(q.choix[q.reponse])}</p>${q.explication ? `<p class="fc-expl">${esc(q.explication)}</p>` : ""}`,
+    })
+  );
+  (l.chiffres || []).forEach((c, k) =>
+    cartes.push({
+      id: `flash:geo:${l.id}:c:${k}`,
+      theme: l.titre,
+      recto: `<p class="consigne">À quoi correspond ce chiffre ?</p><p class="fc-big">${esc(c.valeur)}</p>`,
+      verso: `<p class="fc-big">${esc(c.valeur)}</p><p class="fc-q">${esc(c.legende)}</p>${c.sens ? `<p class="fc-expl">${esc(c.sens)}</p>` : ""}`,
+    })
+  );
+  return cartes;
+}
+
+async function paquetMod(M, id) {
+  const ids = id ? [id] : (await getJSON(`${M.dir}/index.json`)).regles.map((a) => a.id);
+  const fiches = await Promise.all(ids.map((x) => getJSON(`${M.dir}/${x}.json`).catch(() => null)));
+  return fiches.filter(Boolean).flatMap((r) => cartesMod(M, r));
+}
+
+async function paquetGeo() {
+  const dispo = await getJSON("apprendre/lecons/index.json");
+  const p = prog();
+  // Seulement les leçons déjà ouvertes : pas de cartes sur ce qu'on n'a pas encore appris.
+  const ids = dispo.lecons.filter((x) => p.lues[x]);
+  const lecons = await Promise.all(ids.map((x) => getJSON(`apprendre/lecons/${x}.json`).catch(() => null)));
+  return lecons.filter(Boolean).flatMap(cartesGeo);
+}
+
+// Le tirage : d'abord les cartes dues, puis les nouvelles, puis celles qu'on reverra bientôt.
+function tirerCartes(cartes, n = FLASH_N) {
+  const s = srs(), t = today();
+  const dues = shuffle(cartes.filter((c) => s[c.id] && s[c.id].due <= t));
+  const neuves = shuffle(cartes.filter((c) => !s[c.id]));
+  const autres = cartes.filter((c) => s[c.id] && s[c.id].due > t).sort((a, b) => (s[a.id].due < s[b.id].due ? -1 : 1));
+  return [...dues, ...neuves, ...autres].slice(0, n);
+}
+
+function statsFlash(cartes) {
+  const s = srs(), t = today();
+  return {
+    total: cartes.length,
+    dues: cartes.filter((c) => s[c.id] && s[c.id].due <= t).length,
+    neuves: cartes.filter((c) => !s[c.id]).length,
+    sues: cartes.filter((c) => s[c.id] && s[c.id].box >= 3).length,
+  };
+}
+
+function flashTuile(href, st) {
+  if (!st.total) return "";
+  const pl = (n, mot) => `${n} ${mot}${n > 1 ? "s" : ""}`;
+  const detail =
+    st.neuves === st.total
+      ? `${pl(st.total, "carte")} à découvrir`
+      : `${st.dues ? `<b>${st.dues} à revoir aujourd'hui</b> · ` : ""}${st.neuves ? `${pl(st.neuves, "nouvelle")} · ` : ""}${pl(st.sues, "carte")} bien ancrée${st.sues > 1 ? "s" : ""} sur ${st.total}`;
+  return `<a class="revcard flashcard-tile" href="${href}"><span>🃏</span><div><b>Flash cards</b><small>${detail}</small></div><span>›</span></a>`;
+}
+
+// Clavier : espace pour retourner, ← à revoir, → je savais (un seul écouteur pour toute l'app).
+let flashClavier = null;
+document.addEventListener("keydown", (e) => {
+  if (flashClavier && /\/flash/.test(location.hash) && !e.target.closest?.("input, textarea")) flashClavier(e);
+});
+
+function lancerFlash(titre, cartes, retour) {
+  if (!cartes.length) {
+    app.innerHTML = `<a class="back" href="${retour}">← Retour</a><h1>Pas encore de cartes</h1><p>Les flash cards apparaissent dès qu'une première fiche ou leçon est disponible.</p>`;
+    return;
+  }
+  const file = tirerCartes(cartes);
+  const total = file.length;
+  const resultat = {}; // id -> true (su du premier coup) / false (à revoir)
+  let i = 0;
+  const etape = () => {
+    if (i >= file.length) return fin();
+    const c = file[i];
+    const faites = Object.keys(resultat).length;
+    app.innerHTML = `
+      <a class="back" href="${retour}">← Arrêter</a>
+      <p class="dateline">${esc(titre)} · ${Math.min(faites + 1, total)}/${total}${i >= total ? " · 🔁 Deuxième passage" : ""}</p>
+      <div class="progress"><div style="width:${(100 * faites) / total}%"></div></div>
+      <div class="flip" tabindex="0" role="button" aria-label="Retourner la carte">
+        <div class="flip-in">
+          <div class="face recto"><p class="meta">${esc(c.theme)}</p>${c.recto}<p class="fc-hint">Touche la carte pour la retourner</p></div>
+          <div class="face verso"><p class="meta">${esc(c.theme)}</p>${c.verso}</div>
+        </div>
+      </div>
+      <div class="fc-btns" hidden>
+        <button class="done ghost" id="arevoir">😕 À revoir</button>
+        <button class="done" id="savais">✅ Je savais</button>
+      </div>`;
+    const flip = app.querySelector(".flip"), btns = app.querySelector(".fc-btns");
+    const retourner = () => {
+      flip.classList.toggle("vue");
+      btns.hidden = false;
+      ajuster();
+    };
+    // La carte prend la hauteur de sa face la plus longue.
+    const ajuster = () => {
+      const h = Math.max(...[...flip.querySelectorAll(".face")].map((f) => f.scrollHeight));
+      flip.style.height = h + "px";
+    };
+    ajuster();
+    flip.addEventListener("click", retourner);
+    const noterCarte = (su) => {
+      const premiere = !(c.id in resultat);
+      if (premiere) {
+        resultat[c.id] = su;
+        noter(c.id, su);
+      }
+      // Une carte ratée revient en fin de paquet, jusqu'à ce qu'elle soit sue.
+      if (!su) file.push(c);
+      i++;
+      etape();
+    };
+    document.getElementById("arevoir").onclick = () => noterCarte(false);
+    document.getElementById("savais").onclick = () => noterCarte(true);
+    flashClavier = (e) => {
+      if (e.key === " " || e.key === "Enter") { e.preventDefault(); retourner(); }
+      else if (!btns.hidden && e.key === "ArrowLeft") noterCarte(false);
+      else if (!btns.hidden && e.key === "ArrowRight") noterCarte(true);
+    };
+    window.scrollTo(0, 0);
+  };
+  const fin = () => {
+    flashClavier = null;
+    const sues = Object.values(resultat).filter(Boolean).length;
+    const arevoir = total - sues;
+    app.innerHTML = `
+      <a class="back" href="${retour}">← Retour</a>
+      <h1>Paquet terminé</h1>
+      <p class="bigscore">${sues} / ${total}</p>
+      <p class="meta">${sues === total ? "Tout juste du premier coup ! " : `${arevoir} carte${arevoir > 1 ? "s" : ""} à revoir : elle${arevoir > 1 ? "s" : ""} reviendr${arevoir > 1 ? "ont" : "a"} demain. `}Les cartes sues reviennent de plus en plus espacées : c'est ce qui ancre la mémoire.</p>
+      ${sues ? `<p class="meta"><b>+${sues * 3} points</b></p>` : ""}
+      <a class="done" href="${location.hash}" id="encore">🃏 Un autre paquet</a>
+      <a class="done ghost" href="${retour}">Continuer</a>`;
+    document.getElementById("encore").onclick = (e) => { e.preventDefault(); route(); };
+    if (sues) gagner(sues * 3, "flash cards");
+    confettis();
+  };
+  etape();
+}
+
+async function flashMod(M, id) {
+  const cartes = await paquetMod(M, id);
+  let titre = `Flash cards · ${M.titre}`;
+  if (id && cartes[0]) titre = `Flash cards · ${cartes[0].theme}`;
+  lancerFlash(titre, cartes, id ? `#/${M.id}/regle/${id}` : `#/${M.id}`);
+}
+
+async function flashGeo() {
+  lancerFlash("Flash cards · Géopolitique", await paquetGeo(), "#/apprendre");
 }
 
 /* ---------- Météo (Open-Meteo, gratuit et sans clé) ---------- */
@@ -1871,6 +2068,7 @@ async function route() {
     if (parts[0] === "pays" && parts[1]) return await viewFichePays(parts[1]);
     if (parts[0] === "pays") return await viewPaysSemaine();
     if (parts[0] === "apprendre" && parts[1] === "revision") return await serieGeo();
+    if (parts[0] === "apprendre" && parts[1] === "flash") return await flashGeo();
     if (parts[0] === "briefing" && parts[2]) return await viewFiche(parts[1], parts[2]);
     if (parts[0] === "briefing") return await viewDay(parts[1]);
     if (parts[0] === "apprendre" && parts[1]) return await viewLecon(parts[1]);

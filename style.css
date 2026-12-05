@@ -478,3 +478,22 @@ details.rd summary b { flex: 1; font-size: 15px; font-weight: 600; }
 .u-ortho .unithead { background: #8a5cc2; }
 .encours { margin: 4px 0 18px; padding: 12px; border-radius: var(--radius); background: var(--soft); }
 .encours .section-title { margin-top: 12px; }
+
+/* Flash cards */
+.flashcard-tile { background: linear-gradient(135deg, #5b7fd6, #7a4fc4); }
+.flip { perspective: 1200px; margin: 14px 0; min-height: 230px; cursor: pointer; outline: none; transition: height .2s; }
+.flip-in { position: relative; width: 100%; height: 100%; min-height: inherit; transition: transform .45s; transform-style: preserve-3d; }
+.flip.vue .flip-in { transform: rotateY(180deg); }
+.flip .face { position: absolute; inset: 0; min-height: 230px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 4px; text-align: center; padding: 22px 18px; border-radius: var(--radius); background: var(--card); border: 1px solid var(--line); box-shadow: 0 6px 18px rgba(0, 0, 0, .08); backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.flip .verso { transform: rotateY(180deg); border-color: color-mix(in srgb, #7a4fc4 45%, var(--line)); }
+.flip:focus-visible .face { outline: 2px solid #7a4fc4; }
+.face .meta { margin: 0 0 6px; font-size: 12.5px; }
+.fc-q { font-size: 18px; line-height: 1.45; margin: 6px 0; }
+.fc-big { font-size: 24px; font-weight: 700; margin: 6px 0; color: #7a4fc4; }
+.fc-rep { color: #2e7d4f; text-decoration: underline; text-underline-offset: 3px; }
+.fc-expl { font-size: 14.5px; color: var(--muted); line-height: 1.45; margin: 8px 0 0; }
+.fc-hint { font-size: 12.5px; color: var(--muted); margin-top: 14px; }
+.fc-btns { display: flex; gap: 10px; }
+.fc-btns .done { flex: 1; margin: 0; }
+.fc-btns[hidden] { display: none; }
+@media (prefers-color-scheme: dark) { .fc-big { color: #b49cf0; } .fc-rep { color: #79c99a; } .flashcard-tile { background: linear-gradient(135deg, #4a68b3, #6542a6); } }
