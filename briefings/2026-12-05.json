@@ -1,0 +1,1027 @@
+{
+ "date": "2026-12-05",
+ "titre_du_jour": "Explosion mortelle au cœur du nucléaire russe, Moscou brandit un faux appel Macron-Burnham, la Papouasie s'embrase",
+ "temps_lecture": 3,
+ "essentiel": [
+  {
+   "id": "sarov-explosion",
+   "titre": "Russie : cinq morts au centre qui conçoit les armes nucléaires russes",
+   "faits": "Mercredi soir, un incendie a tué cinq employés du centre nucléaire de Sarov (VNIIEF), qui dépend de Rosatom. Le site touché produit des éléments non nucléaires ; la radioactivité est restée normale, selon les autorités russes.",
+   "pourquoi": "Sarov est le berceau de la bombe atomique soviétique : un accident là-bas inquiète, même sans fuite radioactive.",
+   "non_confirme": "La cause reste floue : selon France Info, Rosatom parle d'une explosion dans un atelier de munitions ; des médias russes cités par CBS évoquent une détonation accidentelle de poudre. La CBC indique que l'AIEA a demandé des informations à Moscou. Aucune source ne relie l'incident à une attaque ukrainienne.",
+   "regards": [
+    {
+     "media": "Al Jazeera (Qatar)",
+     "angle": "reprend surtout le message rassurant du centre : aucun danger pour la population ni pour l'environnement."
+    },
+    {
+     "media": "Radio Free Europe (États-Unis)",
+     "angle": "rappelle que le centre fabrique les têtes nucléaires russes, qu'il est sanctionné depuis 2022 et que Poutine y a suivi en 2025 les essais du missile à propulsion nucléaire Bourevestnik."
+    }
+   ],
+   "comprendre": {
+    "cest_quoi": "Sarov, à environ 400 km à l'est de Moscou, est une « ville fermée » : on ne peut y entrer sans autorisation. Elle abrite le VNIIEF (Institut panrusse de recherche en physique expérimentale), le plus grand institut de recherche de Russie, qui conçoit et entretient les armes nucléaires du pays. Il dépend de Rosatom, l'entreprise d'État qui gère à la fois le nucléaire civil (centrales, combustible vendu dans le monde entier) et le nucléaire militaire. Une partie du site produit des éléments non nucléaires, comme des explosifs, indispensables pour déclencher une bombe atomique.",
+    "racines": {
+     "origines": "Après Hiroshima, Staline lance un programme pour rattraper les États-Unis. En 1946, il installe un bureau d'études secret, le KB-11, dans un ancien monastère de Sarov, rayé des cartes et rebaptisé Arzamas-16. Les physiciens soviétiques, dont Andreï Sakharov, y conçoivent la bombe A puis la bombe H. La ville reste fermée après la fin de l'URSS, car la dissuasion nucléaire demeure le pilier de la puissance russe.",
+     "dates_cles": [
+      {
+       "date": "1946",
+       "fait": "Création du bureau d'études secret KB-11 à Sarov, devenu Arzamas-16."
+      },
+      {
+       "date": "1949",
+       "fait": "Premier essai d'une bombe atomique soviétique, conçue à Arzamas-16."
+      },
+      {
+       "date": "1961",
+       "fait": "Essai de la « Tsar Bomba », la plus puissante bombe jamais testée, mise au point par les équipes de Sarov."
+      },
+      {
+       "date": "2019",
+       "fait": "Explosion sur le site d'essais de Nionoksa : cinq ingénieurs de Rosatom tués lors d'un test de moteur de missile."
+      },
+      {
+       "date": "Décembre 2026",
+       "fait": "Cinq morts dans un incendie sur un site de production du VNIIEF."
+      }
+     ],
+     "precedent": "En août 2019, à Nionoksa, au bord de la mer Blanche, une explosion avait tué cinq ingénieurs de Rosatom pendant l'essai d'un moteur de missile, probablement le Bourevestnik. Moscou avait tardé à informer et une brève hausse de la radioactivité avait été mesurée. Cette fois, les autorités ont communiqué en quelques heures et affirment que la partie nucléaire du site n'est pas touchée, mais la cause exacte n'est toujours pas donnée."
+    },
+    "pourquoi_maintenant": "Depuis 2022, l'industrie de défense russe tourne à plein régime pour la guerre en Ukraine, avec des cadences plus fortes et parfois moins de contrôles. Les sites qui fabriquent explosifs et munitions sont aussi devenus des cibles des drones ukrainiens, ce qui alimente les soupçons même quand rien ne les étaie.",
+    "gagnants": [
+     "Rosatom, s'il parvient à montrer que le cœur nucléaire du site est resté sûr.",
+     "Les partisans d'un meilleur contrôle international du nucléaire militaire, qui y voient un argument."
+    ],
+    "perdants": [
+     "Les familles des cinq employés tués.",
+     "L'image de sûreté de Rosatom, qui vend des centrales dans le monde entier (Turquie, Égypte, Hongrie).",
+     "La transparence : Sarov étant une ville fermée, aucune vérification indépendante n'est possible."
+    ],
+    "liens": [
+     {
+      "sujet": "Le faux appel Macron-Burnham",
+      "explication": "Moscou rappelle sa puissance nucléaire au moment même où elle accuse Paris et Londres de vouloir lui prendre Kaliningrad."
+     },
+     {
+      "sujet": "Le parapluie nucléaire français (briefing du 4 décembre)",
+      "explication": "La dissuasion redevient un sujet central en Europe : le Danemark s'est rapproché de celle de la France."
+     }
+    ],
+    "pour_moi": "Pas d'effet direct en France ni à Mayotte : il n'y a eu aucune fuite radioactive selon les autorités russes. L'accident rappelle que les arsenaux nucléaires reposent aussi sur des usines classiques, avec des risques industriels bien réels.",
+    "a_retenir": "Sarov est le laboratoire de la bombe russe : tout accident y est scruté, et Moscou n'en dit que le minimum."
+   },
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "pays": "Qatar",
+     "titre": "Un incendie dans un centre de recherche nucléaire russe fait cinq morts, sans risque plus large signalé",
+     "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre"
+    },
+    {
+     "nom": "France Info",
+     "pays": "France",
+     "titre": "L'incendie sur un site nucléaire russe qui a fait cinq morts a été causé par une explosion dans un atelier de fabrication de munitions, selon Rosatom",
+     "url": "https://www.franceinfo.fr/monde/russie/direct-incendie-sur-un-site-nucleaire-russe-l-incident-a-fait-cinq-morts-selon-les-services-de-secours_8313933.html"
+    },
+    {
+     "nom": "CBC/Radio-Canada",
+     "pays": "Canada",
+     "titre": "Cinq morts dans un centre de recherche nucléaire à Sarov, l'AIEA demande des informations à la Russie",
+     "url": "https://www.cbc.ca/news/world/russia-nuclear-accident-workers-killed-9.7447695"
+    },
+    {
+     "nom": "Radio Free Europe/Radio Liberty",
+     "pays": "États-Unis",
+     "titre": "Cinq morts dans un incident au centre de recherche nucléaire russe de Sarov",
+     "url": "https://www.rferl.org/a/deadly-incident-nuclear-research-center-sarov-russia/33913260.html"
+    }
+   ],
+   "carte": {
+    "titre": "Sarov, ville fermée de l'arme nucléaire russe",
+    "bbox": [
+     30,
+     50,
+     52,
+     61
+    ],
+    "groupes": [
+     {
+      "nom": "Russie, où se trouve le centre",
+      "pays": [
+       "RU"
+      ]
+     },
+     {
+      "nom": "Ukraine, en guerre avec la Russie",
+      "pays": [
+       "UA"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Sarov (VNIIEF)",
+      "lat": 54.93,
+      "lon": 43.32
+     },
+     {
+      "nom": "Moscou",
+      "lat": 55.76,
+      "lon": 37.62,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Nijni Novgorod",
+      "lat": 56.33,
+      "lon": 44.0
+     }
+    ],
+    "legende": "Sarov est à environ 400 km à l'est de Moscou et à plus de 700 km de la frontière ukrainienne : loin du front, mais à portée des drones longue distance."
+   }
+  },
+  {
+   "id": "faux-appel-macron-burnham",
+   "titre": "Kaliningrad : Moscou accuse Paris et Londres sur la foi d'un faux appel",
+   "faits": "La Russie a convoqué les ambassadeurs de France et du Royaume-Uni au sujet d'une prétendue conversation entre Emmanuel Macron et le Premier ministre britannique Andy Burnham, où ils auraient comploté pour prolonger la guerre en Ukraine et priver la Russie de Kaliningrad. Paris parle d'un « faux grossier », Londres d'un document inventé.",
+   "pourquoi": "Moscou se sert d'un texte invérifiable pour écarter les Européens des négociations de paix et justifier ses menaces.",
+   "non_confirme": "Selon The Guardian, repris par The Irish Times, le texte est apparu en japonais sur le compte d'un blogueur anonyme d'une vingtaine d'abonnés, sans aucun enregistrement audio. Le porte-parole du Kremlin l'a pourtant présenté comme authentique.",
+   "regards": [
+    {
+     "media": "The Moscow Times (média russe indépendant en exil)",
+     "angle": "insiste sur le récit officiel russe d'un « plan d'annexion » de Kaliningrad par l'Europe."
+    },
+    {
+     "media": "The Irish Times / The Guardian (Irlande, Royaume-Uni)",
+     "angle": "cite la politologue Tatiana Stanovaïa : un faux presque certain, utile au Kremlin pour refuser les Européens à la table des négociations."
+    }
+   ],
+   "comprendre": {
+    "cest_quoi": "Kaliningrad est un petit territoire russe coincé entre la Pologne et la Lituanie, au bord de la mer Baltique, sans frontière terrestre avec le reste de la Russie : on appelle cela une exclave. Il abrite la flotte russe de la Baltique et des missiles Iskander capables de porter des charges nucléaires. Pour l'OTAN, c'est une épine plantée dans son flanc ; pour Moscou, une forteresse vulnérable qu'un blocus pourrait étouffer. Andy Burnham dirige le gouvernement britannique ; Paris et Londres sont les deux seules puissances nucléaires d'Europe occidentale et les deux soutiens européens les plus actifs de l'Ukraine.",
+    "racines": {
+     "origines": "Kaliningrad s'appelait Königsberg et appartenait à la Prusse orientale allemande. À la fin de la Seconde Guerre mondiale, l'URSS l'annexe, expulse la population allemande et la repeuple de Soviétiques. En 1991, l'indépendance de la Lituanie coupe le territoire du reste de la Russie. Depuis l'entrée de la Pologne et des pays baltes dans l'OTAN et l'UE, Kaliningrad est entièrement entouré de pays de l'Alliance.",
+     "dates_cles": [
+      {
+       "date": "1945",
+       "fait": "La conférence de Potsdam attribue Königsberg à l'URSS, qui la rebaptise Kaliningrad en 1946."
+      },
+      {
+       "date": "1991",
+       "fait": "L'indépendance de la Lituanie fait de Kaliningrad une exclave russe."
+      },
+      {
+       "date": "2004",
+       "fait": "La Pologne et les pays baltes sont membres de l'OTAN et de l'UE."
+      },
+      {
+       "date": "2022",
+       "fait": "La Lituanie restreint le transit de marchandises sanctionnées vers Kaliningrad ; Moscou menace de représailles."
+      },
+      {
+       "date": "Décembre 2026",
+       "fait": "Moscou convoque les ambassadeurs français et britannique pour un appel que Paris et Londres disent inventé."
+      }
+     ],
+     "precedent": "En mars 2024, la chaîne d'État russe RT avait diffusé une vraie conversation d'officiers allemands sur les missiles Taurus, interceptée ; Berlin en avait reconnu l'authenticité, et l'affaire avait gêné l'Allemagne. La différence aujourd'hui : il n'y a ni enregistrement ni confirmation, et les deux capitales démentent formellement. Le procédé reste le même : semer le doute entre alliés."
+    },
+    "pourquoi_maintenant": "Des émissaires américains tentent de relancer des négociations sur l'Ukraine, et les Européens veulent y participer. En même temps, Paris et Londres poussent leurs alliés à abattre davantage de missiles russes et la France étend sa dissuasion au Danemark. Un prétendu complot permet à Moscou de dire que les Européens ne veulent pas la paix.",
+    "gagnants": [
+     "Le Kremlin, qui obtient un prétexte pour écarter Paris et Londres des pourparlers.",
+     "Les réseaux de désinformation, qui gagnent en audience quand un gouvernement reprend leurs contenus."
+    ],
+    "perdants": [
+     "La France et le Royaume-Uni, contraints de démentir et de passer du temps sur un faux.",
+     "Les habitants de Kaliningrad, de plus en plus isolés et militarisés.",
+     "Les Baltes et les Polonais, voisins directs d'une exclave présentée comme menacée."
+    ],
+    "liens": [
+     {
+      "sujet": "Le parapluie nucléaire français (4 décembre)",
+      "explication": "Moscou cible la France au moment où elle étend sa dissuasion au Danemark, voisin de la Baltique."
+     },
+     {
+      "sujet": "Fuite de documents franco-sénégalais (signal faible du jour)",
+      "explication": "Même semaine, autre front : un réseau prorusse diffuse des documents militaires français pour attiser la défiance en Afrique."
+     }
+    ],
+    "pour_moi": "La France est une cible directe de cette guerre de l'information. Elle a créé en 2021 Viginum, un service chargé de repérer les ingérences numériques étrangères. Pour tout lecteur, y compris à Mayotte, la règle est simple : un « document secret » sans enregistrement ni source identifiée doit être pris avec la plus grande prudence.",
+    "a_retenir": "Un faux n'a pas besoin d'être crédible pour servir : il suffit qu'un État le reprenne pour en faire un argument diplomatique."
+   },
+   "sources": [
+    {
+     "nom": "France 24",
+     "pays": "France",
+     "titre": "« Faux grossier » : la Russie convoque les ambassadeurs britannique et français au sujet d'un « faux » appel Macron-Burnham sur l'Ukraine",
+     "url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine"
+    },
+    {
+     "nom": "Reuters",
+     "pays": "International",
+     "titre": "La Russie convoque les ambassadeurs britannique et français au sujet d'un prétendu appel Burnham-Macron",
+     "url": "https://www.reuters.com/world/russia-summons-uk-french-ambassadors-over-alleged-burnham-macron-call-2026-12-03/"
+    },
+    {
+     "nom": "The Irish Times (reprenant The Guardian)",
+     "pays": "Irlande",
+     "titre": "La Russie met en avant une transcription largement discréditée d'un complot franco-britannique pour s'emparer de Kaliningrad",
+     "url": "https://www.irishtimes.com/world/europe/2026/12/04/russia-pushes-widely-dismissed-transcript-of-french-british-plot-to-help-seize-kaliningrad/"
+    },
+    {
+     "nom": "The Moscow Times",
+     "pays": "Russie (en exil)",
+     "titre": "Moscou accuse l'Europe d'un possible plan pour « annexer » Kaliningrad",
+     "url": "https://www.themoscowtimes.com/2026/12/03/moscow-accuses-europe-of-possible-plan-to-annex-kaliningrad-a812441"
+    }
+   ],
+   "carte": {
+    "titre": "Kaliningrad, exclave russe dans l'OTAN",
+    "bbox": [
+     10,
+     50,
+     34,
+     60
+    ],
+    "groupes": [
+     {
+      "nom": "Russie (Kaliningrad compris) et Biélorussie, son alliée",
+      "pays": [
+       "RU",
+       "BY"
+      ]
+     },
+     {
+      "nom": "Pays de l'OTAN qui entourent Kaliningrad",
+      "pays": [
+       "PL",
+       "LT",
+       "LV",
+       "EE"
+      ]
+     },
+     {
+      "nom": "Ukraine",
+      "pays": [
+       "UA"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Kaliningrad",
+      "lat": 54.71,
+      "lon": 20.51,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Vilnius",
+      "lat": 54.69,
+      "lon": 25.28
+     }
+    ],
+    "legende": "Kaliningrad n'a aucune frontière avec le reste de la Russie : il est enclavé entre la Pologne et la Lituanie, à quelque 65 km seulement de la Biélorussie alliée de Moscou."
+   }
+  },
+  {
+   "id": "papouasie-emeutes",
+   "titre": "Indonésie : au moins 62 morts dans les émeutes en Papouasie",
+   "faits": "Depuis mardi, des émeutes secouent plusieurs régions de Papouasie, la moitié indonésienne de l'île de Nouvelle-Guinée : au moins 62 morts selon la police, plus de 11 000 personnes évacuées. Tout est parti d'une manifestation étudiante dispersée le jour anniversaire de l'indépendance proclamée en 1961, puis d'un incendie criminel contre un foyer d'étudiants papous à Sulawesi.",
+   "pourquoi": "Les plus graves violences depuis des années dans une région riche en or et en cuivre, où l'Indonésie fait face à une rébellion indépendantiste.",
+   "non_confirme": "Al Jazeera détaille le bilan policier (54 civils, 2 militaires, 13 policiers), dont le total ne correspond pas aux 62 morts annoncés. L'armée dit avoir tué cinq séparatistes lors d'un raid ; la branche armée indépendantiste affirme qu'un seul était combattant et que les autres étaient des civils.",
+   "regards": [
+    {
+     "media": "Al Jazeera (Qatar)",
+     "angle": "donne la parole aux indépendantistes qui contestent la version de l'armée."
+    },
+    {
+     "media": "France 24 (France)",
+     "angle": "met en avant les déplacés et le lien avec les aspirations indépendantistes."
+    }
+   ],
+   "comprendre": {
+    "cest_quoi": "La Nouvelle-Guinée, deuxième plus grande île du monde, est partagée en deux : à l'est, l'État indépendant de Papouasie-Nouvelle-Guinée ; à l'ouest, la Papouasie, intégrée à l'Indonésie. Ses habitants sont mélanésiens, comme les Kanaks de Nouvelle-Calédonie, et souvent chrétiens, alors que l'Indonésie est surtout malaise et musulmane. La région abrite Grasberg, l'une des plus grandes mines d'or et de cuivre du monde, près de Timika. Une rébellion armée, l'Armée de libération nationale de Papouasie occidentale, se bat pour l'indépendance.",
+    "racines": {
+     "origines": "La Papouasie était une colonie néerlandaise, restée hors de l'Indonésie à son indépendance en 1949. Le 1er décembre 1961, un conseil papou hisse le drapeau de l'Étoile du matin. Mais sous pression américaine, les Pays-Bas cèdent le territoire, qui passe à l'Indonésie. En 1969, un vote organisé par Jakarta avec un peu plus de 1 000 délégués choisis approuve le rattachement : beaucoup de Papous n'ont jamais reconnu ce scrutin.",
+     "dates_cles": [
+      {
+       "date": "1er déc. 1961",
+       "fait": "Un conseil papou proclame symboliquement l'indépendance et hisse l'Étoile du matin."
+      },
+      {
+       "date": "1962",
+       "fait": "Accord de New York : les Pays-Bas cèdent la Papouasie, administrée par l'ONU puis par l'Indonésie dès 1963."
+      },
+      {
+       "date": "1969",
+       "fait": "« Acte de libre choix » : environ 1 000 délégués votent le rattachement à l'Indonésie."
+      },
+      {
+       "date": "2019",
+       "fait": "Des insultes racistes contre des étudiants papous à Java déclenchent des émeutes meurtrières."
+      },
+      {
+       "date": "Décembre 2026",
+       "fait": "Au moins 62 morts après la commémoration du 1er décembre."
+      }
+     ],
+     "precedent": "En 2019, des insultes racistes visant des étudiants papous dans un foyer de Surabaya, à Java, avaient déjà embrasé la région, avec des dizaines de morts à Wamena. Jakarta avait coupé Internet et envoyé des renforts. Le scénario se répète : un incident contre des étudiants papous hors de Papouasie, puis une flambée. La différence : le bilan est plus lourd, et la rébellion armée est plus active qu'en 2019."
+    },
+    "pourquoi_maintenant": "Le 1er décembre est chaque année une date sensible, que la police réprime. Cette fois, la dispersion de la manifestation et l'attaque meurtrière contre le foyer étudiant ont coïncidé avec des combats entre l'armée et les rebelles, dans une région où la colère contre la présence militaire monte depuis des mois.",
+    "gagnants": [
+     "Les indépendantistes armés, qui gagnent en visibilité internationale.",
+     "Les partisans de la ligne dure à Jakarta, qui réclament plus de troupes."
+    ],
+    "perdants": [
+     "Les civils papous, premières victimes et plus de 11 000 déplacés.",
+     "Les migrants venus d'autres îles indonésiennes, souvent visés lors des émeutes.",
+     "L'image de l'Indonésie, qui se veut puissance démocratique d'Asie du Sud-Est."
+    ],
+    "liens": [
+     {
+      "sujet": "Nouvelle-Calédonie",
+      "explication": "Mêmes racines mélanésiennes, même question de l'autodétermination : le Vanuatu et d'autres États du Pacifique soutiennent les deux causes."
+     },
+     {
+      "sujet": "Éthiopie (sujet du jour)",
+      "explication": "Deux grands États composés de nombreux peuples, qui gèrent les revendications régionales surtout par la force."
+     }
+    ],
+    "pour_moi": "Pas d'effet direct à Mayotte. Mais la France est une puissance du Pacifique (Nouvelle-Calédonie, Polynésie, Wallis-et-Futuna) et le sujet de l'autodétermination mélanésienne y résonne fortement, notamment chez les indépendantistes kanaks.",
+    "a_retenir": "La Papouasie n'a jamais accepté le vote de 1969 : chaque 1er décembre rouvre la plaie."
+   },
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "pays": "Qatar",
+     "titre": "La police indonésienne fait état d'au moins 62 morts dans les troubles en Papouasie",
+     "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+    },
+    {
+     "nom": "France 24",
+     "pays": "France",
+     "titre": "Indonésie : 62 morts dans des émeutes liées aux aspirations indépendantistes de la Papouasie",
+     "url": "https://www.france24.com/fr/asie-pacifique/20261204-indon%C3%A9sie-62-morts-%C3%A9meutes-li%C3%A9es-aspirations-ind%C3%A9pendantistes-papouasie-%C3%A9tudiant-d%C3%A9plac%C3%A9s"
+    },
+    {
+     "nom": "AP (via WSLS)",
+     "pays": "International",
+     "titre": "Le bilan monte à 62 morts dans les troubles en Papouasie après l'anniversaire de l'indépendance",
+     "url": "https://www.wsls.com/news/world/2026/12/04/death-toll-rises-to-62-in-unrest-in-indonesias-papua-region-after-independence-anniversary/"
+    },
+    {
+     "nom": "Outre-mer La 1ère",
+     "pays": "France",
+     "titre": "Indonésie : 62 morts et appels à la retenue après des émeutes liées aux revendications papoues",
+     "url": "https://la1ere.franceinfo.fr/nouvellecaledonie/indonesie-38-morts-et-appels-a-la-retenue-apres-des-emeutes-liees-aux-revendications-papoues-1764161.html"
+    }
+   ],
+   "carte": {
+    "titre": "La Papouasie, moitié indonésienne de la Nouvelle-Guinée",
+    "bbox": [
+     112,
+     -12,
+     156,
+     6
+    ],
+    "groupes": [
+     {
+      "nom": "Indonésie, dont la Papouasie à l'est",
+      "pays": [
+       "ID"
+      ]
+     },
+     {
+      "nom": "Papouasie-Nouvelle-Guinée, État indépendant",
+      "pays": [
+       "PG"
+      ]
+     },
+     {
+      "nom": "Australie",
+      "pays": [
+       "AU"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Jayapura",
+      "lat": -2.53,
+      "lon": 140.72
+     },
+     {
+      "nom": "Timika (mine de Grasberg)",
+      "lat": -4.55,
+      "lon": 136.89,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Sulawesi (foyer incendié, lieu approximatif)",
+      "lat": -2.0,
+      "lon": 120.5,
+      "cote": "gauche"
+     }
+    ],
+    "legende": "La frontière tracée à la règle coupe la Nouvelle-Guinée en deux. L'étincelle est partie de Sulawesi, à plus de 1 500 km de la Papouasie : le point sur cette île est approximatif."
+   }
+  },
+  {
+   "id": "ethiopie-abiy-president",
+   "titre": "Éthiopie : Abiy Ahmed se taille une présidence sur mesure",
+   "faits": "Le Parlement éthiopien a adopté jeudi une réforme de la Constitution de 1995 qui remplace le régime parlementaire par un régime présidentiel. Le Premier ministre Abiy Ahmed doit devenir président le 9 avril 2027, pour un mandat de six ans renouvelable une fois.",
+   "pourquoi": "Le pouvoir se concentre entre les mains d'un seul homme, alors que le pays est de nouveau en guerre au Tigré.",
+   "non_confirme": "Les pouvoirs exacts du futur président ne sont pas détaillés par les sources consultées. Al Jazeera et l'AP décrivent un passage au régime présidentiel ; d'autres titres, dont RFI repris en Afrique de l'Ouest, parlent d'Abiy « cumulant » les fonctions de Premier ministre et de président.",
+   "regards": [
+    {
+     "media": "Al Jazeera (Qatar)",
+     "angle": "replace la réforme dans un pays fragmenté : reprise des combats au Tigré et alliance de sept groupes armés formée en septembre pour renverser Abiy."
+    },
+    {
+     "media": "Reuters (agence)",
+     "angle": "présente surtout la mécanique institutionnelle et le calendrier de la transition."
+    }
+   ],
+   "comprendre": {
+    "cest_quoi": "L'Éthiopie, deuxième pays le plus peuplé d'Afrique (plus de 120 millions d'habitants), est une fédération de régions organisées selon les peuples : Oromos, Amharas, Tigréens, Somalis… Jusqu'ici, le vrai pouvoir appartenait au Premier ministre, issu du Parlement, et le président n'avait qu'un rôle de représentation. Abiy Ahmed, ancien officier, est Premier ministre depuis 2018 ; son Parti de la prospérité a largement remporté les élections de 2021 et de juin 2026. La réforme crée un président élu qui dirigera l'exécutif.",
+    "racines": {
+     "origines": "Après la chute de l'empereur Hailé Sélassié (1974) et la dictature militaire du Derg, une coalition dominée par les Tigréens prend le pouvoir en 1991. Sa Constitution de 1995 crée un fédéralisme ethnique, censé apaiser les rivalités entre peuples. Abiy l'a remplacée par un parti unifié en 2019, mais les tensions régionales, au Tigré, en Amhara et en Oromia, n'ont jamais cessé.",
+     "dates_cles": [
+      {
+       "date": "1974",
+       "fait": "Chute de l'empereur Hailé Sélassié, début de la dictature du Derg."
+      },
+      {
+       "date": "1991",
+       "fait": "Le Derg est renversé par une coalition de rebelles menée par les Tigréens."
+      },
+      {
+       "date": "1995",
+       "fait": "Nouvelle Constitution : république fédérale et parlementaire."
+      },
+      {
+       "date": "2019",
+       "fait": "Abiy reçoit le prix Nobel de la paix pour la paix avec l'Érythrée."
+      },
+      {
+       "date": "2020-2022",
+       "fait": "Guerre du Tigré, des centaines de milliers de morts ; accord de paix de Pretoria en novembre 2022."
+      },
+      {
+       "date": "Décembre 2026",
+       "fait": "Le Parlement adopte le passage au régime présidentiel."
+      }
+     ],
+     "precedent": "En 2024, le Togo a fait l'inverse : il est passé d'un régime présidentiel à un régime parlementaire, ce qui a permis à Faure Gnassingbé de rester au pouvoir sous un nouveau titre, sans limite de mandat. La logique est la même : changer le système plutôt que la personne. La différence : en Éthiopie, la limite de deux mandats est inscrite, mais le compteur repart de zéro en 2027."
+    },
+    "pourquoi_maintenant": "Le « dialogue national » lancé par le gouvernement a rendu ses recommandations en août, et le parti d'Abiy vient de gagner les élections de juin. Il dispose donc de la majorité pour réformer, au moment où le pays fait face à de nouveaux combats au Tigré et à des tensions avec l'Érythrée voisine.",
+    "gagnants": [
+     "Abiy Ahmed, assuré de diriger le pays au moins jusqu'en 2033.",
+     "Le Parti de la prospérité, qui verrouille les institutions.",
+     "Les investisseurs, avec la libéralisation partielle de la propriété foncière prévue par la réforme."
+    ],
+    "perdants": [
+     "Les oppositions et les régions autonomistes (Tigré, Oromia, Amhara), qui perdent du poids face au centre.",
+     "Le contre-pouvoir du Parlement, réduit par un exécutif élu directement.",
+     "L'Érythrée, qui redoute un voisin plus centralisé et plus militarisé."
+    ],
+    "liens": [
+     {
+      "sujet": "Armée éthiopienne à la frontière érythréenne (signal faible du 3 décembre)",
+      "explication": "La concentration du pouvoir intervient alors que des troupes se massent près de l'Érythrée."
+     },
+     {
+      "sujet": "Soudan (briefing du 3 décembre)",
+      "explication": "La Corne de l'Afrique cumule les crises : guerre au Soudan, Tigré, Somalie, rivalités autour de la mer Rouge."
+     }
+    ],
+    "pour_moi": "La Corne de l'Afrique est le voisinage maritime de l'océan Indien occidental : la France y a sa plus grande base en Afrique, à Djibouti, qui vit en grande partie du commerce éthiopien. Une Éthiopie instable pèse sur toute la région, de la mer Rouge aux routes vers Mayotte, mais il n'y a pas d'effet direct immédiat à Mayotte.",
+    "a_retenir": "En Éthiopie, la réforme ne change pas le dirigeant : elle change la fonction pour qu'il garde le pouvoir."
+   },
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "pays": "Qatar",
+     "titre": "Le Premier ministre éthiopien Abiy Ahmed va devenir président à la faveur d'une refonte constitutionnelle",
+     "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul"
+    },
+    {
+     "nom": "Reuters",
+     "pays": "International",
+     "titre": "Le Premier ministre éthiopien Abiy va devenir président après des modifications constitutionnelles",
+     "url": "https://www.reuters.com/world/africa/ethiopias-prime-minister-abiy-become-president-following-constitutional-changes-2026-12-03/"
+    },
+    {
+     "nom": "AP (via ABC News)",
+     "pays": "International",
+     "titre": "Les députés éthiopiens approuvent des changements constitutionnels qui feront du Premier ministre le président",
+     "url": "https://abcnews.com/International/wireStory/ethiopian-lawmakers-approve-constitutional-prime-minister-become-president-138645330"
+    },
+    {
+     "nom": "allAfrica",
+     "pays": "Afrique",
+     "titre": "Éthiopie : une réforme constitutionnelle propulse Abiy Ahmed vers la présidence",
+     "url": "https://fr.allafrica.com/stories/202612040138.html"
+    }
+   ],
+   "carte": {
+    "titre": "L'Éthiopie, géant enclavé de la Corne de l'Afrique",
+    "bbox": [
+     28,
+     0,
+     54,
+     18
+    ],
+    "groupes": [
+     {
+      "nom": "Éthiopie, sans accès à la mer",
+      "pays": [
+       "ET"
+      ]
+     },
+     {
+      "nom": "Érythrée, voisin rival au bord de la mer Rouge",
+      "pays": [
+       "ER"
+      ]
+     },
+     {
+      "nom": "Djibouti, port de l'Éthiopie et base française",
+      "pays": [
+       "DJ"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Addis-Abeba",
+      "lat": 9.03,
+      "lon": 38.74
+     },
+     {
+      "nom": "Mekele (Tigré)",
+      "lat": 13.5,
+      "lon": 39.47,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Asmara",
+      "lat": 15.32,
+      "lon": 38.93
+     }
+    ],
+    "legende": "Le Tigré, au nord, touche l'Érythrée. L'Éthiopie n'a aucun accès à la mer et dépend du port de Djibouti, où stationne l'armée française."
+   }
+  },
+  {
+   "id": "venezuela-gonzalez-retour",
+   "titre": "Venezuela : Edmundo González rentre d'exil, toujours visé par un mandat d'arrêt",
+   "faits": "Edmundo González, candidat de l'opposition à la présidentielle de 2024, est rentré jeudi soir au Venezuela après plus de deux ans d'exil en Espagne. Il a atterri près de Caracas, accueilli par des partisans de María Corina Machado, Prix Nobel de la paix 2025, qui appelle à un grand rassemblement ce samedi.",
+   "pourquoi": "Son retour teste la promesse de transition depuis la capture de Nicolás Maduro par les États-Unis en janvier.",
+   "non_confirme": "Selon MercoPress, le mandat d'arrêt de 2024 est toujours en vigueur ; ni Al Jazeera ni l'EFE ne rapportent de réaction du gouvernement intérimaire de Delcy Rodríguez à son arrivée.",
+   "regards": [
+    {
+     "media": "EFE (Espagne)",
+     "angle": "décrit l'émotion de l'arrivée et les promesses de « nouvelle ère » de l'opposition."
+    },
+    {
+     "media": "Al Jazeera (Qatar)",
+     "angle": "souligne que Washington privilégie le pétrole et la stabilité plutôt que des élections rapides."
+    }
+   ],
+   "comprendre": {
+    "cest_quoi": "Le Venezuela possède les plus grandes réserves de pétrole prouvées du monde, mais son économie s'est effondrée sous Nicolás Maduro, au pouvoir depuis 2013, poussant près de 8 millions d'habitants à l'exil. Le 3 janvier 2026, une opération militaire américaine a capturé Maduro, qui attend son procès à New York pour trafic de drogue. Depuis, son ancienne vice-présidente Delcy Rodríguez dirige le pays par intérim, avec l'appareil de l'ancien régime toujours en place, et négocie avec Washington.",
+    "racines": {
+     "origines": "Hugo Chávez, élu en 1998, lance une « révolution bolivarienne » financée par le pétrole. À sa mort en 2013, Maduro hérite d'un pays dépendant d'un baril qui s'effondre en 2014. Le régime se durcit, emprisonne des opposants, et la présidentielle de juillet 2024 est contestée : le pouvoir proclame Maduro vainqueur sans publier le détail des votes, l'opposition publie ses procès-verbaux qui donnent González largement gagnant.",
+     "dates_cles": [
+      {
+       "date": "1998",
+       "fait": "Élection d'Hugo Chávez."
+      },
+      {
+       "date": "2013",
+       "fait": "Mort de Chávez ; Nicolás Maduro lui succède."
+      },
+      {
+       "date": "Juillet 2024",
+       "fait": "Présidentielle contestée : Maduro se proclame vainqueur."
+      },
+      {
+       "date": "Septembre 2024",
+       "fait": "Visé par un mandat d'arrêt, Edmundo González s'exile en Espagne."
+      },
+      {
+       "date": "3 janvier 2026",
+       "fait": "Les États-Unis capturent Maduro à Caracas."
+      },
+      {
+       "date": "Décembre 2026",
+       "fait": "Retour d'Edmundo González, deux mois après celui de María Corina Machado."
+      }
+     ],
+     "precedent": "En Espagne, en 1977, deux ans après la mort de Franco, des figures de l'exil comme le président catalan Josep Tarradellas étaient rentrées alors que l'appareil de l'ancien régime était encore en place : leur retour avait marqué une transition négociée, sans rupture brutale. Le Venezuela tente un scénario comparable, mais sous la tutelle d'une puissance étrangère, et sans date d'élection fixée."
+    },
+    "pourquoi_maintenant": "Le gouvernement intérimaire multiplie les gestes : libérations de prisonniers et projet d'abroger la loi qui interdisait aux soutiens des sanctions d'exercer des fonctions publiques. Le retour de Machado en octobre a montré qu'un opposant pouvait rentrer sans être arrêté. González veut peser sur la transition avant qu'elle ne se décide sans lui.",
+    "gagnants": [
+     "L'opposition démocratique, qui retrouve ses deux figures sur le sol national.",
+     "Washington, qui peut afficher une ouverture politique."
+    ],
+    "perdants": [
+     "Les durs de l'ancien régime chaviste, qui perdent la main sur le récit.",
+     "Delcy Rodríguez, si l'opposition réclame rapidement une nouvelle élection."
+    ],
+    "liens": [
+     {
+      "sujet": "Pétrole et Ormuz (sujet du jour)",
+      "explication": "Avec le détroit d'Ormuz perturbé, le pétrole vénézuélien devient plus précieux pour les États-Unis."
+     },
+     {
+      "sujet": "Iran (économie du jour)",
+      "explication": "L'Iran et le Venezuela, deux pays pétroliers sous sanctions américaines, étaient alliés du temps de Maduro."
+     }
+    ],
+    "pour_moi": "Pas d'effet direct à Mayotte. En France, le sujet touche surtout la Guyane et les Antilles, voisines du Venezuela, et le marché du pétrole : un retour durable du brut vénézuélien pourrait, à terme, peser à la baisse sur les prix.",
+    "a_retenir": "Le Venezuela n'est plus dirigé par Maduro, mais pas encore par les vainqueurs revendiqués de 2024 : la transition reste à écrire."
+   },
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "pays": "Qatar",
+     "titre": "L'opposant vénézuélien Edmundo González rentre d'exil",
+     "url": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile"
+    },
+    {
+     "nom": "EFE (via La Hora)",
+     "pays": "Espagne",
+     "titre": "Edmundo González rentre au Venezuela après plus de deux ans d'exil et promet de rétablir la démocratie",
+     "url": "https://lahora.gt/internacionales/agenciaefe/2026/12/03/edmundo-gonzalez-regresa-a-venezuela-tras-mas-de-dos-anos-de-exilio-y-promete-recuperar-la-democracia-now/"
+    },
+    {
+     "nom": "MercoPress",
+     "pays": "Uruguay",
+     "titre": "Edmundo González rentre au Venezuela après 27 mois d'exil, son mandat d'arrêt toujours en vigueur",
+     "url": "https://en.mercopress.com/2026/12/03/edmundo-gonzalez-returns-to-venezuela-after-27-months-in-exile-with-arrest-warrant-still-in-place"
+    }
+   ],
+   "carte": {
+    "titre": "Le Venezuela et ses voisins",
+    "bbox": [
+     -82,
+     -2,
+     -50,
+     16
+    ],
+    "groupes": [
+     {
+      "nom": "Venezuela",
+      "pays": [
+       "VE"
+      ]
+     },
+     {
+      "nom": "Colombie, qui accueille le plus d'exilés vénézuéliens",
+      "pays": [
+       "CO"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Caracas",
+      "lat": 10.49,
+      "lon": -66.88
+     },
+     {
+      "nom": "Cayenne (Guyane française)",
+      "lat": 4.94,
+      "lon": -52.33,
+      "cote": "gauche"
+     }
+    ],
+    "legende": "Caracas est sur la côte caraïbe. La Guyane, territoire français, n'est séparée du Venezuela que par le Guyana."
+   }
+  }
+ ],
+ "economie": [
+  {
+   "id": "inde-hausse-taux",
+   "titre": "Inde : la banque centrale relève ses taux plus fort que prévu",
+   "faits": "La Banque de réserve de l'Inde a relevé jeudi son taux directeur d'un demi-point, à 6 %, à l'unanimité. L'inflation a dépassé le plafond de 6 % qu'elle tolère, poussée par des hausses de prix qui se diffusent à de nombreux secteurs.",
+   "pourquoi": "Le crédit devient plus cher dans la grande économie qui croît le plus vite au monde (7,5 % prévus cette année).",
+   "regards": [
+    {
+     "media": "Business Standard (Inde)",
+     "angle": "pointe aussi un El Niño très fort et des réservoirs bas qui menacent les récoltes d'hiver."
+    }
+   ],
+   "comprendre": {
+    "cest_quoi": "Le taux directeur est le prix auquel la banque centrale prête aux banques. En le montant, elle rend les crédits plus chers, ce qui freine la consommation et donc la hausse des prix. Un demi-point d'un coup est une hausse forte : les marchés attendaient moins.",
+    "pourquoi_maintenant": "Le pétrole cher et instable lié à la guerre avec l'Iran, et un El Niño record qui menace les récoltes, font monter les prix dans un pays qui importe l'essentiel de son pétrole.",
+    "gagnants": [
+     "Les épargnants indiens, mieux rémunérés.",
+     "La roupie, soutenue par des taux plus élevés."
+    ],
+    "perdants": [
+     "Les ménages et entreprises endettés.",
+     "La croissance, qui pourrait ralentir."
+    ],
+    "liens": [
+     {
+      "sujet": "Ormuz (défense du jour)",
+      "explication": "L'Inde fait passer une grande partie de son pétrole par le détroit d'Ormuz."
+     }
+    ],
+    "pour_moi": "Peu d'effet direct à Mayotte. L'Inde est un grand partenaire commercial de l'océan Indien : un ralentissement indien peut peser sur les échanges régionaux, jusqu'à Madagascar et l'Afrique de l'Est.",
+    "a_retenir": "Quand l'inflation déborde, les banques centrales choisissent de freiner la croissance pour protéger le pouvoir d'achat."
+   },
+   "sources": [
+    {
+     "nom": "Reuters",
+     "pays": "International",
+     "titre": "La banque centrale indienne surprend avec une hausse de taux d'un demi-point face aux risques d'inflation",
+     "url": "https://www.reuters.com/world/asia-pacific/india-central-bank-surprises-with-outsized-50-basis-point-hike-inflation-risks-2026-12-04/"
+    },
+    {
+     "nom": "Business Standard",
+     "pays": "Inde",
+     "titre": "La RBI relève son taux directeur d'un demi-point à 6 % et maintient un resserrement mesuré",
+     "url": "https://www.business-standard.com/amp/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-growth-gdp-sanjay-malhotra-126120400168_1.html"
+    }
+   ]
+  },
+  {
+   "id": "iran-sommet-oce",
+   "titre": "Iran : Téhéran réunit ses voisins pour contourner le blocus américain",
+   "faits": "L'Iran accueille le sommet de l'Organisation de coopération économique, qui réunit dix pays d'Asie centrale et du Sud. Le blocus naval américain étrangle ses exportations de pétrole, mais le commerce avec ses voisins terrestres continue.",
+   "pourquoi": "Téhéran veut prouver que Washington ne parvient pas à l'isoler, malgré les menaces de sanctions contre ses partenaires.",
+   "regards": [
+    {
+     "media": "AP (agence)",
+     "angle": "cite un analyste : les invités veilleront à ne pas fâcher les États-Unis."
+    },
+    {
+     "media": "Al Jazeera (Qatar)",
+     "angle": "met en avant le discours de paix de Pezeshkian et son appel à repenser la coopération face aux sanctions « utilisées comme des armes »."
+    }
+   ],
+   "sources": [
+    {
+     "nom": "AP (via WSLS)",
+     "pays": "International",
+     "titre": "L'Iran affirme que trois pétroliers ont heurté des mines dans le détroit d'Ormuz, et autres nouvelles du Moyen-Orient",
+     "url": "https://www.wsls.com/news/world/2026/12/04/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news/"
+    },
+    {
+     "nom": "Al Jazeera",
+     "pays": "Qatar",
+     "titre": "Guerre en Iran, en direct : Téhéran affirme que d'autres pétroliers ont heurté des mines à Ormuz",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
+    }
+   ],
+   "carte": {
+    "titre": "Les dix membres de l'Organisation de coopération économique",
+    "bbox": [
+     24,
+     22,
+     90,
+     56
+    ],
+    "groupes": [
+     {
+      "nom": "Iran, pays hôte sous blocus",
+      "pays": [
+       "IR"
+      ]
+     },
+     {
+      "nom": "Autres membres de l'OCE, partenaires commerciaux terrestres",
+      "pays": [
+       "TR",
+       "PK",
+       "AF",
+       "AZ",
+       "TM",
+       "UZ",
+       "KZ",
+       "KG",
+       "TJ"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Téhéran",
+      "lat": 35.69,
+      "lon": 51.39
+     }
+    ],
+    "legende": "L'Iran est entouré par terre de pays membres de l'OCE : par ces frontières, son commerce échappe en partie au blocus naval américain."
+   }
+  }
+ ],
+ "defense": [
+  {
+   "id": "ormuz-trois-petroliers",
+   "titre": "Ormuz : l'Iran affirme que trois pétroliers ont sauté sur des mines",
+   "faits": "Les Gardiens de la révolution iraniens affirment que trois pétroliers ont heurté des mines dans le détroit d'Ormuz depuis jeudi soir, provoquant explosions et incendies, et que deux autres navires ont fait demi-tour.",
+   "pourquoi": "Si les mines se multiplient, le premier passage pétrolier du monde devient un piège, et les prix de l'énergie peuvent repartir.",
+   "non_confirme": "L'AP précise que ces affirmations n'ont pas pu être vérifiées de façon indépendante. Les noms et pavillons des navires ne sont pas connus.",
+   "sources": [
+    {
+     "nom": "AP (via WSLS)",
+     "pays": "International",
+     "titre": "L'Iran affirme que trois pétroliers ont heurté des mines dans le détroit d'Ormuz",
+     "url": "https://www.wsls.com/news/world/2026/12/04/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news/"
+    },
+    {
+     "nom": "Al Jazeera",
+     "pays": "Qatar",
+     "titre": "Guerre en Iran, en direct : Téhéran affirme que d'autres pétroliers ont heurté des mines à Ormuz",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
+    },
+    {
+     "nom": "Radio-Canada",
+     "pays": "Canada",
+     "titre": "Iran : trois pétroliers en feu dans le détroit d'Ormuz",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299177/iran-trois-petroliers-feu-detroit-ormuz"
+    }
+   ],
+   "carte": {
+    "titre": "Le détroit d'Ormuz",
+    "bbox": [
+     46,
+     21,
+     62,
+     31
+    ],
+    "groupes": [
+     {
+      "nom": "Iran, qui revendique le minage",
+      "pays": [
+       "IR"
+      ]
+     },
+     {
+      "nom": "Monarchies du Golfe exportatrices de pétrole",
+      "pays": [
+       "SA",
+       "AE",
+       "QA",
+       "KW",
+       "BH"
+      ]
+     },
+     {
+      "nom": "Oman, sur la rive sud du détroit",
+      "pays": [
+       "OM"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Détroit d'Ormuz",
+      "lat": 26.57,
+      "lon": 56.25
+     },
+     {
+      "nom": "Bandar Abbas",
+      "lat": 27.18,
+      "lon": 56.27,
+      "cote": "gauche"
+     }
+    ],
+    "legende": "Le détroit ne mesure qu'une cinquantaine de kilomètres à son point le plus étroit : quelques mines suffisent à menacer tout le trafic. L'emplacement exact des explosions n'est pas connu."
+   }
+  },
+  {
+   "id": "syriens-tues-arabie",
+   "titre": "Arabie saoudite : quatre officiers syriens tués, deux versions s'opposent",
+   "faits": "Quatre officiers syriens, dont le commandant de la marine syrienne, ont été tués sur une base navale saoudienne où ils observaient un entraînement. Damas et Riyad, liés par un accord de défense signé en novembre, ont formé une commission d'enquête commune.",
+   "pourquoi": "La nouvelle Syrie s'engage militairement aux côtés de l'Arabie saoudite face aux Houthis du Yémen.",
+   "non_confirme": "Riyad et Damas parlent d'un accident lors d'un exercice naval conjoint (Al Jazeera) ; l'AP attribue ces morts à une attaque des Houthis. Selon des responsables yéménites cités par l'AFP, la Syrie s'apprêterait à envoyer des milliers de soldats, ce que Damas dément.",
+   "regards": [
+    {
+     "media": "Al Jazeera (Qatar)",
+     "angle": "reprend la version officielle d'un accident et le deuil national syrien."
+    },
+    {
+     "media": "AP (agence)",
+     "angle": "titre sur une attaque houthie, dans la continuité des frappes sur Riyad."
+    }
+   ],
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "pays": "Qatar",
+     "titre": "Quatre soldats syriens tués lors d'un « exercice militaire » en Arabie saoudite",
+     "url": "https://www.aljazeera.com/news/2026/12/3/several-syrian-soldiers-killed-in-military-exercise-in-saudi-arabia"
+    },
+    {
+     "nom": "AP",
+     "pays": "International",
+     "titre": "Des officiers syriens tués dans une attaque houthie en Arabie saoudite",
+     "url": "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937"
+    }
+   ],
+   "carte": {
+    "titre": "Syrie, Arabie saoudite et Yémen",
+    "bbox": [
+     30,
+     10,
+     60,
+     38
+    ],
+    "groupes": [
+     {
+      "nom": "Syrie, qui envoie des instructeurs",
+      "pays": [
+       "SY"
+      ]
+     },
+     {
+      "nom": "Arabie saoudite, visée par les Houthis",
+      "pays": [
+       "SA"
+      ]
+     },
+     {
+      "nom": "Yémen, d'où tirent les Houthis",
+      "pays": [
+       "YE"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Damas",
+      "lat": 33.51,
+      "lon": 36.29
+     },
+     {
+      "nom": "Riyad",
+      "lat": 24.71,
+      "lon": 46.68
+     },
+     {
+      "nom": "Sanaa",
+      "lat": 15.37,
+      "lon": 44.19
+     }
+    ],
+    "legende": "La base navale où l'incident a eu lieu n'est pas précisée. L'Arabie saoudite est prise entre le Yémen des Houthis au sud et l'Iran de l'autre côté du Golfe."
+   }
+  }
+ ],
+ "signaux_faibles": [
+  {
+   "id": "senegal-fuite-documents",
+   "titre": "Sénégal : enquête sur la fuite de documents militaires franco-sénégalais",
+   "faits": "L'état-major sénégalais a ouvert une enquête après la diffusion de documents confidentiels sur la coopération militaire avec la France pour 2026-2028 (renseignement, drones, déminage). L'armée française les dit authentiques mais anciens et incomplets.",
+   "pourquoi": "Une nouvelle brèche dans la relation franco-sénégalaise, un an après le départ des soldats français.",
+   "non_confirme": "Seul Africanews (groupe Euronews) détaille l'affaire, en citant RFI et l'agence APA. Les documents ont été publiés par Rybar, une chaîne liée à la Russie ; Dakar dément qu'un de ses soldats soit à l'origine de la fuite.",
+   "sources": [
+    {
+     "nom": "Africanews (groupe Euronews)",
+     "pays": "France",
+     "titre": "Le Sénégal ouvre une enquête sur la fuite de documents militaires liés à la France",
+     "url": "https://www.africanews.com/2026/12/03/senegal-opens-probe-into-leak-of-military-documents-linked-to-france/"
+    }
+   ],
+   "carte": {
+    "titre": "Le Sénégal",
+    "bbox": [
+     -20,
+     10,
+     -8,
+     18
+    ],
+    "groupes": [
+     {
+      "nom": "Sénégal",
+      "pays": [
+       "SN"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Dakar",
+      "lat": 14.69,
+      "lon": -17.44
+     }
+    ],
+    "legende": "Dakar, pointe ouest de l'Afrique, a accueilli une base militaire française jusqu'en juillet 2025."
+   }
+  }
+ ],
+ "a_surveiller": [
+  {
+   "quand": "Sam. 5 déc.",
+   "evenement": "Présidentielle en Gambie : Adama Barrow brigue un troisième mandat face à six candidats",
+   "enjeu": "Un test pour l'une des rares démocraties nées en Afrique de l'Ouest après une dictature, celle de Yahya Jammeh."
+  },
+  {
+   "quand": "Dim. 6 déc.",
+   "evenement": "Date limite pour Gadi Eisenkot pour former un gouvernement en Israël",
+   "enjeu": "S'il échoue, le président peut confier la mission à un autre député ; à défaut, Israël retournerait aux urnes."
+  }
+ ]
+}
