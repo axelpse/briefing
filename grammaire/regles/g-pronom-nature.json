@@ -390,6 +390,175 @@
     }
   ],
   "type": "grammaire",
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "etiquetage",
+        "consigne": "Touche chaque mot surligné : pronom ou déterminant ?",
+        "mots": [
+          {
+            "t": "Les",
+            "r": "Déterminant"
+          },
+          "députés",
+          "examinent",
+          {
+            "t": "la",
+            "r": "Déterminant"
+          },
+          "loi.",
+          "Le",
+          "Sénat",
+          {
+            "t": "la",
+            "r": "Pronom"
+          },
+          "votera",
+          "et",
+          "le",
+          "ministre",
+          {
+            "t": "leur",
+            "r": "Pronom"
+          },
+          "répondra."
+        ],
+        "etiquettes": [
+          "Pronom",
+          "Déterminant"
+        ],
+        "explication": "Devant un nom (les députés, la loi) : déterminant. Devant un verbe (la votera, leur répondra) : pronom."
+      },
+      {
+        "type": "trous",
+        "texte": "Le pronom ___ un nom déjà cité. Devant un ___, le, la, les et leur sont des déterminants ; devant un ___, ce sont des pronoms.",
+        "reponses": [
+          "remplace",
+          "nom",
+          "verbe"
+        ],
+        "intrus": [
+          "adjectif",
+          "accompagne"
+        ],
+        "explication": "C'est toute l'astuce des mots-jumeaux : regarde le mot qui vient juste après."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Tu écris au comité des pêcheurs de Mayotte pour confirmer un rendez-vous. Ta phrase : « Nous ___ avons envoyé le dossier hier. »",
+        "question": "Quelle forme écris-tu ?",
+        "choix": [
+          "leur",
+          "leurs",
+          "leurent"
+        ],
+        "reponse": 0,
+        "retours": [
+          "Oui : devant le verbe « avons envoyé », leur est un pronom (= à eux), il ne prend jamais de s.",
+          "Non : leurs ne s'écrit que devant un nom pluriel (leurs bateaux). Ici, il est devant un verbe.",
+          "Non : leur n'est pas un verbe, il ne se conjugue pas."
+        ],
+        "explication": "Remplace par « lui » au singulier : « nous lui avons envoyé » marche, donc c'est le pronom leur, sans s."
+      },
+      {
+        "type": "tri",
+        "consigne": "Ton collègue a écrit ce compte rendu. Sélectionne les phrases qui contiennent une faute de « leur ».",
+        "elements": [
+          {
+            "t": "Les élus ont présenté leurs propositions.",
+            "ok": false
+          },
+          {
+            "t": "Le préfet leurs a répondu rapidement.",
+            "ok": true,
+            "pourquoi": "Devant le verbe « a répondu » : leur, sans s."
+          },
+          {
+            "t": "Nous leur transmettrons le rapport.",
+            "ok": false
+          },
+          {
+            "t": "Les pêcheurs ont réparé leur bateau.",
+            "ok": false
+          },
+          {
+            "t": "On leurs a promis des aides.",
+            "ok": true,
+            "pourquoi": "Devant le verbe « a promis » : leur, sans s."
+          }
+        ],
+        "explication": "Leur devant un verbe est un pronom : jamais de s. Devant un nom, il s'accorde (leur bateau, leurs propositions)."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "vrai_faux",
+        "affirmation": "Dans « Je LEUR ai dit », on peut écrire « leurs » si on parle de plusieurs personnes.",
+        "reponse": false,
+        "explication": "Leur pronom (devant un verbe) ne prend jamais de s, même s'il désigne plusieurs personnes."
+      },
+      {
+        "type": "qcm",
+        "consigne": "Quelle est la nature du mot en majuscules ?",
+        "phrase": "Le budget, l'Assemblée LE votera mardi.",
+        "choix": [
+          "Pronom",
+          "Déterminant"
+        ],
+        "reponse": 0,
+        "explication": "« le » est devant le verbe votera et remplace « le budget » : pronom."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "Dans « Les ministres arrivent. ILS vont signer », quel groupe de mots le pronom « ils » remplace-t-il ?",
+        "reponses": [
+          "les ministres",
+          "ministres"
+        ],
+        "explication": "Ils = les ministres : le pronom évite de répéter le nom."
+      },
+      {
+        "type": "classement",
+        "consigne": "Pronom ou déterminant ?",
+        "categories": [
+          "Pronom",
+          "Déterminant"
+        ],
+        "elements": [
+          {
+            "t": "LEURS armées défilent.",
+            "c": 1
+          },
+          {
+            "t": "Je LA vote demain.",
+            "c": 0
+          },
+          {
+            "t": "CETTE réforme inquiète.",
+            "c": 1
+          },
+          {
+            "t": "On LEUR répondra.",
+            "c": 0
+          }
+        ],
+        "explication": "Devant un nom : déterminant. Devant un verbe : pronom."
+      },
+      {
+        "type": "qcm",
+        "consigne": "Complète.",
+        "phrase": "Les Comoriens attendent : le gouvernement ___ doit une réponse.",
+        "choix": [
+          "leur",
+          "leurs"
+        ],
+        "reponse": 0,
+        "explication": "Devant le verbe doit : pronom leur, sans s."
+      }
+    ]
+  },
   "sources": [
     {
       "nom": "Le Robert",

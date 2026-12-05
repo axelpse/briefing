@@ -299,6 +299,49 @@ et `orthographe/regles/pp-avoir.json`. Lance `python3 scripts/valider_regle.py C
 Quand tu ajoutes une entrée au programme (découpe d'une notion trop vaste, demande d'Axel), ajoute aussi son `id` dans la
 bonne unité, juste après la notion d'origine ; sinon elle tombe dans une unité « La suite » en fin de parcours.
 
+# Les 5 étapes de chaque notion (demandé par Axel)
+
+Dans l'app, chaque règle d'orthographe, notion de grammaire, leçon IA et technique de rhétorique se travaille en 5 étapes :
+**Découvrir** (les 4 cartes de `regle`, leurs schémas et les exemples), **Mémoriser** (association, classement…),
+**Comprendre** (une situation concrète avec des choix à faire), **Vérifier** (un quiz de 5 questions) et **Réactiver**
+(l'app ressort seule des questions des notions précédentes). Les séries d'exercices restent en dessous, pour l'entraînement.
+
+Pour chaque nouvelle fiche, ajoute un champ `etapes` (placé avant `sources`) avec des activités écrites pour l'occasion.
+Sans lui, l'app fabrique les étapes à partir des séries, en moins varié. Exemple complet à suivre :
+`grammaire/regles/g-pronom-nature.json`.
+
+```json
+"etapes": {
+  "decouvrir": { "image": { "url": "https://upload.wikimedia.org/…", "legende": "…", "credit": "…", "source": "https://commons.wikimedia.org/…" }, "texte": "(facultatif) 1 ou 2 phrases" },
+  "memoriser": [ 2 activités : association, classement, etiquetage ou trous ],
+  "comprendre": [ 2 activités : au moins un scenario, puis un tri ou un ordre ],
+  "verifier": [ 5 activités exactement, d'au moins 3 types différents ]
+}
+```
+
+`decouvrir` est facultatif (une image Wikimedia Commons seulement si elle aide vraiment). Types d'activités, tous avec
+une `explication` (le feedback immédiat, qui applique l'astuce) et une `consigne` facultative :
+
+- `qcm` : `phrase` ou `question`, 2 à 4 `choix`, `reponse` (index). `___` dans la phrase dessine un trou.
+- `scenario` : `situation` (2 ou 3 phrases concrètes, actualité ou Mayotte), `question`, `choix`, `reponse`, et `retours`
+  (un retour par choix : pourquoi ce choix est bon ou mauvais).
+- `vrai_faux` : `affirmation`, `reponse` : `true` ou `false`.
+- `trous` : `texte` avec des `___`, `reponses` (une par trou, dans l'ordre), `intrus` (1 ou 2 mots pièges).
+- `association` : `paires` : 3 à 6 `[gauche, droite]` (les éléments de droite tous différents).
+- `classement` : `categories` (2 à 4), `elements` : 3 à 8 `{ "t": "…", "c": index de la catégorie }`.
+- `tri` : `elements` : 3 à 8 `{ "t": "…", "ok": true/false, "pourquoi": "…" }` (repérer les phrases fautives, les arguments
+  pertinents…). `ok: true` = à sélectionner.
+- `ordre` : `elements` : 3 à 7 étapes **dans le bon ordre** (l'app les mélange) : une méthode, une chronologie.
+- `reponse_courte` : `question`, `reponses` (toutes les formulations acceptées ; accents et majuscules ignorés),
+  `tolerance` (facultatif, pour un nombre).
+- `etiquetage` : `mots` (texte simple, ou `{ "t": "mot", "r": "bonne étiquette" }` pour un mot à étiqueter),
+  `etiquettes` (2 à 4, ex. « Pronom », « Déterminant », « COD »).
+- `ouverte` : `question`, `modele` (le corrigé), `criteres` (2 ou 3 points à vérifier) : Axel s'autoévalue.
+
+Mêmes exigences que les exercices : une seule réponse défendable, relis chaque activité. Valide avec
+`python3 scripts/valider_regle.py CHEMIN.json` (orthographe, grammaire) ou `python3 scripts/activites.py CHEMIN.json`
+(IA, rhétorique) jusqu'à OK.
+
 # Lundi, mercredi et vendredi : une nouvelle règle d'orthographe
 
 **Uniquement si on est lundi, mercredi ou vendredi (heure de Mayotte) et que la règle la plus récente**
@@ -326,6 +369,7 @@ libre illimité, et l'app glisse automatiquement 2 phrases de rappel des règles
    - Ajoute une ou deux phrases qui **réinvestissent les règles précédentes** dans le bilan de la série 7.
    - `schema` sur au moins 2 cartes (voir « Schémas » plus haut) : par exemple la forme composée décomposée mot par mot
      en `phrase`, et la méthode de l'astuce en `etapes`.
+   - `etapes` : les activités des 5 étapes (voir « Les 5 étapes de chaque notion » plus haut).
 3. Ajoute la règle **en tête** de `orthographe/regles/index.json` (`id`, `titre`, `debut`), lance
    `python3 scripts/valider_regle.py orthographe/regles/ID.json` jusqu'à OK, commit
    « Orthographe : TITRE » et pousse sur main. Ajoute la règle à ton résumé final.
@@ -354,8 +398,10 @@ première entrée) **a commencé il y a 6 jours ou plus**, rédige la technique 
      de Schopenhauer (38 stratagèmes). Le champ `inspiration` du programme indique d'où vient la technique : appuie-toi sur
      ces idées, reformulées avec tes propres mots (jamais de longs passages recopiés), cite le stratagème de Schopenhauer
      quand il y en a un, et présente toujours les stratagèmes pour savoir les reconnaître et les parer.
+   - `etapes` : les activités des 5 étapes (voir « Les 5 étapes de chaque notion » plus haut) ; en `comprendre`, un
+     `scenario` où il faut repérer ou parer la technique, et un `tri` des arguments.
    - `sources` : 2 ou 3 liens fiables, dont l'ouvrage d'inspiration (texte du discours cité, ouvrage de référence, Wikipédia en dernier recours).
-3. Ajoute la technique **en tête** de `rhetorique/fiches/index.json` (`id`, `titre`, `debut`), valide le JSON, commit
+3. Ajoute la technique **en tête** de `rhetorique/fiches/index.json` (`id`, `titre`, `debut`), valide avec `python3 scripts/activites.py rhetorique/fiches/ID.json`, commit
    « Rhétorique : TITRE » et pousse sur main. Ajoute-la à ton résumé final.
 
 # Mardi, jeudi et samedi : une nouvelle notion de grammaire
@@ -384,6 +430,7 @@ n'a pas déjà été publiée aujourd'hui : mets `debut` à la date du jour dans
    la géopolitique ou Mayotte. Une seule réponse défendable : relis chaque question.
    Ajoute un `schema` sur au moins 2 cartes (voir « Schémas » plus haut) : en général une `phrase` annotée sur 📌, et un
    `arbre`, une `manip` ou des `etapes` qui montrent le test de 🔍 ou l'astuce 💡.
+   Ajoute le champ `etapes` (les activités des 5 étapes, voir plus haut), avec un `etiquetage` de phrase en `memoriser`.
 3. Ajoute la notion **en tête** de `grammaire/regles/index.json` (`id`, `titre`, `debut`), lance
    `python3 scripts/valider_regle.py grammaire/regles/ID.json` jusqu'à OK, commit
    « Grammaire : TITRE » et pousse sur main. Ajoute-la à ton résumé final.
@@ -405,6 +452,8 @@ première entrée) **n'a pas déjà été publiée aujourd'hui**, rédige la le�
    - Chiffres et faits : **vérifie-les sur des sources fiables et récentes** (rapports de l'AIE, Stanford AI Index, CNIL,
      Commission européenne, presse de référence) et date-les (« en 2025 »). Le domaine bouge vite : pas de chiffre de mémoire.
    - Reste neutre sur les entreprises (y compris Anthropic) : présente les faits, les forces et les critiques de chacune.
+   - `etapes` : les activités des 5 étapes (voir « Les 5 étapes de chaque notion » plus haut), avec un `scenario` de la vie
+     quotidienne en `comprendre`.
    - `sources` : 2 ou 3 liens fiables.
-3. Ajoute la leçon **en tête** de `ia/lecons/index.json` (`id`, `titre`, `debut`), valide le JSON, commit « IA : TITRE » et
+3. Ajoute la leçon **en tête** de `ia/lecons/index.json` (`id`, `titre`, `debut`), valide avec `python3 scripts/activites.py ia/lecons/ID.json`, commit « IA : TITRE » et
    pousse sur main. Ajoute-la à ton résumé final.
