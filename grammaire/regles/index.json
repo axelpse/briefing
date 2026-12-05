@@ -1,6 +1,11 @@
 {
   "regles": [
     {
+      "id": "g-natures-bilan",
+      "titre": "Les natures 6/6 : un mot, plusieurs natures",
+      "debut": "2026-12-05"
+    },
+    {
       "id": "g-liaison",
       "titre": "Les natures 5/6 : préposition et conjonction",
       "debut": "2026-12-04"
