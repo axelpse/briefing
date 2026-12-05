@@ -1325,7 +1325,9 @@ async function cheminMod(M, idx, et) {
   const fichiers = await Promise.all([...publiees.keys()].map((id) => getJSON(`${M.dir}/${id}.json`).then((r) => [id, r]).catch(() => [id, null])));
   const series = Object.fromEntries(fichiers.map(([id, r]) => [id, r ? r.exercices.map((ex) => ex.jour) : []]));
   const faites = (id) => series[id].filter((j) => et.fait[`${id}:${j}`]).length;
-  const finie = (id) => publiees.has(id) && series[id].length > 0 && faites(id) === series[id].length;
+  const cinq = (id) => etapesEtat(et, id).faites.filter(Boolean).length;
+  // Terminée : les 5 étapes faites, ou toutes les séries (les deux chemins restent valables).
+  const finie = (id) => publiees.has(id) && (cinq(id) === 5 || (series[id].length > 0 && faites(id) === series[id].length));
   const ordre = unites.flatMap((u) => u.regles);
   const suivante = ordre.find((id) => publiees.has(id) && !finie(id));
   let k = 0;
@@ -1341,7 +1343,9 @@ async function cheminMod(M, idx, et) {
             const pos = ["c", "r", "c", "l"][k++ % 4];
             const ico = etat === "lue" ? "✓" : etat === "bientot" ? "🔒" : etat === "actuelle" ? "★" : "●";
             const f = pub ? faites(id) : 0, tot = pub ? series[id].length : 0;
-            const sous = etat === "bientot" ? "Bientôt" : etat === "lue" ? `Terminée · ${f}/${tot}` : etat === "actuelle" ? (f ? `En cours · ${f}/${tot}` : "À toi de jouer !") : f ? `En cours · ${f}/${tot}` : "Disponible";
+            const c5 = pub ? cinq(id) : 0;
+            const enCours = c5 ? `Étapes ${c5}/5` : `En cours · ${f}/${tot}`;
+            const sous = etat === "bientot" ? "Bientôt" : etat === "lue" ? (c5 === 5 ? "Terminée · 5 étapes" : `Terminée · ${f}/${tot}`) : c5 || f ? enCours : etat === "actuelle" ? "À toi de jouer !" : "Disponible";
             const inner = `<span class="node ${etat}">${ico}</span><span class="nodelabel">${esc(titres[id] || id)}<small>${sous}</small></span>`;
             return pub ? `<a class="step ${pos}" href="#/${M.id}/regle/${id}">${inner}</a>` : `<div class="step ${pos}">${inner}</div>`;
           })
@@ -1408,6 +1412,8 @@ async function viewRegleMod(M, id) {
     <p class="dateline">${M.titre}</p>
     <h1>${esc(r.titre)}</h1>
     <p class="lead">${esc(r.accroche)}</p>
+    ${blocEtapes(M, r.id)}
+    <h2 class="section-title">La fiche</h2>
     ${(r.regle || []).map((s) => `<section class="block"><h2>${esc(s.titre)}</h2>${paras(s.texte)}${schemas(s)}</section>`).join("")}
     ${
       (r.exemples || []).length
@@ -1478,6 +1484,7 @@ async function routeMod(parts) {
   if (parts[1] === "entrainement") return entrainementMod(M, parts[2]);
   if (parts[1] === "revision") return revisionMod(M);
   if (parts[1] === "flash") return flashMod(M, parts[2]);
+  if (parts[1] === "etapes") return parcoursMod(M, parts[2], parts[3]);
   return viewMod(M);
 }
 
@@ -1670,6 +1677,652 @@ async function flashMod(M, id) {
 
 async function flashGeo() {
   lancerFlash("Flash cards · Géopolitique", await paquetGeo(), "#/apprendre");
+}
+
+/* ---------- Activités : les types d'exercices (moteur commun) ---------- */
+// Une activité est un objet { type, consigne?, …, explication? } (format décrit dans PROMPT.md, « Les 5 étapes »).
+// Chaque type s'affiche dans un conteneur, montre tout de suite la correction (feedback immédiat)
+// et appelle fini(juste) une seule fois, quand la réponse est complète.
+
+const normRep = (s) =>
+  String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z0-9',.\- ]/g, " ").replace(/\s+/g, " ").trim();
+const nombre = (s) => parseFloat(String(s).replace(/\s/g, "").replace(",", "."));
+
+function retourAct(el, juste, a, extra = "") {
+  const fb = document.createElement("div");
+  fb.className = "feedback " + (juste ? "ok" : "ko");
+  fb.innerHTML = `<b>${juste ? "✓ Bravo !" : "✗ Pas tout à fait"}</b>${extra}${a.explication ? `<p>${esc(a.explication)}</p>` : ""}`;
+  el.appendChild(fb);
+  if (navigator.vibrate) navigator.vibrate(juste ? 30 : [60, 40, 60]);
+}
+
+const enTete = (a, defaut = "") => {
+  const c = a.consigne || defaut;
+  return `${a.situation ? `<div class="situation">${esc(a.situation)}</div>` : ""}${c ? `<p class="consigne">${esc(c)}</p>` : ""}`;
+};
+
+const ACTIVITES = {
+  // Choix multiple, aussi utilisé pour les phrases à trou des séries existantes.
+  qcm(el, a, fini) {
+    const ordre = shuffle(a.choix.map((_, i) => i));
+    el.innerHTML = `${enTete(a)}<h2 class="qtitle phrase">${trou(a.question || a.phrase || "")}</h2>${ordre
+      .map((ci) => `<button class="choice" data-c="${ci}">${esc(a.choix[ci])}</button>`)
+      .join("")}`;
+    el.querySelectorAll(".choice").forEach((b) =>
+      b.addEventListener("click", () => {
+        const c = +b.dataset.c, juste = c === a.reponse;
+        el.querySelectorAll(".choice").forEach((x) => {
+          x.disabled = true;
+          if (+x.dataset.c === a.reponse) x.classList.add("good");
+          else if (x === b) x.classList.add("bad", "shake");
+        });
+        const r = (a.retours || [])[c];
+        retourAct(el, juste, a, r ? `<p>${esc(r)}</p>` : "");
+        fini(juste);
+      })
+    );
+  },
+
+  // Scénario : une situation concrète, une action à choisir, un retour propre à chaque choix.
+  scenario(el, a, fini) {
+    ACTIVITES.qcm(el, { ...a, question: a.question || "Que fais-tu ?" }, fini);
+  },
+
+  vrai_faux(el, a, fini) {
+    el.innerHTML = `${enTete(a, "Vrai ou faux ?")}<h2 class="qtitle phrase">${esc(a.affirmation)}</h2>
+      <div class="vf"><button class="choice" data-v="1">✓ Vrai</button><button class="choice" data-v="0">✗ Faux</button></div>`;
+    el.querySelectorAll(".choice").forEach((b) =>
+      b.addEventListener("click", () => {
+        const v = b.dataset.v === "1", juste = v === !!a.reponse;
+        el.querySelectorAll(".choice").forEach((x) => {
+          x.disabled = true;
+          if ((x.dataset.v === "1") === !!a.reponse) x.classList.add("good");
+          else if (x === b) x.classList.add("bad", "shake");
+        });
+        retourAct(el, juste, a);
+        fini(juste);
+      })
+    );
+  },
+
+  // Texte à trous : on touche un mot de la banque, il remplit le premier trou libre (toucher un trou le vide).
+  trous(el, a, fini) {
+    const morceaux = String(a.texte).split(/_{3,}/);
+    const n = morceaux.length - 1;
+    const banque = shuffle([...a.reponses, ...(a.intrus || [])].map((t, i) => ({ t, i })));
+    const rempli = Array(n).fill(null);
+    el.innerHTML = `${enTete(a, "Complète avec les bons mots")}<p class="trous">${morceaux
+      .map((m, i) => esc(m) + (i < n ? `<button class="slot" data-s="${i}">…</button>` : ""))
+      .join("")}</p><div class="banque">${banque.map((b) => `<button class="chip" data-b="${b.i}">${esc(b.t)}</button>`).join("")}</div>
+      <button class="done" id="valider" disabled>Valider</button>`;
+    const maj = () => {
+      el.querySelectorAll(".slot").forEach((s, i) => {
+        s.textContent = rempli[i] === null ? "…" : banque.find((b) => b.i === rempli[i]).t;
+        s.classList.toggle("plein", rempli[i] !== null);
+      });
+      el.querySelectorAll(".chip").forEach((c) => (c.disabled = rempli.includes(+c.dataset.b)));
+      el.querySelector("#valider").disabled = rempli.includes(null);
+    };
+    el.querySelectorAll(".chip").forEach((c) =>
+      c.addEventListener("click", () => {
+        const libre = rempli.indexOf(null);
+        if (libre >= 0) rempli[libre] = +c.dataset.b;
+        maj();
+      })
+    );
+    el.querySelectorAll(".slot").forEach((s) => s.addEventListener("click", () => ((rempli[+s.dataset.s] = null), maj())));
+    el.querySelector("#valider").addEventListener("click", (e) => {
+      e.target.remove();
+      let bons = 0;
+      el.querySelectorAll(".slot").forEach((s, i) => {
+        s.disabled = true;
+        const ok = normRep(s.textContent) === normRep(a.reponses[i]);
+        if (ok) bons++;
+        s.classList.add(ok ? "good" : "bad");
+        if (!ok) s.innerHTML = `<s>${esc(s.textContent)}</s> ${esc(a.reponses[i])}`;
+      });
+      el.querySelectorAll(".chip").forEach((c) => (c.disabled = true));
+      retourAct(el, bons === n, a);
+      fini(bons === n);
+    });
+  },
+
+  // Association : toucher un élément à gauche puis son partenaire à droite.
+  association(el, a, fini) {
+    const droite = shuffle(a.paires.map((p, i) => i));
+    el.innerHTML = `${enTete(a, "Relie chaque élément à son partenaire")}<div class="assoc"><div class="col">${a.paires
+      .map((p, i) => `<button class="tuile" data-g="${i}">${marque(p[0])}</button>`)
+      .join("")}</div><div class="col">${droite.map((i) => `<button class="tuile" data-d="${i}">${marque(a.paires[i][1])}</button>`).join("")}</div></div>`;
+    let sel = null, erreurs = 0, trouves = 0;
+    const g = el.querySelectorAll("[data-g]"), d = el.querySelectorAll("[data-d]");
+    g.forEach((b) =>
+      b.addEventListener("click", () => {
+        g.forEach((x) => x.classList.remove("sel"));
+        sel = +b.dataset.g;
+        b.classList.add("sel");
+      })
+    );
+    d.forEach((b) =>
+      b.addEventListener("click", () => {
+        if (sel === null) return;
+        const gb = el.querySelector(`[data-g="${sel}"]`);
+        if (+b.dataset.d === sel) {
+          [gb, b].forEach((x) => ((x.disabled = true), x.classList.remove("sel"), x.classList.add("good", `paire${trouves % 6}`)));
+          trouves++;
+          sel = null;
+          if (trouves === a.paires.length) {
+            retourAct(el, erreurs === 0, a, erreurs ? `<p>${erreurs} erreur${erreurs > 1 ? "s" : ""} en chemin.</p>` : "");
+            fini(erreurs === 0);
+          }
+        } else {
+          erreurs++;
+          b.classList.add("bad", "shake");
+          setTimeout(() => b.classList.remove("bad", "shake"), 450);
+        }
+      })
+    );
+  },
+
+  // Classement : chaque élément arrive à son tour, on touche sa catégorie. Correction immédiate.
+  classement(el, a, fini) {
+    const elements = shuffle(a.elements);
+    let k = 0, bons = 0;
+    el.innerHTML = `${enTete(a, "Range chaque élément dans la bonne catégorie")}<div class="aclasser"></div><div class="bacs">${a.categories
+      .map((c, i) => `<div class="bac" data-c="${i}"><button class="choice">${esc(c)}</button><ul></ul></div>`)
+      .join("")}</div>`;
+    const zone = el.querySelector(".aclasser");
+    const montrer = () => (zone.innerHTML = k < elements.length ? `<div class="qcard">${trou(elements[k].t)}<small>${k + 1}/${elements.length}</small></div>` : "");
+    montrer();
+    el.querySelectorAll(".bac").forEach((bac) =>
+      bac.querySelector("button").addEventListener("click", () => {
+        if (k >= elements.length) return;
+        const e = elements[k], c = +bac.dataset.c, ok = c === e.c;
+        if (ok) bons++;
+        const li = `<li class="${ok ? "good" : "bad"}">${trou(e.t)}${ok ? "" : ` <small>→ ${esc(a.categories[e.c])}</small>`}</li>`;
+        el.querySelector(`.bac[data-c="${ok ? c : e.c}"] ul`).insertAdjacentHTML("beforeend", li);
+        if (!ok) bac.querySelector("button").classList.add("shake"), setTimeout(() => bac.querySelector("button").classList.remove("shake"), 400);
+        k++;
+        montrer();
+        if (k === elements.length) {
+          el.querySelectorAll(".bac button").forEach((x) => (x.disabled = true));
+          retourAct(el, bons === elements.length, a, `<p>${bons}/${elements.length} bien rangés.</p>`);
+          fini(bons === elements.length);
+        }
+      })
+    );
+  },
+
+  // Tri d'informations / trouver les erreurs : sélectionner les bons éléments puis valider.
+  tri(el, a, fini) {
+    const elements = shuffle(a.elements.map((e, i) => ({ ...e, i })));
+    el.innerHTML = `${enTete(a, "Sélectionne les éléments pertinents")}${elements
+      .map((e) => `<button class="choice coche" data-i="${e.i}">${esc(e.t)}</button>`)
+      .join("")}<button class="done" id="valider">Valider</button>`;
+    el.querySelectorAll(".coche").forEach((b) => b.addEventListener("click", () => b.classList.toggle("sel")));
+    el.querySelector("#valider").addEventListener("click", (e) => {
+      e.target.remove();
+      let juste = true;
+      el.querySelectorAll(".coche").forEach((b) => {
+        b.disabled = true;
+        const attendu = !!a.elements[+b.dataset.i].ok, pris = b.classList.contains("sel");
+        b.classList.remove("sel");
+        if (attendu !== pris) juste = false;
+        if (attendu) b.classList.add(pris ? "good" : "manque");
+        else if (pris) b.classList.add("bad");
+        const pq = a.elements[+b.dataset.i].pourquoi;
+        if (pq && (attendu || pris)) b.insertAdjacentHTML("beforeend", `<small class="pq">${esc(pq)}</small>`);
+      });
+      retourAct(el, juste, a);
+      fini(juste);
+    });
+  },
+
+  // Remise en ordre : toucher les éléments dans l'ordre (toucher un élément placé le retire).
+  ordre(el, a, fini) {
+    const melange = shuffle(a.elements.map((t, i) => i));
+    const choisi = [];
+    el.innerHTML = `${enTete(a, "Remets dans le bon ordre")}<ol class="rangee"></ol><div class="reserve"></div><button class="done" id="valider" disabled>Valider</button>`;
+    const maj = () => {
+      el.querySelector(".rangee").innerHTML = choisi.map((i) => `<li><button class="tuile" data-i="${i}">${esc(a.elements[i])}</button></li>`).join("");
+      el.querySelector(".reserve").innerHTML = melange
+        .filter((i) => !choisi.includes(i))
+        .map((i) => `<button class="choice" data-i="${i}">${esc(a.elements[i])}</button>`)
+        .join("");
+      el.querySelectorAll(".reserve .choice").forEach((b) => b.addEventListener("click", () => (choisi.push(+b.dataset.i), maj())));
+      el.querySelectorAll(".rangee .tuile").forEach((b) => b.addEventListener("click", () => (choisi.splice(choisi.indexOf(+b.dataset.i), 1), maj())));
+      el.querySelector("#valider").disabled = choisi.length < a.elements.length;
+    };
+    maj();
+    el.querySelector("#valider").addEventListener("click", (e) => {
+      e.target.remove();
+      const juste = choisi.every((v, i) => v === i);
+      el.querySelectorAll(".rangee .tuile").forEach((b, i) => {
+        b.disabled = true;
+        b.classList.add(+b.dataset.i === i ? "good" : "bad");
+      });
+      retourAct(el, juste, a, juste ? "" : `<ol class="solution">${a.elements.map((t) => `<li>${esc(t)}</li>`).join("")}</ol>`);
+      fini(juste);
+    });
+  },
+
+  // Réponse courte : texte libre, comparé sans tenir compte des accents ni des majuscules.
+  // Un nombre (exercice de calcul) accepte une marge : tolerance.
+  reponse_courte(el, a, fini) {
+    el.innerHTML = `${enTete(a)}<h2 class="qtitle phrase">${trou(a.question)}</h2>
+      <input class="saisie" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Ta réponse">
+      <button class="done" id="valider">Valider</button>`;
+    const inp = el.querySelector(".saisie");
+    const valider = () => {
+      if (!inp.value.trim()) return;
+      inp.disabled = true;
+      el.querySelector("#valider").remove();
+      const v = inp.value;
+      const juste = (a.reponses || []).some((r) =>
+        a.tolerance !== undefined && !isNaN(nombre(r)) ? Math.abs(nombre(v) - nombre(r)) <= a.tolerance : normRep(v) === normRep(r)
+      );
+      inp.classList.add(juste ? "good" : "bad");
+      retourAct(el, juste, a, juste ? "" : `<p>Réponse attendue : <b>${esc(a.reponses[0])}</b></p>`);
+      if (!juste) {
+        // Une faute de frappe ne doit pas compter comme une erreur : on peut se corriger soi-même.
+        const b = document.createElement("button");
+        b.className = "done ghost";
+        b.textContent = "J'avais juste (faute de frappe)";
+        b.onclick = () => (b.remove(), fini(true, true));
+        el.appendChild(b);
+      }
+      fini(juste);
+    };
+    el.querySelector("#valider").addEventListener("click", valider);
+    inp.addEventListener("keydown", (e) => e.key === "Enter" && valider());
+    setTimeout(() => inp.focus(), 50);
+  },
+
+  // Question ouverte : on écrit avec ses mots, puis on compare au corrigé et on s'évalue soi-même.
+  ouverte(el, a, fini) {
+    el.innerHTML = `${enTete(a, "Explique avec tes propres mots")}<h2 class="qtitle phrase">${esc(a.question)}</h2>
+      <textarea class="saisie" rows="4" placeholder="Écris ta réponse (quelques phrases)"></textarea>
+      <button class="done" id="valider">Voir le corrigé</button>`;
+    el.querySelector("#valider").addEventListener("click", (e) => {
+      e.target.remove();
+      el.querySelector("textarea").disabled = true;
+      el.insertAdjacentHTML(
+        "beforeend",
+        `<div class="corrige"><b>Corrigé</b><p>${esc(a.modele || "")}</p>${(a.criteres || []).length ? `<p class="consigne">Ta réponse contient-elle :</p><ul>${a.criteres.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>` : ""}</div>
+        <div class="fc-btns"><button class="done ghost" data-v="0">😕 Pas encore</button><button class="done" data-v="1">✅ J'avais l'essentiel</button></div>`
+      );
+      el.querySelectorAll(".fc-btns .done").forEach((b) =>
+        b.addEventListener("click", () => {
+          el.querySelector(".fc-btns").remove();
+          fini(b.dataset.v === "1");
+        })
+      );
+    });
+  },
+
+  // Étiquetage : toucher un mot surligné, puis choisir son étiquette (nature, fonction…).
+  etiquetage(el, a, fini) {
+    const cibles = a.mots.filter((m) => typeof m !== "string");
+    const pose = {};
+    let actif = null;
+    el.innerHTML = `${enTete(a, "Touche chaque mot surligné et donne-lui son étiquette")}<p class="phrase etiq">${a.mots
+      .map((m, i) => (typeof m === "string" ? esc(m) : `<button class="cible" data-i="${i}">${esc(m.t)}<small>?</small></button>`))
+      .join(" ")}</p><div class="etiquettes" hidden>${a.etiquettes
+      .map((e) => `<button class="chip${natCls(e)}" data-e="${esc(e)}">${esc(e)}</button>`)
+      .join("")}</div><button class="done" id="valider" disabled>Valider</button>`;
+    const pal = el.querySelector(".etiquettes");
+    el.querySelectorAll(".cible").forEach((b) =>
+      b.addEventListener("click", () => {
+        el.querySelectorAll(".cible").forEach((x) => x.classList.remove("sel"));
+        actif = +b.dataset.i;
+        b.classList.add("sel");
+        pal.hidden = false;
+      })
+    );
+    pal.querySelectorAll(".chip").forEach((c) =>
+      c.addEventListener("click", () => {
+        if (actif === null) return;
+        pose[actif] = c.dataset.e;
+        const b = el.querySelector(`.cible[data-i="${actif}"]`);
+        b.className = `cible pose${natCls(c.dataset.e)}`;
+        b.querySelector("small").textContent = c.dataset.e;
+        actif = null;
+        pal.hidden = true;
+        el.querySelector("#valider").disabled = Object.keys(pose).length < cibles.length;
+      })
+    );
+    el.querySelector("#valider").addEventListener("click", (e) => {
+      e.target.remove();
+      pal.remove();
+      let bons = 0;
+      el.querySelectorAll(".cible").forEach((b) => {
+        b.disabled = true;
+        const m = a.mots[+b.dataset.i], ok = normRep(pose[b.dataset.i]) === normRep(m.r);
+        if (ok) bons++;
+        b.classList.add(ok ? "good" : "bad");
+        if (!ok) b.querySelector("small").innerHTML = `<s>${esc(pose[b.dataset.i])}</s> ${esc(m.r)}`;
+      });
+      retourAct(el, bons === cibles.length, a, `<p>${bons}/${cibles.length} bien étiquetés.</p>`);
+      fini(bons === cibles.length);
+    });
+  },
+};
+
+// Vérifie qu'une activité a ce qu'il faut pour s'afficher (une activité mal formée est ignorée, jamais bloquante).
+function activiteValide(a) {
+  if (!a || !ACTIVITES[a.type]) return false;
+  const t = a.type;
+  if (t === "qcm" || t === "scenario") return (a.question || a.phrase) && Array.isArray(a.choix) && a.choix[a.reponse] !== undefined;
+  if (t === "vrai_faux") return !!a.affirmation && typeof a.reponse === "boolean";
+  if (t === "trous") return Array.isArray(a.reponses) && String(a.texte || "").split(/_{3,}/).length - 1 === a.reponses.length && a.reponses.length > 0;
+  if (t === "association") return Array.isArray(a.paires) && a.paires.length >= 2;
+  if (t === "classement") return Array.isArray(a.categories) && Array.isArray(a.elements) && a.elements.length && a.elements.every((e) => a.categories[e.c] !== undefined);
+  if (t === "tri") return Array.isArray(a.elements) && a.elements.length >= 2;
+  if (t === "ordre") return Array.isArray(a.elements) && a.elements.length >= 2;
+  if (t === "reponse_courte") return !!a.question && Array.isArray(a.reponses) && a.reponses.length;
+  if (t === "ouverte") return !!a.question;
+  if (t === "etiquetage") return Array.isArray(a.mots) && Array.isArray(a.etiquettes) && a.mots.some((m) => typeof m !== "string");
+  return true;
+}
+
+/* ---------- Le parcours d'une notion en 5 étapes ---------- */
+// Découvrir → Mémoriser → Comprendre → Vérifier (quiz de 5) → Réactiver, puis une autoévaluation.
+// Chaque étape est une suite d'écrans : du contenu (html) ou une activité (act, avec un id de répétition espacée).
+
+const ETAPES = [
+  { nom: "Découvrir", ico: "👀", but: "Découvre la notion en images et en exemples." },
+  { nom: "Mémoriser", ico: "🧠", but: "Relie et range pour fixer l'essentiel." },
+  { nom: "Comprendre", ico: "🧭", but: "Mets-toi en situation et fais les bons choix." },
+  { nom: "Vérifier", ico: "✅", but: "Un quiz de 5 questions pour voir où tu en es." },
+  { nom: "Réactiver", ico: "🔁", but: "Des questions déjà rencontrées reviennent, pour ancrer dans la durée." },
+];
+const AUTOEVAL = ["😕 Pas encore", "🙂 Presque", "😎 Acquis"];
+
+// def = { titre, retour, etapes: [[écran…] × 5], depart, faites: [bool × 5], onEtape(k, bons, total), onAuto(v) }
+function lancerEtapes(def) {
+  let k = def.depart, e = -1, bons = 0, total = 0, repondu = false, resultat = null;
+  const ecran = () => def.etapes[k][e];
+  const pastilles = () =>
+    ETAPES.map((s, i) => `<span class="pas${i === k ? " on" : ""}${def.faites[i] ? " ok" : ""}" title="${s.nom}">${def.faites[i] && i !== k ? "✓" : s.ico}</span>`).join("");
+  app.innerHTML = `
+    <div class="lessonbar"><a class="close" href="${def.retour}" aria-label="Fermer">✕</a><div class="pasbar"></div></div>
+    <p class="dateline" id="ou"></p>
+    <div class="progress"><div id="avance"></div></div>
+    <div id="stage"></div>
+    <div class="navbtns"><button class="done" id="next">Continuer</button></div>`;
+  const stage = document.getElementById("stage"), next = document.getElementById("next");
+
+  function afficher() {
+    const s = ETAPES[k], n = def.etapes[k].length;
+    app.querySelector(".pasbar").innerHTML = pastilles();
+    document.getElementById("ou").textContent = `${def.titre} · Étape ${k + 1}/5 · ${s.nom}`;
+    document.getElementById("avance").style.width = `${(100 * Math.max(e, 0)) / Math.max(n, 1)}%`;
+    repondu = false;
+    resultat = null;
+    if (e < 0) {
+      stage.innerHTML = `<div class="slide intro etape-intro"><div class="trophy">${s.ico}</div><p class="dateline">Étape ${k + 1} sur 5</p><h1>${s.nom}</h1><p class="lead">${s.but}</p>${
+        n ? "" : `<p class="meta">Rien à faire ici pour l'instant : passe à la suite.</p>`
+      }</div>`;
+      next.disabled = false;
+      next.textContent = "C'est parti";
+    } else {
+      const sc = ecran();
+      if (sc.html) {
+        stage.innerHTML = `<div class="slide">${sc.html}</div>`;
+        next.disabled = false;
+        dessinerLiens(stage);
+      } else {
+        stage.innerHTML = `<div class="slide act">${sc.rappel ? `<p class="meta"><span class="rappel">🔁 Déjà vu</span> ${esc(sc.rappel)}</p>` : ""}<div class="actin"></div></div>`;
+        next.disabled = true;
+        ACTIVITES[sc.act.type](stage.querySelector(".actin"), sc.act, (juste, correction) => {
+          if (correction && resultat === false) bons++;
+          else if (!repondu && juste) bons++;
+          if (!repondu) total++;
+          resultat = !!juste;
+          repondu = true;
+          next.disabled = false;
+        });
+      }
+      next.textContent = e === n - 1 ? (k === 4 ? "Terminer" : "Étape suivante") : "Continuer";
+    }
+    stage.firstElementChild.classList.add("enter");
+    window.scrollTo(0, 0);
+  }
+
+  function finEtape() {
+    def.faites[k] = true;
+    def.onEtape(k, bons, total);
+    if (k === 3 && total) {
+      stage.innerHTML = `<div class="slide fin"><div class="trophy">${bons === total ? "🏆" : "📊"}</div><h1>Quiz terminé</h1><p class="bigscore">${bons} / ${total}</p><p class="meta">${
+        bons === total ? "Sans faute !" : "Les questions ratées reviendront en révision et à l'étape Réactiver."
+      }</p></div>`;
+      next.textContent = "Dernière étape";
+      k = 4;
+      e = -2; // le prochain clic ouvre l'introduction de l'étape 5
+      bons = total = 0;
+      return;
+    }
+    if (k === 4) return autoeval();
+    k++;
+    e = -1;
+    bons = total = 0;
+    afficher();
+  }
+
+  function autoeval() {
+    app.querySelector(".pasbar").innerHTML = pastilles();
+    stage.innerHTML = `<div class="slide fin"><div class="trophy">🪞</div><h1>Où en es-tu ?</h1><p class="lead">Sur cette notion, tu dirais…</p>${AUTOEVAL.map(
+      (t, i) => `<button class="choice auto" data-v="${i}">${t}</button>`
+    ).join("")}<p class="meta">Ta réponse règle les rappels : ce qui n'est « pas encore » acquis revient plus souvent.</p></div>`;
+    next.hidden = true;
+    stage.querySelectorAll(".auto").forEach((b) =>
+      b.addEventListener("click", () => {
+        def.onAuto(+b.dataset.v);
+        stage.innerHTML = `<div class="slide fin"><div class="trophy">🎉</div><h1>Notion terminée !</h1><p class="lead">Les 5 étapes sont faites. ${
+          +b.dataset.v < 2 ? "Fais un tour par les flash cards ou l'entraînement libre pour la consolider." : "Elle reviendra de temps en temps pour rester bien ancrée."
+        }</p><a class="done" href="${def.retour}">Retour</a></div>`;
+        confettis();
+      })
+    );
+  }
+
+  next.addEventListener("click", () => {
+    if (repondu && ecran()?.id) noter(ecran().id, resultat);
+    if (e === -2) {
+      e = -1;
+      return afficher();
+    }
+    if (e >= def.etapes[k].length - 1) return finEtape();
+    e++;
+    afficher();
+  });
+  afficher();
+}
+
+/* ----- Les 5 étapes pour l'orthographe, la grammaire, l'IA et la rhétorique ----- */
+// Le champ facultatif `etapes` d'une fiche fournit des activités écrites pour l'occasion (voir PROMPT.md).
+// Sans lui, l'app construit les étapes à partir des cartes, des exemples et des séries existantes.
+
+const paras2 = (t) => String(t || "").split(/\n\n+/).map((x) => `<p>${esc(x)}</p>`).join("");
+const itemAct = (it) => ({ type: "qcm", consigne: it.consigne, phrase: it.phrase, choix: it.choix, reponse: it.reponse, explication: it.explication });
+const idItem = (M, r, x) => `${M.id}:${r.id}:${x.j}:${x.i}`;
+const actsFiche = (M, r, etape) =>
+  ((r.etapes || {})[etape] || []).filter(activiteValide).map((a, n) => ({ act: a, id: `act:${M.id}:${r.id}:${etape}:${n}` }));
+
+function decouvrirMod(r) {
+  const d = (r.etapes || {}).decouvrir || {};
+  const ecrans = [];
+  if (d.image && imageFig(d.image)) ecrans.push({ html: `<h2>👀 ${esc(d.titre || r.titre)}</h2>${imageFig(d.image)}${d.texte ? paras2(d.texte) : ""}` });
+  (r.regle || []).forEach((c) => ecrans.push({ html: `<h2>${esc(c.titre)}</h2>${paras2(c.texte)}${schemas(c)}` }));
+  if ((r.exemples || []).length)
+    ecrans.push({
+      html: `<h2>✅ Exemples</h2>${r.exemples
+        .map((x) => `<div class="fig2 ex"><b>✓</b><div><div>${esc(x.bon)}</div>${x.pourquoi ? `<div class="sens">→ ${esc(x.pourquoi)}</div>` : ""}</div></div>`)
+        .join("")}`,
+    });
+  return ecrans;
+}
+
+// Mémoriser, sans contenu dédié : un classement des phrases qui partagent les mêmes choix, et une association.
+function memoriserAuto(M, r, pris) {
+  const pool = poolMod(r), ecrans = [];
+  const groupes = {};
+  pool.forEach((x) => (groupes[JSON.stringify([...x.it.choix].sort())] ||= []).push(x));
+  const g = Object.values(groupes)
+    .filter((g) => g.length >= 4 && g[0].it.choix.length <= 3 && new Set(g.map((x) => x.it.choix[x.it.reponse])).size >= 2)
+    .sort((a, b) => b.length - a.length)[0];
+  if (g) {
+    const cats = g[0].it.choix;
+    // Au moins une phrase de chaque catégorie, puis le reste au hasard, 6 au plus.
+    const parCat = cats.map((c) => shuffle(g.filter((x) => x.it.choix[x.it.reponse] === c))[0]).filter(Boolean);
+    const choix = [...parCat, ...shuffle(g.filter((x) => !parCat.includes(x)))].slice(0, 6);
+    choix.forEach((x) => pris.add(x));
+    const cons = Object.entries(choix.reduce((m, x) => ((m[x.it.consigne || ""] = (m[x.it.consigne || ""] || 0) + 1), m), {})).sort((a, b) => b[1] - a[1])[0][0];
+    ecrans.push({
+      act: {
+        type: "classement",
+        consigne: `${cons && !/^(Réfléchis|Complète)/.test(cons) ? cons + " " : ""}Range chaque phrase dans la bonne case.`,
+        categories: cats,
+        elements: choix.map((x) => ({ t: x.it.phrase, c: cats.indexOf(x.it.choix[x.it.reponse]) })),
+        explication: "Les phrases ratées reviendront dans tes révisions.",
+      },
+    });
+  }
+  const ex = (r.exemples || []).filter((x) => x.pourquoi);
+  if (ex.length >= 3) {
+    ecrans.push({ act: { type: "association", consigne: "Relie chaque exemple à son explication", paires: ex.slice(0, 4).map((x) => [x.bon, x.pourquoi]) } });
+  } else {
+    const vus = new Set();
+    const paires = shuffle(pool.filter((x) => !pris.has(x)))
+      .filter((x) => !vus.has(x.it.choix[x.it.reponse]) && vus.add(x.it.choix[x.it.reponse]))
+      .slice(0, 4);
+    if (paires.length >= 3)
+      ecrans.push({ act: { type: "association", consigne: "Relie chaque phrase à sa bonne réponse", paires: paires.map((x) => [x.it.phrase.replace(/_{3,}/g, "…"), x.it.choix[x.it.reponse]]) } });
+  }
+  return ecrans;
+}
+
+// Vérifier, sans contenu dédié : 5 questions de la dernière série (le bilan), dont une en vrai / faux.
+function verifierAuto(M, r, pris) {
+  const series = r.exercices || [];
+  const bilan = series.length ? series[series.length - 1] : null;
+  let items = bilan ? bilan.items.map((it, i) => ({ it, j: bilan.jour, i })) : [];
+  if (items.length < 5) items = [...items, ...shuffle(poolMod(r).filter((x) => !pris.has(x) && !items.some((y) => y.j === x.j && y.i === x.i)))];
+  items = items.slice(0, 5);
+  items.forEach((x) => pris.add(x));
+  return items.map((x, n) => {
+    if (n === 2 && x.it.choix.length >= 2) {
+      const vrai = Math.random() < 0.5;
+      const autre = x.it.choix.find((_, ci) => ci !== x.it.reponse);
+      const prop = vrai ? x.it.choix[x.it.reponse] : autre;
+      return {
+        id: idItem(M, r, x),
+        act: {
+          type: "vrai_faux",
+          consigne: `Vrai ou faux ?${x.it.consigne && !/^(Réfléchis|Complète)/.test(x.it.consigne) ? " " + x.it.consigne : ""}`,
+          affirmation: `${x.it.phrase.replace(/_{3,}/g, "…")} → « ${prop} »`,
+          reponse: vrai,
+          explication: x.it.explication,
+        },
+      };
+    }
+    return { id: idItem(M, r, x), act: itemAct(x.it) };
+  });
+}
+
+// Réactiver : des questions déjà rencontrées. D'abord celles des notions précédentes qui sont dues en révision,
+// puis les notions reprises par la spirale (`reprend`) ou jugées « pas encore » acquises, puis au hasard.
+async function reactiverMod(M, r, et, n = 3) {
+  let idx = { regles: [] };
+  try { idx = await getJSON(`${M.dir}/index.json`); } catch (e) {}
+  const pos = idx.regles.findIndex((a) => a.id === r.id);
+  const avant = idx.regles.filter((a, i) => a.id !== r.id && (pos < 0 || i > pos)).slice(0, 8).map((a) => a.id);
+  const prio = new Set([...(r.reprend || []), ...Object.entries(et.auto || {}).filter(([, v]) => v === 0).map(([id]) => id)]);
+  const fiches = (await Promise.all(avant.map((id) => getJSON(`${M.dir}/${id}.json`).catch(() => null)))).filter(Boolean);
+  const s = srs(), t = today();
+  const cand = fiches.flatMap((f) => [
+    ...poolMod(f).map((x) => ({ f, id: idItem(M, f, x), act: itemAct(x.it) })),
+    ...["memoriser", "comprendre", "verifier"].flatMap((et2) => actsFiche(M, f, et2).map((a) => ({ f, ...a }))),
+  ]);
+  const score = (c) => (s[c.id] && s[c.id].due <= t ? 0 : prio.has(c.f.id) ? 1 : s[c.id] ? 2 : 3);
+  let choix = shuffle(cand).sort((a, b) => score(a) - score(b)).slice(0, n);
+  if (!choix.length) {
+    // Première notion du parcours : on refait des questions de cette notion déjà vues aux étapes précédentes.
+    choix = shuffle(poolMod(r)).slice(0, 2).map((x) => ({ f: r, id: idItem(M, r, x), act: itemAct(x.it) }));
+  }
+  return choix.map((c) => ({ id: c.id, act: c.act, rappel: c.f.titre }));
+}
+
+const etapesEtat = (et, id) => ((et.etapes || {})[id] || { faites: [false, false, false, false, false] });
+
+async function parcoursMod(M, id, depart) {
+  const r = await getJSON(`${M.dir}/${id}.json`);
+  const et = modEtat(M);
+  const st = etapesEtat(et, id);
+  const pris = new Set();
+  const e = r.etapes || {};
+  const memo = actsFiche(M, r, "memoriser");
+  const comp = actsFiche(M, r, "comprendre");
+  const verif = actsFiche(M, r, "verifier");
+  const etapes = [
+    decouvrirMod(r),
+    memo.length ? memo : memoriserAuto(M, r, pris),
+    null,
+    verif.length ? verif : verifierAuto(M, r, pris),
+    await reactiverMod(M, r, et),
+  ];
+  // Comprendre, sans scénario dédié : 3 questions des séries intermédiaires, en situation.
+  etapes[2] = comp.length
+    ? comp
+    : shuffle(poolMod(r).filter((x) => !pris.has(x) && x.j > 1 && x.j < (r.exercices.at(-1)?.jour || 99)))
+        .slice(0, 3)
+        .map((x) => ({ id: idItem(M, r, x), act: itemAct(x.it) }));
+  if (!etapes[2].length) etapes[2] = shuffle(poolMod(r).filter((x) => !pris.has(x))).slice(0, 3).map((x) => ({ id: idItem(M, r, x), act: itemAct(x.it) }));
+  const d = Math.min(Math.max((+depart || st.faites.findIndex((f) => !f) + 1 || 1) - 1, 0), 4);
+  const sauver = (maj) => {
+    const et2 = modEtat(M);
+    et2.etapes = et2.etapes || {};
+    et2.etapes[id] = et2.etapes[id] || { faites: [false, false, false, false, false] };
+    maj(et2);
+    localStorage.setItem(M.key, JSON.stringify(et2));
+  };
+  lancerEtapes({
+    titre: r.titre,
+    retour: `#/${M.id}/regle/${id}`,
+    etapes,
+    depart: d,
+    faites: [...st.faites],
+    onEtape: (k, bons, total) => {
+      let premiere = false;
+      sauver((et2) => {
+        const s = et2.etapes[id];
+        if (s.faites.every((f, i) => f || i === k) && !s.faites[k]) premiere = true;
+        s.faites[k] = true;
+        if (k === 3) s.verifier = `${bons}/${total}`;
+      });
+      const xp = bons * 5 + (premiere ? 30 : 0);
+      if (xp) gagner(xp, premiere ? `${M.unite} terminée en 5 étapes` : `étape ${ETAPES[k].nom.toLowerCase()}`);
+      if (k === 3 && total >= 5 && bons === total) donnerBadge("sansfaute");
+    },
+    onAuto: (v) =>
+      sauver((et2) => {
+        et2.auto = et2.auto || {};
+        et2.auto[id] = v;
+      }),
+  });
+}
+
+// Le bloc « 5 étapes » en haut de la fiche d'une notion.
+function blocEtapes(M, id) {
+  const st = etapesEtat(modEtat(M), id);
+  const auto = (modEtat(M).auto || {})[id];
+  const k = st.faites.findIndex((f) => !f);
+  return `<section class="cinq">
+    <div class="cinq-pas">${ETAPES.map(
+      (s, i) => `<a class="cinq-et${st.faites[i] ? " ok" : ""}${i === k ? " cur" : ""}" href="#/${M.id}/etapes/${id}/${i + 1}"><span>${st.faites[i] ? "✓" : s.ico}</span><small>${s.nom}</small></a>`
+    ).join("")}</div>
+    ${st.verifier ? `<p class="meta">Quiz : ${esc(st.verifier)}${auto !== undefined ? ` · Ton avis : ${AUTOEVAL[auto]}` : ""}</p>` : ""}
+    <a class="done" href="#/${M.id}/etapes/${id}/${k < 0 ? 1 : k + 1}">${k < 0 ? "🔁 Refaire les 5 étapes" : k === 0 ? "▶ Commencer en 5 étapes" : `▶ Reprendre : ${ETAPES[k].nom}`}</a>
+  </section>`;
 }
 
 /* ---------- Météo (Open-Meteo, gratuit et sans clé) ---------- */

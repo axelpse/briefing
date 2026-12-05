@@ -1,6 +1,8 @@
-"""Vérifie une règle d'orthographe ou une notion de grammaire, schémas compris.
+"""Vérifie une fiche (orthographe, grammaire, IA, rhétorique) : schémas et activités des 5 étapes compris.
 Usage : python3 scripts/valider_regle.py grammaire/regles/ID.json   (ou orthographe/regles/ID.json)"""
-import json, sys, unicodedata
+import json, os, sys, unicodedata
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from activites import verifier_etapes
 
 NATURES = {"nom", "determinant", "adjectif", "pronom", "verbe", "adverbe", "preposition", "conjonction", "auxiliaire"}
 TYPES = {"phrase", "tableau", "arbre", "etapes", "manip"}
@@ -88,6 +90,8 @@ def main(path):
         illustrees += 1
     if illustrees < 2:
         err.append(f"{illustrees} carte(s) illustrée(s) : au moins 2 des 4 cartes de la règle doivent avoir un schema")
+    e, a = verifier_etapes(r.get("etapes"))
+    err += e; avert += a
     for a in avert: print("AVERTISSEMENT : " + a)
     if err:
         print("ERREURS :\n- " + "\n- ".join(err)); sys.exit(1)
