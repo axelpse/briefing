@@ -17,21 +17,21 @@
       "id": "m2", "titre": "2. Les ressources", "description": "Ce que le monde produit, consomme, et pour quoi il se dispute.",
       "lecons": [
         { "id": "petrole", "titre": "Le pétrole : l'or noir qui fait la géopolitique", "resume": "Qui en a, qui en consomme, l'OPEP, les prix." },
-        { "id": "gaz", "titre": "Le gaz : gazoducs, GNL et dépendances", "resume": "De la Russie au Qatar, et le gaz du Mozambique près de chez nous." },
+        { "id": "gaz", "titre": "Le gaz : gazoducs, GNL et dépendances", "resume": "De la Russie au Qatar, et le gaz du Mozambique près de chez nous.", "reprend": ["petrole"] },
         { "id": "uranium-nucleaire", "titre": "L'uranium et le nucléaire civil", "resume": "Où on le trouve, à quoi il sert, pourquoi il est stratégique." },
         { "id": "metaux-critiques", "titre": "Lithium, cobalt, terres rares", "resume": "Les métaux de la transition énergétique et la domination chinoise." },
         { "id": "eau", "titre": "L'eau : la ressource des futurs conflits ?", "resume": "Fleuves partagés, barrages et sécheresses." },
         { "id": "alimentation", "titre": "Blé, riz, engrais : nourrir le monde", "resume": "Greniers du monde, crises alimentaires et arme du blé." },
-        { "id": "routes-maritimes", "titre": "Mers, détroits et routes maritimes", "resume": "Ormuz, Suez, Malacca, Bab el-Mandeb : les points de passage vitaux." },
-        { "id": "energie-consommation", "titre": "Qui consomme quoi ? Le bilan énergétique mondial", "resume": "Consommation par pays et par habitant, et le poids du climat." }
+        { "id": "routes-maritimes", "titre": "Mers, détroits et routes maritimes", "resume": "Ormuz, Suez, Malacca, Bab el-Mandeb : les points de passage vitaux.", "reprend": ["lire-une-carte", "mondialisation"] },
+        { "id": "energie-consommation", "titre": "Qui consomme quoi ? Le bilan énergétique mondial", "resume": "Consommation par pays et par habitant, et le poids du climat.", "reprend": ["petrole", "gaz"] }
       ]
     },
     {
       "id": "m3", "titre": "3. Les puissances", "description": "Les grands acteurs, leurs intérêts et leurs stratégies.",
       "lecons": [
-        { "id": "etats-unis", "titre": "Les États-Unis : la superpuissance", "resume": "Dollar, armée, technologie : les piliers de la puissance américaine." },
-        { "id": "chine", "titre": "La Chine : l'atelier devenu rival", "resume": "Routes de la soie, Taïwan, mer de Chine." },
-        { "id": "russie", "titre": "La Russie : puissance et nostalgie d'empire", "resume": "Énergie, armée, zones d'influence." },
+        { "id": "etats-unis", "titre": "Les États-Unis : la superpuissance", "resume": "Dollar, armée, technologie : les piliers de la puissance américaine.", "reprend": ["la-puissance"] },
+        { "id": "chine", "titre": "La Chine : l'atelier devenu rival", "resume": "Routes de la soie, Taïwan, mer de Chine.", "reprend": ["la-puissance"] },
+        { "id": "russie", "titre": "La Russie : puissance et nostalgie d'empire", "resume": "Énergie, armée, zones d'influence.", "reprend": ["gaz", "frontieres"] },
         { "id": "union-europeenne", "titre": "L'Union européenne : géant économique, nain politique ?", "resume": "Comment l'UE pèse (ou non) dans le monde." },
         { "id": "inde-sud-global", "titre": "L'Inde et le « Sud global »", "resume": "Les puissances émergentes et les BRICS." },
         { "id": "golfe-turquie", "titre": "Golfe et Turquie : les puissances moyennes", "resume": "Arabie saoudite, Émirats, Qatar, Iran, Turquie." },
@@ -42,11 +42,11 @@
       "id": "m4", "titre": "4. L'argent et les entreprises", "description": "Monnaies, sanctions, multinationales : le pouvoir économique.",
       "lecons": [
         { "id": "dollar", "titre": "Le dollar, arme géopolitique", "resume": "Pourquoi le monde commerce en dollars, et ce que ça donne aux États-Unis." },
-        { "id": "sanctions", "titre": "Les sanctions : comment ça marche ?", "resume": "Embargos, gels d'avoirs, extraterritorialité." },
+        { "id": "sanctions", "titre": "Les sanctions : comment ça marche ?", "resume": "Embargos, gels d'avoirs, extraterritorialité.", "reprend": ["dollar"] },
         { "id": "multinationales", "titre": "Les multinationales plus puissantes que des États ?", "resume": "Chiffres d'affaires, lobbying et influence politique." },
-        { "id": "qui-possede-les-marques", "titre": "Qui possède les marques ?", "resume": "Nestlé, Unilever, LVMH… les grands groupes derrière nos achats." },
+        { "id": "qui-possede-les-marques", "titre": "Qui possède les marques ?", "resume": "Nestlé, Unilever, LVMH… les grands groupes derrière nos achats.", "reprend": ["multinationales"] },
         { "id": "francafrique", "titre": "La Françafrique : origines et héritage", "resume": "Réseaux, franc CFA, bases militaires : ce qui a changé et ce qui reste." },
-        { "id": "bollore-afrique", "titre": "Le groupe Bolloré en Afrique", "resume": "Ports, logistique, médias : un empire, ses liens politiques et ses procès." },
+        { "id": "bollore-afrique", "titre": "Le groupe Bolloré en Afrique", "resume": "Ports, logistique, médias : un empire, ses liens politiques et ses procès.", "reprend": ["francafrique"] },
         { "id": "totalenergies", "titre": "TotalEnergies : une diplomatie parallèle ?", "resume": "Pétrole, gaz et intérêts français, du Mozambique à l'Ouganda." },
         { "id": "medias-proprietaires", "titre": "Qui possède les médias ?", "resume": "Milliardaires, lignes éditoriales et influence." },
         { "id": "numerique", "titre": "Les géants du numérique", "resume": "Données, câbles sous-marins, réseaux sociaux : la nouvelle puissance." }
@@ -55,8 +55,8 @@
     {
       "id": "m5", "titre": "5. Défense et conflits", "description": "Comment on fait la guerre, et comment on l'évite.",
       "lecons": [
-        { "id": "dissuasion", "titre": "La dissuasion nucléaire", "resume": "Qui a la bombe, et pourquoi elle empêche (ou non) la guerre." },
-        { "id": "alliances", "titre": "Alliances : OTAN, OTSC, AUKUS…", "resume": "Pourquoi les pays s'allient, et ce que ça engage." },
+        { "id": "dissuasion", "titre": "La dissuasion nucléaire", "resume": "Qui a la bombe, et pourquoi elle empêche (ou non) la guerre.", "reprend": ["la-puissance"] },
+        { "id": "alliances", "titre": "Alliances : OTAN, OTSC, AUKUS…", "resume": "Pourquoi les pays s'allient, et ce que ça engage.", "reprend": ["les-acteurs"] },
         { "id": "armee-francaise", "titre": "L'armée française dans le monde", "resume": "Bases, opérations, retrait du Sahel." },
         { "id": "guerre-hybride", "titre": "Guerre hybride, cyber et désinformation", "resume": "Les conflits sans déclaration de guerre." },
         { "id": "marche-armes", "titre": "Le marché des armes", "resume": "Qui vend, qui achète, et ce que ça dit des alliances." }
@@ -66,8 +66,8 @@
       "id": "m6", "titre": "6. Notre région", "description": "L'océan Indien et l'Afrique de l'Est, vus depuis Mayotte.",
       "lecons": [
         { "id": "ocean-indien", "titre": "L'océan Indien, nouveau centre du monde ?", "resume": "Routes commerciales, Inde, Chine et bases étrangères." },
-        { "id": "mayotte-comores", "titre": "Mayotte et les Comores : une histoire disputée", "resume": "Le référendum de 1974, la départementalisation et le contentieux à l'ONU." },
-        { "id": "canal-mozambique", "titre": "Le canal du Mozambique : gaz et rivalités", "resume": "Gisements, insurrection au Cabo Delgado, îles Éparses." },
+        { "id": "mayotte-comores", "titre": "Mayotte et les Comores : une histoire disputée", "resume": "Le référendum de 1974, la départementalisation et le contentieux à l'ONU.", "reprend": ["frontieres"] },
+        { "id": "canal-mozambique", "titre": "Le canal du Mozambique : gaz et rivalités", "resume": "Gisements, insurrection au Cabo Delgado, îles Éparses.", "reprend": ["routes-maritimes", "gaz"] },
         { "id": "madagascar", "titre": "Madagascar : richesses et fragilités", "resume": "Ressources, instabilité politique, relations avec la France." },
         { "id": "afrique-est", "titre": "L'Afrique de l'Est en mouvement", "resume": "Kenya, Éthiopie, Tanzanie : croissance et tensions." }
       ]

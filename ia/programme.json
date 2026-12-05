@@ -25,7 +25,11 @@
     {
       "id": "ia-llm",
       "titre": "Les grands modèles de langage : prédire le mot suivant",
-      "bloc": "Comprendre la techno"
+      "bloc": "Comprendre la techno",
+      "reprend": [
+        "ia-apprendre",
+        "ia-neurones"
+      ]
     },
     {
       "id": "ia-entrainement",
@@ -45,12 +49,18 @@
     {
       "id": "ia-datacenters",
       "titre": "Les data centers et l'électricité",
-      "bloc": "Les ressources"
+      "bloc": "Les ressources",
+      "reprend": [
+        "ia-puces"
+      ]
     },
     {
       "id": "ia-environnement",
       "titre": "Eau, métaux : l'empreinte environnementale",
-      "bloc": "Les ressources"
+      "bloc": "Les ressources",
+      "reprend": [
+        "ia-datacenters"
+      ]
     },
     {
       "id": "ia-donnees",
@@ -125,12 +135,18 @@
     {
       "id": "ia-hallucinations",
       "titre": "Les hallucinations : pourquoi l'IA invente",
-      "bloc": "Les subtilités"
+      "bloc": "Les subtilités",
+      "reprend": [
+        "ia-llm"
+      ]
     },
     {
       "id": "ia-biais",
       "titre": "Les biais",
-      "bloc": "Les subtilités"
+      "bloc": "Les subtilités",
+      "reprend": [
+        "ia-donnees"
+      ]
     },
     {
       "id": "ia-confidentialite",
@@ -150,7 +166,12 @@
     {
       "id": "ia-esprit-critique",
       "titre": "Apprendre avec l'IA sans perdre son esprit critique",
-      "bloc": "Les subtilités"
+      "bloc": "Les subtilités",
+      "reprend": [
+        "ia-hallucinations",
+        "ia-biais",
+        "ia-deepfakes"
+      ]
     }
   ]
 }

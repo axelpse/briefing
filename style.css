@@ -555,3 +555,10 @@ textarea.saisie { font-size: 15.5px; resize: vertical; }
 .tuile[class*="paire"]::before { content: "●"; margin-right: 5px; }
 .tuile.paire0::before { color: #2e7d4f; } .tuile.paire1::before { color: #2f6f8f; } .tuile.paire2::before { color: #b8860b; }
 .tuile.paire3::before { color: #7a4fc4; } .tuile.paire4::before { color: #c0567a; } .tuile.paire5::before { color: #4f5b3a; }
+.spirale { background: color-mix(in srgb, #7a4fc4 12%, transparent); border-left: 4px solid #7a4fc4; border-radius: 8px; padding: 9px 12px; font-size: 14.5px; margin: 6px 0 12px; }
+.bilan { list-style: none; padding: 0; margin: 12px 0; text-align: left; }
+.bilan li { display: flex; justify-content: space-between; gap: 10px; align-items: center; border: 1px solid var(--line); border-radius: 10px; padding: 9px 11px; margin: 6px 0; }
+.bilan li a { color: var(--ink); text-decoration: none; font-weight: 600; }
+.bilan li.ok { border-color: #2e9e5b; } .bilan li.ko { border-color: var(--accent); }
+.bilan li small { color: var(--muted); white-space: nowrap; }
+.node.bilan-node { font-size: 26px; }

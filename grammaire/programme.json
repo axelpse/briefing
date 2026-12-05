@@ -34,31 +34,56 @@
     },
     {
       "id": "g-adjectif",
-      "titre": "L'adjectif : épithète ou attribut ?"
+      "titre": "L'adjectif : épithète ou attribut ?",
+      "reprend": [
+        "g-adjectif-adverbe"
+      ]
     },
     {
       "id": "g-verbe",
-      "titre": "Le verbe : infinitif, conjugué, participe, auxiliaire"
+      "titre": "Le verbe : infinitif, conjugué, participe, auxiliaire",
+      "reprend": [
+        "g-verbe-nature"
+      ]
     },
     {
       "id": "g-pronoms",
-      "titre": "Les pronoms : qui remplace qui ?"
+      "titre": "Les pronoms : qui remplace qui ?",
+      "reprend": [
+        "g-pronom-nature"
+      ]
     },
     {
       "id": "g-groupe-nominal",
-      "titre": "Le groupe nominal et ses expansions"
+      "titre": "Le groupe nominal et ses expansions",
+      "reprend": [
+        "g-nom-determinant",
+        "g-adjectif"
+      ]
     },
     {
       "id": "g-sujet",
-      "titre": "Trouver le vrai sujet du verbe"
+      "titre": "Trouver le vrai sujet du verbe",
+      "reprend": [
+        "g-verbe",
+        "g-pronoms"
+      ]
     },
     {
       "id": "g-cod-coi",
-      "titre": "COD et COI : la clé de l'accord avec avoir"
+      "titre": "COD et COI : la clé de l'accord avec avoir",
+      "reprend": [
+        "g-pronoms",
+        "ortho:pp-avoir"
+      ]
     },
     {
       "id": "g-attribut",
-      "titre": "L'attribut du sujet"
+      "titre": "L'attribut du sujet",
+      "reprend": [
+        "g-adjectif",
+        "ortho:pp-etre"
+      ]
     },
     {
       "id": "g-complements-circ",
@@ -70,7 +95,11 @@
     },
     {
       "id": "g-voix-passive",
-      "titre": "Voix active et voix passive"
+      "titre": "Voix active et voix passive",
+      "reprend": [
+        "g-verbe",
+        "ortho:pp-etre"
+      ]
     },
     {
       "id": "g-modes-temps",
@@ -78,11 +107,19 @@
     },
     {
       "id": "g-verbes-pronominaux",
-      "titre": "Les verbes pronominaux : se laver, s'en aller, se souvenir"
+      "titre": "Les verbes pronominaux : se laver, s'en aller, se souvenir",
+      "reprend": [
+        "g-pronoms",
+        "ortho:pp-pronominaux"
+      ]
     },
     {
       "id": "g-relatives",
-      "titre": "Les pronoms relatifs : qui, que, dont, où, lequel"
+      "titre": "Les pronoms relatifs : qui, que, dont, où, lequel",
+      "reprend": [
+        "g-pronoms",
+        "g-propositions"
+      ]
     },
     {
       "id": "g-discours-rapporte",

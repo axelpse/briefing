@@ -2,6 +2,7 @@
 Usage : python3 scripts/valider_lecon.py apprendre/lecons/ID.json"""
 import json, sys, os
 from illustrations import verifier_objet
+from activites import verifier_etapes
 path = sys.argv[1]
 l = json.load(open(path, encoding="utf-8"))
 parcours = json.load(open("apprendre/parcours.json", encoding="utf-8"))
@@ -28,6 +29,9 @@ if illus < 1: err.append("au moins une section doit avoir une carte (ou une imag
 mots = sum(len(s.get("texte", "").split()) for s in l.get("sections", []))
 print(f"Mots : {mots}")
 if mots > 1100: err.append("leçon trop longue (> 1100 mots)")
+e, a = verifier_etapes(l.get("etapes"))
+err += e
+for x in a: print("AVERTISSEMENT : " + x)
 if err:
     print("ERREURS :\n- " + "\n- ".join(err)); sys.exit(1)
 ip = "apprendre/lecons/index.json"
