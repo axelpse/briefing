@@ -341,10 +341,11 @@ function carteRappel(f) {
   } else if ((f.a_retenir || []).length) {
     regle = f.a_retenir.join("\n\n");
   }
-  if (!regle && !astuce) return "";
-  return `<div class="carterappel"><p class="cr-titre">📌 Rappel · ${esc(f.titre || "")}</p>${paras2(regle)}${
+  const cm = f.carte_mentale;
+  if (!regle && !astuce && !cm) return "";
+  return `<div class="carterappel"><p class="cr-titre">📌 Rappel · ${esc(f.titre || "")}</p>${paras2(regle)}${cm && cm.mnemo ? `<div class="cm">${mnemoCM(cm.mnemo)}</div>` : ""}${
     astuce ? `<div class="cr-astuce"><b>💡 Pour ne plus te tromper</b>${paras2(astuce)}</div>` : ""
-  }</div>`;
+  }${cm ? `<details class="cr-carte"><summary>🗺️ Revoir la carte mentale</summary>${carteMentale(cm)}</details>` : ""}</div>`;
 }
 
 function donnerBadge(b) {
@@ -1282,8 +1283,86 @@ function dessinerLiens(root = document) {
     });
     box.appendChild(svg);
   });
+  dessinerCM(root);
 }
+/* ---------- Carte mentale (demandée par Axel) ---------- */
+// La notion au centre, des encadrés thématiques reliés par des flèches, des exemples surlignés,
+// des pictos, et une phrase mnémotechnique illustrée. Format dans PROMPT.md (« La carte mentale »).
+// Dans les textes : [mot] = mot encadré (le mot étudié), **mot** = gras, *mot* = surligné, {pronom:leur} = couleur de nature.
+const marqueCM = (t) =>
+  esc(t)
+    .replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>")
+    .replace(/\[([^\]]+)\]/g, '<span class="cm-box">$1</span>')
+    .replace(/\{([a-zéèêàâîôûç]+):([^}]+)\}/gi, (m, n, x) => `<b class="nat${natCls(n)}">${x}</b>`)
+    .replace(/\*([^*]+)\*/g, "<mark>$1</mark>");
+
+function pointsCM(points) {
+  return `<ul>${(points || [])
+    .map((x) => (typeof x === "string" ? `<li>${marqueCM(x)}</li>` : `<li>${marqueCM(x.t || "")}${(x.sous || []).length ? pointsCM(x.sous) : ""}</li>`))
+    .join("")}</ul>`;
+}
+
+function mnemoCM(m) {
+  if (!m || !m.phrase) return "";
+  return `<div class="cm-br cm-mnemo"><p class="cm-tab">🧠 Phrase mnémotechnique</p><div class="cm-in">${m.image ? `<div class="cm-img" aria-hidden="true">${esc(m.image)}</div>` : ""}<p class="cm-phrase">« ${marqueCM(m.phrase)} »</p>${
+    m.liste ? `<p class="cm-liste">→ ${marqueCM(m.liste)}</p>` : ""
+  }${m.explication ? `<p class="cm-expl">${marqueCM(m.explication)}</p>` : ""}</div></div>`;
+}
+
+function carteMentale(c) {
+  if (!c || !c.centre) return "";
+  const br = (c.branches || []).map(
+    (b, i) => `<div class="cm-br c${i % 6}"><p class="cm-tab">${b.ico ? `<span class="cm-ico">${esc(b.ico)}</span> ` : ""}${esc(b.titre || "")}</p><div class="cm-in">${pointsCM(b.points)}</div></div>`
+  );
+  const haut = br.slice(0, Math.ceil(br.length / 2)), bas = br.slice(Math.ceil(br.length / 2));
+  return `<div class="cm"><div class="cm-grid">${haut.join("")}${haut.length % 2 ? '<div class="cm-vide"></div>' : ""}<div class="cm-centre"><span>${esc(c.centre)}</span>${
+    c.sous_titre ? `<small>${esc(c.sous_titre)}</small>` : ""
+  }</div>${bas.join("")}${bas.length % 2 ? '<div class="cm-vide"></div>' : ""}${mnemoCM(c.mnemo)}</div></div>`;
+}
+
+const figCarteMentale = (c) =>
+  c && c.centre ? `<figure class="fig schema s-cm">${c.titre ? `<p class="figtitle">${esc(c.titre)}</p>` : ""}${carteMentale(c)}${c.legende ? `<p class="figcap">👁️ ${esc(c.legende)}</p>` : ""}</figure>` : "";
+
+// Flèches du centre vers chaque encadré, tracées une fois la carte affichée (comme les liens des schémas).
+function dessinerCM(root = document) {
+  root.querySelectorAll(".cm").forEach((box) => {
+    box.querySelector("svg.cm-fl")?.remove();
+    const centre = box.querySelector(".cm-centre");
+    if (!centre || !box.offsetWidth) return;
+    const r0 = box.getBoundingClientRect(), rc = centre.getBoundingClientRect();
+    const ns = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("class", "cm-fl");
+    svg.setAttribute("width", r0.width);
+    svg.setAttribute("height", r0.height);
+    const mid = "cm-" + Math.random().toString(36).slice(2, 8);
+    svg.innerHTML = `<defs><marker id="${mid}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs>`;
+    // Les flèches partent du centre et suivent la gouttière entre les deux colonnes, puis entrent dans
+    // l'encadré par le côté : elles ne traversent jamais un autre encadré.
+    const cx = rc.left + rc.width / 2 - r0.left;
+    box.querySelectorAll(".cm-br").forEach((b) => {
+      const rb = b.getBoundingClientRect();
+      const dessus = rb.bottom <= rc.top + 2;
+      const sy = dessus ? rc.top - r0.top : rc.bottom - r0.top;
+      let d;
+      if (rb.width > r0.width * 0.7) {
+        d = `M${cx} ${sy}V${dessus ? rb.bottom - r0.top + 1 : rb.top - r0.top - 1}`;
+      } else {
+        const gauche = rb.left + rb.width / 2 - r0.left < cx;
+        const y = rb.top - r0.top + Math.min(16, rb.height / 2);
+        d = `M${cx} ${sy}V${y}H${gauche ? rb.right - r0.left + 1 : rb.left - r0.left - 1}`;
+      }
+      const l = document.createElementNS(ns, "path");
+      l.setAttribute("d", d);
+      l.setAttribute("marker-end", `url(#${mid})`);
+      svg.appendChild(l);
+    });
+    box.appendChild(svg);
+  });
+}
+
 let liensTimer;
+document.addEventListener("toggle", (e) => e.target.matches?.(".cr-carte") && e.target.open && dessinerCM(e.target), true);
 window.addEventListener("resize", () => { clearTimeout(liensTimer); liensTimer = setTimeout(() => dessinerLiens(), 150); });
 
 /* ---------- Modules « règle + séries d'exercices » : orthographe et rhétorique ---------- */
@@ -1458,6 +1537,7 @@ async function viewRegleMod(M, id) {
     <p class="lead">${esc(r.accroche)}</p>
     ${bandeauSpirale(await titresReprises(M.id, r))}
     ${blocEtapes(M, r.id)}
+    ${r.carte_mentale ? `<h2 class="section-title">🗺️ La carte mentale</h2>${figCarteMentale(r.carte_mentale)}` : ""}
     <h2 class="section-title">La fiche</h2>
     ${(r.regle || []).map((s) => `<section class="block"><h2>${esc(s.titre)}</h2>${paras(s.texte)}${schemas(s)}</section>`).join("")}
     ${
@@ -2207,6 +2287,7 @@ function decouvrirMod(r) {
   const ecrans = [];
   if (d.image && imageFig(d.image)) ecrans.push({ html: `<h2>👀 ${esc(d.titre || r.titre)}</h2>${imageFig(d.image)}${d.texte ? paras2(d.texte) : ""}` });
   (r.regle || []).forEach((c) => ecrans.push({ html: `<h2>${esc(c.titre)}</h2>${paras2(c.texte)}${schemas(c)}` }));
+  if (r.carte_mentale) ecrans.push({ html: `<h2>🗺️ La carte mentale</h2><p class="meta">Tout sur une seule image : garde-la en tête.</p>${figCarteMentale(r.carte_mentale)}` });
   if ((r.exemples || []).length)
     ecrans.push({
       html: `<h2>✅ Exemples</h2>${r.exemples
@@ -2564,6 +2645,7 @@ function decouvrirGeo(l, info) {
         .join("")}`,
     });
   if (l.racines) e.push({ html: racines(l.racines).replace('class="block roots"', 'class="roots"') });
+  if (l.carte_mentale) e.push({ html: `<h2>🗺️ La carte mentale</h2>${figCarteMentale(l.carte_mentale)}` });
   if ((l.a_retenir || []).length || l.dans_l_actu)
     e.push({ html: `<h2>💡 À retenir</h2><ul class="keys">${(l.a_retenir || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>${l.dans_l_actu ? `<h2>📰 Dans l'actualité</h2><p>${esc(l.dans_l_actu)}</p>` : ""}` });
   return e;
@@ -2619,8 +2701,10 @@ async function viewLeconHub(id) {
     <p class="lead">${esc(l.accroche)}</p>
     ${spi}
     ${blocEtapesGen(`#/apprendre/${id}/etapes`, st, (p.auto || {})[id], (l.quiz || []).length >= 3)}
+    ${l.carte_mentale ? figCarteMentale(l.carte_mentale) : ""}
     <a class="done ghost" href="#/apprendre/${id}/lire">📖 Lire la leçon d'une traite${p.lues[id] ? "" : " (comme avant)"}</a>
   </article>`;
+  dessinerCM(app);
   window.scrollTo(0, 0);
 }
 

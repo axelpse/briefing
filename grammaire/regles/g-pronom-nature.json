@@ -2,6 +2,51 @@
   "id": "g-pronom-nature",
   "titre": "Les natures 4/6 : le pronom",
   "accroche": "« Le ministre parle. IL annonce… » Le pronom évite de répéter un nom. Facile ? Oui, sauf quand il ressemble comme deux gouttes d'eau à un déterminant.",
+  "carte_mentale": {
+    "centre": "Le pronom",
+    "sous_titre": "il remplace un nom",
+    "branches": [
+      {
+        "titre": "Ce qu'il fait",
+        "ico": "🔁",
+        "points": [
+          "Remplace un nom déjà cité pour ne pas le répéter",
+          "Les ministres arrivent. [Ils] signent."
+        ]
+      },
+      {
+        "titre": "Les plus courants",
+        "ico": "📋",
+        "points": [
+          "je, tu, il, elle, on, nous, vous, ils",
+          "le, la, les, lui, **leur**, en, y",
+          "qui, que, dont, celui-ci"
+        ]
+      },
+      {
+        "titre": "Le test du voisin",
+        "ico": "👉",
+        "points": [
+          "Devant un **verbe** → pronom : je [la] **vote**",
+          "Devant un **nom** → déterminant : [la] **loi**"
+        ]
+      },
+      {
+        "titre": "Leur ou leurs ?",
+        "ico": "⚠️",
+        "points": [
+          "Pronom (devant un verbe) : jamais de s → je [leur] **parle**",
+          "Déterminant (devant un nom) : s au pluriel → [leurs] **armées**"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "Si « lui » marche, pas de s qui marche",
+      "liste": "je [lui] parle → je [leur] parle : pronom, sans s",
+      "image": "🧍➡️👥",
+      "explication": "Mets le mot au singulier : « lui » possible = pronom leur, toujours invariable."
+    }
+  },
   "rappel": {
     "regle": "Le pronom REMPLACE un nom déjà cité (« Ils » = les ministres). Le déterminant, lui, ACCOMPAGNE un nom (« les ministres »).",
     "astuce": "Regarde le mot juste après. Un nom → déterminant (LEUR pays, LEURS pays). Un verbe → pronom (je LEUR parle).\n\nPour « leur » devant un verbe, dis « lui » à la place : « je lui parle » marche, donc c'est le pronom, et il ne prend jamais de s."

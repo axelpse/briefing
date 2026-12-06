@@ -4,6 +4,49 @@
  "bloc": "Comprendre la techno",
  "debut": "2026-11-30",
  "accroche": "Il y a quatre ans jour pour jour, le 30 novembre 2022, sortait ChatGPT. Mais « IA » veut dire beaucoup de choses : le correcteur de ton téléphone, la reconnaissance faciale, un chatbot… Commençons par mettre de l'ordre.",
+ "carte_mentale": {
+  "centre": "L'IA, c'est quoi ?",
+  "branches": [
+   {
+    "titre": "Définition",
+    "ico": "🤖",
+    "points": [
+     "Des techniques pour faire des tâches « intelligentes » : traduire, reconnaître un visage",
+     "Des **calculs**, pas un cerveau"
+    ]
+   },
+   {
+    "titre": "Les poupées russes",
+    "ico": "🪆",
+    "points": [
+     "IA ⊃ apprentissage automatique ⊃ apprentissage profond ⊃ IA générative"
+    ]
+   },
+   {
+    "titre": "Deux familles",
+    "ico": "🔀",
+    "points": [
+     "Elle **classe ou prédit** : spam, radio, film conseillé",
+     "Elle **génère** : texte, image, voix"
+    ]
+   },
+   {
+    "titre": "Idées reçues",
+    "ico": "⚠️",
+    "points": [
+     "Elle ne comprend pas : elle calcule des probabilités",
+     "Pas récente : 1956",
+     "Pas un robot : un programme"
+    ]
+   }
+  ],
+  "mnemo": {
+   "phrase": "Pas de données, pas d'IA",
+   "liste": "Toutes les IA apprennent à partir d'exemples : les données sont devenues une ressource stratégique",
+   "image": "📊➡️🤖",
+   "explication": "Les poupées russes : la plus grande (IA) contient toutes les autres."
+  }
+ },
  "regle": [
   {
    "titre": "📌 C'est quoi ?",

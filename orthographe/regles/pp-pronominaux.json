@@ -3,6 +3,50 @@
  "titre": "Participe passé des verbes pronominaux",
  "debut": "2026-12-02",
  "accroche": "« Elle s'est lavée les mains » ou « lavé » ? « Ils se sont parlés » ou « parlé » ? Avec se, me, te, nous, vous, l'auxiliaire est être… mais on ne l'accorde pas toujours avec le sujet. Voici comment trancher à coup sûr.",
+ "carte_mentale": {
+  "centre": "Les verbes pronominaux",
+  "sous_titre": "se laver, se parler, s'enfuir…",
+  "branches": [
+   {
+    "titre": "Toujours se",
+    "ico": "🔒",
+    "points": [
+     "s'enfuir, s'absenter, se souvenir : accord avec le **sujet**",
+     "Elle s'est [absentée]."
+    ]
+   },
+   {
+    "titre": "Les autres",
+    "ico": "🔁",
+    "points": [
+     "On remplace être par **avoir**",
+     "Accord avec le COD s'il est **avant**"
+    ]
+   },
+   {
+    "titre": "Accord",
+    "ico": "✅",
+    "points": [
+     "Ils se sont [rencontrés] : rencontré qui ? se (eux) → avant"
+    ]
+   },
+   {
+    "titre": "Pas d'accord",
+    "ico": "🚫",
+    "points": [
+     "Elle s'est [lavé] **les mains** : COD après",
+     "Ils se sont [parlé] : parler **à** quelqu'un",
+     "Elle s'est [rendu] compte : toujours invariable"
+    ]
+   }
+  ],
+  "mnemo": {
+   "phrase": "On ne parle pas quelqu'un, on parle À quelqu'un",
+   "liste": "parler, plaire, nuire, succéder, sourire, mentir, ressembler À → invariables",
+   "image": "🗣️👂",
+   "explication": "Si le verbe se construit avec « à », le se n'est pas un COD : pas d'accord."
+  }
+ },
  "regle": [
   {
    "titre": "📌 La règle",

@@ -3,6 +3,51 @@
  "titre": "L'accord de l'adjectif",
  "debut": "2026-12-04",
  "accroche": "« Des investissements et des réformes urgentes » ou « urgents » ? « Les négociations semblent bloqué » ou « bloquées » ? L'adjectif se colle à son nom comme une ombre… même quand il s'en éloigne.",
+ "carte_mentale": {
+  "centre": "L'accord de l'adjectif",
+  "branches": [
+   {
+    "titre": "La règle",
+    "ico": "📌",
+    "points": [
+     "Genre et nombre du nom qu'il décrit",
+     "une décision [importante], des eaux [chaudes]"
+    ]
+   },
+   {
+    "titre": "Quelle que soit sa place",
+    "ico": "📍",
+    "points": [
+     "Collé au nom : des toits [rouges]",
+     "Après être, sembler : les négociations semblent [bloquées]",
+     "Détaché : [inquiètes], les agricultrices…"
+    ]
+   },
+   {
+    "titre": "Plusieurs noms",
+    "ico": "➕",
+    "points": [
+     "Toujours pluriel",
+     "Un seul masculin suffit : la Chine et le Japon restent [méfiants]"
+    ]
+   },
+   {
+    "titre": "Pièges",
+    "ico": "⚠️",
+    "points": [
+     "Couleur venant d'un fruit ou objet : des gilets [orange]",
+     "Couleur en deux mots : des uniformes [vert foncé]",
+     "Après un verbe : ils coûtent [cher]"
+    ]
+   }
+  ],
+  "mnemo": {
+   "phrase": "Qui est-ce qui est… ? : demande-le à l'adjectif",
+   "liste": "Qu'est-ce qui est bloqué ? Les négociations → féminin pluriel → [bloquées]",
+   "image": "🔍🏷️",
+   "explication": "Doute à l'oreille ? Remplace par « ouvert » : ouvertes, on entend le t."
+  }
+ },
  "regle": [
   {
    "titre": "📌 La règle",

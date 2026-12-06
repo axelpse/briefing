@@ -3,6 +3,54 @@
  "titre": "Ethos, pathos, logos : les trois leviers pour convaincre",
  "debut": "2026-11-29",
  "accroche": "Pourquoi un discours vous emporte alors qu'un autre, tout aussi juste, vous laisse froid ? Depuis Aristote, on sait qu'on convainc avec trois leviers : qui parle, ce qu'on fait ressentir, et ce qu'on démontre.",
+ "carte_mentale": {
+  "centre": "Ethos, pathos, logos",
+  "sous_titre": "les 3 leviers d'Aristote",
+  "branches": [
+   {
+    "titre": "Ethos",
+    "ico": "🎖️",
+    "points": [
+     "La **crédibilité** de l'orateur",
+     "« Moi, médecin depuis 30 ans… »",
+     "Question : pourquoi le croire ?"
+    ]
+   },
+   {
+    "titre": "Pathos",
+    "ico": "❤️",
+    "points": [
+     "Les **émotions** du public",
+     "« Notre maison brûle et nous regardons ailleurs »",
+     "Question : que veut-on me faire ressentir ?"
+    ]
+   },
+   {
+    "titre": "Logos",
+    "ico": "🧠",
+    "points": [
+     "La **raison** : faits, chiffres, logique",
+     "Mots-clés : donc, parce que, selon…",
+     "Question : où sont les preuves ?"
+    ]
+   },
+   {
+    "titre": "Répondre",
+    "ico": "🛡️",
+    "points": [
+     "Trop de pathos → « Que disent les chiffres ? »",
+     "Ethos sans preuve → demande les arguments",
+     "Pour convaincre : ethos → logos → pathos"
+    ]
+   }
+  ],
+  "mnemo": {
+   "phrase": "Qui parle ? Que ressens-tu ? Où sont les preuves ?",
+   "liste": "**É**thos = l'**É**metteur · **P**athos = la **P**assion · **L**ogos = la **L**ogique",
+   "image": "🎤❤️🧮",
+   "explication": "Une manipulation gonfle souvent un levier pour cacher l'absence des deux autres."
+  }
+ },
  "regle": [
   {
    "titre": "📌 C'est quoi ?",

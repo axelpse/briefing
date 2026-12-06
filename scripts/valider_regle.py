@@ -2,7 +2,7 @@
 Usage : python3 scripts/valider_regle.py grammaire/regles/ID.json   (ou orthographe/regles/ID.json)"""
 import json, os, sys, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from activites import verifier_etapes
+from activites import verifier_etapes, verifier_carte_mentale
 
 NATURES = {"nom", "determinant", "adjectif", "pronom", "verbe", "adverbe", "preposition", "conjonction", "auxiliaire"}
 TYPES = {"phrase", "tableau", "arbre", "etapes", "manip"}
@@ -94,6 +94,8 @@ def main(path):
     if rp is None: avert.append("pas de champ rappel : la carte de rappel reprendra les cartes 📌 et 💡 (plus longue)")
     elif not (isinstance(rp, dict) and rp.get("regle") and rp.get("astuce")): err.append("rappel : objet avec regle et astuce")
     e, a = verifier_etapes(r.get("etapes"))
+    err += e; avert += a
+    e, a = verifier_carte_mentale(r.get("carte_mentale"))
     err += e; avert += a
     for a in avert: print("AVERTISSEMENT : " + a)
     if err:

@@ -2,7 +2,7 @@
 Usage : python3 scripts/valider_lecon.py apprendre/lecons/ID.json"""
 import json, sys, os
 from illustrations import verifier_objet
-from activites import verifier_etapes
+from activites import verifier_etapes, verifier_carte_mentale
 path = sys.argv[1]
 l = json.load(open(path, encoding="utf-8"))
 parcours = json.load(open("apprendre/parcours.json", encoding="utf-8"))
@@ -31,6 +31,9 @@ print(f"Mots : {mots}")
 if mots > 1100: err.append("leçon trop longue (> 1100 mots)")
 e, a = verifier_etapes(l.get("etapes"))
 err += e
+e2, a2 = verifier_carte_mentale(l.get("carte_mentale"))
+err += e2
+a += a2
 for x in a: print("AVERTISSEMENT : " + x)
 if err:
     print("ERREURS :\n- " + "\n- ".join(err)); sys.exit(1)

@@ -2,6 +2,50 @@
  "id": "g-nom-determinant",
  "titre": "Les natures 1/6 : le nom et le déterminant",
  "accroche": "Chaque mot a une « nature », comme une carte d'identité. On commence par le duo le plus simple : le nom, et le petit mot qui l'annonce.",
+ "carte_mentale": {
+  "centre": "Le nom et le déterminant",
+  "sous_titre": "toujours ensemble",
+  "branches": [
+   {
+    "titre": "Le nom",
+    "ico": "🏷️",
+    "points": [
+     "Une personne, un lieu, une chose, une idée",
+     "ministre, Mayotte, frontière, **liberté**"
+    ]
+   },
+   {
+    "titre": "Le test du nom",
+    "ico": "🧪",
+    "points": [
+     "Mets « le », « la » ou « un » devant",
+     "[un] accord, [la] crise : ça marche → nom"
+    ]
+   },
+   {
+    "titre": "Le déterminant",
+    "ico": "📣",
+    "points": [
+     "Le petit mot qui annonce le nom",
+     "le, un, des, ce, ces, mon, leurs, quelques, chaque"
+    ]
+   },
+   {
+    "titre": "À quoi ça sert ?",
+    "ico": "✍️",
+    "points": [
+     "Il dit si le nom est au pluriel",
+     "[ces] pay**s**, [leurs] armée**s**, [quelques] État**s**"
+    ]
+   }
+  ],
+  "mnemo": {
+   "phrase": "Le déterminant est le garde du corps du nom",
+   "liste": "toujours collé devant lui, il porte son genre et son nombre",
+   "image": "🕴️👑",
+   "explication": "Majuscule pour les noms propres (Mayotte, l'ONU), pas pour les noms communs (île, pays)."
+  }
+ },
  "regle": [
   {
    "titre": "📌 C'est quoi ?",
