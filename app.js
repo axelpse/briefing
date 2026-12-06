@@ -1457,19 +1457,25 @@ async function rappelsMod(M, idActuelle, n = 2) {
 }
 
 // Progression par seuil (M.seuil, ex. 0.8) : une notion publiée reste verrouillée tant que la précédente du chemin
-// n'a pas été réussie à ce niveau. Réussite = meilleur score au quiz Vérifier, ou à la série bilan (la dernière).
+// n'a pas été réussie à ce niveau. Réussite = le meilleur de : quiz Vérifier, série bilan (la dernière), moyenne des séries
+// quand elles sont toutes faites, bilan de l'unité de la notion.
 // Une notion déjà commencée reste ouverte, et la première du chemin l'est toujours.
 const ratio = (s) => {
   const m = String(s || "").match(/(\d+)\s*\/\s*(\d+)/);
   return m && +m[2] ? +m[1] / +m[2] : 0;
 };
-async function reussiteMod(M, et, id) {
+async function reussiteMod(M, et, id, unite) {
   const st = (et.etapes || {})[id] || {};
   let best = Math.max(ratio(st.meilleur), ratio(st.verifier));
+  if (unite !== undefined) best = Math.max(best, ratio((et.bilans || {})[unite]));
   try {
     const r = await getJSON(`${M.dir}/${id}.json`);
-    const bilan = r.exercices.at(-1);
-    if (bilan) best = Math.max(best, ratio(et.fait[`${id}:${bilan.jour}`]));
+    const scores = r.exercices.map((ex) => et.fait[`${id}:${ex.jour}`]);
+    if (scores.length) best = Math.max(best, ratio(scores.at(-1)));
+    if (scores.length && scores.every(Boolean)) {
+      const [b, t] = scores.reduce(([b, t], x) => { const m = String(x).match(/(\d+)\s*\/\s*(\d+)/); return m ? [b + +m[1], t + +m[2]] : [b, t]; }, [0, 0]);
+      if (t) best = Math.max(best, b / t);
+    }
   } catch (e) {}
   return best;
 }
@@ -1488,7 +1494,8 @@ async function verrousMod(M) {
   for (let k = 1; k < pubs.length; k++) {
     const id = pubs[k], prec = pubs[k - 1];
     if (commencee(id)) continue;
-    const score = await reussiteMod(M, et, prec);
+    const ui = (prog.unites || []).findIndex((u) => u.regles.includes(prec));
+    const score = await reussiteMod(M, et, prec, ui >= 0 ? ui : undefined);
     if (v.has(prec) || score < M.seuil) v.set(id, { prec, titre: pub.get(prec).titre, score });
   }
   return v;
