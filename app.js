@@ -1400,7 +1400,8 @@ const MODULES = {
   gram: {
     id: "gram", dir: "grammaire/regles", key: "briefing-gram", titre: "Grammaire", ico: "🧩", programme: "grammaire/programme.json",
     unite: "notion", enCours: "Notion en cours", vues: "Notions déjà vues", badge: "gram1",
-    intro: "En parallèle de l'orthographe : une nouvelle notion le mardi, le jeudi et le samedi pour reconnaître la nature et la fonction des mots. Exercices sans limite, et les anciennes notions reviennent en rappel.",
+    seuil: 0.8, // demandé par Axel : la notion suivante s'ouvre avec 80 % de réussite à la précédente
+    intro: "En parallèle de l'orthographe : une nouvelle notion le mardi, le jeudi et le samedi pour reconnaître la nature et la fonction des mots. La notion suivante s'ouvre quand tu as 80 % à la précédente (quiz Vérifier ou série bilan). Exercices sans limite, et les anciennes notions reviennent en rappel.",
   },
   ia: {
     id: "ia", dir: "ia/lecons", key: "briefing-ia", titre: "Comprendre l'IA", ico: "🤖",
@@ -1455,9 +1456,55 @@ async function rappelsMod(M, idActuelle, n = 2) {
   }
 }
 
+// Progression par seuil (M.seuil, ex. 0.8) : une notion publiée reste verrouillée tant que la précédente du chemin
+// n'a pas été réussie à ce niveau. Réussite = meilleur score au quiz Vérifier, ou à la série bilan (la dernière).
+// Une notion déjà commencée reste ouverte, et la première du chemin l'est toujours.
+const ratio = (s) => {
+  const m = String(s || "").match(/(\d+)\s*\/\s*(\d+)/);
+  return m && +m[2] ? +m[1] / +m[2] : 0;
+};
+async function reussiteMod(M, et, id) {
+  const st = (et.etapes || {})[id] || {};
+  let best = Math.max(ratio(st.meilleur), ratio(st.verifier));
+  try {
+    const r = await getJSON(`${M.dir}/${id}.json`);
+    const bilan = r.exercices.at(-1);
+    if (bilan) best = Math.max(best, ratio(et.fait[`${id}:${bilan.jour}`]));
+  } catch (e) {}
+  return best;
+}
+async function verrousMod(M) {
+  const v = new Map();
+  if (!M.seuil || !M.programme) return v;
+  let prog, idx;
+  try { [prog, idx] = await Promise.all([getJSON(M.programme), getJSON(`${M.dir}/index.json`)]); } catch (e) { return v; }
+  const pub = new Map(idx.regles.map((a) => [a.id, a]));
+  const ordre = (prog.unites || []).flatMap((u) => u.regles);
+  (prog.regles || []).forEach((r) => !ordre.includes(r.id) && ordre.push(r.id));
+  [...idx.regles].reverse().forEach((a) => !ordre.includes(a.id) && ordre.push(a.id));
+  const pubs = ordre.filter((id) => pub.has(id));
+  const et = modEtat(M);
+  const commencee = (id) => (etapesEtat(et, id).faites || []).some(Boolean) || Object.keys(et.fait).some((k) => k.startsWith(id + ":"));
+  for (let k = 1; k < pubs.length; k++) {
+    const id = pubs[k], prec = pubs[k - 1];
+    if (commencee(id)) continue;
+    const score = await reussiteMod(M, et, prec);
+    if (v.has(prec) || score < M.seuil) v.set(id, { prec, titre: pub.get(prec).titre, score });
+  }
+  return v;
+}
+const msgVerrou = (M, x) =>
+  `Réussis « ${x.titre} » à ${Math.round(M.seuil * 100)} % (quiz Vérifier ou série bilan) pour débloquer cette ${M.unite}.${x.score ? ` Ton meilleur score : ${Math.round(x.score * 100)} %.` : ""}`;
+function pageVerrou(M, x) {
+  app.innerHTML = `<a class="back" href="#/${M.id}">← Retour</a>
+    <div class="slide intro"><div class="trophy">🔒</div><h1>Pas encore débloquée</h1><p class="lead">${esc(msgVerrou(M, x))}</p>
+    <a class="done" href="#/${M.id}/regle/${x.prec}">Travailler « ${esc(x.titre)} »</a></div>`;
+  window.scrollTo(0, 0);
+}
+
 // Le parcours en chemin, comme la géopolitique : unités en bandeaux, une pastille par règle ou notion.
 // Terminée = toutes ses séries faites ; l'étoile = la première publiée pas encore terminée ; cadenas = pas encore publiée.
-async function cheminMod(M, idx, et) {
+async function cheminMod(M, idx, et, verrous = new Map()) {
   let prog;
   try { prog = await getJSON(M.programme); } catch (e) { return ""; }
   const titres = Object.fromEntries((prog.regles || []).map((r) => [r.id, r.titre]));
@@ -1476,7 +1523,7 @@ async function cheminMod(M, idx, et) {
   // Terminée : les 5 étapes faites, ou toutes les séries (les deux chemins restent valables).
   const finie = (id) => publiees.has(id) && (cinq(id) === 5 || (series[id].length > 0 && faites(id) === series[id].length));
   const ordre = unites.flatMap((u) => u.regles);
-  const suivante = ordre.find((id) => publiees.has(id) && !finie(id));
+  const suivante = ordre.find((id) => publiees.has(id) && !verrous.has(id) && !finie(id));
   let k = 0;
   return unites
     .map((u, ui) => {
@@ -1486,15 +1533,16 @@ async function cheminMod(M, idx, et) {
         <div class="path">${u.regles
           .map((id) => {
             const pub = publiees.has(id);
-            const etat = finie(id) ? "lue" : id === suivante ? "actuelle" : pub ? "dispo" : "bientot";
+            const verrou = verrous.get(id);
+            const etat = finie(id) ? "lue" : id === suivante ? "actuelle" : verrou ? "bientot" : pub ? "dispo" : "bientot";
             const pos = ["c", "r", "c", "l"][k++ % 4];
             const ico = etat === "lue" ? "✓" : etat === "bientot" ? "🔒" : etat === "actuelle" ? "★" : "●";
             const f = pub ? faites(id) : 0, tot = pub ? series[id].length : 0;
             const c5 = pub ? cinq(id) : 0;
             const enCours = c5 ? `Étapes ${c5}/5` : `En cours · ${f}/${tot}`;
-            const sous = etat === "bientot" ? "Bientôt" : etat === "lue" ? (c5 === 5 ? "Terminée · 5 étapes" : `Terminée · ${f}/${tot}`) : c5 || f ? enCours : etat === "actuelle" ? "À toi de jouer !" : "Disponible";
+            const sous = verrou ? `${Math.round(M.seuil * 100)} % à la précédente` : etat === "bientot" ? "Bientôt" : etat === "lue" ? (c5 === 5 ? "Terminée · 5 étapes" : `Terminée · ${f}/${tot}`) : c5 || f ? enCours : etat === "actuelle" ? "À toi de jouer !" : "Disponible";
             const inner = `<span class="node ${etat}">${ico}</span><span class="nodelabel">${spir.has(id) ? "🌀 " : ""}${esc(titres[id] || id)}<small>${sous}</small></span>`;
-            return pub ? `<a class="step ${pos}" href="#/${M.id}/regle/${id}">${inner}</a>` : `<div class="step ${pos}">${inner}</div>`;
+            return pub && !verrou ? `<a class="step ${pos}" href="#/${M.id}/regle/${id}">${inner}</a>` : `<div class="step ${pos}">${inner}</div>`;
           })
           .join("")}${
           ui < (prog.unites || []).length && u.regles.length >= 2
@@ -1513,7 +1561,12 @@ async function viewMod(M) {
   const rev = dues(M.id + ":").length;
   const flash = idx.regles.length ? flashTuile(`#/${M.id}/flash`, statsFlash(await paquetMod(M))) : "";
   let bloc = "";
-  if (actuelle) {
+  const verrous = await verrousMod(M);
+  const vActuelle = actuelle && verrous.get(actuelle.id);
+  if (vActuelle) {
+    bloc = `<div class="card next verrou"><span class="more">🔒 ${M.enCours}</span><h3>${esc(actuelle.titre)}</h3><p>${esc(msgVerrou(M, vActuelle))}</p>
+      <a class="more" href="#/${M.id}/regle/${vActuelle.prec}">Travailler « ${esc(vActuelle.titre)} » →</a></div>`;
+  } else if (actuelle) {
     const r = await getJSON(`${M.dir}/${actuelle.id}.json`);
     const prochaine = r.exercices.find((ex) => !et.fait[`${r.id}:${ex.jour}`]);
     const vue = Object.keys(et.fait).some((k) => k.startsWith(r.id + ":"));
@@ -1532,7 +1585,7 @@ async function viewMod(M) {
         .join("")}</div>
       <a class="revcard" href="#/${M.id}/entrainement/${r.id}"><span>🎯</span><div><b>Entraînement libre</b><small>10 questions tirées au hasard, autant de fois que tu veux</small></div><span>›</span></a>`;
   }
-  const chemin = M.programme ? await cheminMod(M, idx, et) : "";
+  const chemin = M.programme ? await cheminMod(M, idx, et, verrous) : "";
   app.innerHTML = `
     <a class="back" href="#/">← Accueil</a>
     <h1>${M.titre}</h1>
@@ -1632,6 +1685,10 @@ async function revisionMod(M) {
 
 async function routeMod(parts) {
   const M = MODULES[parts[0]];
+  if (M.seuil && ["regle", "exercice", "entrainement", "flash", "etapes"].includes(parts[1]) && parts[2]) {
+    const x = (await verrousMod(M)).get(parts[2]);
+    if (x) return pageVerrou(M, x);
+  }
   if (parts[1] === "regle") return viewRegleMod(M, parts[2]);
   if (parts[1] === "exercice") return exerciceMod(M, parts[2], parts[3]);
   if (parts[1] === "entrainement") return entrainementMod(M, parts[2]);
@@ -2358,7 +2415,7 @@ function lancerEtapes(def) {
     if (k === 3 && total) {
       stage.innerHTML = `<div class="slide fin"><div class="trophy">${bons === total ? "🏆" : "📊"}</div><h1>Quiz terminé</h1><p class="bigscore">${bons} / ${total}</p><p class="meta">${
         bons === total ? "Sans faute !" : "Les questions ratées reviendront en révision et à l'étape Réactiver."
-      }</p></div>`;
+      }</p>${def.apresVerif && def.apresVerif(bons, total) ? `<p class="lead">${esc(def.apresVerif(bons, total))}</p>` : ""}</div>`;
       next.textContent = "Dernière étape";
       k = 4;
       e = -2; // le prochain clic ouvre l'introduction de l'étape 5
@@ -2542,6 +2599,12 @@ async function parcoursMod(M, id, depart) {
   lancerEtapes({
     titre: r.titre,
     carte: carteRappel(r),
+    apresVerif: (bons, total) =>
+      !M.seuil
+        ? ""
+        : bons / total >= M.seuil
+        ? `✅ ${Math.round(M.seuil * 100)} % atteints : la ${M.unite} suivante est débloquée.`
+        : `🔒 Il faut ${Math.ceil(M.seuil * total - 1e-9)}/${total} pour débloquer la ${M.unite} suivante. Tu peux refaire l'étape Vérifier quand tu veux.`,
     retour: `#/${M.id}/regle/${id}`,
     etapes,
     depart: d,
@@ -2552,7 +2615,10 @@ async function parcoursMod(M, id, depart) {
         const s = et2.etapes[id];
         if (s.faites.every((f, i) => f || i === k) && !s.faites[k]) premiere = true;
         s.faites[k] = true;
-        if (k === 3) s.verifier = `${bons}/${total}`;
+        if (k === 3) {
+          s.verifier = `${bons}/${total}`;
+          if (ratio(s.verifier) >= ratio(s.meilleur)) s.meilleur = s.verifier;
+        }
       });
       const xp = bons * 5 + (premiere ? 30 : 0);
       if (xp) gagner(xp, premiere ? `${M.unite} terminée en 5 étapes` : `étape ${ETAPES[k].nom.toLowerCase()}`);
