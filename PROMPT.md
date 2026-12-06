@@ -337,6 +337,12 @@ une `explication` (le feedback immédiat, qui applique l'astuce) et une `consign
 - `etiquetage` : `mots` (texte simple, ou `{ "t": "mot", "r": "bonne étiquette" }` pour un mot à étiqueter),
   `etiquettes` (2 à 4, ex. « Pronom », « Déterminant », « COD »).
 - `ouverte` : `question`, `modele` (le corrigé), `criteres` (2 ou 3 points à vérifier) : Axel s'autoévalue.
+- `conjugaison` (demandé par Axel, pour varier) : saisie libre d'une forme conjuguée, avec une rangée de touches
+  accentuées et une aide « ? » sur le nom du temps. `verbe` (infinitif), `temps` (« conditionnel passé », « subjonctif
+  présent », « passé simple »… : l'app connaît l'aide des temps usuels, sinon ajoute `aide`), `sujet` (« ils », « que
+  nous »…), `reponses` (les formes acceptées **avec le sujet**, accents compris, ex. `["ils auraient valu"]` ; Axel peut
+  taper le sujet ou non), `phrase` facultative avec `___` (la forme seule va dans le trou, et `reponses` sans le sujet).
+  Ici les accents comptent : une faute d'accent est une erreur.
 
 **La carte mentale** (demandée par Axel, qui aime ce style, surtout les moyens mnémotechniques) : chaque fiche
 (orthographe, grammaire, IA, rhétorique) et chaque leçon de géopolitique a un champ `carte_mentale`, placé après `accroche`.
@@ -423,6 +429,13 @@ libre illimité, et l'app glisse automatiquement 2 phrases de rappel des règles
    - `schema` sur au moins 2 cartes (voir « Schémas » plus haut) : par exemple la forme composée décomposée mot par mot
      en `phrase`, et la méthode de l'astuce en `etapes`.
    - `etapes` : les activités des 5 étapes (voir « Les 5 étapes de chaque notion » plus haut).
+   - **Unité 3, « La conjugaison »** (`futur-conditionnel`, `passe-simple-imparfait`, `subjonctif`, `apres-que`,
+     `concordance-temps`) : mets aussi des questions `conjugaison` en saisie libre (format plus haut). Dans chaque série,
+     2 des 5 items sont des objets `{ "type": "conjugaison", "verbe", "temps", "sujet", "reponses", "explication" }`
+     (avec ou sans `phrase` à trou tirée de l'actualité) ; les 3 autres restent des phrases à choix. Mets-en aussi au moins
+     une dans `etapes.memoriser` et une dans `etapes.verifier`. Choisis des verbes utiles et piégeux (valoir, résoudre,
+     acquérir, croire, envoyer, conclure, céder…), l'`explication` décompose la forme (auxiliaire + participe, radical +
+     terminaison). Les erreurs coûtent 2 points et affichent la carte de rappel, comme pour les autres questions.
 3. Ajoute la règle **en tête** de `orthographe/regles/index.json` (`id`, `titre`, `debut`), lance
    `python3 scripts/valider_regle.py orthographe/regles/ID.json` jusqu'à OK, commit
    « Orthographe : TITRE » et pousse sur main. Ajoute la règle à ton résumé final.

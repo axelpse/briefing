@@ -642,10 +642,34 @@ function lancerSerie(titre, questions, retour, opts = {}) {
       <a class="back" href="${retour}">← Arrêter</a>
       <p class="dateline">${esc(titre)} · ${i + 1}/${questions.length}</p>
       <div class="progress"><div style="width:${(100 * i) / questions.length}%"></div></div>
-      <div class="qcard">${q.intitule}</div>
-      ${q.choix.map((c, ci) => `<button class="choice" data-c="${ci}">${esc(c)}</button>`).join("")}
+      <div class="qcard">${q.intitule}${q.act ? '<div class="actin"></div>' : ""}</div>
+      ${q.act ? "" : q.choix.map((c, ci) => `<button class="choice" data-c="${ci}">${esc(c)}</button>`).join("")}
       <p class="expl" hidden></p>
       <button class="done" id="suivant" hidden>Suivant →</button>`;
+    const suivant = () => {
+      const s = document.getElementById("suivant");
+      s.hidden = false;
+      s.onclick = () => {
+        i++;
+        etape();
+      };
+    };
+    // Question sous forme d'activité (conjugaison…) : mêmes règles, −2 points et carte de rappel si c'est faux.
+    if (q.act) {
+      const zone = app.querySelector(".actin");
+      ACTIVITES[q.act.type](zone, q.act, (juste) => {
+        if (juste) score++;
+        noter(q.id, juste);
+        if (juste) gagner(opts.xp || 5, opts.raison || "révision", (j) => (j.revok = (j.revok || 0) + 1));
+        else {
+          perdre();
+          if (q.carte) zone.insertAdjacentHTML("beforeend", q.carte);
+        }
+        suivant();
+      });
+      window.scrollTo(0, 0);
+      return;
+    }
     app.querySelectorAll(".choice").forEach((b) =>
       b.addEventListener("click", () => {
         const juste = +b.dataset.c === q.bonne;
@@ -1394,10 +1418,14 @@ const jourDeRegle = (debut) => Math.floor((new Date(today() + "T12:00:00") - new
 const trou = (phrase) => esc(phrase).replace(/_{3,}/g, '<span class="blank">______</span>');
 const modEtat = (M) => JSON.parse(localStorage.getItem(M.key) || '{"fait":{}}');
 const orthoEtat = () => modEtat(MODULES.ortho);
+const estConj = (it) => it && it.type === "conjugaison";
 const poolMod = (r) => r.exercices.flatMap((ex) => ex.items.map((it, i) => ({ it, j: ex.jour, i })));
 
 function questionsMod(M, regle, items, rappel = false) {
   return items.map(({ it, j, i }) => {
+    const meta = `<p class="meta">${rappel ? '<span class="rappel">🔁 Rappel</span> ' : ""}${esc(regle.titre)}</p>`;
+    // Une question de conjugaison (saisie libre) passe par le moteur d'activités.
+    if (estConj(it)) return { id: `${M.id}:${regle.id}:${j}:${i}`, intitule: meta, act: it, carte: carteRappel(regle) };
     const ordre = shuffle(it.choix.map((_, ci) => ci));
     return {
       id: `${M.id}:${regle.id}:${j}:${i}`,
@@ -1623,6 +1651,16 @@ const FLASH_N = 12;
 function cartesMod(M, r) {
   const cartes = [];
   poolMod(r).forEach(({ it, j, i }) => {
+    if (estConj(it)) {
+      const rep = (it.reponses || [])[0] || "";
+      cartes.push({
+        id: `flash:${M.id}:${r.id}:${j}:${i}`,
+        theme: r.titre,
+        recto: `<p class="consigne">Conjugue</p>${it.phrase ? `<p class="fc-q">${trou(it.phrase)}</p>` : ""}<p class="fc-q"><b>${esc(it.verbe)}</b> · ${esc(it.temps)}${it.sujet ? ` · ${esc(it.sujet)}` : ""}</p>`,
+        verso: `<p class="fc-big">${esc(rep)}</p>${it.explication ? `<p class="fc-expl">${esc(it.explication)}</p>` : ""}`,
+      });
+      return;
+    }
     const bonne = it.choix[it.reponse];
     const aTrou = /_{3,}/.test(it.phrase);
     cartes.push({
@@ -1826,6 +1864,43 @@ const enTete = (a, defaut = "") => {
   const c = a.consigne || defaut;
   return `${a.situation ? `<div class="situation">${esc(a.situation)}</div>` : ""}${c ? `<p class="consigne">${esc(c)}</p>` : ""}`;
 };
+
+// Conjugaison : touches accentuées, comparaison des réponses et aide sur les temps.
+const ACCENTS = ["é", "è", "à", "ê", "î", "â", "û", "ô", "ù", "ï", "ç"];
+const SUJET_RE = /^(?:(que |qu')\s*)?(je |j'|tu |il |elle |on |nous |vous |ils |elles )\s*/;
+const conjNet = (s) => String(s || "").toLowerCase().replace(/[’`]/g, "'").replace(/[.!?…]+$/, "").replace(/\s+/g, " ").replace(/' /g, "'").trim();
+// Le sujet peut être tapé ou non, mais s'il est tapé il doit être le bon (« je chante » ≠ « il chante »).
+function memeConj(v, r, sujet) {
+  v = conjNet(v);
+  r = conjNet(r);
+  if (v === r) return true;
+  const tete = (s) => {
+    const m = s.match(SUJET_RE);
+    return m ? [((m[1] || "").replace("qu'", "que ") + m[2].replace("j'", "je ")).trim(), s.slice(m[0].length)] : ["", s];
+  };
+  const [tv, cv] = tete(v), [tr, cr] = tete(r);
+  if (tv && tr && tv !== tr) return false;
+  if (tv && !tr && sujet && conjNet(sujet).replace("j'", "je") !== tv) return false;
+  return cv === cr;
+}
+
+const TEMPS_AIDE = {
+  "present": "Ce qui se passe maintenant, ou une vérité générale.\n\nRadical + -e, -es, -e, -ons, -ez, -ent (1er groupe) ; -s, -s, -t, -ons, -ez, -ent (la plupart des autres). Ex. : il vaut, ils valent.",
+  "imparfait": "Le décor, l'habitude ou ce qui durait dans le passé.\n\nRadical de « nous » au présent + -ais, -ais, -ait, -ions, -iez, -aient. Ex. : nous valons → je valais.",
+  "passe simple": "Une action passée, terminée et ponctuelle, dans un récit écrit.\n\n-ai, -as, -a, -âmes, -âtes, -èrent (1er groupe) ; sinon -is… ou -us… Ex. : il valut, ils valurent.",
+  "futur simple": "Ce qui arrivera.\n\nInfinitif (ou radical du futur) + -ai, -as, -a, -ons, -ez, -ont. Ex. : je vaudrai.",
+  "passe compose": "Une action passée et terminée, à l'oral et dans la presse.\n\nAvoir ou être au présent + participe passé. Ex. : ils ont valu.",
+  "plus-que-parfait": "Une action passée qui a eu lieu avant une autre action passée.\n\nAvoir ou être à l'imparfait + participe passé. Ex. : ils avaient valu.",
+  "passe anterieur": "Une action terminée juste avant une autre, au passé simple, dans un récit écrit.\n\nAvoir ou être au passé simple + participe passé. Ex. : dès qu'il eut fini.",
+  "futur anterieur": "Ce qui sera terminé avant un moment du futur.\n\nAvoir ou être au futur + participe passé. Ex. : quand ils auront voté.",
+  "conditionnel present": "Ce qui arriverait si une condition était remplie, une demande polie, une information pas confirmée.\n\nRadical du futur + terminaisons de l'imparfait : -rais, -rais, -rait, -rions, -riez, -raient. Ex. : je vaudrais.",
+  "conditionnel passe": "Ce qui serait arrivé si une condition avait été remplie (un regret, un reproche, une information pas confirmée sur le passé).\n\nAvoir ou être au conditionnel présent + participe passé. Ex. : ils auraient valu.",
+  "subjonctif present": "Après « il faut que », « bien que », « pour que », un souhait, une crainte, un doute.\n\nQue + radical de « ils » au présent + -e, -es, -e, -ions, -iez, -ent. Ex. : qu'il vaille.",
+  "subjonctif passe": "Comme le subjonctif présent, pour une action déjà terminée.\n\nAvoir ou être au subjonctif présent + participe passé. Ex. : bien qu'ils aient valu.",
+  "subjonctif imparfait": "La langue très soutenue, dans un récit au passé (« Il fallait qu'il vînt »).\n\nRadical du passé simple + -sse, -sses, accent circonflexe + t, -ssions, -ssiez, -ssent. Ex. : qu'il valût.",
+  "imperatif present": "Un ordre, un conseil. Pas de sujet : seulement tu, nous, vous.\n\n1er groupe : pas de s à « tu » (chante !). Ex. : vaux, valons, valez.",
+};
+const aideTemps = (t) => TEMPS_AIDE[normRep(t).replace(/ (de l')?indicatif$/, "").replace(/ (du )?mode /, " ")] || "";
 
 const ACTIVITES = {
   // Choix multiple, aussi utilisé pour les phrases à trou des séries existantes.
@@ -2063,6 +2138,60 @@ const ACTIVITES = {
     setTimeout(() => inp.focus(), 50);
   },
 
+  // Conjugaison (demandé par Axel) : « valoir au conditionnel passé » → il tape « ils auraient valu ».
+  // Saisie libre avec une rangée de touches accentuées ; « ? » sur le temps rappelle à quoi il sert et comment il se forme.
+  // Ici les accents comptent (c'est de l'orthographe) ; le sujet peut être tapé ou non.
+  conjugaison(el, a, fini) {
+    const aide = a.aide || aideTemps(a.temps);
+    const ph = a.phrase ? `<h2 class="qtitle phrase">${trou(a.phrase)}</h2>` : "";
+    el.innerHTML = `${enTete(a, a.phrase ? "Conjugue le verbe pour compléter la phrase" : "Conjugue le verbe")}${ph}
+      <p class="conj-q"><b>${esc(a.verbe)}</b> ${/^[aeiouyéèêh]/i.test(a.temps) ? "à l'" : "au "}${
+        aide ? `<button type="button" class="conj-temps">${esc(a.temps)}<sup>?</sup></button>` : `<span class="conj-temps">${esc(a.temps)}</span>`
+      }${a.sujet ? ` <span class="conj-sujet">avec « ${esc(a.sujet)} »</span>` : ""}</p>
+      ${aide ? `<div class="conj-aide" hidden>${paras2(aide)}</div>` : ""}
+      <div class="conj-ligne"><span class="conj-fl">→</span><input class="saisie conj-in" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="${
+        a.sujet && !a.phrase ? esc(a.sujet) + " …" : "Ta réponse"
+      }"></div>
+      <div class="accents">${ACCENTS.map((c) => `<button type="button" class="acc">${c}</button>`).join("")}</div>
+      <button class="done" id="valider">Valider</button>`;
+    const inp = el.querySelector(".conj-in");
+    el.querySelector("button.conj-temps")?.addEventListener("click", () => {
+      const b = el.querySelector(".conj-aide");
+      b.hidden = !b.hidden;
+    });
+    el.querySelectorAll(".acc").forEach((b) => {
+      // mousedown sans focus : le clavier du téléphone reste ouvert et le curseur ne bouge pas.
+      b.addEventListener("mousedown", (e) => e.preventDefault());
+      b.addEventListener("click", () => {
+        if (inp.disabled) return;
+        const d = inp.selectionStart ?? inp.value.length, f = inp.selectionEnd ?? d;
+        inp.value = inp.value.slice(0, d) + b.textContent + inp.value.slice(f);
+        inp.focus();
+        inp.setSelectionRange(d + 1, d + 1);
+      });
+    });
+    const valider = () => {
+      if (!inp.value.trim()) return;
+      inp.disabled = true;
+      el.querySelector("#valider").remove();
+      el.querySelectorAll(".acc").forEach((b) => (b.disabled = true));
+      const v = inp.value, reps = a.reponses || [];
+      const juste = reps.some((r) => memeConj(v, r, a.sujet));
+      const accents = !juste && reps.some((r) => memeConj(normRep(v), normRep(r), a.sujet && normRep(a.sujet)));
+      inp.classList.add(juste ? "good" : "bad");
+      retourAct(
+        el,
+        juste,
+        a,
+        juste ? "" : `${accents ? "<p>Presque : regarde bien les accents.</p>" : ""}<p>Réponse attendue : <b>${esc(reps[0])}</b></p>`
+      );
+      fini(juste);
+    };
+    el.querySelector("#valider").addEventListener("click", valider);
+    inp.addEventListener("keydown", (e) => e.key === "Enter" && valider());
+    setTimeout(() => inp.focus(), 50);
+  },
+
   // Question ouverte : on écrit avec ses mots, puis on compare au corrigé et on s'évalue soi-même.
   ouverte(el, a, fini) {
     el.innerHTML = `${enTete(a, "Explique avec tes propres mots")}<h2 class="qtitle phrase">${esc(a.question)}</h2>
@@ -2144,6 +2273,7 @@ function activiteValide(a) {
   if (t === "classement") return Array.isArray(a.categories) && Array.isArray(a.elements) && a.elements.length && a.elements.every((e) => a.categories[e.c] !== undefined);
   if (t === "tri") return Array.isArray(a.elements) && a.elements.length >= 2;
   if (t === "ordre") return Array.isArray(a.elements) && a.elements.length >= 2;
+  if (t === "conjugaison") return !!(a.verbe && a.temps) && Array.isArray(a.reponses) && a.reponses.length > 0;
   if (t === "reponse_courte") return !!a.question && Array.isArray(a.reponses) && a.reponses.length;
   if (t === "ouverte") return !!a.question;
   if (t === "etiquetage") return Array.isArray(a.mots) && Array.isArray(a.etiquettes) && a.mots.some((m) => typeof m !== "string");
@@ -2277,7 +2407,7 @@ function lancerEtapes(def) {
 // Sans lui, l'app construit les étapes à partir des cartes, des exemples et des séries existantes.
 
 const paras2 = (t) => String(t || "").split(/\n\n+/).map((x) => `<p>${esc(x)}</p>`).join("");
-const itemAct = (it) => ({ type: "qcm", consigne: it.consigne, phrase: it.phrase, choix: it.choix, reponse: it.reponse, explication: it.explication });
+const itemAct = (it) => estConj(it) ? { ...it } : ({ type: "qcm", consigne: it.consigne, phrase: it.phrase, choix: it.choix, reponse: it.reponse, explication: it.explication });
 const idItem = (M, r, x) => `${M.id}:${r.id}:${x.j}:${x.i}`;
 const actsFiche = (M, r, etape) =>
   ((r.etapes || {})[etape] || []).filter(activiteValide).map((a, n) => ({ act: a, id: `act:${M.id}:${r.id}:${etape}:${n}` }));
@@ -2299,7 +2429,7 @@ function decouvrirMod(r) {
 
 // Mémoriser, sans contenu dédié : un classement des phrases qui partagent les mêmes choix, et une association.
 function memoriserAuto(M, r, pris) {
-  const pool = poolMod(r), ecrans = [];
+  const pool = poolMod(r).filter((x) => !estConj(x.it)), ecrans = [];
   const groupes = {};
   pool.forEach((x) => (groupes[JSON.stringify([...x.it.choix].sort())] ||= []).push(x));
   const g = Object.values(groupes)
@@ -2345,7 +2475,7 @@ function verifierAuto(M, r, pris) {
   items = items.slice(0, 5);
   items.forEach((x) => pris.add(x));
   return items.map((x, n) => {
-    if (n === 2 && x.it.choix.length >= 2) {
+    if (n === 2 && !estConj(x.it) && x.it.choix.length >= 2) {
       const vrai = Math.random() < 0.5;
       const autre = x.it.choix.find((_, ci) => ci !== x.it.reponse);
       const prop = vrai ? x.it.choix[x.it.reponse] : autre;

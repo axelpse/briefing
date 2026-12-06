@@ -2,7 +2,7 @@
 Usage : python3 scripts/valider_regle.py grammaire/regles/ID.json   (ou orthographe/regles/ID.json)"""
 import json, os, sys, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from activites import verifier_etapes, verifier_carte_mentale
+from activites import verifier_etapes, verifier_carte_mentale, verifier_conj
 
 NATURES = {"nom", "determinant", "adjectif", "pronom", "verbe", "adverbe", "preposition", "conjonction", "auxiliaire"}
 TYPES = {"phrase", "tableau", "arbre", "etapes", "manip"}
@@ -76,6 +76,10 @@ def main(path):
     for ex in r.get("exercices", []):
         for i, it in enumerate(ex.get("items", [])):
             ou = f"série {ex.get('jour')}, question {i + 1}"
+            if it.get("type") == "conjugaison":
+                err += verifier_conj(it, ou)
+                if not it.get("explication"): err.append(f"{ou} : explication manquante")
+                continue
             ch = it.get("choix", [])
             if not 2 <= len(ch) <= 4: err.append(f"{ou} : 2 à 4 choix")
             if not (isinstance(it.get("reponse"), int) and 0 <= it["reponse"] < len(ch)): err.append(f"{ou} : reponse hors des choix")
