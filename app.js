@@ -1399,9 +1399,9 @@ const MODULES = {
   },
   gram: {
     id: "gram", dir: "grammaire/regles", key: "briefing-gram", titre: "Grammaire", ico: "🧩", programme: "grammaire/programme.json",
-    unite: "notion", enCours: "Notion en cours", vues: "Notions déjà vues", badge: "gram1", jours: [2, 4, 6],
+    unite: "notion", enCours: "Notion en cours", vues: "Notions déjà vues", badge: "gram1", jours: [1, 2, 3, 4, 5, 6],
     seuil: 0.8, // demandé par Axel : la notion suivante s'ouvre avec 80 % de réussite à la précédente
-    intro: "En parallèle de l'orthographe : une nouvelle notion le mardi, le jeudi et le samedi pour reconnaître la nature et la fonction des mots. La notion suivante s'ouvre quand tu as 80 % à la précédente (quiz Vérifier ou série bilan). Exercices sans limite, et les anciennes notions reviennent en rappel.",
+    intro: "En parallèle de l'orthographe : une nouvelle notion chaque jour sauf le dimanche, pour toujours en avoir une d'avance, pour reconnaître la nature et la fonction des mots. La notion suivante s'ouvre quand tu as 80 % à la précédente (quiz Vérifier ou série bilan). Exercices sans limite, et les anciennes notions reviennent en rappel.",
   },
   ia: {
     id: "ia", dir: "ia/lecons", key: "briefing-ia", titre: "Comprendre l'IA", ico: "🤖",
