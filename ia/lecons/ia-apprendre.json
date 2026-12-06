@@ -4,6 +4,49 @@
   "bloc": "Comprendre la techno",
   "debut": "2026-12-06",
   "accroche": "Personne n'a écrit, ligne par ligne, la règle qui permet à ton téléphone de reconnaître un chat sur une photo. La machine l'a trouvée seule, à force d'exemples. Mais que veut dire « apprendre » pour un programme ?",
+  "carte_mentale": {
+    "centre": "Comment une machine apprend",
+    "branches": [
+      {
+        "titre": "Les données",
+        "ico": "📚",
+        "points": [
+          "Des exemples avec la bonne réponse",
+          "cette photo = chat, ce mail = spam"
+        ]
+      },
+      {
+        "titre": "L'entraînement",
+        "ico": "🔁",
+        "points": [
+          "Prédire, comparer, mesurer l'erreur, ajuster",
+          "Répété des millions de fois"
+        ]
+      },
+      {
+        "titre": "Le modèle",
+        "ico": "🧩",
+        "points": [
+          "Les réglages trouvés à la fin",
+          "Figé : il n'apprend plus en te parlant"
+        ]
+      },
+      {
+        "titre": "Idées reçues",
+        "ico": "⚠️",
+        "points": [
+          "Plus de données ≠ toujours mieux : il faut des exemples justes et variés",
+          "Elle repère des régularités, sans comprendre"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "Données, entraînement, modèle : comme apprendre à choisir une mangue",
+      "liste": "des mangues (données), tes corrections (entraînement), son intuition (modèle)",
+      "image": "🥭✅",
+      "explication": "S'il n'a vu qu'une variété, il se trompera sur les autres : c'est le biais."
+    }
+  },
   "regle": [
     {
       "titre": "📌 C'est quoi ?",

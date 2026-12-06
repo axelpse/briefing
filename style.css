@@ -568,3 +568,31 @@ textarea.saisie { font-size: 15.5px; resize: vertical; }
 .cr-astuce { background: color-mix(in srgb, #f0a040 14%, transparent); border-radius: 10px; padding: 8px 10px; margin-top: 8px; }
 .cr-astuce b { font-size: 14px; }
 @media (prefers-color-scheme: dark) { .carterappel { border-color: #b49cf0; } .cr-titre { color: #b49cf0; } }
+
+/* ---------- Carte mentale ---------- */
+.s-cm { padding: 12px 8px; }
+.cm { position: relative; --cm-rose: #f7c6cc; --cm-creme: #fbf3cf; }
+.cm-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 22px; position: relative; z-index: 1; }
+.cm-centre { grid-column: 1 / -1; justify-self: center; text-align: center; background: var(--cm-rose); color: #1c1d21; border: 2px solid #1c1d21; box-shadow: 5px 5px 0 #1c1d21; padding: 10px 18px; font-family: Georgia, serif; font-weight: 800; font-size: 24px; line-height: 1.1; max-width: 90%; }
+.cm-centre small { display: block; font-family: inherit; font-size: 13px; font-weight: 600; margin-top: 4px; }
+.cm-br { background: var(--card); border: 1.5px solid var(--ink); align-self: start; min-width: 0; }
+.cm-tab { margin: -1.5px -1.5px 0; background: var(--cm-rose); color: #1c1d21; border: 1.5px solid var(--ink); padding: 5px 8px; font-weight: 800; font-size: 14.5px; line-height: 1.2; }
+.cm-br.c1 .cm-tab { background: #c9e4f2; } .cm-br.c2 .cm-tab { background: #d5ecd0; } .cm-br.c3 .cm-tab { background: #fde1b8; }
+.cm-br.c4 .cm-tab { background: #e3d5f5; } .cm-br.c5 .cm-tab { background: #f9d0e4; }
+.cm-ico { font-size: 16px; }
+.cm-in { padding: 6px 8px 8px; font-size: 13.5px; line-height: 1.4; }
+.cm-in ul { margin: 0; padding-left: 16px; } .cm-in ul ul { padding-left: 14px; list-style: circle; }
+.cm-in li { margin: 3px 0; }
+.cm-box { border: 1.5px solid var(--accent); background: color-mix(in srgb, var(--accent) 16%, transparent); border-radius: 3px; padding: 0 3px; }
+.cm-mnemo { grid-column: 1 / -1; background: var(--cm-creme); color: #1c1d21; }
+.cm-mnemo .cm-tab { background: #ffd678; }
+.cm-mnemo .cm-in { font-size: 14.5px; }
+.cm-img { font-size: 34px; line-height: 1.2; white-space: nowrap; letter-spacing: 4px; margin: 2px 0 4px; }
+.cm-phrase { margin: 2px 0; font-weight: 800; font-size: 16px; font-family: Georgia, serif; }
+.cm-liste, .cm-expl { margin: 2px 0; } .cm-expl { color: #4a4b52; font-size: 13px; }
+.cm-fl { position: absolute; inset: 0; z-index: 0; pointer-events: none; overflow: visible; }
+.cm-fl path { stroke: var(--ink); stroke-width: 1.6; fill: none; } .cm-fl marker path { fill: var(--ink); stroke: none; }
+.carterappel .cm-mnemo { margin: 8px 0; }
+.cr-carte { margin-top: 8px; } .cr-carte summary { cursor: pointer; font-weight: 700; font-size: 14px; color: #7a4fc4; }
+.cr-carte .cm { margin-top: 10px; }
+@media (prefers-color-scheme: dark) { .cm-br { background: var(--card); } .cm-mnemo { background: #3a3424; color: var(--ink); } .cm-expl { color: var(--muted); } .cm-centre { box-shadow: 5px 5px 0 #000; } }

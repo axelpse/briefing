@@ -3,6 +3,49 @@
  "titre": "Accord du participe passé avec être",
  "debut": "2026-11-29",
  "accroche": "« Les élections se sont tenu » ou « tenues » ? « La loi a été voté » ou « votée » ? Avec être, le participe passé change de forme : voici comment ne plus hésiter.",
+ "carte_mentale": {
+  "centre": "Participe passé avec être",
+  "branches": [
+   {
+    "titre": "La règle",
+    "ico": "📌",
+    "points": [
+     "Accord avec le **sujet**, comme un adjectif",
+     "Elle est [arrivée]. Ils sont [arrivés]."
+    ]
+   },
+   {
+    "titre": "Le piège « a été »",
+    "ico": "⚠️",
+    "points": [
+     "« été » ne s'accorde **jamais**",
+     "La loi a été [votée] : c'est **votée** qui s'accorde"
+    ]
+   },
+   {
+    "titre": "Repérer être",
+    "ico": "🔎",
+    "points": [
+     "est, sont, était, sera, a été, avait été",
+     "Aussi à la voix passive : les accords seront [signés]"
+    ]
+   },
+   {
+    "titre": "Cas spéciaux",
+    "ico": "🧩",
+    "points": [
+     "Masculin + féminin → masculin pluriel : le président et la ministre sont [partis]",
+     "Vous de politesse : accord avec la personne réelle"
+    ]
+   }
+  ],
+  "mnemo": {
+   "phrase": "Être, c'est comme un miroir : le participe reflète le sujet",
+   "liste": "Qui est-ce qui est arrivé ? Les troupes → [arrivées]",
+   "image": "🪞",
+   "explication": "Doute ? Remplace par « prise » ou « mise », dont le féminin s'entend."
+  }
+ },
  "regle": [
   {
    "titre": "📌 La règle",

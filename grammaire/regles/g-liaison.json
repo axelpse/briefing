@@ -2,6 +2,74 @@
  "id": "g-liaison",
  "titre": "Les natures 5/6 : préposition et conjonction",
  "accroche": "À, de, pour, mais, donc, parce que… Ces petits mots invisibles tiennent toute la phrase. Bonne nouvelle : ils ne s'accordent jamais.",
+ "carte_mentale": {
+  "centre": "Prépositions et conjonctions",
+  "sous_titre": "les mots qui relient",
+  "branches": [
+   {
+    "titre": "Invariables",
+    "ico": "🔒",
+    "points": [
+     "Jamais de s, jamais d'accord : *à, de, mais, et*…"
+    ]
+   },
+   {
+    "titre": "La préposition",
+    "ico": "🔗",
+    "points": [
+     {
+      "t": "Introduit un complément :",
+      "sous": [
+       "un nom : il part [pour] **Moroni**",
+       "un infinitif : [sans] **prévenir**",
+       "un pronom : [avec] **eux**"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Lieu et temps",
+    "ico": "🧭",
+    "points": [
+     "Lieu : sur, sous, devant, derrière, chez, entre",
+     "Temps : avant, après, pendant, depuis, jusqu'à"
+    ]
+   },
+   {
+    "titre": "La conjonction",
+    "ico": "🤝",
+    "points": [
+     {
+      "t": "Coordination : relie deux éléments de même nature",
+      "sous": [
+       "Mayotte [et] La Réunion"
+      ]
+     },
+     {
+      "t": "Subordination : suivie d'un verbe conjugué",
+      "sous": [
+       "[parce que] le président **était** malade"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Pièges a / à, ou / où",
+    "ico": "⚠️",
+    "points": [
+     "**a** = avait ? → verbe : il [a] voté",
+     "Sinon **à** : il va [à] Paris",
+     "**où** = lieu ou moment ; **ou** = ou bien"
+    ]
+   }
+  ],
+  "mnemo": {
+   "phrase": "Adam part pour Anvers avec deux cents sous",
+   "liste": "à, dans, par, pour, en, vers, avec, de, sans, sous : 10 prépositions",
+   "image": "🧒🪧💶",
+   "explication": "Et pour les conjonctions de coordination : « Mais où est donc Ornicar ? » → mais, ou, et, donc, or, ni, car."
+  }
+ },
  "regle": [
   {
    "titre": "📌 C'est quoi ?",

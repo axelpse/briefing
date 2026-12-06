@@ -3,6 +3,49 @@
   "titre": "Accord du participe passé avec avoir",
   "debut": "2026-11-30",
   "accroche": "« Les lois que le Parlement a voté » ou « votées » ? « Elle a votée » ou « voté » ? Avec avoir, tout dépend de ce qui vient avant le verbe : voici comment ne plus hésiter.",
+  "carte_mentale": {
+    "centre": "Participe passé avec avoir",
+    "branches": [
+      {
+        "titre": "La règle",
+        "ico": "📌",
+        "points": [
+          "**Jamais** d'accord avec le sujet : elle a [voté]",
+          "Accord avec le **COD** s'il est placé **avant**"
+        ]
+      },
+      {
+        "titre": "COD après",
+        "ico": "➡️",
+        "points": [
+          "Le Parlement a [voté] **les lois**",
+          "On ne sait pas encore quoi : pas d'accord"
+        ]
+      },
+      {
+        "titre": "COD avant",
+        "ico": "⬅️",
+        "points": [
+          "**Les lois que** le Parlement a [votées]",
+          "Cette réforme, il **l'**a [abandonnée]"
+        ]
+      },
+      {
+        "titre": "Pièges",
+        "ico": "⚠️",
+        "points": [
+          "fait + infinitif : invariable (il les a [fait] construire)",
+          "Avec « en » : pas d'accord (il en a [fait])"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "Avec avoir, on accorde seulement si on sait déjà quoi",
+      "liste": "a voté quoi ? → réponse déjà écrite avant (que, la, les) = accord",
+      "image": "🗳️🔙",
+      "explication": "Pour l'entendre : pris/prise, fait/faite. « les mesures qu'il a prises » → décidées."
+    }
+  },
   "regle": [
     {
       "titre": "📌 La règle",

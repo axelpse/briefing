@@ -338,6 +338,36 @@ une `explication` (le feedback immédiat, qui applique l'astuce) et une `consign
   `etiquettes` (2 à 4, ex. « Pronom », « Déterminant », « COD »).
 - `ouverte` : `question`, `modele` (le corrigé), `criteres` (2 ou 3 points à vérifier) : Axel s'autoévalue.
 
+**La carte mentale** (demandée par Axel, qui aime ce style, surtout les moyens mnémotechniques) : chaque fiche
+(orthographe, grammaire, IA, rhétorique) et chaque leçon de géopolitique a un champ `carte_mentale`, placé après `accroche`.
+L'app la dessine comme une carte mentale : la notion au centre, des encadrés de couleur reliés au centre par des flèches,
+et en bas une phrase mnémotechnique illustrée. Elle s'affiche en haut de la fiche, à la fin de l'étape Découvrir, et dans
+la carte de rappel après une erreur.
+
+```json
+"carte_mentale": {
+  "centre": "Les prépositions", "sous_titre": "(facultatif) les mots qui relient",
+  "branches": [
+    { "titre": "Invariables", "ico": "🔒", "points": ["Jamais de s, jamais d'accord"] },
+    { "titre": "À quoi ça sert ?", "ico": "🔗", "points": [{ "t": "Introduire un nom :", "sous": ["une veste [en] **laine**"] }] },
+    { "titre": "Lieu", "ico": "🧭", "points": ["sur, sous, devant, derrière"] }
+  ],
+  "mnemo": { "phrase": "Adam part pour Anvers avec deux cents sous", "liste": "à, dans, par, pour, en, vers, avec, de, sans, sous", "image": "🧒🪧💶", "explication": "(facultatif) une ligne" }
+}
+```
+
+- 3 à 6 branches, chacune avec un `titre` court, un `ico` (un emoji) et 1 à 4 `points` très courts (110 caractères au plus) ;
+  un point peut avoir des sous-points (`{ "t", "sous": [] }`). Branches typiques : la règle, à quoi ça sert (avec exemples),
+  le test pour reconnaître, les cas particuliers, les pièges.
+- Dans les textes : `[mot]` encadre le mot étudié dans un exemple (« une veste [en] **laine** »), `**mot**` met en gras,
+  `*mot*` surligne, `{pronom:leur}` colore selon la nature.
+- `mnemo` est obligatoire : une **phrase mnémotechnique** facile à retenir (phrase-liste comme « Mais où est donc Ornicar ? »,
+  rime, image mentale, acronyme, test de remplacement « prendre / pris »), la `liste` de ce qu'elle permet de retenir et une
+  `image` de 2 ou 3 emojis qui l'illustrent. Reprends une formule connue quand elle existe (elle est plus facile à
+  retrouver), sinon invente-en une simple. Elle doit être exacte : relis-la contre la règle.
+- Exemples à suivre : `grammaire/regles/g-liaison.json`, `orthographe/regles/pp-avoir.json`,
+  `rhetorique/fiches/ethos-pathos-logos.json`. Le validateur la vérifie (avertissement si elle manque).
+
 **Carte de rappel** (demandé par Axel) : à chaque mauvaise réponse, l'app retire 2 points et affiche une carte de rappel
 sous la correction. Ajoute à chaque fiche (orthographe, grammaire, IA, rhétorique) un champ `rappel`, placé après `accroche` :
 `{ "regle": "la règle en 1 ou 2 phrases, sans jargon", "astuce": "un moyen mnémotechnique ou un test concret pour ne plus se tromper" }`.

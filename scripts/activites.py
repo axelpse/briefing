@@ -91,9 +91,36 @@ def verifier_etapes(e):
     return err, avert
 
 
+def verifier_carte_mentale(c):
+    """Renvoie (erreurs, avertissements) pour le champ carte_mentale d'une fiche ou d'une leçon."""
+    if c is None:
+        return [], ["pas de champ carte_mentale : la fiche n'aura pas de carte mentale ni de phrase mnémotechnique"]
+    err, avert = [], []
+    if not isinstance(c, dict) or not c.get("centre"):
+        return ["carte_mentale : objet avec un centre (le nom de la notion)"], []
+    if len(c["centre"]) > 40: avert.append("carte_mentale.centre : 40 caractères au plus (lisible sur téléphone)")
+    b = c.get("branches") or []
+    if not 3 <= len(b) <= 6: err.append(f"carte_mentale : 3 à 6 branches ({len(b)})")
+    for i, x in enumerate(b):
+        if not (isinstance(x, dict) and x.get("titre") and x.get("points")):
+            err.append(f"carte_mentale.branches[{i + 1}] : titre et points obligatoires"); continue
+        if len(x["points"]) > 4: avert.append(f"carte_mentale.branches[{i + 1}] : 4 points au plus")
+        for p in x["points"]:
+            t = p if isinstance(p, str) else (p.get("t", "") + " ".join(p.get("sous", [])))
+            if len(t) > 110: avert.append(f"carte_mentale.branches[{i + 1}] : point trop long ({len(t)} caractères, 110 au plus)")
+    m = c.get("mnemo")
+    if not (isinstance(m, dict) and m.get("phrase") and m.get("liste")):
+        err.append("carte_mentale.mnemo : phrase (le moyen mnémotechnique) et liste (ce qu'elle permet de retenir) obligatoires")
+    elif not m.get("image"):
+        avert.append("carte_mentale.mnemo : ajoute une image (2 ou 3 emojis qui illustrent la phrase)")
+    return err, avert
+
+
 if __name__ == "__main__":
     f = json.load(open(sys.argv[1], encoding="utf-8"))
     err, avert = verifier_etapes(f.get("etapes"))
+    e2, a2 = verifier_carte_mentale(f.get("carte_mentale"))
+    err += e2; avert += a2
     for a in avert: print("AVERTISSEMENT : " + a)
     if err:
         print("ERREURS :\n- " + "\n- ".join(err)); sys.exit(1)

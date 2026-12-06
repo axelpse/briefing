@@ -3,6 +3,51 @@
  "titre": "Les natures 2/6 : le verbe",
  "debut": "2026-12-01",
  "accroche": "Le verbe est le cœur de la phrase : il dit ce qui se passe. Et il a un super-pouvoir qu'aucun autre mot n'a : il se conjugue.",
+ "carte_mentale": {
+  "centre": "Le verbe",
+  "sous_titre": "action ou état",
+  "branches": [
+   {
+    "titre": "Ce qu'il dit",
+    "ico": "🎬",
+    "points": [
+     "Une action : voter, signer, partir",
+     "Un état : être, sembler, rester, devenir"
+    ]
+   },
+   {
+    "titre": "Test du temps",
+    "ico": "⏱️",
+    "points": [
+     "Change le temps : le mot qui bouge est le verbe",
+     "il [annonce] → il [annonçait] → il [annoncera]"
+    ]
+   },
+   {
+    "titre": "Test ne… pas",
+    "ico": "🥪",
+    "points": [
+     "Le mot coincé au milieu est le verbe",
+     "Il **n'**[annonce] **pas**"
+    ]
+   },
+   {
+    "titre": "Ses formes",
+    "ico": "🔀",
+    "points": [
+     "Infinitif : il veut [voter]",
+     "Participe : il a [voté]",
+     "« a voté » = auxiliaire + participe"
+    ]
+   }
+  ],
+  "mnemo": {
+   "phrase": "Va prendre / a pris",
+   "liste": "il va **prendre** → il va [voter] (-er) · il a **pris** → il a [voté] (-é)",
+   "image": "🗳️✋",
+   "explication": "Remplace par « prendre » ou « pris » : tu entends tout de suite s'il faut -er ou -é."
+  }
+ },
  "regle": [
   {
    "titre": "📌 C'est quoi ?",

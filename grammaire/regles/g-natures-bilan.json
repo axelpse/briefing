@@ -2,6 +2,52 @@
  "id": "g-natures-bilan",
  "titre": "Les natures 6/6 : un mot, plusieurs natures",
  "accroche": "Tu connais maintenant les 8 natures. Dernier défi : certains mots changent de nature selon leur place. Le secret ? Regarder le voisin.",
+ "carte_mentale": {
+  "centre": "Les 8 natures",
+  "sous_titre": "un mot, plusieurs natures",
+  "branches": [
+   {
+    "titre": "Variables",
+    "ico": "🔄",
+    "points": [
+     "Elles s'accordent :",
+     "{nom:nom}, {determinant:déterminant}, {adjectif:adjectif}, {pronom:pronom}, {verbe:verbe}"
+    ]
+   },
+   {
+    "titre": "Invariables",
+    "ico": "🔒",
+    "points": [
+     "Jamais d'accord :",
+     "{adverbe:adverbe}, {preposition:préposition}, {conjonction:conjonction}"
+    ]
+   },
+   {
+    "titre": "La méthode",
+    "ico": "🪜",
+    "points": [
+     "1. Il se conjugue ? → verbe",
+     "2. « le » ou « un » devant ? → nom",
+     "3. Sinon, regarde son voisin"
+    ]
+   },
+   {
+    "titre": "Les caméléons",
+    "ico": "🦎",
+    "points": [
+     "[le / leur] : déterminant devant un nom, pronom devant un verbe",
+     "[fort] : adjectif (vents forts) ou adverbe (parler fort)",
+     "[vote] : nom (le vote) ou verbe (ils votent)"
+    ]
+   }
+  ],
+  "mnemo": {
+   "phrase": "Avant d'accorder, demande-lui qui il est",
+   "liste": "adjectif ou déterminant → accord · adverbe ou pronom « leur » → jamais de s",
+   "image": "🦎❓",
+   "explication": "Un même mot change de nature selon sa place : c'est son voisin qui le trahit."
+  }
+ },
  "regle": [
   {
    "titre": "📌 Les 8 natures en un coup d'œil",
