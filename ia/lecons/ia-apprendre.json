@@ -1,0 +1,185 @@
+{
+  "id": "ia-apprendre",
+  "titre": "Comment une machine « apprend » : données, entraînement, modèle",
+  "bloc": "Comprendre la techno",
+  "debut": "2026-12-06",
+  "accroche": "Personne n'a écrit, ligne par ligne, la règle qui permet à ton téléphone de reconnaître un chat sur une photo. La machine l'a trouvée seule, à force d'exemples. Mais que veut dire « apprendre » pour un programme ?",
+  "regle": [
+    {
+      "titre": "📌 C'est quoi ?",
+      "texte": "Un programme classique suit des règles écrites par un humain : « si le mail contient tel mot, alors c'est un spam ». En apprentissage automatique, on ne donne pas les règles : on donne des exemples, et la machine trouve elle-même les régularités.\n\nTrois mots suffisent pour comprendre.\n\nLes données : des exemples, souvent avec la bonne réponse (cette photo = chat, ce mail = spam).\n\nL'entraînement : la machine fait une prédiction, la compare à la bonne réponse, mesure son erreur et ajuste ses réglages internes pour se tromper un peu moins. Elle répète cela des millions de fois.\n\nLe modèle : le résultat final, c'est-à-dire l'ensemble des réglages trouvés. Une fois l'entraînement fini, ces réglages sont figés, et on utilise le modèle sur de nouveaux cas."
+    },
+    {
+      "titre": "🥭 Apprendre à choisir une mangue",
+      "texte": "Imagine que tu apprennes à quelqu'un à choisir une mangue mûre au marché de Mamoudzou, sans jamais lui donner la règle.\n\nTu lui montres une mangue, il devine « mûre » ou « pas mûre », et tu lui dis s'il a raison. Au début, il se trompe une fois sur deux. Puis, mangue après mangue, il remarque seul que la couleur, la souplesse sous le doigt et l'odeur comptent, et dans quelle mesure. Après des centaines de mangues, il ne se trompe presque plus.\n\nC'est exactement l'entraînement : des exemples (les mangues), une correction (ta réponse), des réglages qui s'ajustent (son intuition). Et c'est aussi sa limite : s'il n'a vu que des mangues d'une seule variété, il se trompera sur les autres. Une machine ne sait que ce que ses exemples lui ont montré."
+    },
+    {
+      "titre": "💡 À retenir",
+      "texte": "La qualité d'une IA dépend d'abord de ses données. Des exemples nombreux, variés et justes donnent un bon modèle ; des exemples rares, biaisés ou faux donnent un mauvais modèle, quel que soit l'algorithme.\n\nLes quantités sont devenues énormes : selon Meta, son modèle Llama 3, sorti en avril 2024, a été entraîné sur plus de 15 000 milliards de morceaux de texte, sept fois plus que la version précédente.\n\nD'où la question politique : avec quelles données ? Depuis le 2 août 2025, l'AI Act européen oblige les fournisseurs de grands modèles d'IA à publier un résumé des contenus utilisés pour l'entraînement, notamment pour que les auteurs puissent faire valoir leurs droits."
+    },
+    {
+      "titre": "⚠️ Les idées reçues",
+      "texte": "« L'IA apprend en continu en parlant avec moi. » Le plus souvent, non : le modèle est figé après l'entraînement. Il peut tenir compte de la conversation en cours, mais ses réglages ne changent pas, sauf si l'entreprise réentraîne plus tard un nouveau modèle, parfois avec des données d'utilisateurs.\n\n« Plus de données, c'est toujours mieux. » Pas forcément : un million d'exemples biaisés valent moins que dix mille exemples justes et variés.\n\n« La machine comprend ce qu'elle apprend. » Elle repère des régularités statistiques. Elle peut reconnaître un chat sans savoir ce qu'est un animal.\n\n« Une fois entraîné, le modèle a oublié ses données. » Pas toujours : la CNIL rappelle qu'un modèle peut mémoriser des données personnelles vues pendant l'entraînement, et relever alors du RGPD."
+    }
+  ],
+  "exemples": [
+    {
+      "bon": "La saisie automatique du clavier de ton téléphone",
+      "pourquoi": "Elle a appris, à partir d'énormes quantités de textes, quels mots suivent souvent les autres."
+    },
+    {
+      "bon": "La reconnaissance de ton visage pour déverrouiller ton téléphone",
+      "pourquoi": "Le modèle a été entraîné sur de nombreux visages, puis il compare le tien à celui que tu as enregistré."
+    },
+    {
+      "bon": "Les recommandations de vidéos ou de musique",
+      "pourquoi": "Le modèle apprend de ce que des millions de personnes ont regardé ou écouté jusqu'au bout."
+    }
+  ],
+  "exercices": [
+    {
+      "jour": 1,
+      "titre": "Les trois mots clés",
+      "items": [
+        { "phrase": "En apprentissage automatique, qui écrit les règles ?", "choix": ["Un programmeur, ligne par ligne", "La machine les trouve à partir d'exemples", "Personne, il n'y a pas de règles"], "reponse": 1, "explication": "On fournit des exemples, et la machine découvre elle-même les régularités." },
+        { "phrase": "Les exemples fournis à la machine s'appellent…", "choix": ["Les données d'entraînement", "Le modèle", "L'algorithme de recherche"], "reponse": 0, "explication": "Ce sont les données : des exemples, souvent accompagnés de la bonne réponse." },
+        { "phrase": "Le « modèle », c'est…", "choix": ["La photo de départ", "L'ensemble des réglages trouvés pendant l'entraînement", "L'ordinateur qui fait les calculs"], "reponse": 1, "explication": "Le modèle est le résultat de l'entraînement : des réglages figés, utilisés ensuite sur de nouveaux cas." },
+        { "phrase": "Pendant l'entraînement, la machine…", "choix": ["Compare sa prédiction à la bonne réponse et s'ajuste", "Lit un manuel d'instructions", "Demande l'avis d'un humain à chaque fois"], "reponse": 0, "explication": "Prédire, mesurer l'erreur, ajuster, et recommencer des millions de fois." },
+        { "consigne": "Vrai ou faux ?", "phrase": "Une fois l'entraînement terminé, les réglages d'un modèle sont en général figés.", "choix": ["Vrai", "Faux"], "reponse": 0, "explication": "On utilise alors le modèle tel quel ; pour le changer, il faut un nouvel entraînement." }
+      ]
+    },
+    {
+      "jour": 2,
+      "titre": "La qualité des données",
+      "items": [
+        { "phrase": "Une IA apprend à reconnaître des poissons sur des photos prises uniquement en Bretagne. Que risque-t-il de se passer dans le lagon de Mayotte ?", "choix": ["Elle reconnaîtra parfaitement les poissons tropicaux", "Elle se trompera souvent, car elle n'en a jamais vu", "Elle refusera de fonctionner"], "reponse": 1, "explication": "Une machine ne sait que ce que ses exemples lui ont montré." },
+        { "phrase": "Qu'est-ce qu'un biais dans les données ?", "choix": ["Des exemples qui ne représentent pas bien la réalité", "Une panne d'ordinateur", "Un virus informatique"], "reponse": 0, "explication": "Si certains cas sont absents ou sous-représentés, le modèle les traitera mal." },
+        { "phrase": "Que vaut-il mieux pour entraîner un modèle ?", "choix": ["Un million d'exemples tous semblables et parfois faux", "Moins d'exemples, mais justes et variés", "Un seul exemple parfait"], "reponse": 1, "explication": "La variété et la justesse comptent autant que la quantité." },
+        { "phrase": "Sur combien de morceaux de texte Llama 3 de Meta a-t-il été entraîné (2024) ?", "choix": ["Environ 15 millions", "Plus de 15 000 milliards", "Exactement 1 000"], "reponse": 1, "explication": "Plus de 15 000 milliards selon Meta, sept fois plus que Llama 2." },
+        { "consigne": "Vrai ou faux ?", "phrase": "Un très bon algorithme peut compenser des données fausses.", "choix": ["Vrai", "Faux"], "reponse": 1, "explication": "Des données fausses donnent un modèle faux, quel que soit l'algorithme." }
+      ]
+    },
+    {
+      "jour": 3,
+      "titre": "Données, droits et règles",
+      "items": [
+        { "phrase": "Depuis quand l'AI Act oblige-t-il les fournisseurs de grands modèles à résumer leurs données d'entraînement ?", "choix": ["Le 2 août 2025", "Le 1er janvier 2020", "Ce n'est pas encore prévu"], "reponse": 0, "explication": "Les règles européennes sur les modèles d'IA à usage général s'appliquent depuis le 2 août 2025." },
+        { "phrase": "À qui ce résumé sert-il en particulier ?", "choix": ["Aux auteurs et ayants droit, pour faire valoir leurs droits", "Aux joueurs de jeux vidéo", "Aux banques centrales"], "reponse": 0, "explication": "La Commission européenne cite notamment les titulaires de droits d'auteur." },
+        { "phrase": "Selon la CNIL, un modèle d'IA peut relever du RGPD si…", "choix": ["Il a mémorisé des données personnelles vues pendant l'entraînement", "Il est trop lent", "Il est gratuit"], "reponse": 0, "explication": "Un modèle peut garder des traces de données personnelles : il doit alors respecter le RGPD." },
+        { "phrase": "Quand tu discutes avec un assistant d'IA, ses réglages internes…", "choix": ["Changent à chaque message", "Restent en général les mêmes pendant la conversation", "Sont effacés à chaque question"], "reponse": 1, "explication": "Le modèle est figé ; il tient compte de la conversation, mais n'est pas réentraîné en direct." },
+        { "consigne": "Vrai ou faux ?", "phrase": "Les entreprises peuvent parfois utiliser des conversations d'utilisateurs pour entraîner un futur modèle.", "choix": ["Vrai", "Faux"], "reponse": 0, "explication": "Cela dépend de chaque service et de ses réglages : d'où l'importance de lire les conditions et paramètres de confidentialité." }
+      ]
+    },
+    {
+      "jour": 4,
+      "titre": "Bilan : de Turing aux données",
+      "items": [
+        { "phrase": "Le filtre anti-spam (leçon 1) apprend grâce à…", "choix": ["Des millions de mails marqués spam ou non", "Un dictionnaire de gros mots", "Un employé qui lit tous les mails"], "reponse": 0, "explication": "C'est de l'apprentissage automatique : des exemples avec la bonne réponse." },
+        { "phrase": "Pourquoi le perceptron de 1958 (leçon 2) a-t-il dû attendre des décennies ?", "choix": ["Il manquait des données et de la puissance de calcul pour l'entraîner", "Il était interdit", "Personne ne savait s'en servir"], "reponse": 0, "explication": "Sans montagnes d'exemples ni calcul massif, pas d'entraînement efficace." },
+        { "phrase": "Qu'est-ce qui a permis la percée d'AlexNet en 2012 ?", "choix": ["Des millions d'images d'Internet et les cartes graphiques", "Des règles écrites à la main", "Un nouveau langage de programmation"], "reponse": 0, "explication": "Des données abondantes et un calcul puissant : les ingrédients de l'entraînement." },
+        { "phrase": "Un système expert des années 1980 et un modèle d'apprentissage automatique diffèrent car…", "choix": ["Le premier suit des règles écrites à la main, le second les trouve dans les données", "Le premier est plus récent", "Ils fonctionnent exactement de la même façon"], "reponse": 0, "explication": "C'est toute la différence entre programmer les règles et les apprendre." },
+        { "consigne": "Vrai ou faux ?", "phrase": "Contrôler les données, les puces et l'énergie, c'est contrôler une partie de la puissance en IA.", "choix": ["Vrai", "Faux"], "reponse": 0, "explication": "C'est pourquoi l'IA est devenue un enjeu géopolitique, comme vu dans la leçon 2." }
+      ]
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "association",
+        "consigne": "Relie chaque mot à sa définition.",
+        "paires": [
+          ["Données", "Les exemples montrés à la machine"],
+          ["Entraînement", "Prédire, mesurer l'erreur, s'ajuster, recommencer"],
+          ["Modèle", "Les réglages figés obtenus à la fin"],
+          ["Biais", "Des exemples qui représentent mal la réalité"]
+        ],
+        "explication": "Données, entraînement, modèle : les trois étapes de l'apprentissage. Le biais vient presque toujours des données."
+      },
+      {
+        "type": "trous",
+        "texte": "En apprentissage automatique, on ne donne pas les ___ : on donne des ___, et la machine trouve seule les régularités. Le résultat s'appelle le ___.",
+        "reponses": ["règles", "exemples", "modèle"],
+        "intrus": ["virus", "écran"],
+        "explication": "C'est la grande différence avec un programme classique, où un humain écrit toutes les règles."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Une start-up de La Réunion veut créer une application qui reconnaît les maladies des bananiers à partir d'une photo de feuille. Elle a 50 000 photos, toutes prises dans une seule exploitation, par temps sec.",
+        "question": "Quel est le principal risque ?",
+        "choix": [
+          "L'application se trompera souvent sur des feuilles photographiées ailleurs ou sous la pluie",
+          "50 000 photos, c'est trop : la machine va saturer",
+          "Aucun : la quantité de photos garantit la qualité"
+        ],
+        "reponse": 0,
+        "retours": [
+          "Oui : les exemples manquent de variété, le modèle n'a jamais vu d'autres conditions. Il faut des photos de plusieurs exploitations, saisons et îles.",
+          "Non : 50 000 exemples, c'est raisonnable. Le problème n'est pas la quantité mais le manque de variété.",
+          "Non : la quantité ne compense pas un manque de variété. C'est l'erreur classique."
+        ],
+        "explication": "Une machine ne sait que ce que ses exemples lui ont montré : la variété des données compte autant que leur nombre."
+      },
+      {
+        "type": "ordre",
+        "consigne": "Remets dans l'ordre les étapes de l'apprentissage.",
+        "elements": [
+          "Rassembler des exemples avec la bonne réponse",
+          "La machine fait une prédiction",
+          "On compare la prédiction à la bonne réponse",
+          "La machine ajuste ses réglages pour réduire l'erreur",
+          "On fige les réglages : le modèle est prêt",
+          "On utilise le modèle sur de nouveaux cas"
+        ],
+        "explication": "Les étapes 2 à 4 se répètent des millions de fois avant que le modèle soit figé."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "qcm",
+        "question": "Qu'est-ce qui détermine d'abord la qualité d'une IA ?",
+        "choix": ["La couleur de l'interface", "La qualité et la variété de ses données", "Le nom de l'entreprise"],
+        "reponse": 1,
+        "explication": "Des données justes et variées donnent un bon modèle ; des données biaisées, un mauvais."
+      },
+      {
+        "type": "vrai_faux",
+        "affirmation": "Un assistant d'IA modifie ses réglages internes à chaque message que tu lui envoies.",
+        "reponse": false,
+        "explication": "Le modèle est figé après l'entraînement ; il tient compte de la conversation sans être réentraîné."
+      },
+      {
+        "type": "classement",
+        "consigne": "Programme classique ou apprentissage automatique ?",
+        "categories": ["Règles écrites par un humain", "Apprend à partir d'exemples"],
+        "elements": [
+          { "t": "Une calculatrice", "c": 0 },
+          { "t": "La reconnaissance de visage", "c": 1 },
+          { "t": "Un minuteur de four", "c": 0 },
+          { "t": "La saisie automatique du clavier", "c": 1 },
+          { "t": "Un filtre anti-spam moderne", "c": 1 }
+        ],
+        "explication": "Quand la règle est simple et connue, on la programme ; quand elle est trop complexe à écrire, on la fait apprendre."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "Comment appelle-t-on l'ensemble des réglages obtenus à la fin de l'entraînement ?",
+        "reponses": ["le modèle", "modèle", "un modèle"],
+        "explication": "Le modèle, c'est ce qu'on utilise ensuite sur de nouveaux cas."
+      },
+      {
+        "type": "qcm",
+        "question": "Depuis le 2 août 2025, que doivent publier les fournisseurs de grands modèles d'IA dans l'Union européenne ?",
+        "choix": ["Leur chiffre d'affaires", "Un résumé des contenus utilisés pour l'entraînement", "Le nom de tous leurs employés"],
+        "reponse": 1,
+        "explication": "C'est une obligation de transparence de l'AI Act, utile notamment aux auteurs."
+      }
+    ]
+  },
+  "sources": [
+    { "nom": "Meta", "titre": "Présentation de Meta Llama 3 (avril 2024)", "url": "https://ai.meta.com/blog/meta-llama-3/" },
+    { "nom": "Commission européenne", "titre": "La Commission présente un modèle pour que les fournisseurs d'IA à usage général résument leurs données d'entraînement (juillet 2025)", "url": "https://digital-strategy.ec.europa.eu/en/news/commission-presents-template-general-purpose-ai-model-providers-summarise-data-used-train-their" },
+    { "nom": "CNIL", "titre": "Les fiches pratiques IA", "url": "https://cnil.fr/fr/les-fiches-pratiques-ia" }
+  ]
+}
