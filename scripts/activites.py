@@ -3,7 +3,7 @@ Utilisé par valider_regle.py ; utilisable seul : python3 scripts/activites.py C
 import json, re, sys
 
 TYPES = {"qcm", "scenario", "vrai_faux", "trous", "association", "classement", "tri", "ordre",
-         "reponse_courte", "ouverte", "etiquetage"}
+         "reponse_courte", "ouverte", "etiquetage", "conjugaison"}
 ETAPES = {"decouvrir", "memoriser", "comprendre", "verifier"}
 TROU = re.compile(r"_{3,}")
 
@@ -49,6 +49,8 @@ def verifier_activite(a, ou):
     elif t == "reponse_courte":
         if not a.get("question"): err.append(f"{ou} : question manquante")
         if not a.get("reponses"): err.append(f"{ou} : au moins une réponse acceptée")
+    elif t == "conjugaison":
+        err += verifier_conj(a, ou)
     elif t == "ouverte":
         if not (a.get("question") and a.get("modele")): err.append(f"{ou} : question et modele (le corrigé) obligatoires")
     elif t == "etiquetage":
@@ -59,6 +61,19 @@ def verifier_activite(a, ou):
         if any(m.get("r") not in et for m in cibles): err.append(f"{ou} : chaque mot à étiqueter a un r parmi les etiquettes")
     if t not in ("ouverte",) and not a.get("explication"):
         err.append(f"{ou} : explication manquante (feedback immédiat)")
+    return err
+
+
+def verifier_conj(a, ou):
+    """Question de conjugaison en saisie libre : verbe, temps, reponses (formes acceptées, accents compris)."""
+    err = []
+    if not a.get("verbe"): err.append(f"{ou} : verbe manquant (à l'infinitif)")
+    if not a.get("temps"): err.append(f"{ou} : temps manquant (ex. « conditionnel passé »)")
+    reps = a.get("reponses") or []
+    if not (isinstance(reps, list) and reps and all(isinstance(r, str) and r.strip() for r in reps)):
+        err.append(f"{ou} : reponses = liste des formes acceptées")
+    if a.get("phrase") is not None and not TROU.search(a["phrase"]): err.append(f"{ou} : la phrase doit contenir ___")
+    if not a.get("phrase") and not a.get("sujet"): err.append(f"{ou} : sans phrase, préciser le sujet (ex. « ils »)")
     return err
 
 

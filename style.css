@@ -596,3 +596,21 @@ textarea.saisie { font-size: 15.5px; resize: vertical; }
 .cr-carte { margin-top: 8px; } .cr-carte summary { cursor: pointer; font-weight: 700; font-size: 14px; color: #7a4fc4; }
 .cr-carte .cm { margin-top: 10px; }
 @media (prefers-color-scheme: dark) { .cm-br { background: var(--card); } .cm-mnemo { background: #3a3424; color: var(--ink); } .cm-expl { color: var(--muted); } .cm-centre { box-shadow: 5px 5px 0 #000; } }
+
+/* Conjugaison : saisie libre, aide sur le temps, touches accentuées */
+.conj-q { font-size: 18px; margin: 10px 0 4px; }
+.conj-q b { font-weight: 700; }
+button.conj-temps { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.conj-temps sup { font-size: 11px; margin-left: 2px; color: var(--muted, #888); }
+.conj-sujet { white-space: nowrap; color: var(--muted, #888); font-size: 15px; }
+.conj-aide { background: var(--soft); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; margin: 8px 0; font-size: 14.5px; }
+.conj-aide p { margin: 4px 0; }
+.conj-ligne { display: flex; align-items: center; gap: 8px; }
+.conj-fl { font-size: 20px; color: var(--muted, #888); }
+.conj-ligne .saisie { flex: 1; }
+.saisie.good { border-color: #2e7d4f; background: color-mix(in srgb, #2e7d4f 12%, var(--card)); }
+.saisie.bad { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, var(--card)); }
+.accents { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 10px 0 12px; }
+.acc { font: inherit; font-size: 18px; min-width: 38px; height: 40px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; }
+.acc:active { background: var(--soft); }
+.acc:disabled { opacity: .5; cursor: default; }
