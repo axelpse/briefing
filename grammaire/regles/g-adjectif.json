@@ -1,0 +1,837 @@
+{
+  "id": "g-adjectif",
+  "titre": "L'adjectif : épithète ou attribut ?",
+  "debut": "2026-12-06",
+  "accroche": "« Une crise GRAVE » et « La crise est GRAVE » : même adjectif, mais pas la même place ni le même rôle. Savoir lequel des deux tu écris, c'est savoir avec quoi l'accorder.",
+  "carte_mentale": {
+    "centre": "Épithète ou attribut ?",
+    "sous_titre": "la fonction de l'adjectif",
+    "branches": [
+      {
+        "titre": "Épithète",
+        "ico": "🧲",
+        "points": [
+          "Collé au nom, avant ou après",
+          "une crise [grave], un [long] conflit",
+          "On peut le supprimer : une crise ✓"
+        ]
+      },
+      {
+        "titre": "Attribut du sujet",
+        "ico": "🔗",
+        "points": [
+          "Relié au sujet par un verbe d'état",
+          "La crise [est] **grave**",
+          "On ne peut pas le supprimer : La crise est… ✗"
+        ]
+      },
+      {
+        "titre": "Les verbes d'état",
+        "ico": "📋",
+        "points": [
+          "être, paraître, sembler, devenir",
+          "demeurer, rester, avoir l'air"
+        ]
+      },
+      {
+        "titre": "Épithète détachée",
+        "ico": "✂️",
+        "points": [
+          "Séparé du nom par une virgule",
+          "[Inquiets], les pêcheurs attendent."
+        ]
+      },
+      {
+        "titre": "Pour écrire juste",
+        "ico": "✍️",
+        "points": [
+          "Toujours accordé avec son nom ou son sujet",
+          "Les négociations semblent [bloquées]"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "Si « est » prend la place du verbe, l'adjectif est attribut",
+      "liste": "semble, devient, reste, paraît, a l'air → remplaçables par « est » : verbes d'état, l'adjectif est attribut du sujet",
+      "image": "🔁🔗",
+      "explication": "« La mer semble agitée » → « La mer est agitée » : ça marche, donc agitée est attribut."
+    }
+  },
+  "rappel": {
+    "regle": "Épithète : l'adjectif est collé au nom (une crise GRAVE). Attribut du sujet : il est relié au sujet par un verbe d'état comme être, sembler, devenir (la crise EST GRAVE).",
+    "astuce": "Remplace le verbe par « est ». Si la phrase garde son sens (la crise semble grave → la crise est grave), l'adjectif est attribut. Puis supprime l'adjectif : si la phrase tient encore (une crise), il était épithète."
+  },
+  "regle": [
+    {
+      "titre": "📌 C'est quoi ?",
+      "texte": "Tu as vu que l'adjectif décrit un nom et s'accorde avec lui. Il a aussi une FONCTION, selon sa place dans la phrase.\n\nÉPITHÈTE : il est collé au nom, avant ou après lui. « Une crise GRAVE », « un LONG conflit ».\n\nATTRIBUT DU SUJET : il est relié au sujet par un verbe d'état (être, paraître, sembler, devenir, demeurer, rester, avoir l'air). « La crise EST GRAVE », « Les pêcheurs SEMBLENT INQUIETS ».",
+      "schema": {
+        "type": "phrase",
+        "titre": "Le même adjectif, deux fonctions",
+        "phrases": [
+          [
+            {
+              "t": "Une",
+              "nature": "determinant"
+            },
+            {
+              "t": "crise",
+              "nature": "nom",
+              "id": "a"
+            },
+            {
+              "t": "grave",
+              "nature": "adjectif",
+              "fonction": "épithète",
+              "id": "b"
+            },
+            "inquiète",
+            "Mayotte."
+          ],
+          [
+            {
+              "t": "La",
+              "nature": "determinant"
+            },
+            {
+              "t": "crise",
+              "nature": "nom",
+              "id": "c"
+            },
+            {
+              "t": "est",
+              "nature": "verbe",
+              "etiquette": "verbe d'état"
+            },
+            {
+              "t": "grave",
+              "nature": "adjectif",
+              "fonction": "attribut du sujet",
+              "id": "d"
+            }
+          ]
+        ],
+        "liens": [
+          {
+            "de": "b",
+            "vers": "a",
+            "nom": "collé au nom"
+          },
+          {
+            "de": "d",
+            "vers": "c",
+            "nom": "relié par « est »"
+          }
+        ],
+        "legende": "En haut, grave touche le nom : épithète. En bas, le verbe d'état « est » s'intercale : grave est attribut du sujet « la crise »."
+      }
+    },
+    {
+      "titre": "🔍 Comment le reconnaître ?",
+      "texte": "Deux tests concrets.\n\n1. SUPPRIME l'adjectif. « Une crise grave inquiète Mayotte » → « Une crise inquiète Mayotte » : la phrase tient, c'est une épithète. « La crise est grave » → « La crise est » : la phrase est cassée, c'est un attribut.\n\n2. REGARDE le verbe entre le sujet et l'adjectif : est, semble, devient, reste, paraît, a l'air ? C'est un verbe d'état, l'adjectif est attribut.",
+      "schema": {
+        "type": "manip",
+        "titre": "Le test de suppression",
+        "lignes": [
+          {
+            "avant": "Une crise *grave* inquiète Mayotte.",
+            "geste": "supprimer « grave »",
+            "apres": "Une crise inquiète Mayotte.",
+            "ok": true,
+            "verdict": "La phrase tient : épithète."
+          },
+          {
+            "avant": "La crise est *grave*.",
+            "geste": "supprimer « grave »",
+            "apres": "La crise est.",
+            "ok": false,
+            "verdict": "La phrase est cassée : attribut du sujet."
+          },
+          {
+            "avant": "Les pêcheurs semblent *inquiets*.",
+            "geste": "supprimer « inquiets »",
+            "apres": "Les pêcheurs semblent.",
+            "ok": false,
+            "verdict": "Impossible : attribut du sujet."
+          }
+        ],
+        "legende": "L'épithète ajoute une précision qu'on peut enlever. L'attribut est indispensable : sans lui, le verbe d'état n'a plus de sens."
+      }
+    },
+    {
+      "titre": "💡 L'astuce",
+      "texte": "Remplace le verbe par « est ».\n\n« La mer SEMBLE agitée » → « La mer EST agitée » : ça marche, le verbe est un verbe d'état et agitée est attribut.\n\n« La mer RECOUVRE la digue » → « La mer EST la digue » : absurde, ce n'est pas un verbe d'état.\n\nEt si une virgule sépare l'adjectif du nom (« INQUIETS, les pêcheurs attendent »), c'est une épithète détachée : elle se rapporte quand même au nom.",
+      "schema": {
+        "type": "arbre",
+        "titre": "Épithète ou attribut ? Regarde ce qui le relie au nom",
+        "question": "Qu'y a-t-il entre l'adjectif et le nom qu'il décrit ?",
+        "branches": [
+          {
+            "si": "Rien : il est collé au nom",
+            "alors": "Épithète",
+            "nature": "adjectif",
+            "exemples": [
+              "une crise {adjectif:grave}",
+              "un {adjectif:long} conflit"
+            ]
+          },
+          {
+            "si": "Un verbe d'état (est, semble, devient…)",
+            "alors": "Attribut du sujet",
+            "nature": "adjectif",
+            "exemples": [
+              "la crise est {adjectif:grave}",
+              "ils semblent {adjectif:inquiets}"
+            ]
+          },
+          {
+            "si": "Une virgule",
+            "alors": "Épithète détachée",
+            "nature": "adjectif",
+            "exemples": [
+              "{adjectif:Inquiets}, les pêcheurs attendent."
+            ]
+          }
+        ],
+        "legende": "Dans les trois cas, l'adjectif s'accorde avec le nom ou le sujet qu'il décrit."
+      }
+    },
+    {
+      "titre": "⚠️ Les pièges et à quoi ça sert",
+      "texte": "L'attribut est souvent LOIN de son sujet, et c'est là qu'on oublie l'accord : « Les négociations entre les deux pays semblent BLOQUÉES » (bloquées s'accorde avec négociations, pas avec pays).\n\nPiège : le sujet n'est pas toujours le mot juste avant le verbe. Demande « qui est-ce qui semble ? » : les négociations.\n\nAvec plusieurs sujets, l'attribut est au pluriel : « La Chine et l'Inde restent PRUDENTES. »",
+      "schema": {
+        "type": "tableau",
+        "titre": "Avec quoi s'accorde l'adjectif ?",
+        "colonnes": [
+          "Fonction",
+          "S'accorde avec",
+          "Exemple"
+        ],
+        "lignes": [
+          [
+            "Épithète",
+            "le nom qu'il touche",
+            "des mesures *urgentes*"
+          ],
+          [
+            "Attribut du sujet",
+            "le sujet du verbe d'état",
+            "Les négociations semblent *bloquées*"
+          ],
+          [
+            "Épithète détachée",
+            "le nom après la virgule",
+            "*Inquiètes*, les familles attendent"
+          ]
+        ],
+        "legende": "Trouve d'abord le nom ou le sujet décrit, puis accorde : genre et nombre."
+      }
+    }
+  ],
+  "exemples": [
+    {
+      "bon": "Une tempête VIOLENTE a frappé La Réunion.",
+      "pourquoi": "violente est collé au nom tempête : épithète."
+    },
+    {
+      "bon": "Les négociations entre les deux pays semblent BLOQUÉES.",
+      "pourquoi": "Relié au sujet « les négociations » par le verbe d'état semblent : attribut du sujet, accordé au féminin pluriel."
+    },
+    {
+      "bon": "INQUIETS, les pêcheurs de Mamoudzou attendent la météo.",
+      "pourquoi": "Séparé du nom par une virgule : épithète détachée, accordée avec pêcheurs."
+    }
+  ],
+  "exercices": [
+    {
+      "jour": 1,
+      "titre": "Découverte : collé au nom ou relié par un verbe ?",
+      "items": [
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "Une crise GRAVE secoue le gouvernement.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet"
+          ],
+          "reponse": 0,
+          "explication": "grave est collé au nom crise : épithète."
+        },
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "La situation à Mayotte est GRAVE.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet"
+          ],
+          "reponse": 1,
+          "explication": "Relié au sujet « la situation » par le verbe d'état est : attribut du sujet."
+        },
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "Le Sénat a adopté une loi IMPORTANTE.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet"
+          ],
+          "reponse": 0,
+          "explication": "importante est collé au nom loi : épithète."
+        },
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "Cette loi paraît IMPORTANTE.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet"
+          ],
+          "reponse": 1,
+          "explication": "paraît est un verbe d'état (→ cette loi est importante) : attribut du sujet."
+        },
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "Un LONG débat a eu lieu à l'Assemblée.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet"
+          ],
+          "reponse": 0,
+          "explication": "long est collé au nom débat, avant lui : épithète."
+        }
+      ]
+    },
+    {
+      "jour": 2,
+      "titre": "Le test de suppression",
+      "items": [
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "Les pluies ABONDANTES ont inondé la route.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet"
+          ],
+          "reponse": 0,
+          "explication": "Supprime : « Les pluies ont inondé la route » tient. Épithète."
+        },
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "Les pluies sont ABONDANTES cette année.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet"
+          ],
+          "reponse": 1,
+          "explication": "Supprime : « Les pluies sont cette année » ne tient pas. Attribut du sujet."
+        },
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "Le président a reçu une délégation CHINOISE.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet"
+          ],
+          "reponse": 0,
+          "explication": "« Le président a reçu une délégation » tient : épithète."
+        },
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "La délégation est CHINOISE.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet"
+          ],
+          "reponse": 1,
+          "explication": "« La délégation est » ne tient pas : attribut du sujet."
+        },
+        {
+          "consigne": "Réfléchis.",
+          "phrase": "Dans « Le ministre devient PRUDENT », peut-on supprimer « prudent » ?",
+          "choix": [
+            "Non, c'est un attribut du sujet",
+            "Oui, c'est une épithète"
+          ],
+          "reponse": 0,
+          "explication": "« Le ministre devient » est incomplet : prudent est attribut, relié par le verbe d'état devient."
+        }
+      ]
+    },
+    {
+      "jour": 3,
+      "titre": "Les verbes d'état : sembler, devenir, rester…",
+      "items": [
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "Les marchés restent NERVEUX.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet"
+          ],
+          "reponse": 1,
+          "explication": "rester est un verbe d'état (→ les marchés sont nerveux) : attribut du sujet."
+        },
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "Les habitants ont l'air FATIGUÉS.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet"
+          ],
+          "reponse": 1,
+          "explication": "avoir l'air est un verbe d'état (→ les habitants sont fatigués) : attribut du sujet."
+        },
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "L'eau devient RARE dans le sud de l'île.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet"
+          ],
+          "reponse": 1,
+          "explication": "devenir est un verbe d'état : rare est attribut du sujet l'eau."
+        },
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "Le ministre annonce des aides NOUVELLES.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet"
+          ],
+          "reponse": 0,
+          "explication": "annonce n'est pas un verbe d'état (« le ministre est des aides » est absurde) ; nouvelles est collé au nom aides : épithète."
+        },
+        {
+          "consigne": "Réfléchis.",
+          "phrase": "Dans quelle phrase le verbe est-il un verbe d'état ?",
+          "choix": [
+            "Le climat demeure tendu.",
+            "Le climat tend les relations."
+          ],
+          "reponse": 0,
+          "explication": "demeurer est un verbe d'état : « le climat est tendu » garde le sens."
+        }
+      ]
+    },
+    {
+      "jour": 4,
+      "titre": "L'épithète détachée, après la virgule",
+      "items": [
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "INQUIETS, les pêcheurs attendent la météo.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet",
+            "Épithète détachée"
+          ],
+          "reponse": 2,
+          "explication": "Séparé du nom par une virgule : épithète détachée, qui se rapporte à pêcheurs."
+        },
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "Les pêcheurs INQUIETS attendent la météo.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet",
+            "Épithète détachée"
+          ],
+          "reponse": 0,
+          "explication": "Collé au nom, sans virgule : épithète."
+        },
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "Les pêcheurs semblent INQUIETS.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet",
+            "Épithète détachée"
+          ],
+          "reponse": 1,
+          "explication": "Relié par le verbe d'état semblent : attribut du sujet."
+        },
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "La ministre, SURPRISE, n'a pas répondu.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet",
+            "Épithète détachée"
+          ],
+          "reponse": 2,
+          "explication": "Encadré par des virgules : épithète détachée de « la ministre »."
+        },
+        {
+          "consigne": "Réfléchis.",
+          "phrase": "Dans « Épuisées, les équipes de secours rentrent », quel nom l'adjectif « épuisées » décrit-il ?",
+          "choix": [
+            "les équipes",
+            "secours"
+          ],
+          "reponse": 0,
+          "explication": "Ce sont les équipes qui sont épuisées : féminin pluriel, épuisées."
+        }
+      ]
+    },
+    {
+      "jour": 5,
+      "titre": "Avant, après, ou plusieurs adjectifs",
+      "items": [
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "Une GRANDE marche a eu lieu à Mamoudzou.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet"
+          ],
+          "reponse": 0,
+          "explication": "Avant le nom, collé à lui : épithète. La place avant ou après ne change pas la fonction."
+        },
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "Le port de Longoni reste FERMÉ.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet"
+          ],
+          "reponse": 1,
+          "explication": "reste est un verbe d'état : fermé est attribut du sujet « le port »."
+        },
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "Une réforme LONGUE et compliquée attend les députés.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet"
+          ],
+          "reponse": 0,
+          "explication": "Collé au nom réforme : épithète (comme compliquée)."
+        },
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "Cette réforme semble longue et COMPLIQUÉE.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet"
+          ],
+          "reponse": 1,
+          "explication": "Les deux adjectifs sont reliés au sujet par semble : attributs du sujet."
+        },
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "Le NOUVEAU préfet est arrivé hier.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet"
+          ],
+          "reponse": 0,
+          "explication": "nouveau est collé au nom préfet : épithète. (arrivé est ici le participe du verbe arriver, pas un adjectif.)"
+        }
+      ]
+    },
+    {
+      "jour": 6,
+      "titre": "À quoi ça sert : accorder l'attribut",
+      "items": [
+        {
+          "consigne": "Complète.",
+          "phrase": "Les négociations entre les deux pays semblent ___.",
+          "choix": [
+            "bloqués",
+            "bloquées",
+            "bloqué"
+          ],
+          "reponse": 1,
+          "explication": "Qui est-ce qui semble ? Les négociations (féminin pluriel) : bloquées. Le mot « pays » juste avant est un piège."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "La Chine et l'Inde restent ___ face à la crise.",
+          "choix": [
+            "prudente",
+            "prudentes",
+            "prudents"
+          ],
+          "reponse": 1,
+          "explication": "Deux sujets féminins : attribut au féminin pluriel, prudentes."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les ressources en eau de l'île deviennent ___.",
+          "choix": [
+            "rare",
+            "rares"
+          ],
+          "reponse": 1,
+          "explication": "Qui est-ce qui devient ? Les ressources (pluriel) : rares."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "___, les familles ont quitté le quartier.",
+          "choix": [
+            "Inquiet",
+            "Inquiets",
+            "Inquiètes"
+          ],
+          "reponse": 2,
+          "explication": "Épithète détachée de « les familles » (féminin pluriel) : inquiètes."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Le président et la ministre paraissent ___.",
+          "choix": [
+            "satisfaits",
+            "satisfaites",
+            "satisfait"
+          ],
+          "reponse": 0,
+          "explication": "Un sujet masculin et un féminin : l'attribut prend le masculin pluriel, satisfaits."
+        }
+      ]
+    },
+    {
+      "jour": 7,
+      "titre": "Bilan",
+      "items": [
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "La mer semble AGITÉE ce matin.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet",
+            "Épithète détachée"
+          ],
+          "reponse": 1,
+          "explication": "Remplace par « est » : la mer est agitée. Attribut du sujet."
+        },
+        {
+          "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+          "phrase": "FURIEUX, les agriculteurs bloquent la route.",
+          "choix": [
+            "Épithète",
+            "Attribut du sujet",
+            "Épithète détachée"
+          ],
+          "reponse": 2,
+          "explication": "Séparé par une virgule : épithète détachée de « les agriculteurs »."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les élus de l'opposition restent ___ sur le budget.",
+          "choix": [
+            "divisé",
+            "divisés",
+            "divisées"
+          ],
+          "reponse": 1,
+          "explication": "Qui est-ce qui reste ? Les élus (masculin pluriel) : divisés."
+        },
+        {
+          "consigne": "Réfléchis.",
+          "phrase": "Quelle est la nature du mot en majuscules ? « Les prix augmentent TRÈS vite. »",
+          "choix": [
+            "Adverbe",
+            "Adjectif"
+          ],
+          "reponse": 0,
+          "explication": "Rappel : très précise un autre adverbe (vite) et ne s'accorde jamais : adverbe."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les deux délégations sont ___ hier soir à Moroni.",
+          "choix": [
+            "arrivé",
+            "arrivés",
+            "arrivées"
+          ],
+          "reponse": 2,
+          "explication": "Rappel (participe passé avec être) : comme l'attribut, il s'accorde avec le sujet. Les délégations, féminin pluriel : arrivées."
+        }
+      ]
+    }
+  ],
+  "type": "grammaire",
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "etiquetage",
+        "consigne": "Touche chaque adjectif surligné : épithète ou attribut du sujet ?",
+        "mots": [
+          "Une",
+          "saison",
+          {
+            "t": "sèche",
+            "r": "Épithète"
+          },
+          "commence.",
+          "Les",
+          "rivières",
+          "deviennent",
+          {
+            "t": "basses",
+            "r": "Attribut du sujet"
+          },
+          "et",
+          "les",
+          {
+            "t": "petits",
+            "r": "Épithète"
+          },
+          "villages",
+          "restent",
+          {
+            "t": "inquiets",
+            "r": "Attribut du sujet"
+          },
+          "."
+        ],
+        "etiquettes": [
+          "Épithète",
+          "Attribut du sujet"
+        ],
+        "explication": "sèche et petits touchent leur nom : épithètes. basses et inquiets sont reliés au sujet par deviennent et restent, des verbes d'état : attributs."
+      },
+      {
+        "type": "trous",
+        "texte": "L'adjectif ___ est collé au nom. L'adjectif ___ est relié au sujet par un verbe d'état comme être, sembler ou ___.",
+        "reponses": [
+          "épithète",
+          "attribut",
+          "devenir"
+        ],
+        "intrus": [
+          "adverbe",
+          "manger"
+        ],
+        "explication": "Épithète = collé au nom ; attribut = relié par un verbe d'état (être, paraître, sembler, devenir, demeurer, rester, avoir l'air)."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Tu rédiges une brève pour le journal de la commune : « Après trois jours de discussions, les négociations entre la mairie et les transporteurs semblent enfin ___. »",
+        "question": "Quelle forme écris-tu ?",
+        "choix": [
+          "débloqués",
+          "débloquées",
+          "débloqué"
+        ],
+        "reponse": 1,
+        "retours": [
+          "Non : tu as accordé avec « transporteurs », le nom juste avant. Mais qui est-ce qui semble débloqué ? Les négociations.",
+          "Oui : semblent est un verbe d'état, l'adjectif est attribut du sujet « les négociations », féminin pluriel.",
+          "Non : le sujet est pluriel, l'attribut aussi."
+        ],
+        "explication": "Pour un attribut, cherche le sujet du verbe d'état (« qui est-ce qui semble ? ») et accorde avec lui, même s'il est loin."
+      },
+      {
+        "type": "tri",
+        "consigne": "Sélectionne les phrases où l'adjectif en majuscules est ATTRIBUT du sujet.",
+        "elements": [
+          {
+            "t": "Le lagon reste CALME.",
+            "ok": true,
+            "pourquoi": "reste = verbe d'état : le lagon est calme."
+          },
+          {
+            "t": "Un lagon CALME attire les touristes.",
+            "ok": false,
+            "pourquoi": "Collé au nom lagon : épithète."
+          },
+          {
+            "t": "Les touristes ont l'air RAVIS.",
+            "ok": true,
+            "pourquoi": "avoir l'air = verbe d'état : attribut."
+          },
+          {
+            "t": "RAVIS, les touristes reviennent.",
+            "ok": false,
+            "pourquoi": "Séparé par une virgule : épithète détachée."
+          },
+          {
+            "t": "Cette saison devient EXCEPTIONNELLE.",
+            "ok": true,
+            "pourquoi": "devient = verbe d'état : attribut."
+          }
+        ],
+        "explication": "Attribut = relié au sujet par un verbe d'état. Collé au nom ou détaché par une virgule = épithète."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "qcm",
+        "consigne": "Quelle est la fonction de l'adjectif en majuscules ?",
+        "phrase": "Les débats à l'Assemblée paraissent INTERMINABLES.",
+        "choix": [
+          "Attribut du sujet",
+          "Épithète",
+          "Épithète détachée"
+        ],
+        "reponse": 0,
+        "explication": "paraissent est un verbe d'état (→ les débats sont interminables) : attribut du sujet."
+      },
+      {
+        "type": "vrai_faux",
+        "affirmation": "Dans « une GRANDE réforme », l'adjectif est attribut parce qu'il est placé avant le nom.",
+        "reponse": false,
+        "explication": "Avant ou après, un adjectif collé au nom est épithète. L'attribut a besoin d'un verbe d'état."
+      },
+      {
+        "type": "classement",
+        "consigne": "Range chaque phrase selon la fonction de l'adjectif en majuscules.",
+        "categories": [
+          "Épithète",
+          "Attribut du sujet"
+        ],
+        "elements": [
+          {
+            "t": "Une pluie FORTE tombe sur Moroni.",
+            "c": 0
+          },
+          {
+            "t": "La pluie devient FORTE.",
+            "c": 1
+          },
+          {
+            "t": "Le gouvernement reste SILENCIEUX.",
+            "c": 1
+          },
+          {
+            "t": "Un SILENCIEUX cortège avance.",
+            "c": 0
+          }
+        ],
+        "explication": "Collé au nom : épithète. Relié par un verbe d'état (devient, reste) : attribut du sujet."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "« Les eaux du lagon semblent plus ___ (chaud) cette année. » Écris l'adjectif bien accordé.",
+        "reponses": [
+          "chaudes"
+        ],
+        "explication": "Qui est-ce qui semble chaud ? Les eaux, féminin pluriel : chaudes."
+      },
+      {
+        "type": "qcm",
+        "consigne": "Complète.",
+        "phrase": "___, la directrice de l'hôpital a répondu aux journalistes.",
+        "choix": [
+          "Calme",
+          "Calmes"
+        ],
+        "reponse": 0,
+        "explication": "Épithète détachée de « la directrice », féminin singulier : calme."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "nom": "Le Robert",
+      "titre": "Guide de grammaire : l'adjectif",
+      "url": "https://dictionnaire.lerobert.com/guide"
+    },
+    {
+      "nom": "Académie française",
+      "titre": "Dire, ne pas dire",
+      "url": "https://www.academie-francaise.fr/dire-ne-pas-dire"
+    }
+  ]
+}

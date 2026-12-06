@@ -1,6 +1,11 @@
 {
   "regles": [
     {
+      "id": "g-adjectif",
+      "titre": "L'adjectif : épithète ou attribut ?",
+      "debut": "2026-12-06"
+    },
+    {
       "id": "g-natures-bilan",
       "titre": "Les natures 6/6 : un mot, plusieurs natures",
       "debut": "2026-12-05"
