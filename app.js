@@ -314,6 +314,39 @@ function gagner(xp, raison, maj) {
   return j;
 }
 
+// Une mauvaise réponse coûte des points (demandé par Axel). Jamais en dessous de zéro.
+const MALUS = 2;
+function perdre(n = MALUS, raison = "mauvaise réponse") {
+  const j = jeu();
+  const avant = j.xp;
+  j.xp = Math.max(0, j.xp - n);
+  saveJeu(j);
+  if (avant > j.xp) toast(`−${avant - j.xp} points · ${raison}`);
+}
+
+// Carte de rappel affichée sous une mauvaise réponse : la règle en bref et une astuce pour la retenir.
+// Champ `rappel` de la fiche ({ regle, astuce }) s'il existe, sinon tiré des cartes 📌 et 💡 (ou « À retenir » d'une leçon).
+function carteRappel(f) {
+  if (!f) return "";
+  const court = (t, n = 2) => String(t || "").split(/\n\n+/).slice(0, n).join("\n\n");
+  let regle = "", astuce = "";
+  const r = f.rappel || {};
+  if (r.regle || r.astuce) {
+    regle = r.regle || "";
+    astuce = r.astuce || "";
+  } else if ((f.regle || []).length) {
+    regle = court(f.regle[0].texte);
+    const c = f.regle.find((x) => /astuce|retenir|repérer/i.test(x.titre)) || f.regle.find((x) => /💡/.test(x.titre));
+    if (c && c !== f.regle[0]) astuce = court(c.texte);
+  } else if ((f.a_retenir || []).length) {
+    regle = f.a_retenir.join("\n\n");
+  }
+  if (!regle && !astuce) return "";
+  return `<div class="carterappel"><p class="cr-titre">📌 Rappel · ${esc(f.titre || "")}</p>${paras2(regle)}${
+    astuce ? `<div class="cr-astuce"><b>💡 Pour ne plus te tromper</b>${paras2(astuce)}</div>` : ""
+  }</div>`;
+}
+
 function donnerBadge(b) {
   const j = jeu();
   if (j.badges.includes(b)) return;
@@ -407,14 +440,15 @@ async function viewParcours() {
               const pos = ["c", "r", "c", "l"][k++ % 4];
               const ico = etat === "lue" ? "✓" : etat === "bientot" ? "🔒" : etat === "actuelle" ? "★" : "●";
               const score = p.quiz[l.id] ? ` · ${p.quiz[l.id]}` : "";
-              const inner = `<span class="node ${etat}">${ico}</span><span class="nodelabel">${esc(l.titre)}<small>${
+              const c5 = ((p.etapes || {})[l.id]?.faites || []).filter(Boolean).length;
+              const inner = `<span class="node ${etat}">${ico}</span><span class="nodelabel">${(l.reprend || []).length ? "🌀 " : ""}${esc(l.titre)}<small>${c5 && c5 < 5 && etat !== "bientot" ? `Étapes ${c5}/5 · ` : ""}${
                 etat === "bientot" ? "Bientôt" : etat === "actuelle" ? "À toi de jouer !" : etat === "lue" ? "Terminée" + score : "Disponible"
               }</small></span>`;
               return etat === "bientot"
                 ? `<div class="step ${pos}">${inner}</div>`
                 : `<a class="step ${pos}" href="#/apprendre/${l.id}">${inner}</a>`;
             })
-            .join("")}</div></section>`;
+            .join("")}${m.lecons.length >= 2 ? noeudBilan(`#/apprendre/bilan/${m.id}`, lues === m.lecons.length, (p.bilans || {})[m.id], m.lecons.length - lues) : ""}</div></section>`;
       })
       .join("")}
     <p class="footer">Une nouvelle leçon se débloque chaque matin.</p>`;
@@ -496,6 +530,7 @@ async function viewLecon(id) {
         repondu[qi] = +b.dataset.c;
         const juste = repondu[qi] === q.reponse;
         if (juste) bons++;
+        else perdre();
         noter(`geo:${id}:${qi}`, juste);
         marquer(qi, repondu[qi]);
         next.disabled = false;
@@ -514,7 +549,7 @@ async function viewLecon(id) {
     });
     const fb = stage.querySelector(".feedback");
     fb.className = "feedback " + (juste ? "ok" : "ko");
-    fb.innerHTML = `<b>${juste ? "✓ Bravo !" : "✗ Pas tout à fait"}</b><p>${esc(q.explication)}</p>`;
+    fb.innerHTML = `<b>${juste ? "✓ Bravo !" : "✗ Pas tout à fait"}</b><p>${esc(q.explication)}</p>${juste ? "" : carteRappel(l)}`;
     fb.hidden = false;
   }
 
@@ -616,6 +651,7 @@ function lancerSerie(titre, questions, retour, opts = {}) {
         if (juste) score++;
         noter(q.id, juste);
         if (juste) gagner(opts.xp || 5, opts.raison || "révision", (j) => (j.revok = (j.revok || 0) + 1));
+        else perdre();
         app.querySelectorAll(".choice").forEach((x) => {
           x.disabled = true;
           if (+x.dataset.c === q.bonne) x.classList.add("good");
@@ -626,6 +662,7 @@ function lancerSerie(titre, questions, retour, opts = {}) {
           ex.textContent = q.explication;
           ex.hidden = false;
         }
+        if (!juste && q.carte) ex.insertAdjacentHTML("afterend", q.carte);
         const s = document.getElementById("suivant");
         s.hidden = false;
         s.onclick = () => {
@@ -1131,6 +1168,7 @@ async function serieGeo(prefix = "geo", dossier = "apprendre/lecons", retour = "
           choix: ordre.map((ci) => q.choix[ci]),
           bonne: ordre.indexOf(q.reponse),
           explication: q.explication,
+          carte: carteRappel(l),
         });
       });
     } catch (e) {}
@@ -1288,6 +1326,7 @@ function questionsMod(M, regle, items, rappel = false) {
       choix: ordre.map((ci) => it.choix[ci]),
       bonne: ordre.indexOf(it.reponse),
       explication: it.explication,
+      carte: carteRappel(regle),
     };
   });
 }
@@ -1315,6 +1354,7 @@ async function cheminMod(M, idx, et) {
   let prog;
   try { prog = await getJSON(M.programme); } catch (e) { return ""; }
   const titres = Object.fromEntries((prog.regles || []).map((r) => [r.id, r.titre]));
+  const spir = new Set((prog.regles || []).filter((r) => (r.reprend || []).length).map((r) => r.id));
   const unites = (prog.unites || []).map((u) => ({ ...u, regles: [...u.regles] }));
   const ranges = new Set(unites.flatMap((u) => u.regles));
   const reste = (prog.regles || []).map((r) => r.id).filter((id) => !ranges.has(id));
@@ -1332,7 +1372,7 @@ async function cheminMod(M, idx, et) {
   const suivante = ordre.find((id) => publiees.has(id) && !finie(id));
   let k = 0;
   return unites
-    .map((u) => {
+    .map((u, ui) => {
       const n = u.regles.filter(finie).length;
       return `<section class="unit u-${M.id}">
         <div class="unithead"><div><b>${esc(u.titre)}</b><small>${esc(u.description || "")}</small></div><span class="mcount">${n}/${u.regles.length}</span></div>
@@ -1346,10 +1386,14 @@ async function cheminMod(M, idx, et) {
             const c5 = pub ? cinq(id) : 0;
             const enCours = c5 ? `Étapes ${c5}/5` : `En cours · ${f}/${tot}`;
             const sous = etat === "bientot" ? "Bientôt" : etat === "lue" ? (c5 === 5 ? "Terminée · 5 étapes" : `Terminée · ${f}/${tot}`) : c5 || f ? enCours : etat === "actuelle" ? "À toi de jouer !" : "Disponible";
-            const inner = `<span class="node ${etat}">${ico}</span><span class="nodelabel">${esc(titres[id] || id)}<small>${sous}</small></span>`;
+            const inner = `<span class="node ${etat}">${ico}</span><span class="nodelabel">${spir.has(id) ? "🌀 " : ""}${esc(titres[id] || id)}<small>${sous}</small></span>`;
             return pub ? `<a class="step ${pos}" href="#/${M.id}/regle/${id}">${inner}</a>` : `<div class="step ${pos}">${inner}</div>`;
           })
-          .join("")}</div></section>${u.regles.includes(idx.regles[0]?.id) ? "<!--en-cours-->" : ""}`;
+          .join("")}${
+          ui < (prog.unites || []).length && u.regles.length >= 2
+            ? noeudBilan(`#/${M.id}/bilan/${ui}`, n === u.regles.length, (et.bilans || {})[ui], u.regles.length - n)
+            : ""
+        }</div></section>${u.regles.includes(idx.regles[0]?.id) ? "<!--en-cours-->" : ""}`;
     })
     .join("");
 }
@@ -1412,6 +1456,7 @@ async function viewRegleMod(M, id) {
     <p class="dateline">${M.titre}</p>
     <h1>${esc(r.titre)}</h1>
     <p class="lead">${esc(r.accroche)}</p>
+    ${bandeauSpirale(await titresReprises(M.id, r))}
     ${blocEtapes(M, r.id)}
     <h2 class="section-title">La fiche</h2>
     ${(r.regle || []).map((s) => `<section class="block"><h2>${esc(s.titre)}</h2>${paras(s.texte)}${schemas(s)}</section>`).join("")}
@@ -1485,6 +1530,7 @@ async function routeMod(parts) {
   if (parts[1] === "revision") return revisionMod(M);
   if (parts[1] === "flash") return flashMod(M, parts[2]);
   if (parts[1] === "etapes") return parcoursMod(M, parts[2], parts[3]);
+  if (parts[1] === "bilan") return bilanMod(M, parts[2]);
   return viewMod(M);
 }
 
@@ -2074,8 +2120,16 @@ function lancerEtapes(def) {
         stage.innerHTML = `<div class="slide act">${sc.rappel ? `<p class="meta"><span class="rappel">🔁 Déjà vu</span> ${esc(sc.rappel)}</p>` : ""}<div class="actin"></div></div>`;
         next.disabled = true;
         ACTIVITES[sc.act.type](stage.querySelector(".actin"), sc.act, (juste, correction) => {
-          if (correction && resultat === false) bons++;
-          else if (!repondu && juste) bons++;
+          if (correction && resultat === false) {
+            bons++;
+            gagner(MALUS, "faute de frappe corrigée");
+            stage.querySelector(".carterappel")?.remove();
+          } else if (!repondu && juste) bons++;
+          else if (!repondu && !juste) {
+            perdre();
+            const carte = sc.carte || def.carte;
+            if (carte) stage.querySelector(".actin").insertAdjacentHTML("beforeend", carte);
+          }
           if (!repondu) total++;
           resultat = !!juste;
           repondu = true;
@@ -2236,25 +2290,14 @@ async function reactiverMod(M, r, et, n = 3) {
   try { idx = await getJSON(`${M.dir}/index.json`); } catch (e) {}
   const pos = idx.regles.findIndex((a) => a.id === r.id);
   const avant = idx.regles.filter((a, i) => a.id !== r.id && (pos < 0 || i > pos)).slice(0, 8).map((a) => a.id);
-  const prio = new Set([...(r.reprend || []), ...Object.entries(et.auto || {}).filter(([, v]) => v === 0).map(([id]) => id)]);
   const fiches = (await Promise.all(avant.map((id) => getJSON(`${M.dir}/${id}.json`).catch(() => null)))).filter(Boolean);
-  const s = srs(), t = today();
-  const cand = fiches.flatMap((f) => [
-    ...poolMod(f).map((x) => ({ f, id: idItem(M, f, x), act: itemAct(x.it) })),
-    ...["memoriser", "comprendre", "verifier"].flatMap((et2) => actsFiche(M, f, et2).map((a) => ({ f, ...a }))),
-  ]);
-  const score = (c) => (s[c.id] && s[c.id].due <= t ? 0 : prio.has(c.f.id) ? 1 : s[c.id] ? 2 : 3);
-  let choix = shuffle(cand).sort((a, b) => score(a) - score(b)).slice(0, n);
-  if (!choix.length) {
-    // Première notion du parcours : on refait des questions de cette notion déjà vues aux étapes précédentes.
-    choix = shuffle(poolMod(r)).slice(0, 2).map((x) => ({ f: r, id: idItem(M, r, x), act: itemAct(x.it) }));
-  }
-  return choix.map((c) => ({ id: c.id, act: c.act, rappel: c.f.titre }));
+  return reactiver(M.id, r, fiches, et.auto, n);
 }
 
 const etapesEtat = (et, id) => ((et.etapes || {})[id] || { faites: [false, false, false, false, false] });
 
 async function parcoursMod(M, id, depart) {
+  if (depart === "test") return testMod(M, id);
   const r = await getJSON(`${M.dir}/${id}.json`);
   const et = modEtat(M);
   const st = etapesEtat(et, id);
@@ -2287,6 +2330,7 @@ async function parcoursMod(M, id, depart) {
   };
   lancerEtapes({
     titre: r.titre,
+    carte: carteRappel(r),
     retour: `#/${M.id}/regle/${id}`,
     etapes,
     depart: d,
@@ -2313,16 +2357,384 @@ async function parcoursMod(M, id, depart) {
 
 // Le bloc « 5 étapes » en haut de la fiche d'une notion.
 function blocEtapes(M, id) {
-  const st = etapesEtat(modEtat(M), id);
-  const auto = (modEtat(M).auto || {})[id];
+  const et = modEtat(M);
+  return blocEtapesGen(`#/${M.id}/etapes/${id}`, etapesEtat(et, id), (et.auto || {})[id], true);
+}
+
+/* ---------- Spirale, test de positionnement et bilans ---------- */
+// Spirale : une notion peut en reprendre d'autres, vues plus tôt, pour aller plus loin (`reprend` dans le programme
+// ou dans la fiche : des id du même parcours, ou « module:id » pour un autre parcours, ex. « gram:g-pronom-nature »).
+
+const DOSSIERS = { ortho: "orthographe/regles", gram: "grammaire/regles", ia: "ia/lecons", rheto: "rhetorique/fiches", geo: "apprendre/lecons" };
+
+// Les questions déjà écrites d'une fiche, toutes sous forme d'activités avec leur id de répétition espacée.
+function questionsFiche(mod, f) {
+  if (mod === "geo")
+    return [
+      ...(f.quiz || []).map((q, qi) => ({ f, id: `geo:${f.id}:${qi}`, act: { type: "qcm", question: q.question, choix: q.choix, reponse: q.reponse, explication: q.explication } })),
+      ...["memoriser", "comprendre", "verifier"].flatMap((e) => actsFiche({ id: "geo" }, f, e).map((a) => ({ f, ...a }))),
+    ];
+  return [
+    ...poolMod(f).map((x) => ({ f, id: `${mod}:${f.id}:${x.j}:${x.i}`, act: itemAct(x.it) })),
+    ...["memoriser", "comprendre", "verifier"].flatMap((e) => actsFiche({ id: mod }, f, e).map((a) => ({ f, ...a }))),
+  ];
+}
+
+async function chargerFiche(mod, id) {
+  try { return await getJSON(`${DOSSIERS[mod]}/${id}.json`); } catch (e) { return null; }
+}
+
+// Les notions reprises par une fiche, d'après la fiche elle-même et le programme.
+async function reprises(mod, f) {
+  const ids = new Set(f.reprend || []);
+  try {
+    const prog = mod === "geo" ? null : await getJSON({ ortho: "orthographe/programme.json", gram: "grammaire/programme.json", ia: "ia/programme.json", rheto: "rhetorique/programme.json" }[mod]);
+    const ent = prog && [...(prog.regles || []), ...(prog.techniques || []), ...(prog.a_la_demande || [])].find((x) => x && x.id === f.id);
+    (ent?.reprend || []).forEach((x) => ids.add(x));
+    if (mod === "geo") {
+      const p = await getJSON("apprendre/parcours.json");
+      const l = p.modules.flatMap((m) => m.lecons).find((x) => x.id === f.id);
+      (l?.reprend || []).forEach((x) => ids.add(x));
+    }
+  } catch (e) {}
+  return [...ids].map((x) => (x.includes(":") ? x.split(":") : [mod, x]));
+}
+
+async function titresReprises(mod, f) {
+  const r = await reprises(mod, f);
+  const fs = await Promise.all(r.map(([m, id]) => chargerFiche(m, id)));
+  return fs.filter(Boolean).map((x) => x.titre);
+}
+
+const bandeauSpirale = (titres) =>
+  titres.length ? `<p class="spirale">🌀 <b>On remonte la spirale</b> : cette notion reprend et approfondit ${titres.map((t) => `« ${esc(t)} »`).join(", ")}.</p>` : "";
+
+// Réactiver : questions déjà rencontrées. Priorité : dues en révision, puis notions reprises (spirale),
+// puis notions jugées « pas encore » acquises, puis déjà vues, puis au hasard.
+async function reactiver(mod, f, autres, auto, n = 3) {
+  const rep = await reprises(mod, f);
+  const fichesRep = (await Promise.all(rep.map(async ([m, id]) => [m, await chargerFiche(m, id)]))).filter(([, x]) => x);
+  const s = srs(), t = today();
+  const prio = new Set(rep.map(([m, id]) => id));
+  const cand = [
+    ...autres.flatMap((x) => questionsFiche(mod, x)),
+    ...fichesRep.filter(([m, x]) => !autres.some((a) => a.id === x.id)).flatMap(([m, x]) => questionsFiche(m, x)),
+  ];
+  const pasEncore = new Set(Object.entries(auto || {}).filter(([, v]) => v === 0).map(([id]) => id));
+  const score = (c) => (s[c.id] && s[c.id].due <= t ? 0 : prio.has(c.f.id) ? 1 : pasEncore.has(c.f.id) ? 2 : s[c.id] ? 3 : 4);
+  let choix = shuffle(cand).sort((a, b) => score(a) - score(b)).slice(0, n);
+  if (!choix.length) choix = shuffle(questionsFiche(mod, f)).slice(0, 2);
+  return choix.map((c) => ({ id: c.id, act: c.act, rappel: c.f.titre, carte: carteRappel(c.f) }));
+}
+
+// Une suite d'activités simple (test de positionnement, bilan) : fin(resultats) reçoit [{ c, juste }].
+function lancerSuite({ titre, ecrans, retour, intro, fin, noterSrs = true }) {
+  let i = -1, repondu = false, juste = false;
+  const res = [];
+  app.innerHTML = `
+    <div class="lessonbar"><a class="close" href="${retour}" aria-label="Fermer">✕</a><div class="segs">${ecrans.map(() => "<i></i>").join("")}</div></div>
+    <p class="dateline" id="ou"></p><div id="stage"></div>
+    <div class="navbtns"><button class="done" id="next">Commencer</button></div>`;
+  const stage = document.getElementById("stage"), next = document.getElementById("next");
+  const afficher = () => {
+    app.querySelectorAll(".segs i").forEach((s, k) => s.classList.toggle("on", k <= i));
+    if (i < 0) {
+      document.getElementById("ou").textContent = titre;
+      stage.innerHTML = `<div class="slide intro etape-intro">${intro}</div>`;
+      return;
+    }
+    const c = ecrans[i];
+    document.getElementById("ou").textContent = `${titre} · ${i + 1}/${ecrans.length}`;
+    repondu = false;
+    next.disabled = true;
+    next.textContent = i === ecrans.length - 1 ? "Voir le résultat" : "Continuer";
+    stage.innerHTML = `<div class="slide act">${c.rappel ? `<p class="meta">${esc(c.rappel)}</p>` : ""}<div class="actin"></div></div>`;
+    ACTIVITES[c.act.type](stage.querySelector(".actin"), c.act, (j) => {
+      if (!repondu && !j) {
+        if (noterSrs) perdre();
+        if (c.carte) stage.querySelector(".actin").insertAdjacentHTML("beforeend", c.carte);
+      }
+      juste = !!j;
+      repondu = true;
+      next.disabled = false;
+    });
+    stage.firstElementChild.classList.add("enter");
+    window.scrollTo(0, 0);
+  };
+  next.addEventListener("click", () => {
+    if (i >= 0 && repondu) {
+      res.push({ c: ecrans[i], juste });
+      if (noterSrs && ecrans[i].id) noter(ecrans[i].id, juste);
+    }
+    if (i >= ecrans.length - 1) {
+      next.hidden = true;
+      return fin(res, stage);
+    }
+    i++;
+    afficher();
+  });
+  afficher();
+}
+
+// Test de positionnement d'une notion : 3 questions avant de commencer. Tout juste → on passe directement à Vérifier.
+function testPositionnement({ titre, questions, retour, base, valider }) {
+  lancerSuite({
+    titre: `Test de positionnement · ${titre}`,
+    ecrans: questions,
+    retour,
+    noterSrs: false,
+    intro: `<div class="trophy">⚡</div><h1>Test de positionnement</h1><p class="lead">${questions.length} questions pour voir ce que tu sais déjà. Tout juste : tu passes directement au quiz de l'étape 4.</p>`,
+    fin: (res, stage) => {
+      const bons = res.filter((r) => r.juste).length, ok = bons === res.length;
+      if (ok) valider();
+      stage.innerHTML = `<div class="slide fin"><div class="trophy">${ok ? "🚀" : "🧭"}</div><h1>${bons} / ${res.length}</h1><p class="lead">${
+        ok ? "Tu connais déjà l'essentiel : les étapes 1 à 3 sont validées, va droit au quiz." : "Pas encore tout : les 5 étapes vont t'aider à combler les trous."
+      }</p><a class="done" href="${base}/${ok ? 4 : 1}">${ok ? "Aller au quiz (étape 4)" : "Commencer à l'étape 1"}</a><a class="done ghost" href="${retour}">Retour</a></div>`;
+    },
+  });
+}
+
+// Bilan de fin d'unité (ou de module) : 2 questions par notion, puis ce qui est acquis et ce qui est à revoir.
+async function lancerBilan({ mod, titre, fiches, retour, lien, sauver }) {
+  const ecrans = fiches.flatMap((f) => {
+    const qs = questionsFiche(mod, f);
+    const verif = qs.filter((q) => /:verifier:/.test(q.id));
+    return shuffle(verif.length >= 2 ? verif : qs).slice(0, 2).map((q) => ({ ...q, rappel: f.titre, carte: carteRappel(f) }));
+  });
+  if (!ecrans.length) {
+    app.innerHTML = `<a class="back" href="${retour}">← Retour</a><h1>Pas encore de bilan</h1><p>Le bilan s'ouvre quand l'unité a des notions publiées.</p>`;
+    return;
+  }
+  lancerSuite({
+    titre: `Bilan · ${titre}`,
+    ecrans: shuffle(ecrans),
+    retour,
+    intro: `<div class="trophy">🏁</div><h1>Bilan de fin de parcours</h1><p class="lead">${esc(titre)} : ${ecrans.length} questions sur ${fiches.length} notion${fiches.length > 1 ? "s" : ""}, pour vérifier que les objectifs sont atteints.</p>`,
+    fin: (res, stage) => {
+      const parF = fiches.map((f) => {
+        const r = res.filter((x) => x.c.f.id === f.id);
+        return { f, bons: r.filter((x) => x.juste).length, n: r.length };
+      });
+      const bons = res.filter((r) => r.juste).length;
+      sauver(`${bons}/${res.length}`, parF);
+      if (bons) gagner(bons * 5, "bilan");
+      if (bons === res.length) confettis();
+      stage.innerHTML = `<div class="slide fin"><div class="trophy">${bons === res.length ? "🏆" : "📋"}</div><h1>Bilan : ${bons} / ${res.length}</h1>
+        <ul class="bilan">${parF
+          .map((x) => `<li class="${x.bons === x.n ? "ok" : "ko"}"><a href="${lien(x.f.id)}">${x.bons === x.n ? "✓" : "↻"} ${esc(x.f.titre)}</a><small>${x.bons}/${x.n} · ${x.bons === x.n ? "acquis" : "à revoir"}</small></li>`)
+          .join("")}</ul>
+        <p class="meta">Les notions à revoir reviendront en priorité à l'étape Réactiver.</p><a class="done" href="${retour}">Retour</a></div>`;
+    },
+  });
+}
+
+/* ----- Bloc « 5 étapes » commun (fiches et leçons) ----- */
+function blocEtapesGen(base, st, auto, test) {
   const k = st.faites.findIndex((f) => !f);
   return `<section class="cinq">
     <div class="cinq-pas">${ETAPES.map(
-      (s, i) => `<a class="cinq-et${st.faites[i] ? " ok" : ""}${i === k ? " cur" : ""}" href="#/${M.id}/etapes/${id}/${i + 1}"><span>${st.faites[i] ? "✓" : s.ico}</span><small>${s.nom}</small></a>`
+      (s, i) => `<a class="cinq-et${st.faites[i] ? " ok" : ""}${i === k ? " cur" : ""}" href="${base}/${i + 1}"><span>${st.faites[i] ? "✓" : s.ico}</span><small>${s.nom}</small></a>`
     ).join("")}</div>
     ${st.verifier ? `<p class="meta">Quiz : ${esc(st.verifier)}${auto !== undefined ? ` · Ton avis : ${AUTOEVAL[auto]}` : ""}</p>` : ""}
-    <a class="done" href="#/${M.id}/etapes/${id}/${k < 0 ? 1 : k + 1}">${k < 0 ? "🔁 Refaire les 5 étapes" : k === 0 ? "▶ Commencer en 5 étapes" : `▶ Reprendre : ${ETAPES[k].nom}`}</a>
+    <a class="done" href="${base}/${k < 0 ? 1 : k + 1}">${k < 0 ? "🔁 Refaire les 5 étapes" : k === 0 ? "▶ Commencer en 5 étapes" : `▶ Reprendre : ${ETAPES[k].nom}`}</a>
+    ${test && k === 0 ? `<a class="done ghost" href="${base}/test">⚡ Déjà à l'aise ? Test de positionnement</a>` : ""}
   </section>`;
+}
+
+/* ----- Géopolitique : chaque leçon en 5 étapes ----- */
+
+const etatGeo = (id) => ((prog().etapes || {})[id] || { faites: [false, false, false, false, false] });
+function sauverGeo(maj) {
+  const p = prog();
+  p.etapes = p.etapes || {};
+  p.auto = p.auto || {};
+  maj(p);
+  saveProg(p);
+}
+
+function decouvrirGeo(l, info) {
+  const e = [];
+  const d = (l.etapes || {}).decouvrir || {};
+  e.push({ html: `<p class="dateline">${esc(info?.module.titre || "")}</p><h1>${esc(l.titre)}</h1><p class="lead">${esc(l.accroche)}</p>${d.image ? imageFig(d.image) : ""}` });
+  (l.sections || []).forEach((s) => e.push({ html: `<h2>${esc(s.titre)}</h2>${paras2(s.texte)}${illustrations(s)}` }));
+  if ((l.chiffres || []).length)
+    e.push({
+      html: `<h2>🔢 En chiffres</h2>${l.chiffres
+        .map((c) => `<div class="fig2"><b>${esc(c.valeur)}</b><div><div>${esc(c.legende)}</div>${c.sens ? `<div class="sens">→ ${esc(c.sens)}</div>` : ""}</div></div>`)
+        .join("")}`,
+    });
+  if (l.racines) e.push({ html: racines(l.racines).replace('class="block roots"', 'class="roots"') });
+  if ((l.a_retenir || []).length || l.dans_l_actu)
+    e.push({ html: `<h2>💡 À retenir</h2><ul class="keys">${(l.a_retenir || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>${l.dans_l_actu ? `<h2>📰 Dans l'actualité</h2><p>${esc(l.dans_l_actu)}</p>` : ""}` });
+  return e;
+}
+
+function autoGeo(l) {
+  const quiz = (l.quiz || []).map((q, qi) => ({ id: `geo:${l.id}:${qi}`, act: { type: "qcm", question: q.question, choix: q.choix, reponse: q.reponse, explication: q.explication } }));
+  const memo = [];
+  const ch = (l.chiffres || []).filter((c) => c.valeur && c.legende);
+  if (ch.length >= 3) memo.push({ act: { type: "association", consigne: "Relie chaque chiffre à ce qu'il mesure", paires: ch.slice(0, 5).map((c) => [c.valeur, c.legende]), explication: "Ces ordres de grandeur reviendront dans les flash cards." } });
+  const dates = (l.racines?.dates_cles || []).filter((d) => d.fait);
+  const comp = [];
+  if (dates.length >= 3)
+    comp.push({
+      act: {
+        type: "ordre",
+        consigne: "Remets ces événements dans l'ordre chronologique",
+        elements: dates.slice(0, 5).map((d) => d.fait.split(/[:.]/)[0].trim()),
+        explication: `Les dates : ${dates.slice(0, 5).map((d) => d.date).join(", ")}.`,
+      },
+    });
+  // Comprendre : la chronologie, puis la moitié du quiz ; Vérifier : le reste, complété par des vrai / faux.
+  const moitie = Math.min(2, Math.max(0, quiz.length - 3));
+  comp.push(...quiz.slice(0, moitie));
+  const verif = quiz.slice(moitie);
+  let k = 0;
+  while (verif.length < 5 && quiz.length && k < 10) {
+    const q = l.quiz[k % l.quiz.length], vrai = k % 2 === 1;
+    const prop = vrai ? q.choix[q.reponse] : q.choix.find((_, ci) => ci !== q.reponse);
+    verif.push({ id: `geo:${l.id}:${k % l.quiz.length}`, act: { type: "vrai_faux", affirmation: `${q.question} → « ${prop} »`, reponse: vrai, explication: q.explication } });
+    k++;
+  }
+  if (!memo.length && quiz.length >= 3)
+    memo.push({ act: { type: "association", consigne: "Relie chaque question à sa réponse", paires: l.quiz.slice(0, 4).map((q) => [q.question, q.choix[q.reponse]]), explication: "Tu les retrouveras au quiz de l'étape 4." } });
+  return { memo, comp, verif: verif.slice(0, 5) };
+}
+
+async function contexteGeo(id) {
+  const [parcours, dispo, l] = await Promise.all([getJSON("apprendre/parcours.json"), getJSON("apprendre/lecons/index.json"), getJSON(`apprendre/lecons/${id}.json`), chargerMonde()]);
+  const toutes = parcours.modules.flatMap((m) => m.lecons.map((x) => ({ ...x, module: m })));
+  return { parcours, dispo, l, info: toutes.find((x) => x.id === id), toutes };
+}
+
+async function viewLeconHub(id) {
+  const { l, info } = await contexteGeo(id);
+  const p = prog();
+  const st = etatGeo(id);
+  const spi = bandeauSpirale(await titresReprises("geo", { ...l, reprend: [...(l.reprend || []), ...(info?.reprend || [])] }));
+  app.innerHTML = `<article class="fiche lecon">
+    <a class="back" href="#/apprendre">← Géopolitique</a>
+    <p class="dateline">${esc(info?.module.titre || "")}</p>
+    <h1>${esc(l.titre)}</h1>
+    <p class="lead">${esc(l.accroche)}</p>
+    ${spi}
+    ${blocEtapesGen(`#/apprendre/${id}/etapes`, st, (p.auto || {})[id], (l.quiz || []).length >= 3)}
+    <a class="done ghost" href="#/apprendre/${id}/lire">📖 Lire la leçon d'une traite${p.lues[id] ? "" : " (comme avant)"}</a>
+  </article>`;
+  window.scrollTo(0, 0);
+}
+
+async function parcoursGeo(id, depart) {
+  const { l, info, dispo } = await contexteGeo(id);
+  const base = `#/apprendre/${id}`;
+  if (depart === "test") {
+    const qs = shuffle((l.quiz || []).map((q, qi) => ({ id: `geo:${id}:${qi}`, act: { type: "qcm", question: q.question, choix: q.choix, reponse: q.reponse, explication: q.explication } }))).slice(0, 3);
+    return testPositionnement({
+      titre: l.titre, questions: qs, retour: base, base: `${base}/etapes`,
+      valider: () => sauverGeo((p) => { p.etapes[id] = p.etapes[id] || { faites: [false, false, false, false, false] }; [0, 1, 2].forEach((i) => (p.etapes[id].faites[i] = true)); }),
+    });
+  }
+  const st = etatGeo(id);
+  const a = autoGeo(l);
+  const pr = prog();
+  const autres = (await Promise.all(dispo.lecons.filter((x) => x !== id && pr.lues[x]).map((x) => chargerFiche("geo", x)))).filter(Boolean);
+  const memo = actsFiche({ id: "geo" }, l, "memoriser"), comp = actsFiche({ id: "geo" }, l, "comprendre"), verif = actsFiche({ id: "geo" }, l, "verifier");
+  const etapes = [
+    decouvrirGeo(l, info),
+    memo.length ? memo : a.memo,
+    comp.length ? comp : a.comp,
+    verif.length ? verif : a.verif,
+    await reactiver("geo", { ...l, reprend: [...(l.reprend || []), ...(info?.reprend || [])] }, autres, pr.auto),
+  ];
+  lancerEtapes({
+    titre: l.titre,
+    carte: carteRappel(l),
+    retour: base,
+    etapes,
+    depart: Math.min(Math.max((+depart || st.faites.findIndex((f) => !f) + 1 || 1) - 1, 0), 4),
+    faites: [...st.faites],
+    onEtape: (k, bons, total) => {
+      let premiere = false, deja = false;
+      sauverGeo((p) => {
+        const s = (p.etapes[id] = p.etapes[id] || { faites: [false, false, false, false, false] });
+        if (s.faites.every((f, i) => f || i === k) && !s.faites[k]) premiere = true;
+        s.faites[k] = true;
+        if (k === 3) {
+          s.verifier = `${bons}/${total}`;
+          deja = !!p.lues[id];
+          p.lues[id] = true; // la leçon compte comme lue : le chemin avance et les flash cards s'ouvrent
+          p.quiz[id] = `${bons}/${total}`;
+        }
+      });
+      const xp = bons * 5 + (premiere ? 30 : 0) + (k === 3 && !deja ? 20 : 0);
+      if (xp) gagner(xp, premiere ? "leçon terminée en 5 étapes" : `étape ${ETAPES[k].nom.toLowerCase()}`);
+      if (k === 3 && total >= 5 && bons === total) donnerBadge("sansfaute");
+      const mod = info?.module;
+      if (k === 3 && mod && mod.lecons.every((x) => prog().lues[x.id])) donnerBadge(mod.id);
+    },
+    onAuto: (v) => sauverGeo((p) => (p.auto[id] = v)),
+  });
+}
+
+async function bilanGeo(mid) {
+  const parcours = await getJSON("apprendre/parcours.json");
+  const m = parcours.modules.find((x) => x.id === mid);
+  if (!m) return viewParcours();
+  const fiches = (await Promise.all(m.lecons.map((x) => chargerFiche("geo", x.id)))).filter(Boolean);
+  lancerBilan({
+    mod: "geo", titre: m.titre, fiches, retour: "#/apprendre", lien: (id) => `#/apprendre/${id}`,
+    sauver: (score, parF) => sauverGeo((p) => {
+      p.bilans = p.bilans || {};
+      p.bilans[mid] = score;
+      parF.forEach((x) => { if (x.bons < x.n) p.auto[x.f.id] = 0; });
+    }),
+  });
+}
+
+/* ----- Orthographe, grammaire… : test de positionnement et bilan d'unité ----- */
+
+async function testMod(M, id) {
+  const r = await getJSON(`${M.dir}/${id}.json`);
+  const qs = shuffle(poolMod(r)).slice(0, 3).map((x) => ({ id: idItem(M, r, x), act: itemAct(x.it), carte: carteRappel(r) }));
+  testPositionnement({
+    titre: r.titre, questions: qs, retour: `#/${M.id}/regle/${id}`, base: `#/${M.id}/etapes/${id}`,
+    valider: () => {
+      const et = modEtat(M);
+      et.etapes = et.etapes || {};
+      et.etapes[id] = et.etapes[id] || { faites: [false, false, false, false, false] };
+      [0, 1, 2].forEach((i) => (et.etapes[id].faites[i] = true));
+      localStorage.setItem(M.key, JSON.stringify(et));
+    },
+  });
+}
+
+async function bilanMod(M, u) {
+  const prog = await getJSON(M.programme);
+  const unite = (prog.unites || [])[+u];
+  if (!unite) return viewMod(M);
+  let idx = { regles: [] };
+  try { idx = await getJSON(`${M.dir}/index.json`); } catch (e) {}
+  const pub = new Set(idx.regles.map((a) => a.id));
+  const fiches = (await Promise.all(unite.regles.filter((id) => pub.has(id)).map((id) => chargerFiche(M.id, id)))).filter(Boolean);
+  lancerBilan({
+    mod: M.id, titre: unite.titre, fiches, retour: `#/${M.id}`, lien: (id) => `#/${M.id}/regle/${id}`,
+    sauver: (score, parF) => {
+      const et = modEtat(M);
+      et.bilans = et.bilans || {};
+      et.bilans[u] = score;
+      et.auto = et.auto || {};
+      parF.forEach((x) => { if (x.bons < x.n) et.auto[x.f.id] = 0; });
+      localStorage.setItem(M.key, JSON.stringify(et));
+    },
+  });
+}
+
+// La pastille de bilan en bas d'une unité du chemin : ouverte quand toutes les notions publiées de l'unité sont terminées.
+function noeudBilan(href, pret, score, reste) {
+  const inner = `<span class="node bilan-node ${score ? "lue" : pret ? "actuelle" : "bientot"}">🏁</span><span class="nodelabel">Bilan de l'unité<small>${
+    score ? `Fait · ${esc(score)}` : pret ? "Prêt : vérifie tes acquis" : `Encore ${reste} notion${reste > 1 ? "s" : ""}`
+  }</small></span>`;
+  return pret || score ? `<a class="step c" href="${href}">${inner}</a>` : `<div class="step c">${inner}</div>`;
 }
 
 /* ---------- Météo (Open-Meteo, gratuit et sans clé) ---------- */
@@ -2724,7 +3136,10 @@ async function route() {
     if (parts[0] === "apprendre" && parts[1] === "flash") return await flashGeo();
     if (parts[0] === "briefing" && parts[2]) return await viewFiche(parts[1], parts[2]);
     if (parts[0] === "briefing") return await viewDay(parts[1]);
-    if (parts[0] === "apprendre" && parts[1]) return await viewLecon(parts[1]);
+    if (parts[0] === "apprendre" && parts[1] === "bilan") return await bilanGeo(parts[2]);
+    if (parts[0] === "apprendre" && parts[1] && parts[2] === "lire") return await viewLecon(parts[1]);
+    if (parts[0] === "apprendre" && parts[1] && parts[2] === "etapes") return await parcoursGeo(parts[1], parts[3]);
+    if (parts[0] === "apprendre" && parts[1]) return await viewLeconHub(parts[1]);
     if (parts[0] === "apprendre") return await viewParcours();
     if (parts[0] === "jour" && parts[2]) return await viewFiche(parts[1], parts[2]);
     if (parts[0] === "jour") return await viewDay(parts[1]);

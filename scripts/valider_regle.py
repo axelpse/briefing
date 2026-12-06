@@ -90,6 +90,9 @@ def main(path):
         illustrees += 1
     if illustrees < 2:
         err.append(f"{illustrees} carte(s) illustrée(s) : au moins 2 des 4 cartes de la règle doivent avoir un schema")
+    rp = r.get("rappel")
+    if rp is None: avert.append("pas de champ rappel : la carte de rappel reprendra les cartes 📌 et 💡 (plus longue)")
+    elif not (isinstance(rp, dict) and rp.get("regle") and rp.get("astuce")): err.append("rappel : objet avec regle et astuce")
     e, a = verifier_etapes(r.get("etapes"))
     err += e; avert += a
     for a in avert: print("AVERTISSEMENT : " + a)

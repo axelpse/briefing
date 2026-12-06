@@ -8,11 +8,18 @@
     },
     {
       "id": "pp-avoir",
-      "titre": "Accord du participe passé avec avoir"
+      "titre": "Accord du participe passé avec avoir",
+      "reprend": [
+        "pp-etre"
+      ]
     },
     {
       "id": "pp-pronominaux",
-      "titre": "Participe passé des verbes pronominaux"
+      "titre": "Participe passé des verbes pronominaux",
+      "reprend": [
+        "pp-etre",
+        "pp-avoir"
+      ]
     },
     {
       "id": "accord-adjectif",
@@ -24,7 +31,10 @@
     },
     {
       "id": "accord-sujet-verbe",
-      "titre": "L'accord du verbe avec un sujet piégeux"
+      "titre": "L'accord du verbe avec un sujet piégeux",
+      "reprend": [
+        "gram:g-sujet"
+      ]
     },
     {
       "id": "futur-conditionnel",
@@ -36,15 +46,24 @@
     },
     {
       "id": "quel-quelle",
-      "titre": "quel, quelle, qu'elle"
+      "titre": "quel, quelle, qu'elle",
+      "reprend": [
+        "accord-adjectif"
+      ]
     },
     {
       "id": "leur-leurs",
-      "titre": "leur ou leurs ?"
+      "titre": "leur ou leurs ?",
+      "reprend": [
+        "gram:g-pronom-nature"
+      ]
     },
     {
       "id": "tout-tous",
-      "titre": "tout, tous, toute, toutes"
+      "titre": "tout, tous, toute, toutes",
+      "reprend": [
+        "accord-adjectif"
+      ]
     },
     {
       "id": "subjonctif",
@@ -52,11 +71,17 @@
     },
     {
       "id": "apres-que",
-      "titre": "« Après que » + indicatif, « avant que » + subjonctif"
+      "titre": "« Après que » + indicatif, « avant que » + subjonctif",
+      "reprend": [
+        "subjonctif"
+      ]
     },
     {
       "id": "meme-memes",
-      "titre": "même ou mêmes ?"
+      "titre": "même ou mêmes ?",
+      "reprend": [
+        "accord-adjectif"
+      ]
     },
     {
       "id": "quelque-quel-que",
@@ -76,7 +101,11 @@
     },
     {
       "id": "concordance-temps",
-      "titre": "La concordance des temps"
+      "titre": "La concordance des temps",
+      "reprend": [
+        "futur-conditionnel",
+        "subjonctif"
+      ]
     },
     {
       "id": "virgule",

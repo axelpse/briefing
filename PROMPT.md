@@ -338,6 +338,29 @@ une `explication` (le feedback immédiat, qui applique l'astuce) et une `consign
   `etiquettes` (2 à 4, ex. « Pronom », « Déterminant », « COD »).
 - `ouverte` : `question`, `modele` (le corrigé), `criteres` (2 ou 3 points à vérifier) : Axel s'autoévalue.
 
+**Carte de rappel** (demandé par Axel) : à chaque mauvaise réponse, l'app retire 2 points et affiche une carte de rappel
+sous la correction. Ajoute à chaque fiche (orthographe, grammaire, IA, rhétorique) un champ `rappel`, placé après `accroche` :
+`{ "regle": "la règle en 1 ou 2 phrases, sans jargon", "astuce": "un moyen mnémotechnique ou un test concret pour ne plus se tromper" }`.
+L'astuce doit être actionnable tout de suite (remplacer par « lui », par « vendre/vendu », poser la question « qui ? quoi ? »,
+une phrase-repère facile à retenir…). Exemple : `grammaire/regles/g-pronom-nature.json`. Sans ce champ, l'app reprend les
+cartes 📌 et 💡, en plus long.
+
+**Leçons de géopolitique** : elles se font aussi en 5 étapes (Découvrir = les sections, cartes, chiffres et racines).
+Ajoute le même champ `etapes` à chaque nouvelle leçon : en `memoriser` une association chiffres ↔ ce qu'ils mesurent ou un
+classement (pays, acteurs…), en `comprendre` un `scenario` tiré de l'actualité et un `ordre` (chronologie des dates clés),
+en `verifier` 5 activités. Le `quiz` reste obligatoire (il sert au test de positionnement et aux révisions).
+
+**Programmes en spirale** (demandé par Axel) : une notion revient plus tard, à un niveau plus poussé. Dans les programmes
+(`grammaire/programme.json`, `orthographe/programme.json`, `ia/programme.json`, `rhetorique/programme.json`,
+`apprendre/parcours.json`), le champ `reprend` d'une entrée liste les notions vues plus tôt qu'elle approfondit (id du même
+parcours, ou `gram:ID`, `ortho:ID`, `ia:ID`, `rheto:ID`, `geo:ID` pour un autre parcours). Quand tu rédiges une notion qui a
+un `reprend` :
+- la première carte de `regle` (ou la première section d'une leçon) commence par un rappel en une ou deux phrases de ce qui a
+  été vu (« Tu as vu que… »), puis va plus loin ; ne réexplique pas tout ;
+- au moins 2 activités des `etapes` (et 3 ou 4 questions du bilan) mobilisent la notion reprise dans un cas plus difficile ;
+- l'app affiche le bandeau « 🌀 On remonte la spirale » et l'étape Réactiver ressort en priorité les questions des notions reprises.
+Quand tu ajoutes une entrée au programme et qu'elle approfondit une notion déjà publiée, renseigne son `reprend`.
+
 Mêmes exigences que les exercices : une seule réponse défendable, relis chaque activité. Valide avec
 `python3 scripts/valider_regle.py CHEMIN.json` (orthographe, grammaire) ou `python3 scripts/activites.py CHEMIN.json`
 (IA, rhétorique) jusqu'à OK.

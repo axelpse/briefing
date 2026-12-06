@@ -28,7 +28,10 @@
     {
       "id": "ad-hominem",
       "titre": "L'attaque ad hominem",
-      "inspiration": "Schopenhauer, ultime stratagème (devenir personnel)"
+      "inspiration": "Schopenhauer, ultime stratagème (devenir personnel)",
+      "reprend": [
+        "ethos-pathos-logos"
+      ]
     },
     {
       "id": "antithese-chiasme",
@@ -41,7 +44,10 @@
     },
     {
       "id": "faux-dilemme",
-      "titre": "Le faux dilemme : « c'est nous ou le chaos »"
+      "titre": "Le faux dilemme : « c'est nous ou le chaos »",
+      "reprend": [
+        "cadrage"
+      ]
     },
     {
       "id": "regle-de-trois",
@@ -63,7 +69,10 @@
     {
       "id": "argument-autorite",
       "titre": "L'argument d'autorité",
-      "inspiration": "Schopenhauer, stratagème 30"
+      "inspiration": "Schopenhauer, stratagème 30",
+      "reprend": [
+        "ethos-pathos-logos"
+      ]
     },
     {
       "id": "victoire-proclamee",
@@ -72,7 +81,10 @@
     },
     {
       "id": "whataboutisme",
-      "titre": "Le whataboutisme : « et vous, alors ? »"
+      "titre": "Le whataboutisme : « et vous, alors ? »",
+      "reprend": [
+        "homme-de-paille"
+      ]
     },
     {
       "id": "metaphore",
@@ -104,7 +116,11 @@
     {
       "id": "elements-de-langage",
       "titre": "Éléments de langage et langue de bois",
-      "inspiration": "Viktorovitch"
+      "inspiration": "Viktorovitch",
+      "reprend": [
+        "cadrage",
+        "euphemisme-litote"
+      ]
     },
     {
       "id": "concessions-par-questions",
@@ -113,7 +129,10 @@
     },
     {
       "id": "storytelling",
-      "titre": "Le storytelling : convaincre par le récit"
+      "titre": "Le storytelling : convaincre par le récit",
+      "reprend": [
+        "ethos-pathos-logos"
+      ]
     },
     {
       "id": "proces-intention",
