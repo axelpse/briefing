@@ -314,6 +314,39 @@ function gagner(xp, raison, maj) {
   return j;
 }
 
+// Une mauvaise réponse coûte des points (demandé par Axel). Jamais en dessous de zéro.
+const MALUS = 2;
+function perdre(n = MALUS, raison = "mauvaise réponse") {
+  const j = jeu();
+  const avant = j.xp;
+  j.xp = Math.max(0, j.xp - n);
+  saveJeu(j);
+  if (avant > j.xp) toast(`−${avant - j.xp} points · ${raison}`);
+}
+
+// Carte de rappel affichée sous une mauvaise réponse : la règle en bref et une astuce pour la retenir.
+// Champ `rappel` de la fiche ({ regle, astuce }) s'il existe, sinon tiré des cartes 📌 et 💡 (ou « À retenir » d'une leçon).
+function carteRappel(f) {
+  if (!f) return "";
+  const court = (t, n = 2) => String(t || "").split(/\n\n+/).slice(0, n).join("\n\n");
+  let regle = "", astuce = "";
+  const r = f.rappel || {};
+  if (r.regle || r.astuce) {
+    regle = r.regle || "";
+    astuce = r.astuce || "";
+  } else if ((f.regle || []).length) {
+    regle = court(f.regle[0].texte);
+    const c = f.regle.find((x) => /astuce|retenir|repérer/i.test(x.titre)) || f.regle.find((x) => /💡/.test(x.titre));
+    if (c && c !== f.regle[0]) astuce = court(c.texte);
+  } else if ((f.a_retenir || []).length) {
+    regle = f.a_retenir.join("\n\n");
+  }
+  if (!regle && !astuce) return "";
+  return `<div class="carterappel"><p class="cr-titre">📌 Rappel · ${esc(f.titre || "")}</p>${paras2(regle)}${
+    astuce ? `<div class="cr-astuce"><b>💡 Pour ne plus te tromper</b>${paras2(astuce)}</div>` : ""
+  }</div>`;
+}
+
 function donnerBadge(b) {
   const j = jeu();
   if (j.badges.includes(b)) return;
@@ -497,6 +530,7 @@ async function viewLecon(id) {
         repondu[qi] = +b.dataset.c;
         const juste = repondu[qi] === q.reponse;
         if (juste) bons++;
+        else perdre();
         noter(`geo:${id}:${qi}`, juste);
         marquer(qi, repondu[qi]);
         next.disabled = false;
@@ -515,7 +549,7 @@ async function viewLecon(id) {
     });
     const fb = stage.querySelector(".feedback");
     fb.className = "feedback " + (juste ? "ok" : "ko");
-    fb.innerHTML = `<b>${juste ? "✓ Bravo !" : "✗ Pas tout à fait"}</b><p>${esc(q.explication)}</p>`;
+    fb.innerHTML = `<b>${juste ? "✓ Bravo !" : "✗ Pas tout à fait"}</b><p>${esc(q.explication)}</p>${juste ? "" : carteRappel(l)}`;
     fb.hidden = false;
   }
 
@@ -617,6 +651,7 @@ function lancerSerie(titre, questions, retour, opts = {}) {
         if (juste) score++;
         noter(q.id, juste);
         if (juste) gagner(opts.xp || 5, opts.raison || "révision", (j) => (j.revok = (j.revok || 0) + 1));
+        else perdre();
         app.querySelectorAll(".choice").forEach((x) => {
           x.disabled = true;
           if (+x.dataset.c === q.bonne) x.classList.add("good");
@@ -627,6 +662,7 @@ function lancerSerie(titre, questions, retour, opts = {}) {
           ex.textContent = q.explication;
           ex.hidden = false;
         }
+        if (!juste && q.carte) ex.insertAdjacentHTML("afterend", q.carte);
         const s = document.getElementById("suivant");
         s.hidden = false;
         s.onclick = () => {
@@ -1132,6 +1168,7 @@ async function serieGeo(prefix = "geo", dossier = "apprendre/lecons", retour = "
           choix: ordre.map((ci) => q.choix[ci]),
           bonne: ordre.indexOf(q.reponse),
           explication: q.explication,
+          carte: carteRappel(l),
         });
       });
     } catch (e) {}
@@ -1289,6 +1326,7 @@ function questionsMod(M, regle, items, rappel = false) {
       choix: ordre.map((ci) => it.choix[ci]),
       bonne: ordre.indexOf(it.reponse),
       explication: it.explication,
+      carte: carteRappel(regle),
     };
   });
 }
@@ -2082,8 +2120,16 @@ function lancerEtapes(def) {
         stage.innerHTML = `<div class="slide act">${sc.rappel ? `<p class="meta"><span class="rappel">🔁 Déjà vu</span> ${esc(sc.rappel)}</p>` : ""}<div class="actin"></div></div>`;
         next.disabled = true;
         ACTIVITES[sc.act.type](stage.querySelector(".actin"), sc.act, (juste, correction) => {
-          if (correction && resultat === false) bons++;
-          else if (!repondu && juste) bons++;
+          if (correction && resultat === false) {
+            bons++;
+            gagner(MALUS, "faute de frappe corrigée");
+            stage.querySelector(".carterappel")?.remove();
+          } else if (!repondu && juste) bons++;
+          else if (!repondu && !juste) {
+            perdre();
+            const carte = sc.carte || def.carte;
+            if (carte) stage.querySelector(".actin").insertAdjacentHTML("beforeend", carte);
+          }
           if (!repondu) total++;
           resultat = !!juste;
           repondu = true;
@@ -2284,6 +2330,7 @@ async function parcoursMod(M, id, depart) {
   };
   lancerEtapes({
     titre: r.titre,
+    carte: carteRappel(r),
     retour: `#/${M.id}/regle/${id}`,
     etapes,
     depart: d,
@@ -2377,7 +2424,7 @@ async function reactiver(mod, f, autres, auto, n = 3) {
   const score = (c) => (s[c.id] && s[c.id].due <= t ? 0 : prio.has(c.f.id) ? 1 : pasEncore.has(c.f.id) ? 2 : s[c.id] ? 3 : 4);
   let choix = shuffle(cand).sort((a, b) => score(a) - score(b)).slice(0, n);
   if (!choix.length) choix = shuffle(questionsFiche(mod, f)).slice(0, 2);
-  return choix.map((c) => ({ id: c.id, act: c.act, rappel: c.f.titre }));
+  return choix.map((c) => ({ id: c.id, act: c.act, rappel: c.f.titre, carte: carteRappel(c.f) }));
 }
 
 // Une suite d'activités simple (test de positionnement, bilan) : fin(resultats) reçoit [{ c, juste }].
@@ -2403,6 +2450,10 @@ function lancerSuite({ titre, ecrans, retour, intro, fin, noterSrs = true }) {
     next.textContent = i === ecrans.length - 1 ? "Voir le résultat" : "Continuer";
     stage.innerHTML = `<div class="slide act">${c.rappel ? `<p class="meta">${esc(c.rappel)}</p>` : ""}<div class="actin"></div></div>`;
     ACTIVITES[c.act.type](stage.querySelector(".actin"), c.act, (j) => {
+      if (!repondu && !j) {
+        if (noterSrs) perdre();
+        if (c.carte) stage.querySelector(".actin").insertAdjacentHTML("beforeend", c.carte);
+      }
       juste = !!j;
       repondu = true;
       next.disabled = false;
@@ -2448,7 +2499,7 @@ async function lancerBilan({ mod, titre, fiches, retour, lien, sauver }) {
   const ecrans = fiches.flatMap((f) => {
     const qs = questionsFiche(mod, f);
     const verif = qs.filter((q) => /:verifier:/.test(q.id));
-    return shuffle(verif.length >= 2 ? verif : qs).slice(0, 2).map((q) => ({ ...q, rappel: f.titre }));
+    return shuffle(verif.length >= 2 ? verif : qs).slice(0, 2).map((q) => ({ ...q, rappel: f.titre, carte: carteRappel(f) }));
   });
   if (!ecrans.length) {
     app.innerHTML = `<a class="back" href="${retour}">← Retour</a><h1>Pas encore de bilan</h1><p>Le bilan s'ouvre quand l'unité a des notions publiées.</p>`;
@@ -2597,6 +2648,7 @@ async function parcoursGeo(id, depart) {
   ];
   lancerEtapes({
     titre: l.titre,
+    carte: carteRappel(l),
     retour: base,
     etapes,
     depart: Math.min(Math.max((+depart || st.faites.findIndex((f) => !f) + 1 || 1) - 1, 0), 4),
@@ -2643,7 +2695,7 @@ async function bilanGeo(mid) {
 
 async function testMod(M, id) {
   const r = await getJSON(`${M.dir}/${id}.json`);
-  const qs = shuffle(poolMod(r)).slice(0, 3).map((x) => ({ id: idItem(M, r, x), act: itemAct(x.it) }));
+  const qs = shuffle(poolMod(r)).slice(0, 3).map((x) => ({ id: idItem(M, r, x), act: itemAct(x.it), carte: carteRappel(r) }));
   testPositionnement({
     titre: r.titre, questions: qs, retour: `#/${M.id}/regle/${id}`, base: `#/${M.id}/etapes/${id}`,
     valider: () => {

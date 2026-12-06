@@ -338,6 +338,13 @@ une `explication` (le feedback immédiat, qui applique l'astuce) et une `consign
   `etiquettes` (2 à 4, ex. « Pronom », « Déterminant », « COD »).
 - `ouverte` : `question`, `modele` (le corrigé), `criteres` (2 ou 3 points à vérifier) : Axel s'autoévalue.
 
+**Carte de rappel** (demandé par Axel) : à chaque mauvaise réponse, l'app retire 2 points et affiche une carte de rappel
+sous la correction. Ajoute à chaque fiche (orthographe, grammaire, IA, rhétorique) un champ `rappel`, placé après `accroche` :
+`{ "regle": "la règle en 1 ou 2 phrases, sans jargon", "astuce": "un moyen mnémotechnique ou un test concret pour ne plus se tromper" }`.
+L'astuce doit être actionnable tout de suite (remplacer par « lui », par « vendre/vendu », poser la question « qui ? quoi ? »,
+une phrase-repère facile à retenir…). Exemple : `grammaire/regles/g-pronom-nature.json`. Sans ce champ, l'app reprend les
+cartes 📌 et 💡, en plus long.
+
 **Leçons de géopolitique** : elles se font aussi en 5 étapes (Découvrir = les sections, cartes, chiffres et racines).
 Ajoute le même champ `etapes` à chaque nouvelle leçon : en `memoriser` une association chiffres ↔ ce qu'ils mesurent ou un
 classement (pays, acteurs…), en `comprendre` un `scenario` tiré de l'actualité et un `ordre` (chronologie des dates clés),
