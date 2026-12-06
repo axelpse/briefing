@@ -1,0 +1,847 @@
+{
+  "id": "g-verbe",
+  "titre": "Le verbe : infinitif, conjugué, participe, auxiliaire",
+  "debut": "2026-12-06",
+  "accroche": "« Il va VOTER », « il a VOTÉ », « il VOTAIT » : trois sons presque pareils, trois orthographes. Pour ne plus hésiter, il faut savoir sous quelle forme est le verbe.",
+  "carte_mentale": {
+    "centre": "Les formes du verbe",
+    "sous_titre": "infinitif, conjugué, participe",
+    "branches": [
+      {
+        "titre": "Infinitif",
+        "ico": "📖",
+        "points": [
+          "La forme du dictionnaire : voter, prendre, partir",
+          "Après à, de, pour, sans : pour [voter]",
+          "Après aller, vouloir, pouvoir, devoir : il va [voter]"
+        ]
+      },
+      {
+        "titre": "Conjugué",
+        "ico": "⏱️",
+        "points": [
+          "Il change avec le temps et la personne",
+          "il [vote], il [votait], ils [voteront]"
+        ]
+      },
+      {
+        "titre": "Participe passé",
+        "ico": "✅",
+        "points": [
+          "Après avoir ou être : il a [voté], elle est [partie]",
+          "Seul, comme un adjectif : la loi [votée]"
+        ]
+      },
+      {
+        "titre": "Auxiliaire",
+        "ico": "🤝",
+        "points": [
+          "avoir ou être + participe = temps composé",
+          "il **a** [voté] : « a » est auxiliaire",
+          "il **a** une voiture : « a » est le verbe"
+        ]
+      },
+      {
+        "titre": "-er, -é ou -ait ?",
+        "ico": "✍️",
+        "points": [
+          "prendre → -er",
+          "pris → -é",
+          "prenait → -ait"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "Prendre, pris, prenait : le verbe « prendre » choisit la terminaison",
+      "liste": "on entend « prendre » → -er (infinitif) ; « pris » → -é (participe) ; « prenait » → -ait (imparfait, conjugué)",
+      "image": "🤲✍️",
+      "explication": "« Il a (pris → voté) », « il va (prendre → voter) », « il (prenait → votait) »."
+    }
+  },
+  "rappel": {
+    "regle": "Un verbe peut être à l'infinitif (voter), conjugué (il vote, il votait) ou au participe passé (voté). Avoir et être + participe passé forment un temps composé : ils sont alors auxiliaires.",
+    "astuce": "Remplace par « prendre ». Si tu dis « prendre », écris -er (il va voter). Si tu dis « pris », écris -é (il a voté). Si tu dis « prenait », écris -ait (il votait)."
+  },
+  "regle": [
+    {
+      "titre": "📌 C'est quoi ?",
+      "texte": "Tu as vu que le verbe est le mot qui change quand on change le temps. Mais il ne se présente pas toujours de la même façon.\n\nINFINITIF : sa forme du dictionnaire, sans personne ni temps. « Le Sénat doit VOTER. »\n\nCONJUGUÉ : il change avec le sujet et le temps. « Le Sénat VOTE », « le Sénat VOTAIT ».\n\nPARTICIPE PASSÉ : « voté », « pris », « parti ». Avec avoir ou être, il forme un temps composé : « le Sénat a VOTÉ ». Avoir et être sont alors des AUXILIAIRES : ils aident à former le temps.",
+      "schema": {
+        "type": "phrase",
+        "titre": "Trois formes du même verbe",
+        "phrases": [
+          [
+            {
+              "t": "Le Sénat",
+              "nature": "nom"
+            },
+            {
+              "t": "doit",
+              "nature": "verbe",
+              "etiquette": "conjugué"
+            },
+            {
+              "t": "voter",
+              "nature": "verbe",
+              "etiquette": "infinitif"
+            },
+            "le budget."
+          ],
+          [
+            {
+              "t": "Le Sénat",
+              "nature": "nom"
+            },
+            {
+              "t": "a",
+              "nature": "auxiliaire",
+              "etiquette": "auxiliaire",
+              "id": "a"
+            },
+            {
+              "t": "voté",
+              "nature": "verbe",
+              "etiquette": "participe passé",
+              "id": "b"
+            },
+            "le budget."
+          ],
+          [
+            {
+              "t": "Le Sénat",
+              "nature": "nom"
+            },
+            {
+              "t": "votait",
+              "nature": "verbe",
+              "etiquette": "conjugué (imparfait)"
+            },
+            "le budget."
+          ]
+        ],
+        "liens": [
+          {
+            "de": "a",
+            "vers": "b",
+            "nom": "a + voté = passé composé"
+          }
+        ],
+        "legende": "« voter », « voté » et « votait » se prononcent presque pareil. Seule la forme du verbe dit comment l'écrire."
+      }
+    },
+    {
+      "titre": "🔍 Comment le reconnaître ?",
+      "texte": "Regarde le mot JUSTE AVANT le verbe.\n\nUne préposition (à, de, pour, sans) ou un verbe comme aller, vouloir, pouvoir, devoir, faire → INFINITIF. « Pour VOTER », « il va VOTER ».\n\nAvoir ou être → PARTICIPE PASSÉ, et avoir ou être sont auxiliaires. « Il a VOTÉ », « elle est PARTIE ».\n\nUn sujet (il, les élus…) sans auxiliaire → CONJUGUÉ. « Les élus VOTENT. »",
+      "schema": {
+        "type": "manip",
+        "titre": "Le test de « prendre »",
+        "lignes": [
+          {
+            "avant": "Il va *vot…* demain.",
+            "geste": "remplacer par prendre",
+            "apres": "Il va *prendre* demain.",
+            "verdict": "On dit « prendre » : infinitif, voter."
+          },
+          {
+            "avant": "Il a *vot…* hier.",
+            "geste": "remplacer par prendre",
+            "apres": "Il a *pris* hier.",
+            "verdict": "On dit « pris » : participe passé, voté."
+          },
+          {
+            "avant": "Il *vot…* chaque année.",
+            "geste": "remplacer par prendre",
+            "apres": "Il *prenait* chaque année.",
+            "verdict": "On dit « prenait » : imparfait, votait."
+          }
+        ],
+        "legende": "« Prendre », « pris », « prenait » ne se ressemblent pas à l'oral : impossible de se tromper."
+      }
+    },
+    {
+      "titre": "💡 L'astuce",
+      "texte": "Avoir et être ont deux rôles. Pour savoir lequel, regarde s'il y a un participe passé juste après.\n\n« Le maire A une voiture » : pas de participe, « a » est le verbe de la phrase (conjugué seul).\n\n« Le maire A SIGNÉ l'arrêté » : « a » est suivi du participe « signé », c'est un AUXILIAIRE. Le vrai verbe, c'est signer.\n\nMême chose avec être : « Elle EST ministre » (verbe seul) / « Elle EST ARRIVÉE » (auxiliaire).",
+      "schema": {
+        "type": "arbre",
+        "titre": "Avoir ou être : auxiliaire ou verbe seul ?",
+        "question": "Y a-t-il un participe passé juste après ?",
+        "branches": [
+          {
+            "si": "Oui : a signé, est arrivée, ont pris",
+            "alors": "Auxiliaire",
+            "nature": "auxiliaire",
+            "exemples": [
+              "il {auxiliaire:a} signé",
+              "elle {auxiliaire:est} arrivée"
+            ],
+            "note": "Le verbe principal est le participe."
+          },
+          {
+            "si": "Non : a une voiture, est ministre",
+            "alors": "Verbe conjugué seul",
+            "nature": "verbe",
+            "exemples": [
+              "il {verbe:a} une voiture",
+              "elle {verbe:est} ministre"
+            ]
+          }
+        ],
+        "legende": "Un auxiliaire ne travaille jamais seul : il est toujours accompagné d'un participe passé."
+      }
+    },
+    {
+      "titre": "⚠️ Les pièges et à quoi ça sert",
+      "texte": "La faute la plus fréquente : -er ou -é. « Il a décidé DE PARTIR » (infinitif après « de »), « il est PARTI » (participe après être).\n\nPiège : un mot peut se glisser entre l'auxiliaire et le participe. « Il a DÉJÀ VOTÉ », « ils n'ont PAS SIGNÉ » : c'est quand même un participe.\n\nEt quand deux verbes se suivent, le second est à l'infinitif : « Les élus veulent VOTER. » Jamais « veulent voté ».",
+      "schema": {
+        "type": "tableau",
+        "titre": "-er, -é ou -ait ?",
+        "colonnes": [
+          "Avant le verbe",
+          "Forme",
+          "Exemple"
+        ],
+        "lignes": [
+          [
+            "à, de, pour, sans, aller, vouloir…",
+            "Infinitif -er",
+            "pour *voter*, il va *voter*"
+          ],
+          [
+            "avoir, être",
+            "Participe -é",
+            "il a *voté*, elle est *arrivée*"
+          ],
+          [
+            "un sujet, au passé",
+            "Imparfait -ait",
+            "il *votait*"
+          ]
+        ],
+        "legende": "Dans le doute, le test de « prendre » tranche toujours."
+      }
+    }
+  ],
+  "exemples": [
+    {
+      "bon": "Les députés vont VOTER le budget demain.",
+      "pourquoi": "Après « vont » (aller) : infinitif. Test : ils vont prendre."
+    },
+    {
+      "bon": "Le Sénat a VOTÉ la loi hier soir.",
+      "pourquoi": "Après l'auxiliaire « a » : participe passé. Test : il a pris."
+    },
+    {
+      "bon": "Le préfet EST en visite à Mamoudzou.",
+      "pourquoi": "« est » n'est suivi d'aucun participe : c'est le verbe être conjugué, pas un auxiliaire."
+    }
+  ],
+  "exercices": [
+    {
+      "jour": 1,
+      "titre": "Découverte : infinitif, conjugué ou participe ?",
+      "items": [
+        {
+          "consigne": "Sous quelle forme est le verbe en majuscules ?",
+          "phrase": "Les députés vont VOTER le budget.",
+          "choix": [
+            "Infinitif",
+            "Conjugué",
+            "Participe passé"
+          ],
+          "reponse": 0,
+          "explication": "Après « vont » (aller) : infinitif. Test : ils vont prendre."
+        },
+        {
+          "consigne": "Sous quelle forme est le verbe en majuscules ?",
+          "phrase": "Le Sénat a VOTÉ la loi.",
+          "choix": [
+            "Infinitif",
+            "Conjugué",
+            "Participe passé"
+          ],
+          "reponse": 2,
+          "explication": "Après l'auxiliaire « a » : participe passé. Test : il a pris."
+        },
+        {
+          "consigne": "Sous quelle forme est le verbe en majuscules ?",
+          "phrase": "Les pêcheurs RÉCLAMENT des aides.",
+          "choix": [
+            "Infinitif",
+            "Conjugué",
+            "Participe passé"
+          ],
+          "reponse": 1,
+          "explication": "Il change avec le temps (réclamaient, réclameront) : conjugué au présent."
+        },
+        {
+          "consigne": "Sous quelle forme est le verbe en majuscules ?",
+          "phrase": "Le ministre veut RASSURER les habitants.",
+          "choix": [
+            "Infinitif",
+            "Conjugué",
+            "Participe passé"
+          ],
+          "reponse": 0,
+          "explication": "Après « veut » (vouloir) : infinitif."
+        },
+        {
+          "consigne": "Sous quelle forme est le verbe en majuscules ?",
+          "phrase": "La préfète est ARRIVÉE à Dzaoudzi.",
+          "choix": [
+            "Infinitif",
+            "Conjugué",
+            "Participe passé"
+          ],
+          "reponse": 2,
+          "explication": "Après l'auxiliaire « est » : participe passé."
+        }
+      ]
+    },
+    {
+      "jour": 2,
+      "titre": "Le mot juste avant",
+      "items": [
+        {
+          "consigne": "Sous quelle forme est le verbe en majuscules ?",
+          "phrase": "Ils se battent pour OBTENIR de l'eau.",
+          "choix": [
+            "Infinitif",
+            "Conjugué",
+            "Participe passé"
+          ],
+          "reponse": 0,
+          "explication": "Après la préposition « pour » : infinitif."
+        },
+        {
+          "consigne": "Sous quelle forme est le verbe en majuscules ?",
+          "phrase": "Sans ATTENDRE, le maire a réagi.",
+          "choix": [
+            "Infinitif",
+            "Conjugué",
+            "Participe passé"
+          ],
+          "reponse": 0,
+          "explication": "Après la préposition « sans » : infinitif."
+        },
+        {
+          "consigne": "Sous quelle forme est le verbe en majuscules ?",
+          "phrase": "Les secours ont SAUVÉ trois personnes.",
+          "choix": [
+            "Infinitif",
+            "Conjugué",
+            "Participe passé"
+          ],
+          "reponse": 2,
+          "explication": "Après l'auxiliaire « ont » : participe passé."
+        },
+        {
+          "consigne": "Sous quelle forme est le verbe en majuscules ?",
+          "phrase": "Le gouvernement ANNONÇAIT une réforme.",
+          "choix": [
+            "Infinitif",
+            "Conjugué",
+            "Participe passé"
+          ],
+          "reponse": 1,
+          "explication": "Un sujet, pas d'auxiliaire, le verbe porte le temps (imparfait) : conjugué."
+        },
+        {
+          "consigne": "Sous quelle forme est le verbe en majuscules ?",
+          "phrase": "Le conseil a décidé de REPORTER la réunion.",
+          "choix": [
+            "Infinitif",
+            "Conjugué",
+            "Participe passé"
+          ],
+          "reponse": 0,
+          "explication": "Après « de » : infinitif. Test : décidé de prendre."
+        }
+      ]
+    },
+    {
+      "jour": 3,
+      "titre": "Avoir et être : auxiliaire ou verbe seul ?",
+      "items": [
+        {
+          "consigne": "Le mot en majuscules est-il un auxiliaire ?",
+          "phrase": "Le maire A signé l'arrêté.",
+          "choix": [
+            "Auxiliaire",
+            "Verbe conjugué seul"
+          ],
+          "reponse": 0,
+          "explication": "« a » est suivi du participe « signé » : auxiliaire."
+        },
+        {
+          "consigne": "Le mot en majuscules est-il un auxiliaire ?",
+          "phrase": "Mayotte A un lagon parmi les plus grands du monde.",
+          "choix": [
+            "Auxiliaire",
+            "Verbe conjugué seul"
+          ],
+          "reponse": 1,
+          "explication": "Aucun participe après « a » : c'est le verbe avoir conjugué seul."
+        },
+        {
+          "consigne": "Le mot en majuscules est-il un auxiliaire ?",
+          "phrase": "La ministre EST en déplacement.",
+          "choix": [
+            "Auxiliaire",
+            "Verbe conjugué seul"
+          ],
+          "reponse": 1,
+          "explication": "Aucun participe après « est » : verbe être conjugué seul."
+        },
+        {
+          "consigne": "Le mot en majuscules est-il un auxiliaire ?",
+          "phrase": "Les délégués SONT repartis hier.",
+          "choix": [
+            "Auxiliaire",
+            "Verbe conjugué seul"
+          ],
+          "reponse": 0,
+          "explication": "« sont » est suivi du participe « repartis » : auxiliaire."
+        },
+        {
+          "consigne": "Réfléchis.",
+          "phrase": "Dans « Les élus ONT déjà voté », « ont » est-il un auxiliaire ?",
+          "choix": [
+            "Oui, déjà se glisse avant le participe",
+            "Non, il est séparé de voté"
+          ],
+          "reponse": 0,
+          "explication": "Un adverbe peut se glisser entre l'auxiliaire et le participe : « ont » reste auxiliaire de « voté »."
+        }
+      ]
+    },
+    {
+      "jour": 4,
+      "titre": "-er ou -é ?",
+      "items": [
+        {
+          "consigne": "Complète.",
+          "phrase": "Le préfet va ___ les maires lundi.",
+          "choix": [
+            "rencontrer",
+            "rencontré",
+            "rencontrait"
+          ],
+          "reponse": 0,
+          "explication": "Après « va » : infinitif. Test : il va prendre → rencontrer."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Le préfet a ___ les maires lundi.",
+          "choix": [
+            "rencontrer",
+            "rencontré",
+            "rencontrez"
+          ],
+          "reponse": 1,
+          "explication": "Après l'auxiliaire « a » : participe. Test : il a pris → rencontré."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les habitants ont dû ___ leur maison.",
+          "choix": [
+            "quitter",
+            "quitté"
+          ],
+          "reponse": 0,
+          "explication": "« dû » est le participe de devoir ; après devoir, le verbe suivant est à l'infinitif. Test : ils ont dû prendre → quitter."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Il est parti sans ___ un mot.",
+          "choix": [
+            "prononcer",
+            "prononcé"
+          ],
+          "reponse": 0,
+          "explication": "Après « sans » : infinitif. Test : sans prendre."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Le texte a été ___ par le Parlement.",
+          "choix": [
+            "adopter",
+            "adopté"
+          ],
+          "reponse": 1,
+          "explication": "Après « été » : participe. Test : il a été pris → adopté."
+        }
+      ]
+    },
+    {
+      "jour": 5,
+      "titre": "-é ou -ait ?",
+      "items": [
+        {
+          "consigne": "Complète.",
+          "phrase": "Autrefois, le port ___ des bateaux du monde entier.",
+          "choix": [
+            "accueillait",
+            "accueilli",
+            "accueillir"
+          ],
+          "reponse": 0,
+          "explication": "Pas d'auxiliaire, action qui dure dans le passé : imparfait. Test : il prenait."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Hier, le port a ___ un navire militaire.",
+          "choix": [
+            "accueillait",
+            "accueilli",
+            "accueillir"
+          ],
+          "reponse": 1,
+          "explication": "Après l'auxiliaire « a » : participe passé. Test : il a pris."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Le ministre ___ souvent l'île quand il était député.",
+          "choix": [
+            "visité",
+            "visitait"
+          ],
+          "reponse": 1,
+          "explication": "Pas d'auxiliaire : verbe conjugué à l'imparfait. Test : il prenait."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Le ministre a ___ l'île deux fois.",
+          "choix": [
+            "visité",
+            "visitait"
+          ],
+          "reponse": 0,
+          "explication": "Après « a » : participe passé."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les manifestants ___ devant la préfecture depuis l'aube.",
+          "choix": [
+            "attendaient",
+            "attendu"
+          ],
+          "reponse": 0,
+          "explication": "Pas d'auxiliaire : verbe conjugué à l'imparfait, accordé avec « les manifestants »."
+        }
+      ]
+    },
+    {
+      "jour": 6,
+      "titre": "Deux verbes qui se suivent",
+      "items": [
+        {
+          "consigne": "Complète.",
+          "phrase": "Les élus veulent ___ le projet.",
+          "choix": [
+            "modifier",
+            "modifié",
+            "modifient"
+          ],
+          "reponse": 0,
+          "explication": "Deux verbes qui se suivent : le second est à l'infinitif."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Le gouvernement peut ___ la loi en urgence.",
+          "choix": [
+            "faire voter",
+            "faire voté",
+            "fait voter"
+          ],
+          "reponse": 0,
+          "explication": "Après « peut » : infinitif « faire », puis encore un infinitif « voter »."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "La commune espère ___ ses routes avant la saison des pluies.",
+          "choix": [
+            "réparer",
+            "réparé"
+          ],
+          "reponse": 0,
+          "explication": "Après « espère » : infinitif. Test : espère prendre."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les routes ont été ___ avant la saison des pluies.",
+          "choix": [
+            "réparer",
+            "réparées",
+            "réparé"
+          ],
+          "reponse": 1,
+          "explication": "Après l'auxiliaire être (« ont été ») : participe, accordé avec « les routes »."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Il faut ___ les habitants de la tempête.",
+          "choix": [
+            "prévenir",
+            "prévenu"
+          ],
+          "reponse": 0,
+          "explication": "Après « il faut » : infinitif. Test : il faut prendre."
+        }
+      ]
+    },
+    {
+      "jour": 7,
+      "titre": "Bilan",
+      "items": [
+        {
+          "consigne": "Sous quelle forme est le verbe en majuscules ?",
+          "phrase": "Le Conseil constitutionnel a CENSURÉ une partie du texte.",
+          "choix": [
+            "Infinitif",
+            "Conjugué",
+            "Participe passé"
+          ],
+          "reponse": 2,
+          "explication": "Après l'auxiliaire « a » : participe passé."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les élus de l'opposition ont décidé de ___ la séance.",
+          "choix": [
+            "quitter",
+            "quitté",
+            "quittaient"
+          ],
+          "reponse": 0,
+          "explication": "Après « de » : infinitif."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les agriculteurs ___ la route depuis lundi.",
+          "choix": [
+            "bloquent",
+            "bloqué",
+            "bloquer"
+          ],
+          "reponse": 0,
+          "explication": "Un sujet sans auxiliaire : verbe conjugué au présent, accordé avec « les agriculteurs »."
+        },
+        {
+          "consigne": "Réfléchis.",
+          "phrase": "Rappel : quelle est la fonction de l'adjectif en majuscules ? « Les négociations semblent BLOQUÉES. »",
+          "choix": [
+            "Attribut du sujet",
+            "Épithète"
+          ],
+          "reponse": 0,
+          "explication": "Rappel : semblent est un verbe d'état, bloquées est attribut du sujet."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les ministres se sont ___ à Moroni.",
+          "choix": [
+            "retrouvés",
+            "retrouver",
+            "retrouvé"
+          ],
+          "reponse": 0,
+          "explication": "Après l'auxiliaire « sont » : participe. Rappel (verbes pronominaux) : « se » (= les ministres) est placé avant, donc accord au masculin pluriel : retrouvés."
+        }
+      ]
+    }
+  ],
+  "type": "grammaire",
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "etiquetage",
+        "consigne": "Touche chaque verbe surligné : infinitif, conjugué ou participe passé ?",
+        "mots": [
+          "Le",
+          "maire",
+          {
+            "t": "a",
+            "r": "Conjugué"
+          },
+          "une",
+          "idée :",
+          "il",
+          "va",
+          {
+            "t": "construire",
+            "r": "Infinitif"
+          },
+          "une",
+          "digue.",
+          "Le",
+          "conseil",
+          "l'a",
+          {
+            "t": "votée",
+            "r": "Participe passé"
+          },
+          "et",
+          "les",
+          "travaux",
+          {
+            "t": "commencent",
+            "r": "Conjugué"
+          },
+          "."
+        ],
+        "etiquettes": [
+          "Infinitif",
+          "Conjugué",
+          "Participe passé"
+        ],
+        "explication": "« a une idée » : avoir seul, conjugué. Après « va » : infinitif. Après l'auxiliaire (l')a : participe. « commencent » : conjugué au présent."
+      },
+      {
+        "type": "association",
+        "consigne": "Relie le test à la forme à écrire",
+        "paires": [
+          [
+            "On dit « prendre »",
+            "-er : infinitif"
+          ],
+          [
+            "On dit « pris »",
+            "-é : participe passé"
+          ],
+          [
+            "On dit « prenait »",
+            "-ait : imparfait"
+          ]
+        ],
+        "explication": "Le test de « prendre » donne toujours la bonne terminaison."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Tu écris un message au collectif de ton quartier à Mamoudzou : « La mairie nous a enfin ___ : une réunion est prévue jeudi. »",
+        "question": "Quelle forme écris-tu ?",
+        "choix": [
+          "répondu",
+          "répondre",
+          "répondait"
+        ],
+        "reponse": 0,
+        "retours": [
+          "Oui : après l'auxiliaire « a », participe passé. Test : la mairie nous a pris.",
+          "Non : après « a », on ne met pas l'infinitif (on ne dit pas « a prendre »).",
+          "Non : « a » est un auxiliaire, il faut un participe, pas un imparfait."
+        ],
+        "explication": "« enfin » s'est glissé entre l'auxiliaire et le participe, mais le test de « prendre » marche toujours."
+      },
+      {
+        "type": "tri",
+        "consigne": "Sélectionne les phrases qui contiennent une faute de -er / -é.",
+        "elements": [
+          {
+            "t": "Le préfet a annoncé des renforts.",
+            "ok": false
+          },
+          {
+            "t": "Les élus vont voté demain.",
+            "ok": true,
+            "pourquoi": "Après « vont » : infinitif, voter."
+          },
+          {
+            "t": "Il faut protéger le lagon.",
+            "ok": false
+          },
+          {
+            "t": "La route a été couper par les pluies.",
+            "ok": true,
+            "pourquoi": "Après « été » : participe, coupée."
+          },
+          {
+            "t": "Ils ont décidé de manifester.",
+            "ok": false
+          }
+        ],
+        "explication": "Le test de « prendre » : vont prendre → voter ; a été prise → coupée."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "qcm",
+        "consigne": "Sous quelle forme est le verbe en majuscules ?",
+        "phrase": "Le Parlement a ADOPTÉ la réforme.",
+        "choix": [
+          "Participe passé",
+          "Infinitif",
+          "Conjugué"
+        ],
+        "reponse": 0,
+        "explication": "Après l'auxiliaire « a » : participe passé."
+      },
+      {
+        "type": "vrai_faux",
+        "affirmation": "Dans « Le maire A une voiture », « a » est un auxiliaire.",
+        "reponse": false,
+        "explication": "Aucun participe ne suit : « a » est le verbe avoir conjugué seul."
+      },
+      {
+        "type": "classement",
+        "consigne": "Range chaque verbe en majuscules selon sa forme.",
+        "categories": [
+          "Infinitif",
+          "Participe passé"
+        ],
+        "elements": [
+          {
+            "t": "Ils vont MANIFESTER.",
+            "c": 0
+          },
+          {
+            "t": "Ils ont MANIFESTÉ.",
+            "c": 1
+          },
+          {
+            "t": "Pour PROTÉGER le lagon…",
+            "c": 0
+          },
+          {
+            "t": "Le lagon est PROTÉGÉ.",
+            "c": 1
+          }
+        ],
+        "explication": "Après aller ou pour : infinitif. Après avoir ou être : participe."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "« Les secours ont dû ___ (évacuer) le village. » Écris le verbe.",
+        "reponses": [
+          "évacuer"
+        ],
+        "explication": "Après « dû » (devoir) : infinitif. Test : ils ont dû prendre."
+      },
+      {
+        "type": "qcm",
+        "consigne": "Complète.",
+        "phrase": "Chaque été, les touristes ___ la plage de N'Gouja.",
+        "choix": [
+          "envahissaient",
+          "envahi",
+          "envahir"
+        ],
+        "reponse": 0,
+        "explication": "Pas d'auxiliaire, habitude dans le passé : imparfait, conjugué. Test : ils prenaient."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "nom": "Le Robert",
+      "titre": "Guide de grammaire : le verbe",
+      "url": "https://dictionnaire.lerobert.com/guide"
+    },
+    {
+      "nom": "Projet Voltaire",
+      "titre": "Terminaisons en -é ou -er",
+      "url": "https://www.projet-voltaire.fr/"
+    }
+  ]
+}

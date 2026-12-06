@@ -1,6 +1,11 @@
 {
   "regles": [
     {
+      "id": "g-verbe",
+      "titre": "Le verbe : infinitif, conjugué, participe, auxiliaire",
+      "debut": "2026-12-06"
+    },
+    {
       "id": "g-adjectif",
       "titre": "L'adjectif : épithète ou attribut ?",
       "debut": "2026-12-06"
