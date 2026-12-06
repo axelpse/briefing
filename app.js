@@ -1394,12 +1394,12 @@ window.addEventListener("resize", () => { clearTimeout(liensTimer); liensTimer =
 const MODULES = {
   ortho: {
     id: "ortho", dir: "orthographe/regles", key: "briefing-ortho", titre: "Orthographe", ico: "✍️", programme: "orthographe/programme.json",
-    unite: "règle", enCours: "Règle en cours", vues: "Règles déjà vues", badge: "ortho1",
+    unite: "règle", enCours: "Règle en cours", vues: "Règles déjà vues", badge: "ortho1", jours: [1, 3, 5],
     intro: "Une nouvelle règle le lundi, le mercredi et le vendredi. Exercices et entraînement sans limite, et les anciennes règles reviennent en rappel pour bien s'ancrer.",
   },
   gram: {
     id: "gram", dir: "grammaire/regles", key: "briefing-gram", titre: "Grammaire", ico: "🧩", programme: "grammaire/programme.json",
-    unite: "notion", enCours: "Notion en cours", vues: "Notions déjà vues", badge: "gram1",
+    unite: "notion", enCours: "Notion en cours", vues: "Notions déjà vues", badge: "gram1", jours: [2, 4, 6],
     seuil: 0.8, // demandé par Axel : la notion suivante s'ouvre avec 80 % de réussite à la précédente
     intro: "En parallèle de l'orthographe : une nouvelle notion le mardi, le jeudi et le samedi pour reconnaître la nature et la fonction des mots. La notion suivante s'ouvre quand tu as 80 % à la précédente (quiz Vérifier ou série bilan). Exercices sans limite, et les anciennes notions reviennent en rappel.",
   },
@@ -1502,6 +1502,24 @@ function pageVerrou(M, x) {
   window.scrollTo(0, 0);
 }
 
+// Jour prévu de parution des prochaines fiches, dans l'ordre du chemin (une par jour de parution du module).
+function datesParution(M, idx, ids) {
+  if (!M.jours || !ids.length) return {};
+  const iso = (d) => d.toLocaleDateString("sv-SE");
+  const d = new Date(today() + "T12:00:00");
+  const derniere = idx.regles[0]?.debut;
+  if (derniere && derniere >= today()) d.setDate(d.getDate() + 1); // déjà une parution aujourd'hui
+  const res = {};
+  const auj = today(), demain = iso(new Date(Date.now() + 864e5));
+  for (const id of ids) {
+    while (!M.jours.includes(d.getDay())) d.setDate(d.getDate() + 1);
+    const j = iso(d);
+    res[id] = j === auj ? "aujourd'hui" : j === demain ? "demain" : d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+    d.setDate(d.getDate() + 1);
+  }
+  return res;
+}
+
 // Le parcours en chemin, comme la géopolitique : unités en bandeaux, une pastille par règle ou notion.
 // Terminée = toutes ses séries faites ; l'étoile = la première publiée pas encore terminée ; cadenas = pas encore publiée.
 async function cheminMod(M, idx, et, verrous = new Map()) {
@@ -1524,6 +1542,8 @@ async function cheminMod(M, idx, et, verrous = new Map()) {
   const finie = (id) => publiees.has(id) && (cinq(id) === 5 || (series[id].length > 0 && faites(id) === series[id].length));
   const ordre = unites.flatMap((u) => u.regles);
   const suivante = ordre.find((id) => publiees.has(id) && !verrous.has(id) && !finie(id));
+  // Pas encore publiée ≠ verrouillée : on annonce le jour prévu de publication (jours de parution du module).
+  const prevues = datesParution(M, idx, ordre.filter((id) => !publiees.has(id)));
   let k = 0;
   return unites
     .map((u, ui) => {
@@ -1536,11 +1556,11 @@ async function cheminMod(M, idx, et, verrous = new Map()) {
             const verrou = verrous.get(id);
             const etat = finie(id) ? "lue" : id === suivante ? "actuelle" : verrou ? "bientot" : pub ? "dispo" : "bientot";
             const pos = ["c", "r", "c", "l"][k++ % 4];
-            const ico = etat === "lue" ? "✓" : etat === "bientot" ? "🔒" : etat === "actuelle" ? "★" : "●";
+            const ico = etat === "lue" ? "✓" : etat === "bientot" ? (pub ? "🔒" : "⏳") : etat === "actuelle" ? "★" : "●";
             const f = pub ? faites(id) : 0, tot = pub ? series[id].length : 0;
             const c5 = pub ? cinq(id) : 0;
             const enCours = c5 ? `Étapes ${c5}/5` : `En cours · ${f}/${tot}`;
-            const sous = verrou ? `${Math.round(M.seuil * 100)} % à la précédente` : etat === "bientot" ? "Bientôt" : etat === "lue" ? (c5 === 5 ? "Terminée · 5 étapes" : `Terminée · ${f}/${tot}`) : c5 || f ? enCours : etat === "actuelle" ? "À toi de jouer !" : "Disponible";
+            const sous = verrou ? `${Math.round(M.seuil * 100)} % à la précédente` : etat === "bientot" ? (prevues[id] ? `Pas encore écrite · prévue ${prevues[id]}` : "Pas encore écrite") : etat === "lue" ? (c5 === 5 ? "Terminée · 5 étapes" : `Terminée · ${f}/${tot}`) : c5 || f ? enCours : etat === "actuelle" ? "À toi de jouer !" : "Disponible";
             const inner = `<span class="node ${etat}">${ico}</span><span class="nodelabel">${spir.has(id) ? "🌀 " : ""}${esc(titres[id] || id)}<small>${sous}</small></span>`;
             return pub && !verrou ? `<a class="step ${pos}" href="#/${M.id}/regle/${id}">${inner}</a>` : `<div class="step ${pos}">${inner}</div>`;
           })
