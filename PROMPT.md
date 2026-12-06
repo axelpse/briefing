@@ -470,17 +470,21 @@ première entrée) **a commencé il y a 6 jours ou plus**, rédige la technique 
 3. Ajoute la technique **en tête** de `rhetorique/fiches/index.json` (`id`, `titre`, `debut`), valide avec `python3 scripts/activites.py rhetorique/fiches/ID.json`, commit
    « Rhétorique : TITRE » et pousse sur main. Ajoute-la à ton résumé final.
 
-# Mardi, jeudi et samedi : une nouvelle notion de grammaire
+# Du lundi au samedi : une nouvelle notion de grammaire (une d'avance)
 
 Parcours séparé de l'orthographe, demandé par Axel qui veut soigner son écriture en urgence : il ne sait pas encore bien
 reconnaître la nature et la fonction des mots.
 
 **Leçons déjà rédigées** : si la prochaine entrée du programme porte `"pre_redigee": true`, son fichier existe déjà dans
-`grammaire/regles/`. Publie-la **chaque jour sauf le dimanche** (même hors mardi, jeudi, samedi) si la notion la plus récente
+`grammaire/regles/`. Publie-la **chaque jour sauf le dimanche** si la notion la plus récente
 n'a pas déjà été publiée aujourd'hui : mets `debut` à la date du jour dans le fichier, ajoute-la en tête de l'index, commit
 « Grammaire : TITRE », pousse. Ne la réécris pas (ses schémas sont déjà faits).
 
-**Sinon, uniquement si on est mardi, jeudi ou samedi (heure de Mayotte) et que la notion la plus récente**
+**Une notion d'avance** (demandé par Axel le 6 décembre) : il avance plus vite que 3 notions par semaine et tombait sur
+« Pas encore écrite ». La notion suivante reste verrouillée dans l'app tant qu'il n'a pas 80 % à la précédente, donc en
+publier une par jour ne le submerge pas.
+
+**Sinon, chaque jour sauf le dimanche (heure de Mayotte), si la notion la plus récente**
 (`grammaire/regles/index.json`, première entrée) **n'a pas déjà été publiée aujourd'hui**, rédige une nouvelle notion.
 
 1. Prends le premier élément de `a_la_demande` dans `grammaire/programme.json`, sinon la première entrée de `regles` qui n'est

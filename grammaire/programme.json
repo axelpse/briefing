@@ -1,5 +1,5 @@
 {
-  "description": "Parcours de grammaire, en parallèle de l'orthographe : une nouvelle notion le mardi, le jeudi et le samedi, avec 7 séries de 5 questions toutes débloquées. Objectif : reconnaître la nature et la fonction des mots pour mieux écrire. La tâche du matin prend la première notion pas encore écrite, sauf demande d'Axel dans a_la_demande. Le 30 novembre, Axel a demandé de découper la première leçon (les natures de mots) en leçons plus courtes : ce sont les 6 entrées « pre_redigee », déjà écrites, publiées une par jour du lundi au samedi.",
+  "description": "Parcours de grammaire, en parallèle de l'orthographe : une nouvelle notion chaque jour sauf le dimanche (une d'avance, demandé par Axel le 6 décembre), avec 7 séries de 5 questions toutes débloquées. Objectif : reconnaître la nature et la fonction des mots pour mieux écrire. La tâche du matin prend la première notion pas encore écrite, sauf demande d'Axel dans a_la_demande. Le 30 novembre, Axel a demandé de découper la première leçon (les natures de mots) en leçons plus courtes : ce sont les 6 entrées « pre_redigee », déjà écrites, publiées une par jour du lundi au samedi.",
   "a_la_demande": [],
   "regles": [
     {
