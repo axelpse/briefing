@@ -1,6 +1,11 @@
 {
   "regles": [
     {
+      "id": "ia-apprendre",
+      "titre": "Comment une machine « apprend » : données, entraînement, modèle",
+      "debut": "2026-12-06"
+    },
+    {
       "id": "ia-histoire",
       "titre": "De Turing à ChatGPT : une brève histoire",
       "debut": "2026-12-02"

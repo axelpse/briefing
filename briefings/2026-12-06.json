@@ -1,0 +1,985 @@
+{
+  "date": "2026-12-06",
+  "titre_du_jour": "À Doha, l'Iran se dit plus fort ; au Pakistan, une mine géante ensanglantée ; au Liban, le Hezbollah défie l'État dans la rue",
+  "temps_lecture": 3,
+  "essentiel": [
+    {
+      "id": "iran-forum-doha",
+      "titre": "Iran : à Doha, Téhéran se dit « plus fort » et prêt à négocier",
+      "faits": "Au Forum de Doha, le chef de la diplomatie iranienne, Abbas Araghchi, a affirmé que la guerre avait rendu l'Iran « plus fort » et qu'il restait prêt à un accord négocié. Le Qatar, médiateur, parle de progrès sans accord. Donald Trump menace de frapper à nouveau.",
+      "pourquoi": "Le détroit d'Ormuz, clé du pétrole et du gaz mondiaux, reste suspendu à ce dialogue de sourds.",
+      "non_confirme": "Araghchi assure que l'Iran ne vise que les bases américaines et non ses voisins, tout en admettant qu'« une roquette peut échapper au contrôle » (Euronews) : le Qatar, lui, insiste pour que les attaques iraniennes sur son sol ne se répètent pas. Ce qu'il appelle « le seul format » d'accord, un protocole signé avec Washington avant l'été, n'a pas été rendu public.",
+      "regards": [
+        {
+          "media": "Euronews (Union européenne)",
+          "angle": "met en avant le ton de défi d'Araghchi et les pertes du Qatar, pris entre les deux camps."
+        },
+        {
+          "media": "Stars and Stripes (États-Unis)",
+          "angle": "rappelle que Trump alterne entre « un accord est proche » et menaces, et qu'il dit désormais « attendre » Téhéran."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Depuis fin février 2026, les États-Unis et Israël sont en guerre contre l'Iran. Les combats ont baissé d'intensité, mais la marine américaine impose un blocus des ports iraniens et l'Iran perturbe la navigation dans le détroit d'Ormuz, passage de 50 km de large entre l'Iran et Oman. Le Forum de Doha est une grande conférence diplomatique annuelle organisée par le Qatar, petit émirat gazier qui sert souvent d'intermédiaire entre ennemis (Washington et les talibans, Israël et le Hamas, aujourd'hui Washington et Téhéran).",
+        "racines": {
+          "origines": "La méfiance entre l'Iran et les États-Unis remonte au coup d'État de 1953 contre le Premier ministre iranien Mossadegh, soutenu par la CIA, puis à la révolution islamique de 1979 et à la prise d'otages de l'ambassade américaine. Depuis, les deux pays n'ont plus de relations diplomatiques. Le programme nucléaire iranien, que Téhéran dit civil et que ses adversaires soupçonnent d'être militaire, est au cœur des crises depuis les années 2000.",
+          "dates_cles": [
+            {
+              "date": "1953",
+              "fait": "Coup d'État soutenu par la CIA et le Royaume-Uni contre Mossadegh, qui avait nationalisé le pétrole."
+            },
+            {
+              "date": "1979",
+              "fait": "Révolution islamique et prise d'otages à l'ambassade américaine de Téhéran : rupture durable."
+            },
+            {
+              "date": "2015",
+              "fait": "Accord sur le nucléaire iranien (JCPOA) : levée de sanctions contre un programme encadré."
+            },
+            {
+              "date": "2018",
+              "fait": "Donald Trump retire les États-Unis de l'accord et rétablit les sanctions."
+            },
+            {
+              "date": "Février 2026",
+              "fait": "Début de la guerre américano-israélienne contre l'Iran."
+            },
+            {
+              "date": "Juin 2026",
+              "fait": "Trêve négociée par le Qatar et le Pakistan, rompue en quelques semaines."
+            }
+          ],
+          "precedent": "En 1988, à la fin de la guerre Iran-Irak, l'ayatollah Khomeyni avait accepté un cessez-le-feu qu'il comparait à « boire une coupe de poison », après une « guerre des pétroliers » dans le Golfe. La pression économique avait fini par pousser Téhéran à la table. La différence aujourd'hui : l'Iran affronte directement les États-Unis, et Araghchi assure que la guerre l'a renforcé plutôt qu'affaibli."
+        },
+        "pourquoi_maintenant": "Le Qatar profite de son forum pour relancer une médiation au point mort. Les deux camps testent leurs lignes : Washington menace pour obtenir plus, Téhéran montre qu'il tient malgré l'inflation, qu'Araghchi présente comme « le prix de notre défense ».",
+        "gagnants": [
+          "Le Qatar, qui consolide son rôle de médiateur incontournable.",
+          "Le pouvoir iranien, qui affiche une image de résistance à l'intérieur."
+        ],
+        "perdants": [
+          "Les Iraniens, frappés par l'inflation et la hausse des prix.",
+          "Les pays du Golfe, exposés aux tirs et aux pertes commerciales.",
+          "Les importateurs d'énergie, dont l'Europe et l'Asie, qui paient l'incertitude."
+        ],
+        "liens": [
+          {
+            "sujet": "Le F-16 tombé à Ormuz (défense du jour)",
+            "explication": "L'incident peut relancer les combats au moment même où l'on parle de négociations."
+          },
+          {
+            "sujet": "Le Liban (sujet du jour)",
+            "explication": "Téhéran veut qu'un accord avec Washington inclue la fin de la guerre au Liban, où son allié Hezbollah est sous pression."
+          },
+          {
+            "sujet": "Les mines d'Ormuz (briefing du 5 décembre)",
+            "explication": "L'Iran affirmait la veille que des pétroliers avaient sauté sur des mines dans le détroit."
+          }
+        ],
+        "pour_moi": "En France, le prix de l'essence et du gaz dépend en partie de ce qui se passe à Ormuz. Mayotte importe tout son carburant : une flambée du pétrole se répercute sur les prix à la pompe et sur l'électricité, produite au fioul sur l'île.",
+        "a_retenir": "Les deux camps disent vouloir un accord, mais chacun attend que l'autre fasse le premier pas."
+      },
+      "sources": [
+        {
+          "nom": "Euronews",
+          "pays": "Union européenne",
+          "titre": "La guerre a rendu l'Iran « plus fort », affirme son ministre des Affaires étrangères dans un discours de défi au Forum de Doha",
+          "url": "https://www.euronews.com/2026/12/05/war-has-made-iran-stronger-foreign-minister-claims-in-defiant-speech-at-doha-forum"
+        },
+        {
+          "nom": "Stars and Stripes",
+          "pays": "États-Unis",
+          "titre": "Un pilote de F-16 de l'US Air Force secouru après s'être éjecté au-dessus du détroit d'Ormuz",
+          "url": "https://www.stripes.com/branches/air_force/2026-12-05/f-16-strait-of-hormuz-23667595.html"
+        },
+        {
+          "nom": "CBS News",
+          "pays": "États-Unis",
+          "titre": "La chute d'un F-16 américain près du détroit d'Ormuz examinée comme un possible tir ami",
+          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+        }
+      ],
+      "carte": {
+        "titre": "Le Qatar, médiateur face à l'Iran",
+        "bbox": [
+          42,
+          20,
+          66,
+          34
+        ],
+        "groupes": [
+          {
+            "nom": "Iran, en guerre avec les États-Unis depuis février",
+            "pays": [
+              "IR"
+            ]
+          },
+          {
+            "nom": "Qatar, hôte du forum et médiateur",
+            "pays": [
+              "QA"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Doha",
+            "lat": 25.29,
+            "lon": 51.53,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Téhéran",
+            "lat": 35.69,
+            "lon": 51.39
+          },
+          {
+            "nom": "Détroit d'Ormuz",
+            "lat": 26.57,
+            "lon": 56.25,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Doha est à moins de 300 km des côtes iraniennes : le Qatar partage avec l'Iran le plus grand gisement de gaz du monde et ne peut pas se fâcher avec lui. Tout son gaz sort par le détroit d'Ormuz."
+      }
+    },
+    {
+      "id": "pakistan-reko-diq",
+      "titre": "Pakistan : huit otages tués dans une mine géante",
+      "faits": "Des séparatistes baloutches ont attaqué la mine d'or et de cuivre de Reko Diq, exploitée par le canadien Barrick, et pris des otages. Après l'assaut de l'armée, huit otages sont morts, dont trois étrangers, ainsi qu'un soldat et les sept assaillants. La mine est à l'arrêt.",
+      "pourquoi": "Le Pakistan comptait sur ce gisement géant pour attirer les investisseurs étrangers.",
+      "non_confirme": "Islamabad accuse l'Inde d'armer les assaillants ; l'AP rapporte que des responsables provinciaux visent aussi l'Afghanistan. L'Inde dément. Euronews note que le gouvernement provincial avait d'abord désigné un autre groupe, l'Armée de libération du Baloutchistan (BLA). Le premier bilan de vendredi faisait état de cinq morts.",
+      "regards": [
+        {
+          "media": "AFP (France)",
+          "angle": "insiste sur la condamnation sud-africaine d'un « acte de terreur odieux et de sang-froid » et sur l'arrêt total de la mine."
+        },
+        {
+          "media": "Euronews (Union européenne)",
+          "angle": "souligne que l'État pakistanais détient la moitié du projet, ce qui en fait une cible politique."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Le Baloutchistan est la plus grande province du Pakistan (44 % du territoire) mais la plus pauvre, à la frontière de l'Iran et de l'Afghanistan. Son sous-sol est riche (gaz, cuivre, or) et il abrite le port de Gwadar, construit par la Chine. Des groupes séparatistes baloutches accusent Islamabad de piller ces ressources sans en faire profiter les habitants, et attaquent régulièrement soldats, ouvriers et étrangers. Reko Diq appartient pour moitié à Barrick et pour moitié à des entreprises publiques pakistanaises et au gouvernement provincial.",
+        "racines": {
+          "origines": "En 1947, à la partition de l'Inde britannique, le khanat de Kalat, principauté baloutche, se proclame indépendant avant d'être rattaché de force au Pakistan en 1948. Depuis, cinq insurrections se sont succédé. Le sentiment d'exclusion s'est nourri de l'exploitation du gaz de Sui, qui alimente tout le pays alors que beaucoup de Baloutches n'y ont pas accès.",
+          "dates_cles": [
+            {
+              "date": "1948",
+              "fait": "Rattachement du khanat de Kalat au Pakistan, contesté par les nationalistes baloutches."
+            },
+            {
+              "date": "2006",
+              "fait": "Mort du chef tribal Akbar Bugti lors d'une opération militaire : relance de l'insurrection."
+            },
+            {
+              "date": "2011",
+              "fait": "Le Pakistan refuse un permis minier à Reko Diq, début d'un long litige international."
+            },
+            {
+              "date": "2022",
+              "fait": "Accord qui relance Reko Diq avec Barrick et l'État pakistanais à parts égales."
+            },
+            {
+              "date": "Mars 2026",
+              "fait": "Barrick ralentit le projet en raison de l'insécurité liée à la guerre avec l'Iran voisin."
+            },
+            {
+              "date": "Décembre 2026",
+              "fait": "Attaque du BLF contre le camp de la mine : huit otages tués."
+            }
+          ],
+          "precedent": "En mars 2025, l'Armée de libération du Baloutchistan avait détourné le train Jaffar Express avec des centaines de passagers ; l'assaut de l'armée s'était soldé par des dizaines de morts. Comme alors, Islamabad accuse l'Inde. La différence : la cible est cette fois un investissement étranger vitrine, ce qui touche directement à l'économie du pays."
+        },
+        "pourquoi_maintenant": "La guerre dans l'Iran voisin a déstabilisé toute la frontière, et le Pakistan sort d'années de tensions avec l'Inde et l'Afghanistan. Les séparatistes visent les grands projets pour montrer que l'État ne contrôle pas la province.",
+        "gagnants": [
+          "Les groupes séparatistes, qui obtiennent un écho mondial.",
+          "Les autres producteurs de cuivre (Chili, Pérou, RD Congo) si le projet prend du retard."
+        ],
+        "perdants": [
+          "Les familles des victimes, pakistanaises et étrangères.",
+          "Barrick et l'État pakistanais, copropriétaires d'une mine à l'arrêt.",
+          "Les habitants du Baloutchistan, qui attendaient emplois et routes."
+        ],
+        "liens": [
+          {
+            "sujet": "La guerre avec l'Iran (sujet du jour)",
+            "explication": "Reko Diq est à quelques dizaines de kilomètres de la frontière iranienne ; Barrick avait déjà ralenti le chantier à cause de la guerre."
+          },
+          {
+            "sujet": "Le cuivre et la transition énergétique",
+            "explication": "Le cuivre est indispensable aux câbles, aux voitures électriques et aux réseaux : chaque grand gisement compte."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct en France ni à Mayotte. À plus long terme, un retard de Reko Diq pèse sur l'offre mondiale de cuivre, dont le prix se répercute sur les équipements électriques importés.",
+        "a_retenir": "Au Baloutchistan, chaque richesse du sous-sol est aussi un enjeu de guerre entre l'État et les séparatistes."
+      },
+      "sources": [
+        {
+          "nom": "Euronews",
+          "pays": "Union européenne",
+          "titre": "L'attaque d'un projet minier exploité par un groupe canadien au Pakistan fait cinq morts",
+          "url": "https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five"
+        },
+        {
+          "nom": "AP (via The Korea Times)",
+          "pays": "États-Unis",
+          "titre": "Le Pakistan annonce que tous les assaillants sont morts après l'attaque d'un camp minier où huit otages ont été tués",
+          "url": "https://www.koreatimes.co.kr/world/20261206/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack-that-killed-8-hostages"
+        },
+        {
+          "nom": "AFP (via Malay Mail)",
+          "pays": "France",
+          "titre": "Des séparatistes tuent huit personnes dans une mine d'or et de cuivre au Pakistan, dont trois étrangers",
+          "url": "https://www.malaymail.com/news/world/2026/12/06/separatist-militants-kill-eight-at-pakistans-gold-and-copper-mine-three-of-them-foreigners/246140"
+        }
+      ],
+      "carte": {
+        "titre": "Reko Diq, au carrefour du Pakistan, de l'Iran et de l'Afghanistan",
+        "bbox": [
+          54,
+          23,
+          76,
+          36
+        ],
+        "groupes": [
+          {
+            "nom": "Pakistan, où se trouve la mine",
+            "pays": [
+              "PK"
+            ]
+          },
+          {
+            "nom": "Inde et Afghanistan, accusés par Islamabad (ils démentent)",
+            "pays": [
+              "IN",
+              "AF"
+            ]
+          },
+          {
+            "nom": "Iran, voisin en guerre",
+            "pays": [
+              "IR"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Reko Diq",
+            "lat": 29.13,
+            "lon": 62.06,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Quetta",
+            "lat": 30.18,
+            "lon": 66.98
+          },
+          {
+            "nom": "Islamabad",
+            "lat": 33.69,
+            "lon": 73.05
+          }
+        ],
+        "legende": "La mine est dans le désert du Chagai, tout près des frontières iranienne et afghane, à plus de 1 000 km de la capitale : une zone difficile à sécuriser. Emplacement de la mine approximatif."
+      }
+    },
+    {
+      "id": "ukraine-barrage-kaniv",
+      "titre": "Ukraine : un barrage du Dniepr touché, l'UE évoque des crimes de guerre",
+      "faits": "Dans la nuit de vendredi à samedi, des missiles balistiques russes ont frappé Kiev et Kaniv, faisant au moins quatre morts ; drones et missiles de croisière ont presque tous été abattus. Le barrage de Kaniv, sur le Dniepr, est endommagé. L'UE évoque de possibles crimes de guerre.",
+      "pourquoi": "Viser barrages et réseau électrique en hiver, c'est frapper le quotidien de millions d'Ukrainiens.",
+      "non_confirme": "Le bilan diverge : Zelensky parle d'au moins quatre morts, Euronews titre sur huit morts et Al Jazeera sur douze dans l'ensemble du pays, sans détailler. La Russie affirme avoir visé des infrastructures énergétiques et dit avoir abattu 92 drones ukrainiens.",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "insiste sur le barrage de Kaniv et sur le manque d'intercepteurs ukrainiens contre les missiles balistiques."
+        },
+        {
+          "media": "Euronews (Union européenne)",
+          "angle": "met en avant la position de l'UE : plus de 200 000 crimes présumés font déjà l'objet d'enquêtes en Ukraine."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Le Dniepr traverse l'Ukraine du nord au sud et la coupe en deux. Une série de barrages hydroélectriques construits à l'époque soviétique le jalonne, dont celui de Kaniv, au sud de Kiev, qui produit de l'électricité et sert de pont. Les missiles de croisière volent bas et lentement, ils sont plus faciles à abattre ; les missiles balistiques montent très haut et retombent très vite, seuls des systèmes rares comme le Patriot américain peuvent les intercepter.",
+        "racines": {
+          "origines": "La Russie conteste l'indépendance réelle de l'Ukraine depuis la fin de l'URSS en 1991. Après la révolution pro-européenne de Maïdan en 2014, elle annexe la Crimée et soutient des séparatistes dans le Donbass. En février 2022, elle lance une invasion à grande échelle. Depuis l'hiver 2022, Moscou frappe chaque hiver le réseau énergétique ukrainien pour briser le moral de la population.",
+          "dates_cles": [
+            {
+              "date": "1991",
+              "fait": "Indépendance de l'Ukraine à la chute de l'URSS."
+            },
+            {
+              "date": "2014",
+              "fait": "Annexion de la Crimée par la Russie et début de la guerre dans le Donbass."
+            },
+            {
+              "date": "Février 2022",
+              "fait": "Invasion russe à grande échelle."
+            },
+            {
+              "date": "Juin 2023",
+              "fait": "Destruction du barrage de Kakhovka, sur le Dniepr, qui inonde des dizaines de villages."
+            },
+            {
+              "date": "Décembre 2026",
+              "fait": "Le barrage de Kaniv endommagé par une frappe russe."
+            }
+          ],
+          "precedent": "En juin 2023, la destruction du barrage de Kakhovka, plus en aval, avait provoqué des inondations massives et privé d'eau une partie du sud. Kiev et l'ONU avaient pointé la Russie. Cette fois, les dégâts à Kaniv semblent limités, mais la frappe rappelle que ces ouvrages sont vulnérables."
+        },
+        "pourquoi_maintenant": "Avec l'hiver, la Russie intensifie ses frappes sur l'énergie et les ponts. Le chef du MI6 note qu'elle n'a pris que 0,3 % de l'Ukraine cette année : faute d'avancer au sol, elle frappe à distance.",
+        "gagnants": [
+          "La Russie, si la population ukrainienne se lasse de la guerre.",
+          "Les fabricants de défense antiaérienne, très demandés."
+        ],
+        "perdants": [
+          "Les civils ukrainiens, privés de courant et de chauffage.",
+          "Les économies européennes, qui financent la reconstruction et la défense de l'Ukraine."
+        ],
+        "liens": [
+          {
+            "sujet": "Le MI6 et la « non-paix » (défense du jour)",
+            "explication": "Le chef du renseignement britannique décrit la même stratégie russe de pression sur l'Europe."
+          },
+          {
+            "sujet": "L'ambassade d'Allemagne touchée (briefing du 4 décembre)",
+            "explication": "Les frappes sur Kiev durent depuis près d'une semaine."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. En France, la guerre pèse sur le budget de défense et sur l'aide à l'Ukraine votée au niveau européen.",
+        "a_retenir": "Faute de percer sur le front, la Russie mise sur l'hiver et les frappes à distance."
+      },
+      "sources": [
+        {
+          "nom": "Euronews",
+          "pays": "Union européenne",
+          "titre": "L'UE estime que les récentes attaques russes pourraient constituer des crimes de guerre, des frappes font huit morts en Ukraine",
+          "url": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Au moins douze morts dans des attaques russes à travers l'Ukraine",
+          "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+        },
+        {
+          "nom": "Ukrayinska Pravda (via Yahoo)",
+          "pays": "Ukraine",
+          "titre": "La Russie attaque l'Ukraine avec des drones et des missiles, les 25 missiles de croisière abattus",
+          "url": "https://www.yahoo.com/news/world/articles/russia-attacks-ukraine-drones-missiles-081800454.html"
+        }
+      ],
+      "carte": {
+        "titre": "Kiev et Kaniv, sur le Dniepr",
+        "bbox": [
+          22,
+          44,
+          42,
+          53
+        ],
+        "groupes": [
+          {
+            "nom": "Ukraine, frappée",
+            "pays": [
+              "UA"
+            ]
+          },
+          {
+            "nom": "Russie et Biélorussie",
+            "pays": [
+              "RU",
+              "BY"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Kiev",
+            "lat": 50.45,
+            "lon": 30.52,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Kaniv (barrage)",
+            "lat": 49.75,
+            "lon": 31.46,
+            "cote": "droite"
+          },
+          {
+            "nom": "Zaporijjia",
+            "lat": 47.84,
+            "lon": 35.14
+          }
+        ],
+        "legende": "Kaniv est à environ 100 km au sud-est de Kiev, sur le Dniepr, le fleuve qui coupe l'Ukraine en deux : ses barrages servent aussi de ponts entre les deux rives."
+      }
+    },
+    {
+      "id": "liban-hezbollah-rue",
+      "titre": "Liban : le Hezbollah promet de manifester « indéfiniment » contre le gouvernement",
+      "faits": "Pour le cinquième jour, des partisans du Hezbollah ont bloqué des routes de Beyrouth. Leur chef, Naïm Qassem, annonce une campagne illimitée pour « défendre l'existence » du mouvement, sans affronter l'armée. Il exige l'abandon du procès d'une affaire d'explosifs devant le Conseil de justice.",
+      "pourquoi": "Pour la première fois, l'État libanais tente de juger et de désarmer le Hezbollah.",
+      "non_confirme": "Arab News rapporte que des hommes armés et masqués ont tiré en l'air près des forces de sécurité, et qu'une délégation iranienne venue apaiser la situation est repartie sans voir le président du Parlement, Nabih Berri. Al Jazeera évoque une attaque à la grenade qui aurait blessé trois soldats. Ces éléments ne sont pas repris ailleurs.",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "parle d'une « nouvelle phase » et rappelle que le Conseil de justice rend des jugements sans appel."
+        },
+        {
+          "media": "Arab News (Arabie saoudite)",
+          "angle": "donne la parole aux adversaires du Hezbollah, qui l'invitent à quitter le gouvernement s'il refuse ses décisions."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Le Hezbollah (« parti de Dieu ») est à la fois un parti politique chiite, représenté au Parlement et au gouvernement, et une milice armée financée par l'Iran, plus puissante que l'armée libanaise jusqu'à la guerre de 2024. Le Conseil de justice est une juridiction d'exception réservée aux atteintes à la sûreté de l'État, dont les décisions ne peuvent pas faire l'objet d'appel. Le Premier ministre Nawaf Salam défend le droit de manifester mais refuse les blocages.",
+        "racines": {
+          "origines": "Le Liban partage le pouvoir entre communautés religieuses (président chrétien maronite, Premier ministre sunnite, président du Parlement chiite) depuis le Pacte national de 1943. Le Hezbollah naît en 1982, pendant la guerre civile et l'invasion israélienne, avec l'appui de l'Iran. À la fin de la guerre civile, en 1989, toutes les milices sont désarmées sauf lui, au nom de la « résistance » contre l'occupation israélienne du Sud.",
+          "dates_cles": [
+            {
+              "date": "1943",
+              "fait": "Pacte national : partage du pouvoir entre communautés."
+            },
+            {
+              "date": "1982",
+              "fait": "Naissance du Hezbollah pendant l'invasion israélienne du Liban."
+            },
+            {
+              "date": "1989",
+              "fait": "Accords de Taëf : fin de la guerre civile, désarmement des milices sauf le Hezbollah."
+            },
+            {
+              "date": "2008",
+              "fait": "Le Hezbollah prend le contrôle de Beyrouth-Ouest après une décision gouvernementale contre son réseau de télécommunications."
+            },
+            {
+              "date": "2024",
+              "fait": "Guerre avec Israël : le Hezbollah sort très affaibli, son chef Hassan Nasrallah est tué."
+            },
+            {
+              "date": "Décembre 2026",
+              "fait": "Le gouvernement place toutes les armes sous contrôle de l'État et renvoie l'affaire des explosifs au Conseil de justice."
+            }
+          ],
+          "precedent": "En mai 2008, une décision du gouvernement contre le réseau de télécommunications du Hezbollah avait provoqué des combats de rue et la prise de Beyrouth-Ouest par ses miliciens ; le gouvernement avait reculé. Aujourd'hui, le Hezbollah, affaibli par la guerre de 2024, dit refuser l'affrontement avec l'armée et choisit la rue."
+        },
+        "pourquoi_maintenant": "Affaibli militairement et sous pression d'Israël et des États-Unis, le Hezbollah voit dans ce procès un précédent qui menacerait son arsenal. Le gouvernement, lui, profite de cet affaiblissement pour imposer le monopole des armes.",
+        "gagnants": [
+          "L'État libanais, s'il obtient le monopole des armes sans violence.",
+          "Israël et les États-Unis, qui réclament ce désarmement."
+        ],
+        "perdants": [
+          "Les Beyrouthins, bloqués sur les routes et privés d'accès à l'aéroport.",
+          "L'Iran, dont le principal allié régional perd du terrain."
+        ],
+        "liens": [
+          {
+            "sujet": "L'Iran à Doha (sujet du jour)",
+            "explication": "Araghchi veut que la fin de la guerre au Liban figure dans tout accord avec Washington."
+          },
+          {
+            "sujet": "Le Hezbollah devant la justice (briefing du 4 décembre)",
+            "explication": "Ce qui a changé : le mouvement passe d'une colère de rue à une campagne annoncée comme illimitée."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. La France, ancienne puissance mandataire, soutient l'armée libanaise et compte environ 700 casques bleus au Sud-Liban (FINUL) : une crise intérieure les concerne directement.",
+        "a_retenir": "Le Liban tente ce qu'il n'a jamais osé depuis 1989 : faire passer le Hezbollah sous l'autorité de l'État."
+      },
+      "sources": [
+        {
+          "nom": "Euronews",
+          "pays": "Union européenne",
+          "titre": "Le Hezbollah promet de poursuivre ses manifestations « indéfiniment » face au gouvernement libanais",
+          "url": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Le chef du Hezbollah promet une campagne politique pour défendre « l'existence » du mouvement",
+          "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups"
+        },
+        {
+          "nom": "Arab News",
+          "pays": "Arabie saoudite",
+          "titre": "Le Hezbollah promet des manifestations sans fin, Beyrouth entre dans son cinquième jour de troubles",
+          "url": "https://www.arabnews.pk/middle-east/hezbollah-vows-open-ended-protests-as-beirut-unrest-enters-5th-day-3009080"
+        }
+      ],
+      "carte": {
+        "titre": "Le Liban, coincé entre Israël et la Syrie",
+        "bbox": [
+          33,
+          31.8,
+          38,
+          34.8
+        ],
+        "groupes": [
+          {
+            "nom": "Liban",
+            "pays": [
+              "LB"
+            ]
+          },
+          {
+            "nom": "Israël, qui occupe encore des zones du Sud-Liban",
+            "pays": [
+              "IL"
+            ]
+          },
+          {
+            "nom": "Syrie",
+            "pays": [
+              "SY"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Beyrouth",
+            "lat": 33.89,
+            "lon": 35.5,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Sud-Liban",
+            "lat": 33.25,
+            "lon": 35.45,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Le Liban (10 450 km²) est à peine plus grand que la Corse : Beyrouth n'est qu'à une centaine de kilomètres de la frontière israélienne. Le point « Sud-Liban » situe la zone de façon approximative."
+      }
+    },
+    {
+      "id": "gambie-presidentielle",
+      "titre": "Gambie : Barrow brigue un troisième mandat",
+      "faits": "Plus de 1,1 million de Gambiens ont voté samedi, dans le calme, en glissant une bille dans le bidon de leur candidat. Le sortant Adama Barrow affronte six adversaires, dont Ousainou Darboe. Le scrutin se joue en un seul tour.",
+      "pourquoi": "Élu en 2016 en promettant de limiter les mandats, Barrow brigue un troisième mandat.",
+      "non_confirme": "Aucun résultat officiel n'était publié au moment d'écrire. Barrow était donné légèrement favori par les sondages. Al Jazeera présente Isatou Touray comme la première femme candidate à la présidence ; France 24 ne la cite pas parmi les principaux candidats.",
+      "regards": [
+        {
+          "media": "France 24 (France)",
+          "angle": "insiste sur la vie chère, les coupures d'électricité et le chômage de plus de 40 % des moins de 35 ans."
+        },
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "met en avant le vote à la bille hérité de 1960 et une croissance d'environ 5,4 % par an selon le FMI."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "La Gambie est le plus petit pays d'Afrique continentale : une bande de terre de 30 à 50 km de large le long du fleuve Gambie, enclavée dans le Sénégal sauf sur sa façade atlantique. Environ 3 millions d'habitants y vivent. Le vote se fait avec des billes depuis 1960, quand peu d'électeurs savaient lire : chaque bille fait sonner une clochette, ce qui empêche de voter deux fois discrètement.",
+        "racines": {
+          "origines": "Les frontières de la Gambie ont été tracées au XIXe siècle par les Britanniques et les Français : Londres gardait les rives du fleuve, Paris le reste, qui deviendra le Sénégal. Indépendant en 1965, le pays a connu Dawda Jawara, puis Yahya Jammeh, arrivé par un coup d'État en 1994 et dont le régime a été marqué par les disparitions forcées et la torture. En 2016, Adama Barrow, candidat d'une coalition, crée la surprise en le battant.",
+          "dates_cles": [
+            {
+              "date": "1889",
+              "fait": "Accord franco-britannique qui fixe les frontières de la Gambie le long du fleuve."
+            },
+            {
+              "date": "1965",
+              "fait": "Indépendance de la Gambie, colonie britannique."
+            },
+            {
+              "date": "1994",
+              "fait": "Coup d'État de Yahya Jammeh, qui règne 22 ans."
+            },
+            {
+              "date": "2016",
+              "fait": "Victoire surprise d'Adama Barrow ; Jammeh part en exil début 2017 sous la pression de la Cédéao."
+            },
+            {
+              "date": "2020",
+              "fait": "Rejet par le Parlement d'un projet de Constitution qui limitait les mandats présidentiels."
+            },
+            {
+              "date": "Décembre 2026",
+              "fait": "Barrow brigue un troisième mandat."
+            }
+          ],
+          "precedent": "Au Sénégal voisin, en 2012, Abdoulaye Wade avait brigué un troisième mandat contesté et avait été battu dans les urnes par Macky Sall. En Gambie, la Constitution de l'ère Jammeh ne fixe aucune limite : la candidature de Barrow est légale, mais contraire à sa promesse de 2016."
+        },
+        "pourquoi_maintenant": "Le mandat de cinq ans de Barrow arrive à son terme. Des manifestations contre les coupures de courant, en septembre à Banjul, ont réclamé sa démission, et l'opposition reste divisée, ce qui l'avantage dans un scrutin à un tour.",
+        "gagnants": [
+          "Adama Barrow, favorisé par sa position de sortant et une opposition éclatée.",
+          "La démocratie gambienne, si le scrutin reste apaisé et les résultats acceptés."
+        ],
+        "perdants": [
+          "Les partisans d'une limite des mandats, dont la réforme est au point mort.",
+          "Les jeunes sans emploi, nombreux à tenter la route de l'Europe par la mer."
+        ],
+        "liens": [
+          {
+            "sujet": "Éthiopie (briefing du 5 décembre)",
+            "explication": "Comme Abiy Ahmed, Barrow illustre la tentation africaine de prolonger son pouvoir en jouant avec les règles."
+          },
+          {
+            "sujet": "Migrations vers l'Europe",
+            "explication": "Beaucoup de jeunes Gambiens tentent la traversée vers l'Europe, souvent par les Canaries."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. Le débat sur la limitation des mandats concerne aussi les Comores voisines, où la réforme constitutionnelle de 2018 a permis au président Azali Assoumani de se maintenir.",
+        "a_retenir": "En Gambie, on vote avec des billes, mais l'enjeu est très moderne : faut-il limiter le nombre de mandats d'un président ?"
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Fermeture des bureaux de vote en Gambie, où Adama Barrow brigue un troisième mandat",
+          "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "La Gambie élit son président, le sortant Barrow en tête des sondages",
+          "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls"
+        },
+        {
+          "nom": "France 24 (avec AFP)",
+          "pays": "France",
+          "titre": "Présidentielle en Gambie : 1,1 million d'électeurs appelés aux urnes, Barrow brigue un 3e mandat",
+          "url": "https://fr.news.yahoo.com/pr%C3%A9sidentielle-gambie-1-1-million-071435395.html"
+        }
+      ],
+      "carte": {
+        "titre": "La Gambie, enclavée dans le Sénégal",
+        "bbox": [
+          -18,
+          11.8,
+          -11.5,
+          15
+        ],
+        "groupes": [
+          {
+            "nom": "Gambie, le plus petit pays d'Afrique continentale",
+            "pays": [
+              "GM"
+            ]
+          },
+          {
+            "nom": "Sénégal, qui l'entoure presque entièrement",
+            "pays": [
+              "SN"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Banjul",
+            "lat": 13.45,
+            "lon": -16.58,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "La Gambie est une fine bande de terre le long du fleuve, tracée par les colonisateurs britanniques au milieu du territoire français devenu le Sénégal."
+      }
+    }
+  ],
+  "economie": [
+    {
+      "id": "usa-emploi-novembre",
+      "titre": "États-Unis : l'économie a perdu 6 000 emplois en novembre",
+      "faits": "Les États-Unis ont perdu 6 000 emplois en novembre, alors que 80 000 créations étaient attendues. Le chômage recule pourtant à 4 %. Septembre et octobre ont été révisés en baisse.",
+      "pourquoi": "La banque centrale américaine, qui se réunit bientôt, doit choisir entre inflation et emploi.",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "note que les marchés misent malgré tout à plus de 90 % sur une hausse des taux de la Fed."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Le rapport mensuel sur l'emploi est l'indicateur économique le plus suivi au monde. Il compte les emplois salariés créés ou détruits hors agriculture. Un chômage qui baisse alors que les emplois reculent peut signifier que des gens quittent le marché du travail ou ne cherchent plus.",
+        "pourquoi_maintenant": "La santé et l'industrie embauchent encore, mais le transport, le commerce et la finance suppriment des postes. La durée moyenne du chômage dépasse 27 semaines, contre 23 il y a un an.",
+        "gagnants": [
+          "Les emprunteurs, si la Fed renonce finalement à monter ses taux.",
+          "L'industrie manufacturière, qui crée encore des emplois."
+        ],
+        "perdants": [
+          "Les salariés du transport et du commerce.",
+          "Les demandeurs d'emploi, qui cherchent plus longtemps."
+        ],
+        "liens": [
+          {
+            "sujet": "La guerre avec l'Iran",
+            "explication": "L'énergie chère pèse sur les entreprises et pousse les prix à la hausse, ce qui pousse la Fed à monter ses taux malgré le ralentissement."
+          }
+        ],
+        "pour_moi": "Effet indirect : quand l'économie américaine ralentit, le dollar et la croissance mondiale fléchissent, ce qui peut peser sur les exportations françaises.",
+        "a_retenir": "Moins d'emplois mais moins de chômeurs : un signal ambigu qui met la banque centrale américaine dans l'embarras."
+      },
+      "sources": [
+        {
+          "nom": "Bureau of Labor Statistics",
+          "pays": "États-Unis",
+          "titre": "Situation de l'emploi, novembre 2026",
+          "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Le marché du travail américain se contracte : l'économie perd 6 000 emplois",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs"
+        }
+      ]
+    },
+    {
+      "id": "qatar-gnl-ormuz",
+      "titre": "Qatar : la crise d'Ormuz coûte « des milliards »",
+      "faits": "Le ministre qatarien de l'Énergie chiffre à « des milliards et des milliards » de dollars les pertes liées à la crise d'Ormuz. Des équipements indispensables à l'extension de ses gisements de gaz ne peuvent pas entrer au Qatar.",
+      "pourquoi": "Le Qatar est l'un des premiers exportateurs mondiaux de gaz liquéfié : ses retards pèsent sur les prix.",
+      "non_confirme": "Le montant exact des pertes n'est pas publié ; seul le ministre s'exprime sur le sujet. En octobre, Al Jazeera rapportait déjà ses avertissements sur des chocs énergétiques « pas encore à leur pic ».",
+      "comprendre": {
+        "cest_quoi": "Le GNL est du gaz refroidi à -162 °C pour devenir liquide et voyager par bateau. Le Qatar le produit à partir du North Field, plus grand gisement de gaz du monde, qu'il partage avec l'Iran. Tout son gaz part par méthaniers via le détroit d'Ormuz, sans autre route possible.",
+        "pourquoi_maintenant": "Les perturbations à Ormuz bloquent l'arrivée d'équipements fabriqués sur mesure, qui demandent parfois des années de production. Le Qatar doit aussi réparer des installations endommagées pendant la guerre.",
+        "gagnants": [
+          "Les autres exportateurs de GNL (États-Unis, Australie), qui prennent des parts de marché."
+        ],
+        "perdants": [
+          "Le Qatar, privé de revenus.",
+          "L'Europe et l'Asie, qui comptaient sur ce gaz pour remplacer le gaz russe ou le charbon."
+        ],
+        "liens": [
+          {
+            "sujet": "L'Iran à Doha (sujet du jour)",
+            "explication": "Le Qatar a besoin d'un accord entre Washington et Téhéran pour retrouver ses exportations."
+          }
+        ],
+        "pour_moi": "En France, le prix du gaz et de l'électricité dépend en partie du GNL importé. Mayotte n'utilise pas de gaz naturel, mais dépend du fioul et du gaz en bouteille importés, sensibles aux mêmes tensions.",
+        "a_retenir": "Le Qatar est riche en gaz, mais tout passe par un seul détroit : sa prospérité dépend de la paix à Ormuz."
+      },
+      "sources": [
+        {
+          "nom": "Euronews",
+          "pays": "Union européenne",
+          "titre": "Le ministre qatarien de l'Énergie voudrait effacer 2026 de sa mémoire après des « milliards et des milliards » perdus",
+          "url": "https://www.euronews.com/2026/12/05/qatar-energy-minister-wishes-he-could-erase-2026-from-his-memory-as-billions-and-billions-"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Le Qatar prévient que les chocs énergétiques de la guerre avec l'Iran n'ont pas atteint leur pic",
+          "url": "https://www.aljazeera.com/news/2026/10/19/qatar-warns-global-energy-shockwaves-from-iran-war-have-yet-to-peak"
+        }
+      ],
+      "carte": {
+        "titre": "Le gaz qatarien, prisonnier d'Ormuz",
+        "bbox": [
+          46,
+          22,
+          62,
+          30
+        ],
+        "groupes": [
+          {
+            "nom": "Qatar, grand exportateur de GNL",
+            "pays": [
+              "QA"
+            ]
+          },
+          {
+            "nom": "Iran, qui partage le gisement et contrôle une rive du détroit",
+            "pays": [
+              "IR"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Ras Laffan (usines de GNL)",
+            "lat": 25.91,
+            "lon": 51.55,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Détroit d'Ormuz",
+            "lat": 26.57,
+            "lon": 56.25,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Les méthaniers qui partent de Ras Laffan doivent tous passer par le détroit d'Ormuz pour rejoindre l'océan Indien : il n'existe aucun gazoduc de contournement."
+      }
+    }
+  ],
+  "defense": [
+    {
+      "id": "f16-ormuz",
+      "titre": "Ormuz : un F-16 américain abattu, mystère sur le tireur",
+      "faits": "Vendredi, un F-16 américain est tombé au-dessus du détroit d'Ormuz. Le pilote, éjecté près d'Oman, a été repêché par un bateau-drone. L'armée américaine enquête sur la cause.",
+      "pourquoi": "Si Washington conclut à un tir iranien, la guerre peut repartir.",
+      "non_confirme": "Trois versions circulent. Des responsables américains cités par CBS évoquent un possible tir ami ; l'Iran affirme que l'avion a été abattu par un autre F-16 américain. Selon le Washington Post, cité par d'autres médias, le Pentagone pencherait au contraire pour un missile iranien. Rien n'est confirmé officiellement.",
+      "regards": [
+        {
+          "media": "Stars and Stripes (États-Unis)",
+          "angle": "souligne que c'est le deuxième sauvetage par bateau-drone de la guerre et qu'au moins 81 aéronefs américains ont été perdus ou endommagés."
+        },
+        {
+          "media": "CBS News (États-Unis)",
+          "angle": "relève l'ironie d'Araghchi, qui voit peut-être « la main de Dieu » dans la chute de l'avion."
+        }
+      ],
+      "sources": [
+        {
+          "nom": "Euronews",
+          "pays": "Union européenne",
+          "titre": "Un bateau-drone secourt le pilote d'un F-16 tombé près de l'Iran",
+          "url": "https://www.euronews.com/2026/12/05/drone-boat-rescues-pilot-after-f-16-goes-down-near-iran"
+        },
+        {
+          "nom": "CBS News",
+          "pays": "États-Unis",
+          "titre": "La chute d'un F-16 américain près du détroit d'Ormuz examinée comme un possible tir ami",
+          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+        },
+        {
+          "nom": "Stars and Stripes",
+          "pays": "États-Unis",
+          "titre": "Un pilote de F-16 de l'US Air Force secouru après s'être éjecté au-dessus du détroit d'Ormuz",
+          "url": "https://www.stripes.com/branches/air_force/2026-12-05/f-16-strait-of-hormuz-23667595.html"
+        }
+      ],
+      "carte": {
+        "titre": "Le détroit d'Ormuz, entre Iran et Oman",
+        "bbox": [
+          53,
+          24,
+          59,
+          28
+        ],
+        "groupes": [
+          {
+            "nom": "Iran",
+            "pays": [
+              "IR"
+            ]
+          },
+          {
+            "nom": "Oman, près des côtes duquel le pilote a été repêché",
+            "pays": [
+              "OM"
+            ]
+          },
+          {
+            "nom": "Émirats arabes unis",
+            "pays": [
+              "AE"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Zone de la chute (approximative)",
+            "lat": 26.45,
+            "lon": 56.4,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Le détroit ne fait qu'une cinquantaine de kilomètres de large à son point le plus étroit, entre la côte iranienne et la péninsule omanaise de Musandam. L'emplacement exact de la chute n'a pas été publié : le point est approximatif."
+      }
+    },
+    {
+      "id": "mi6-non-paix",
+      "titre": "Le chef du MI6 décrit une ère de « non-paix »",
+      "faits": "Dans un rare discours public à Doha, Blaise Metreweli, cheffe du MI6, le renseignement extérieur britannique, décrit 2027 comme une année de « non-paix ». Elle juge les risques de l'IA « potentiellement catastrophiques ».",
+      "pourquoi": "Londres veut des règles mondiales sur l'IA et met en garde Moscou.",
+      "regards": [
+        {
+          "media": "Euronews (Union européenne)",
+          "angle": "retient les chiffres sur la Russie : 1,6 million de pertes pour 0,3 % de l'Ukraine conquise cette année."
+        },
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "se concentre sur l'IA et le projet britannique d'accord mondial pendant sa présidence du G20 en 2027."
+        }
+      ],
+      "sources": [
+        {
+          "nom": "Euronews",
+          "pays": "Union européenne",
+          "titre": "Le chef du renseignement britannique décrit une nouvelle ère de « non-paix » lors d'un rare discours à Doha",
+          "url": "https://www.euronews.com/2026/12/05/uk-spy-chief-describes-a-new-era-of-unpeace-in-rare-speech-at-doha-forum"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "La cheffe du renseignement britannique exhorte les dirigeants à « agir maintenant » face aux risques de l'IA",
+          "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai"
+        }
+      ]
+    }
+  ],
+  "signaux_faibles": [
+    {
+      "id": "nigeria-plateau",
+      "titre": "Nigeria : au moins 30 morts dans des attaques de villages du Plateau",
+      "faits": "Des hommes armés ont attaqué des villages de Barkin Ladi, dans l'État du Plateau, au centre du Nigeria. Une association locale compte au moins 30 morts et plus de 1 000 maisons détruites.",
+      "pourquoi": "Ces violences entre éleveurs et agriculteurs pèseront sur la présidentielle de janvier.",
+      "non_confirme": "Seul Al Jazeera rapporte ce bilan, fourni par une association locale ; les autorités confirment les attaques sans donner de chiffre et parlent de « bandits ». L'association des éleveurs peuls affirme que des civils peuls figurent aussi parmi les morts.",
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Des hommes armés tuent au moins 30 personnes dans des attaques de villages au centre du Nigeria",
+          "url": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria"
+        }
+      ],
+      "carte": {
+        "titre": "L'État du Plateau, au cœur du Nigeria",
+        "bbox": [
+          2,
+          4,
+          15,
+          14
+        ],
+        "groupes": [
+          {
+            "nom": "Nigeria",
+            "pays": [
+              "NG"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Barkin Ladi",
+            "lat": 9.53,
+            "lon": 8.9,
+            "cote": "droite"
+          },
+          {
+            "nom": "Abuja",
+            "lat": 9.06,
+            "lon": 7.49,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Le Plateau est dans la « ceinture centrale », frontière entre un nord majoritairement musulman et éleveur et un sud majoritairement chrétien et agricole."
+      }
+    },
+    {
+      "id": "europe-lanceurs-spacex",
+      "titre": "Espace : l'Europe risque d'avoir des satellites sans fusée pour les lancer",
+      "faits": "Selon un industriel polonais, SpaceX lance environ 95 % des satellites européens, et l'Europe n'a réussi que huit lancements en 2025. Il craint un retard d'IRIS², la future constellation européenne sécurisée.",
+      "pourquoi": "Sans fusées, l'Europe dépend d'une entreprise américaine pour ses satellites.",
+      "non_confirme": "Le chiffre de 95 % vient du seul patron de Creotech, partie prenante du secteur. Selon lui, SpaceX aurait indiqué ne plus vouloir lancer de constellations européennes : l'entreprise ne s'est pas exprimée.",
+      "sources": [
+        {
+          "nom": "Euronews",
+          "pays": "Union européenne",
+          "titre": "« SpaceX est un gardien » : l'Europe risque de se retrouver avec des satellites qu'elle ne peut pas lancer, avertit un industriel",
+          "url": "https://www.euronews.com/2026/12/05/spacex-is-a-gatekeeper-europe-risks-being-left-with-satellites-it-cannot-launch-warns-indu"
+        }
+      ]
+    }
+  ],
+  "a_surveiller": [
+    {
+      "quand": "Dim. 6 déc.",
+      "evenement": "Date limite pour Gadi Eisenkot pour former un gouvernement en Israël",
+      "enjeu": "Sans accord, Herzog peut prolonger le délai ou se tourner vers Nétanyahou."
+    },
+    {
+      "quand": "Semaine du 7 déc.",
+      "evenement": "Réunion de la Réserve fédérale américaine",
+      "enjeu": "Les marchés attendent une hausse des taux malgré les pertes d'emplois."
+    }
+  ]
+}

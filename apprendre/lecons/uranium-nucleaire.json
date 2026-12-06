@@ -1,0 +1,116 @@
+{
+  "id": "uranium-nucleaire",
+  "titre": "L'uranium et le nucléaire civil",
+  "temps_lecture": 5,
+  "accroche": "Près de sept ampoules sur dix en France s'allument grâce à un métal que le pays ne produit plus depuis 2001. D'où vient l'uranium, pourquoi la Russie tient une étape clé de sa fabrication, et pourquoi le Niger a mis la main sur une mine française ?",
+  "sections": [
+    {
+      "titre": "⚛️ Un caillou qui chauffe l'eau",
+      "texte": "L'uranium est un métal lourd, légèrement radioactif, présent un peu partout dans la croûte terrestre mais rarement en concentrations suffisantes pour être exploité. Dans une centrale nucléaire, on casse ses atomes (c'est la fission) : cela dégage une énorme chaleur, qui transforme de l'eau en vapeur, laquelle fait tourner une turbine et produit de l'électricité. Une centrale nucléaire est donc, au fond, une grosse bouilloire.\n\nSon grand atout : quelques grammes d'uranium produisent autant d'énergie que des tonnes de charbon, sans émettre de CO₂ pendant la production. Ses défauts : des déchets radioactifs qui restent dangereux pendant des milliers d'années, un risque d'accident grave (Tchernobyl en 1986, Fukushima en 2011) et des centrales très chères et longues à construire.\n\nEn 2025, selon la World Nuclear Association, environ 440 réacteurs dans le monde fournissaient près de 9 % de l'électricité mondiale. Environ 118 sont en construction, dont 38 en Chine, qui est en train de devenir la première puissance nucléaire civile."
+    },
+    {
+      "titre": "🗺️ Où trouve-t-on l'uranium ?",
+      "texte": "La production est très concentrée. En 2024, selon la World Nuclear Association, le monde a extrait environ 60 000 tonnes d'uranium. Le Kazakhstan, ancienne république soviétique d'Asie centrale, en a produit à lui seul 39 %, devant le Canada (24 %) et la Namibie (12 %). Suivent l'Australie, l'Ouzbékistan, la Russie, la Chine et le Niger.\n\nC'est un point clé déjà vu avec le pétrole et le gaz : avoir la ressource ne suffit pas. L'Australie possède les plus grandes réserves mais en extrait relativement peu, notamment pour des raisons politiques et environnementales. À l'inverse, le Kazakhstan a misé sur une technique peu coûteuse, la lixiviation in situ : on injecte une solution dans le sol pour dissoudre l'uranium et on la pompe, sans creuser de mine. Cette technique assure aujourd'hui plus de la moitié de la production mondiale.",
+      "carte": {
+        "titre": "Les grands producteurs d'uranium (2024)",
+        "groupes": [
+          { "nom": "Kazakhstan, 39 % de la production mondiale", "pays": ["KZ"] },
+          { "nom": "Canada et Namibie, 2e et 3e producteurs", "pays": ["CA", "NA"] },
+          { "nom": "Australie, Ouzbékistan, Russie, Chine, Niger", "pays": ["AU", "UZ", "RU", "CN", "NE"] }
+        ],
+        "legende": "Trois pays assurent les trois quarts de l'uranium extrait dans le monde. La France, grand consommateur, n'en produit plus et dépend entièrement de ses importations.",
+        "source": "World Nuclear Association, production 2024"
+      }
+    },
+    {
+      "titre": "🔧 De la mine au réacteur : le goulet de l'enrichissement",
+      "texte": "L'uranium sorti de la mine ne peut pas aller directement dans un réacteur. Il contient seulement 0,7 % d'uranium 235, la variété qui se casse facilement. Les réacteurs ont besoin d'en avoir 3 à 5 % : il faut donc l'enrichir, en le transformant en gaz puis en le faisant tourner à très grande vitesse dans des centrifugeuses.\n\nCette étape est maîtrisée par très peu d'acteurs : le russe Rosatom, l'européen Urenco, le français Orano et le chinois CNNC. Selon le cabinet Enerdata, la Russie détenait en 2023 environ 40 % du marché mondial de l'enrichissement. C'est pourquoi les sanctions contre Moscou ont longtemps épargné le nucléaire : l'Europe et les États-Unis en dépendaient trop.\n\nL'enrichissement est aussi le cœur des tensions avec l'Iran : la même technique qui produit du combustible à 4 % peut, en poussant plus loin, atteindre les 90 % nécessaires à une bombe. C'est pour cela que la frontière entre nucléaire civil et militaire est si surveillée par l'AIEA, l'Agence internationale de l'énergie atomique."
+    },
+    {
+      "titre": "🇫🇷 La France, géant du nucléaire sans mine",
+      "texte": "Aucun pays au monde ne tire une aussi grande part de son électricité du nucléaire. En 2025, selon le gestionnaire du réseau RTE, ses 57 réacteurs ont produit 373 TWh, soit 68 % de son électricité. C'est l'héritage du plan Messmer, lancé après le choc pétrolier de 1973 pour ne plus dépendre du pétrole du Moyen-Orient.\n\nMais la France a fermé sa dernière mine d'uranium en 2001. Elle importe donc tout son combustible, notamment du Kazakhstan, d'Ouzbékistan, de Namibie, d'Australie et, longtemps, du Niger. Le groupe Orano, détenu à 90 % par l'État, y exploitait depuis 1971 la mine de la Somaïr, près d'Arlit.\n\nAprès le coup d'État militaire de juillet 2023 à Niamey, la junte s'est rapprochée de la Russie et a retiré à Orano le contrôle de ses mines, avant d'annoncer en juin 2025 la nationalisation de la Somaïr. Orano parle de « spoliation » et a engagé des procédures judiciaires. L'épisode montre qu'une indépendance énergétique repose aussi sur des alliances lointaines.",
+      "carte": {
+        "titre": "Le Niger, un fournisseur perdu par la France",
+        "bbox": [-10, 5, 25, 40],
+        "groupes": [
+          { "nom": "Niger, où Orano a perdu ses mines", "pays": ["NE"] },
+          { "nom": "France, consommatrice sans mine depuis 2001", "pays": ["FR"] }
+        ],
+        "points": [
+          { "nom": "Arlit (mine de la Somaïr)", "lat": 18.74, "lon": 7.39, "cote": "droite" },
+          { "nom": "Niamey", "lat": 13.51, "lon": 2.11, "cote": "gauche" }
+        ],
+        "legende": "Les mines d'uranium du Niger sont au cœur du Sahara, près d'Arlit, à plus de 3 500 km de Paris. Le pays ne représentait plus que 2 % de la production mondiale en 2024."
+      }
+    },
+    {
+      "titre": "📍 Et nous, à Mayotte ?",
+      "texte": "Mayotte, comme les autres îles de l'océan Indien, n'a pas de centrale nucléaire : son électricité vient surtout de centrales au fioul, alimentées par du carburant importé par bateau. C'est une des raisons pour lesquelles l'électricité y coûte cher à produire, la différence étant compensée par la solidarité nationale pour que les Mahorais paient le même tarif qu'en métropole.\n\nLe nucléaire touche toutefois la région par la diplomatie. La Russie, via Rosatom, propose des centrales et des projets miniers à de nombreux pays africains, et s'appuie sur ces contrats pour gagner de l'influence, comme au Niger. Comprendre l'uranium, c'est donc aussi comprendre comment Moscou avance ses pions en Afrique."
+    }
+  ],
+  "chiffres": [
+    { "valeur": "39 %", "legende": "Part du Kazakhstan dans la production mondiale d'uranium (2024, World Nuclear Association)", "sens": "Un seul pays, voisin de la Russie et de la Chine, fournit près de deux kilos d'uranium sur cinq." },
+    { "valeur": "≈ 40 %", "legende": "Part de la Russie dans l'enrichissement mondial (2023, Enerdata)", "sens": "Même sans être grand producteur de minerai, Moscou contrôle l'étape la plus technique du combustible." },
+    { "valeur": "68 %", "legende": "Part du nucléaire dans l'électricité française (2025, RTE)", "sens": "La France est le pays le plus dépendant de l'uranium, et donc de ses fournisseurs étrangers." },
+    { "valeur": "≈ 9 %", "legende": "Part du nucléaire dans l'électricité mondiale (2025, World Nuclear Association)", "sens": "Une énergie minoritaire à l'échelle mondiale, mais centrale pour quelques pays comme la France." }
+  ],
+  "racines": {
+    "origines": "L'uranium est découvert en 1789 mais reste une curiosité jusqu'à la découverte de la fission en 1938. La Seconde Guerre mondiale en fait une arme : la bombe d'Hiroshima, en 1945, utilise de l'uranium enrichi. Dans les années 1950, le programme « Atomes pour la paix » lancé par les États-Unis ouvre la voie au nucléaire civil, en échange d'un contrôle international confié à l'AIEA, créée en 1957.",
+    "dates_cles": [
+      { "date": "1945", "fait": "Bombe atomique sur Hiroshima : l'uranium devient un enjeu stratégique mondial." },
+      { "date": "1957", "fait": "Création de l'AIEA pour contrôler l'usage pacifique du nucléaire." },
+      { "date": "1974", "fait": "Plan Messmer : la France lance la construction massive de centrales après le choc pétrolier." },
+      { "date": "1986", "fait": "Catastrophe de Tchernobyl, en Ukraine soviétique." },
+      { "date": "2011", "fait": "Accident de Fukushima au Japon : l'Allemagne décide de sortir du nucléaire." },
+      { "date": "2025", "fait": "Le Niger annonce la nationalisation de la mine de la Somaïr exploitée par Orano." }
+    ],
+    "precedent": "Après Fukushima, plusieurs pays ont tourné le dos au nucléaire et le prix de l'uranium s'est effondré. Quinze ans plus tard, le mouvement s'inverse : la lutte contre le réchauffement, la crise du gaz russe et les besoins électriques de l'intelligence artificielle relancent la construction de réacteurs, surtout en Chine."
+  },
+  "a_retenir": [
+    "L'uranium est très concentré : Kazakhstan, Canada et Namibie produisent les trois quarts du minerai mondial.",
+    "L'étape clé est l'enrichissement, dominé par la Russie : c'est aussi ce qui sépare le nucléaire civil de la bombe.",
+    "La France tire 68 % de son électricité du nucléaire sans produire d'uranium, d'où l'importance de ses relations avec le Kazakhstan, la Namibie ou, hier, le Niger."
+  ],
+  "dans_l_actu": "Dans le briefing du 5 décembre, un incendie mortel a frappé Sarov, centre qui dépend de Rosatom, l'entreprise d'État russe qui domine aussi l'enrichissement civil. Et dans celui du 6 décembre, au Forum de Doha, le ministre iranien Abbas Araghchi a rappelé que toutes les installations nucléaires de son pays avaient été bombardées : l'enrichissement reste au cœur de la guerre avec l'Iran.",
+  "quiz": [
+    {
+      "question": "Quel pays a produit le plus d'uranium en 2024 ?",
+      "choix": ["Le Canada", "Le Kazakhstan", "Le Niger"],
+      "reponse": 1,
+      "explication": "Le Kazakhstan a produit 39 % de l'uranium mondial en 2024, grâce à une technique d'extraction peu coûteuse, la lixiviation in situ."
+    },
+    {
+      "question": "Pourquoi faut-il enrichir l'uranium avant de l'utiliser dans une centrale ?",
+      "choix": [
+        "Parce que le minerai ne contient que 0,7 % d'uranium 235, la variété qui se casse facilement",
+        "Pour le rendre moins radioactif",
+        "Pour qu'il puisse brûler comme du charbon"
+      ],
+      "reponse": 0,
+      "explication": "Les réacteurs ont besoin de 3 à 5 % d'uranium 235 : l'enrichissement augmente cette proportion."
+    },
+    {
+      "question": "Quelle part de l'électricité française vient du nucléaire en 2025 ?",
+      "choix": ["Environ 25 %", "Environ 45 %", "Environ 68 %"],
+      "reponse": 2,
+      "explication": "Selon RTE, le nucléaire a produit 373 TWh en 2025, soit 68 % de l'électricité française."
+    },
+    {
+      "question": "Que s'est-il passé avec la mine de la Somaïr, au Niger ?",
+      "choix": [
+        "Elle a été fermée faute d'uranium",
+        "La junte au pouvoir a annoncé sa nationalisation en 2025, au détriment d'Orano",
+        "Elle a été rachetée par une entreprise américaine"
+      ],
+      "reponse": 1,
+      "explication": "Après le coup d'État de 2023, le Niger a retiré à Orano le contrôle de ses mines, puis annoncé en juin 2025 la nationalisation de la Somaïr."
+    }
+  ],
+  "sources": [
+    { "nom": "World Nuclear Association", "titre": "Production minière mondiale d'uranium", "url": "https://www.world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production" },
+    { "nom": "World Nuclear Association", "titre": "L'énergie nucléaire dans le monde aujourd'hui", "url": "https://www.world-nuclear.org/information-library/current-and-future-generation/nuclear-power-in-the-world-today" },
+    { "nom": "Connaissance des Énergies (d'après RTE)", "titre": "95,2 % d'électricité bas carbone en 2025", "url": "https://www.connaissancedesenergies.org/la-production-electrique-bas-carbone-de-la-france-atteint-un-maximum-historique-en-2025" },
+    { "nom": "Enerdata", "titre": "Enrichissement de l'uranium : dynamiques et défis après l'invasion de l'Ukraine", "url": "https://www.enerdata.net/publications/executive-briefing/uranium-enrichment.html" },
+    { "nom": "Al Jazeera", "titre": "Le Niger va nationaliser une mine d'uranium exploitée par un groupe lié à l'État français", "url": "https://www.aljazeera.com/news/2025/6/20/niger-nationalises-uranium-mine-as-spat-with-french-nuclear-giant-worsens" }
+  ]
+}
