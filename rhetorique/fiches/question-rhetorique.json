@@ -1,0 +1,684 @@
+{
+ "id": "question-rhetorique",
+ "titre": "La question rhétorique",
+ "debut": "2026-12-07",
+ "accroche": "« Qui peut sérieusement croire que cette réforme va marcher ? » Personne ne répond, et pourtant tout le monde a compris la réponse. Comment une simple question peut-elle affirmer plus fort qu'une affirmation ?",
+ "rappel": {
+  "regle": "Une question rhétorique n'attend pas de réponse : elle affirme quelque chose en faisant semblant de demander, pour que le public trouve lui-même la conclusion voulue.",
+  "astuce": "Transforme la question en phrase affirmative (« Qui peut croire que… ? » → « Personne ne peut croire que… ») : tu vois alors l'affirmation cachée, et tu peux demander les preuves."
+ },
+ "carte_mentale": {
+  "centre": "La question rhétorique",
+  "sous_titre": "affirmer en faisant semblant de demander",
+  "branches": [
+   {
+    "titre": "C'est quoi ?",
+    "ico": "❓",
+    "points": [
+     "Une question dont la réponse est **évidente** ou imposée",
+     "Elle n'attend pas de réponse : elle affirme"
+    ]
+   },
+   {
+    "titre": "Pourquoi ça marche",
+    "ico": "🧠",
+    "points": [
+     "Le public trouve lui-même la réponse → il y croit plus",
+     "Elle évite de devoir **prouver**"
+    ]
+   },
+   {
+    "titre": "Comment la repérer",
+    "ico": "🔍",
+    "points": [
+     "« Qui peut croire… ? », « Faut-il rappeler… ? »",
+     "Test : la transformer en affirmation"
+    ]
+   },
+   {
+    "titre": "Comment répondre",
+    "ico": "🛡️",
+    "points": [
+     "**Répondre** vraiment à la question",
+     "Demander : « Vous affirmez donc que… ? Sur quelle base ? »"
+    ]
+   }
+  ],
+  "mnemo": {
+   "phrase": "Question sans réponse, affirmation sans preuve",
+   "liste": "La question rhétorique cache une affirmation ; retourne-la pour voir si elle tient.",
+   "image": "❓➡️❗",
+   "explication": "Le point d'interrogation cache un point d'exclamation."
+  }
+ },
+ "regle": [
+  {
+   "titre": "📌 C'est quoi ?",
+   "texte": "Une question rhétorique (on dit aussi question oratoire) est une question posée sans attendre de réponse, parce que la réponse est présentée comme évidente. « Est-il normal que des enfants n'aient pas d'eau potable ? » signifie en réalité : « Ce n'est pas normal. »\n\nElle est efficace pour trois raisons. Elle implique le public, qui répond dans sa tête et a l'impression de penser par lui-même. Elle donne de la force et du rythme au discours. Et surtout, elle permet d'affirmer sans avoir à démontrer : une question ne se prouve pas, donc on la conteste moins.\n\nComme l'explique Clément Viktorovitch dans « Le Pouvoir rhétorique », c'est un procédé neutre : il peut servir à souligner une évidence partagée… ou à faire passer pour évident ce qui ne l'est pas."
+  },
+  {
+   "titre": "🎤 Exemples célèbres",
+   "texte": "En 63 avant J.-C., Cicéron ouvre son discours contre Catilina, accusé de complot, par : « Jusqu'à quand, Catilina, abuseras-tu de notre patience ? » Il ne demande pas une date : il affirme que la patience du Sénat est à bout.\n\nDans « Le Marchand de Venise » de Shakespeare, Shylock, victime d'antisémitisme, enchaîne les questions : « Si vous nous piquez, ne saignons-nous pas ? » Une série de questions dont la réponse évidente (oui) démontre l'humanité commune.\n\nLors du débat présidentiel américain de 1980, Ronald Reagan demande aux électeurs : « Êtes-vous mieux lotis qu'il y a quatre ans ? » Chacun répond pour soi, mais la question est construite pour que la réponse condamne le bilan du président sortant, Jimmy Carter."
+  },
+  {
+   "titre": "🔍 Comment la repérer ?",
+   "texte": "Quelques tournures reviennent souvent : « Qui peut croire que… ? », « Faut-il rappeler que… ? », « Comment accepter que… ? », « N'est-il pas évident que… ? », « Jusqu'à quand… ? ». L'orateur ne laisse pas de temps pour répondre et enchaîne.\n\nLe test : transforme la question en affirmation. « Qui peut croire que ce plan marchera ? » devient « Personne ne peut croire que ce plan marchera ». Demande-toi ensuite : cette affirmation est-elle prouvée ? Souvent, la question sert à cacher une affirmation fragile.\n\nVariante plus piégeuse : la question à présupposé, comme « Pourquoi le gouvernement cache-t-il la vérité ? ». Elle tient pour acquis que le gouvernement cache la vérité. Schopenhauer décrit une ruse voisine (stratagème 7) : poser de nombreuses questions d'un coup pour faire admettre au passage ce qu'on veut."
+  },
+  {
+   "titre": "🛡️ Comment y répondre ?",
+   "texte": "Première parade : répondre vraiment à la question. « Qui peut croire que ce plan marchera ? — Moi, et voici pourquoi. » La question perd sa force dès qu'on lui donne une réponse argumentée.\n\nDeuxième parade : révéler l'affirmation cachée. « Vous affirmez donc qu'aucun plan ne peut marcher. Sur quoi vous appuyez-vous ? » On remet la charge de la preuve sur l'orateur.\n\nTroisième parade, face à une question à présupposé : refuser le présupposé. « Vous partez du principe que la vérité est cachée. Qu'est-ce qui le montre ? »\n\nPour l'utiliser honnêtement : réserve-la aux évidences réellement partagées (« Qui souhaite que ses enfants boivent une eau polluée ? ») et fais-la suivre d'arguments. Une question rhétorique doit conclure une démonstration, pas la remplacer."
+  }
+ ],
+ "exemples": [
+  {
+   "bon": "« Combien de coupures d'eau faudra-t-il encore avant qu'on construise une usine de dessalement ? »",
+   "pourquoi": "Elle affirme qu'il y a déjà trop de coupures et qu'il faut agir, sans le dire directement."
+  },
+  {
+   "bon": "« Qui, ici, veut payer son essence deux fois plus cher ? »",
+   "pourquoi": "Personne ne répondra oui : la question impose la réponse et sert d'argument contre une hausse de taxe."
+  },
+  {
+   "bon": "« Pourquoi les médias vous cachent-ils cette information ? »",
+   "pourquoi": "Question à présupposé : elle tient pour acquis que les médias cachent quelque chose."
+  }
+ ],
+ "exercices": [
+  {
+   "jour": 1,
+   "titre": "Découverte : vraie question ou question rhétorique ?",
+   "items": [
+    {
+     "consigne": "Est-ce une vraie question ou une question rhétorique ?",
+     "phrase": "« Quelle heure est-il à Moroni en ce moment ? »",
+     "choix": [
+      "Une vraie question (on attend une information)",
+      "Une question rhétorique (la réponse est imposée)"
+     ],
+     "reponse": 0,
+     "explication": "On attend vraiment une information : c'est une vraie question."
+    },
+    {
+     "consigne": "Est-ce une vraie question ou une question rhétorique ?",
+     "phrase": "« Jusqu'à quand allons-nous accepter ces coupures d'eau ? »",
+     "choix": [
+      "Une vraie question (on attend une information)",
+      "Une question rhétorique (la réponse est imposée)"
+     ],
+     "reponse": 1,
+     "explication": "Personne n'attend une date : la question affirme que la situation est inacceptable."
+    },
+    {
+     "consigne": "Est-ce une vraie question ou une question rhétorique ?",
+     "phrase": "« Qui peut sérieusement croire à ces promesses ? »",
+     "choix": [
+      "Une vraie question (on attend une information)",
+      "Une question rhétorique (la réponse est imposée)"
+     ],
+     "reponse": 1,
+     "explication": "Elle signifie : « Personne ne peut y croire. »"
+    },
+    {
+     "consigne": "Est-ce une vraie question ou une question rhétorique ?",
+     "phrase": "« Combien de passagers étaient à bord du kwassa ? » demande le journaliste au préfet.",
+     "choix": [
+      "Une vraie question (on attend une information)",
+      "Une question rhétorique (la réponse est imposée)"
+     ],
+     "reponse": 0,
+     "explication": "Le journaliste attend un chiffre : c'est une vraie question."
+    },
+    {
+     "consigne": "Est-ce une vraie question ou une question rhétorique ?",
+     "phrase": "« Faut-il rappeler que l'île manque de médecins ? »",
+     "choix": [
+      "Une vraie question (on attend une information)",
+      "Une question rhétorique (la réponse est imposée)"
+     ],
+     "reponse": 1,
+     "explication": "« Faut-il rappeler… » introduit une affirmation présentée comme évidente."
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "titre": "Trouver l'affirmation cachée",
+   "items": [
+    {
+     "consigne": "Quelle affirmation cache cette question ?",
+     "phrase": "« Est-il normal qu'un élève sur deux n'ait pas de cantine ? »",
+     "choix": [
+      "Il est normal qu'un élève sur deux n'ait pas de cantine.",
+      "Il n'est pas normal qu'un élève sur deux n'ait pas de cantine.",
+      "On ne sait pas combien d'élèves ont une cantine."
+     ],
+     "reponse": 1,
+     "explication": "La question sous-entend la réponse « non » : ce n'est pas normal."
+    },
+    {
+     "consigne": "Quelle affirmation cache cette question ?",
+     "phrase": "« Qui a profité de ces années de crise, sinon les spéculateurs ? »",
+     "choix": [
+      "Les spéculateurs ont profité de la crise.",
+      "Personne n'a profité de la crise.",
+      "On ignore qui a profité de la crise."
+     ],
+     "reponse": 0,
+     "explication": "« Qui…, sinon X ? » affirme que c'est X."
+    },
+    {
+     "consigne": "Quelle affirmation cache cette question ?",
+     "phrase": "« N'est-il pas évident que la paix passe par le dialogue ? »",
+     "choix": [
+      "La paix ne passe pas par le dialogue.",
+      "La paix passe évidemment par le dialogue.",
+      "Le dialogue est impossible."
+     ],
+     "reponse": 1,
+     "explication": "« N'est-il pas évident que… ? » attend un « si » : c'est une affirmation déguisée."
+    },
+    {
+     "consigne": "Quelle affirmation cache cette question ?",
+     "phrase": "« À quoi bon voter, puisque rien ne change ? »",
+     "choix": [
+      "Voter ne sert à rien.",
+      "Il faut absolument voter.",
+      "Le vote change tout."
+     ],
+     "reponse": 0,
+     "explication": "La question affirme l'inutilité du vote… et glisse au passage une autre affirmation non prouvée : « rien ne change »."
+    },
+    {
+     "consigne": "Quelle affirmation cache cette question ?",
+     "phrase": "« Combien de temps encore l'Europe restera-t-elle spectatrice ? »",
+     "choix": [
+      "L'Europe agit beaucoup.",
+      "L'Europe reste spectatrice depuis trop longtemps.",
+      "L'Europe n'existe pas."
+     ],
+     "reponse": 1,
+     "explication": "« Combien de temps encore » affirme que la situation dure depuis trop longtemps."
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "titre": "Dans le débat politique",
+   "items": [
+    {
+     "consigne": "Quel est l'effet recherché ?",
+     "phrase": "Lors d'un débat, un candidat lance au sortant : « Vivez-vous mieux aujourd'hui qu'il y a cinq ans ? »",
+     "choix": [
+      "Obtenir une information statistique",
+      "Pousser chaque électeur à juger lui-même, et sévèrement, le bilan du sortant",
+      "Remercier le sortant"
+     ],
+     "reponse": 1,
+     "explication": "Comme Reagan en 1980 : la question fait faire au public le travail de conclusion."
+    },
+    {
+     "consigne": "Quelle tournure est une question rhétorique ?",
+     "phrase": "Lequel de ces extraits de discours est une question rhétorique ?",
+     "choix": [
+      "« Quel est le budget prévu pour 2027 ? »",
+      "« Comment pourrions-nous abandonner ceux qui nous ont fait confiance ? »",
+      "« Où se tiendra le prochain sommet ? »"
+     ],
+     "reponse": 1,
+     "explication": "« Comment pourrions-nous… ? » signifie : « Nous ne pouvons pas les abandonner. »"
+    },
+    {
+     "consigne": "Que fait l'orateur ?",
+     "phrase": "« Qui a fermé les maternités ? Qui a supprimé les postes d'enseignants ? Qui a laissé filer la dette ? »",
+     "choix": [
+      "Il pose de vraies questions à son adversaire",
+      "Il enchaîne des questions rhétoriques pour accuser sans démontrer",
+      "Il cite des chiffres précis"
+     ],
+     "reponse": 1,
+     "explication": "La série de questions accuse implicitement l'adversaire, sans apporter de preuve."
+    },
+    {
+     "consigne": "Pourquoi ce procédé est-il efficace ?",
+     "phrase": "« Qui peut être contre la sécurité de nos enfants ? »",
+     "choix": [
+      "Parce que personne ne peut répondre oui sans se discréditer",
+      "Parce qu'il donne des chiffres",
+      "Parce qu'il cite un expert"
+     ],
+     "reponse": 0,
+     "explication": "La question rend toute opposition impossible… alors que le vrai débat porte sur les moyens, pas sur le but."
+    },
+    {
+     "consigne": "Quel risque présente cette question ?",
+     "phrase": "« Pourquoi refusez-vous de dire la vérité aux Français ? »",
+     "choix": [
+      "Aucun : c'est une vraie question",
+      "Elle présuppose que l'adversaire ment",
+      "Elle est trop longue"
+     ],
+     "reponse": 1,
+     "explication": "C'est une question à présupposé : y répondre, c'est déjà admettre qu'on cache la vérité."
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "titre": "Publicité et réseaux sociaux",
+   "items": [
+    {
+     "consigne": "Quel est le procédé ?",
+     "phrase": "Une publicité : « Et si vous méritiez enfin des vacances ? »",
+     "choix": [
+      "Question rhétorique qui flatte et pousse à acheter",
+      "Vraie question sur vos dates de congés",
+      "Argument chiffré"
+     ],
+     "reponse": 0,
+     "explication": "La réponse attendue (« oui ») est flatteuse : on vous fait dire oui à l'achat."
+    },
+    {
+     "consigne": "Quel est le procédé ?",
+     "phrase": "Un message viral : « Pourquoi personne ne parle de ce scandale ? »",
+     "choix": [
+      "Question à présupposé : elle affirme que c'est un scandale et qu'on le cache",
+      "Vraie question de journaliste",
+      "Citation d'expert"
+     ],
+     "reponse": 0,
+     "explication": "Le message présuppose un scandale et un silence, sans les prouver."
+    },
+    {
+     "consigne": "Quelle est la meilleure réaction ?",
+     "phrase": "Sur un réseau social : « Vous trouvez ça normal, vous, que les prix aient doublé ? »",
+     "choix": [
+      "Partager immédiatement",
+      "Vérifier si les prix ont vraiment doublé",
+      "Répondre « non » sans réfléchir"
+     ],
+     "reponse": 1,
+     "explication": "La question cache une affirmation chiffrée (« les prix ont doublé ») : c'est elle qu'il faut vérifier."
+    },
+    {
+     "consigne": "Quel est le procédé ?",
+     "phrase": "Une affiche : « Votre banque vous écoute-t-elle vraiment ? »",
+     "choix": [
+      "Une question rhétorique qui sous-entend que non",
+      "Un sondage scientifique",
+      "Une information neutre"
+     ],
+     "reponse": 0,
+     "explication": "La question insinue que votre banque actuelle ne vous écoute pas, pour vous faire changer."
+    },
+    {
+     "consigne": "Pourquoi les questions marchent-elles bien sur les réseaux ?",
+     "phrase": "« Qui veut encore croire ce que disent les experts ? »",
+     "choix": [
+      "Parce qu'elles poussent à réagir et à commenter",
+      "Parce qu'elles citent leurs sources",
+      "Parce qu'elles sont toujours vraies"
+     ],
+     "reponse": 0,
+     "explication": "Une question invite à répondre : elle génère des commentaires et de la visibilité, sans obligation de preuve."
+    }
+   ]
+  },
+  {
+   "jour": 5,
+   "titre": "Diplomatie, histoire et Mayotte",
+   "items": [
+    {
+     "consigne": "Que signifie la question de Cicéron ?",
+     "phrase": "Cicéron au Sénat : « Jusqu'à quand, Catilina, abuseras-tu de notre patience ? »",
+     "choix": [
+      "Il demande une date précise",
+      "Il affirme que la patience du Sénat est à bout",
+      "Il félicite Catilina"
+     ],
+     "reponse": 1,
+     "explication": "Une des questions rhétoriques les plus célèbres : elle accuse et menace sans rien demander."
+    },
+    {
+     "consigne": "Quel est l'effet de la question de Shylock ?",
+     "phrase": "« Si vous nous piquez, ne saignons-nous pas ? »",
+     "choix": [
+      "Prouver une humanité commune par une évidence",
+      "Poser une question médicale",
+      "Menacer de violence"
+     ],
+     "reponse": 0,
+     "explication": "La réponse évidente (oui) démontre que les Juifs sont des êtres humains comme les autres."
+    },
+    {
+     "consigne": "Est-ce une question rhétorique ?",
+     "phrase": "Un élu mahorais : « Quel autre département français vit des coupures d'eau trois jours par semaine ? »",
+     "choix": [
+      "Oui : elle affirme qu'aucun autre département ne vit cela",
+      "Non : il attend une liste de départements"
+     ],
+     "reponse": 0,
+     "explication": "La question souligne une injustice en la présentant comme évidente."
+    },
+    {
+     "consigne": "Que cherche ce diplomate ?",
+     "phrase": "« Qui peut croire que la paix viendra par les bombes ? »",
+     "choix": [
+      "À démontrer avec des chiffres que les bombes échouent",
+      "À rendre évidente sa position sans la démontrer",
+      "À obtenir un vote"
+     ],
+     "reponse": 1,
+     "explication": "La question présente sa position comme évidente ; un adversaire pourrait répondre par des contre-exemples."
+    },
+    {
+     "consigne": "Est-ce une vraie question ou une question rhétorique ?",
+     "phrase": "« Combien de morts faudra-t-il encore dans le bras de mer entre Anjouan et Mayotte ? »",
+     "choix": [
+      "Une vraie question (on attend une information)",
+      "Une question rhétorique (la réponse est imposée)"
+     ],
+     "reponse": 1,
+     "explication": "Personne n'attend un chiffre : la question affirme que les morts sont déjà trop nombreux et qu'il faut agir."
+    }
+   ]
+  },
+  {
+   "jour": 6,
+   "titre": "Répondre et contre-attaquer",
+   "items": [
+    {
+     "consigne": "Quelle est la meilleure réponse ?",
+     "phrase": "« Qui peut croire que votre plan réduira le chômage ? »",
+     "choix": [
+      "« Personne, vous avez raison. »",
+      "« Moi, et voici trois raisons chiffrées. »",
+      "« Votre question est stupide. »"
+     ],
+     "reponse": 1,
+     "explication": "Répondre vraiment, avec des arguments, désamorce la question."
+    },
+    {
+     "consigne": "Quelle est la meilleure réponse ?",
+     "phrase": "« Pourquoi cachez-vous les vrais chiffres ? »",
+     "choix": [
+      "« Je ne les cache pas vraiment. »",
+      "« Vous partez du principe que je cache des chiffres : lesquels, et qu'est-ce qui le montre ? »",
+      "« Pour protéger les Français. »"
+     ],
+     "reponse": 1,
+     "explication": "Face à une question à présupposé, il faut refuser le présupposé, pas y répondre."
+    },
+    {
+     "consigne": "Quelle réponse révèle l'affirmation cachée ?",
+     "phrase": "« À quoi bon investir à Mayotte ? »",
+     "choix": [
+      "« Vous affirmez donc que ces investissements sont inutiles : sur quelles données ? »",
+      "« À rien. »",
+      "« C'est une bonne question. »"
+     ],
+     "reponse": 0,
+     "explication": "On transforme la question en affirmation, puis on demande les preuves."
+    },
+    {
+     "consigne": "Quelle utilisation est honnête ?",
+     "phrase": "Laquelle de ces utilisations est honnête ?",
+     "choix": [
+      "Conclure par « Qui veut d'une eau polluée pour ses enfants ? » après avoir présenté les analyses d'eau",
+      "Remplacer toute preuve par une série de questions",
+      "Poser une question qui accuse sans fondement"
+     ],
+     "reponse": 0,
+     "explication": "Une question rhétorique honnête conclut une démonstration ; elle ne la remplace pas."
+    },
+    {
+     "consigne": "Que faire face à une rafale de questions ?",
+     "phrase": "« Qui a menti ? Qui a profité ? Qui va payer ? Qui va rendre des comptes ? »",
+     "choix": [
+      "Répondre à chacune très vite",
+      "Ralentir, en isoler une et demander sur quoi elle repose",
+      "Se taire"
+     ],
+     "reponse": 1,
+     "explication": "Comme le décrit Schopenhauer (stratagème 7), multiplier les questions sert à faire admettre des choses au passage : on reprend le contrôle en les traitant une par une."
+    }
+   ]
+  },
+  {
+   "jour": 7,
+   "titre": "Bilan",
+   "items": [
+    {
+     "consigne": "Quel levier domine dans cette question ?",
+     "phrase": "« Imaginez-vous dire à vos enfants que vous n'avez rien fait pour le climat ? »",
+     "choix": [
+      "Ethos",
+      "Pathos",
+      "Logos"
+     ],
+     "reponse": 1,
+     "explication": "Rappel ethos, pathos, logos : la question fait imaginer une honte future, c'est le pathos."
+    },
+    {
+     "consigne": "Quel procédé repères-tu ?",
+     "phrase": "« Moi qui ai négocié trois traités, croyez-vous que je signerais un mauvais accord ? »",
+     "choix": [
+      "Ethos + question rhétorique",
+      "Logos pur",
+      "Une vraie question"
+     ],
+     "reponse": 0,
+     "explication": "L'orateur s'appuie sur son expérience (ethos) et impose la réponse « non » par une question rhétorique."
+    },
+    {
+     "consigne": "Est-ce une vraie question ou une question rhétorique ?",
+     "phrase": "« Combien coûte un billet Mayotte-Paris en décembre ? » demande un voyageur à l'agence.",
+     "choix": [
+      "Une vraie question (on attend une information)",
+      "Une question rhétorique (la réponse est imposée)"
+     ],
+     "reponse": 0,
+     "explication": "Il attend un prix : c'est une vraie question."
+    },
+    {
+     "consigne": "Quelle affirmation est cachée ?",
+     "phrase": "« Qui a encore confiance dans les sondages ? »",
+     "choix": [
+      "Plus personne n'a confiance dans les sondages.",
+      "Tout le monde fait confiance aux sondages.",
+      "Les sondages sont publiés chaque semaine."
+     ],
+     "reponse": 0,
+     "explication": "La question affirme une défiance générale… sans aucun chiffre pour la prouver."
+    },
+    {
+     "consigne": "Quelle est la meilleure parade ?",
+     "phrase": "« Pourquoi l'Europe abandonne-t-elle ses agriculteurs ? »",
+     "choix": [
+      "Expliquer pourquoi l'Europe les abandonne",
+      "Demander ce qui montre qu'elle les abandonne, et donner les aides réelles",
+      "Changer de sujet"
+     ],
+     "reponse": 1,
+     "explication": "Question à présupposé : on conteste le présupposé avec des faits avant de discuter."
+    }
+   ]
+  }
+ ],
+ "etapes": {
+  "memoriser": [
+   {
+    "type": "association",
+    "consigne": "Associe chaque question à l'affirmation qu'elle cache.",
+    "paires": [
+     [
+      "« Qui peut croire ça ? »",
+      "Personne ne peut le croire."
+     ],
+     [
+      "« Faut-il rappeler que l'eau manque ? »",
+      "L'eau manque, c'est évident."
+     ],
+     [
+      "« Jusqu'à quand accepterons-nous cela ? »",
+      "C'est devenu inacceptable."
+     ],
+     [
+      "« À quoi bon protester ? »",
+      "Protester ne sert à rien."
+     ]
+    ],
+    "explication": "Le test de la transformation : chaque question rhétorique se retourne en affirmation."
+   },
+   {
+    "type": "classement",
+    "consigne": "Classe ces questions.",
+    "categories": [
+     "Vraie question",
+     "Question rhétorique"
+    ],
+    "elements": [
+     {
+      "t": "« À quelle heure part la barge ? »",
+      "c": 0
+     },
+     {
+      "t": "« Qui veut payer plus d'impôts ? »",
+      "c": 1
+     },
+     {
+      "t": "« Combien d'habitants compte Mayotte ? »",
+      "c": 0
+     },
+     {
+      "t": "« Est-ce vraiment trop demander que d'avoir de l'eau ? »",
+      "c": 1
+     },
+     {
+      "t": "« Comment accepter une telle injustice ? »",
+      "c": 1
+     }
+    ],
+    "explication": "Une vraie question attend une information ; une question rhétorique impose sa réponse."
+   }
+  ],
+  "comprendre": [
+   {
+    "type": "scenario",
+    "situation": "Au conseil municipal, un élu lance à son adversaire : « Pourquoi avez-vous laissé l'école tomber en ruine ? » Le public applaudit. Tu dois répondre au nom de l'adversaire.",
+    "question": "Quelle réponse est la plus efficace ?",
+    "choix": [
+     "« Je ne l'ai pas laissée tomber en ruine… enfin, pas complètement. »",
+     "« Votre question suppose que l'école est en ruine. Le rapport de sécurité de mars dit le contraire, et voici les travaux réalisés. »",
+     "« Et vous, qu'avez-vous fait ? »"
+    ],
+    "reponse": 1,
+    "retours": [
+     "En répondant au « pourquoi », tu admets à moitié le présupposé.",
+     "Juste : tu refuses le présupposé et tu remets des faits sur la table.",
+     "Retourner l'attaque évite la question mais laisse le présupposé intact dans l'esprit du public."
+    ],
+    "explication": "Face à une question à présupposé, on conteste d'abord ce qu'elle tient pour acquis."
+   },
+   {
+    "type": "tri",
+    "consigne": "Sélectionne les usages honnêtes de la question rhétorique.",
+    "elements": [
+     {
+      "t": "Conclure une démonstration chiffrée par « Qui peut encore nier ce problème ? »",
+      "ok": true,
+      "pourquoi": "La question vient après les preuves."
+     },
+     {
+      "t": "Remplacer toute preuve par « Qui peut croire le contraire ? »",
+      "ok": false,
+      "pourquoi": "Elle sert à éviter de démontrer."
+     },
+     {
+      "t": "« Pourquoi mon adversaire ment-il ? » sans élément",
+      "ok": false,
+      "pourquoi": "Question à présupposé qui accuse sans fondement."
+     },
+     {
+      "t": "« Qui souhaite une eau polluée pour ses enfants ? » pour souligner une évidence partagée",
+      "ok": true,
+      "pourquoi": "L'évidence est réellement partagée."
+     }
+    ],
+    "explication": "Une question rhétorique honnête souligne une évidence ou conclut un raisonnement ; elle ne remplace pas les preuves."
+   }
+  ],
+  "verifier": [
+   {
+    "type": "qcm",
+    "question": "Une question rhétorique est une question…",
+    "choix": [
+     "à laquelle on attend une réponse précise",
+     "qui affirme quelque chose en faisant semblant de demander",
+     "posée uniquement en latin"
+    ],
+    "reponse": 1,
+    "explication": "Elle n'attend pas de réponse : elle impose la sienne."
+   },
+   {
+    "type": "vrai_faux",
+    "affirmation": "Une question rhétorique dispense l'orateur de prouver ce qu'il avance.",
+    "reponse": true,
+    "explication": "C'est justement son pouvoir (et son danger) : une question ne se démontre pas, on la conteste moins."
+   },
+   {
+    "type": "qcm",
+    "question": "Quel est le meilleur test pour repérer l'affirmation cachée ?",
+    "choix": [
+     "Compter les mots",
+     "Transformer la question en phrase affirmative",
+     "Chercher un chiffre"
+    ],
+    "reponse": 1,
+    "explication": "« Qui peut croire… ? » devient « Personne ne peut croire… » : l'affirmation apparaît."
+   },
+   {
+    "type": "reponse_courte",
+    "question": "Quel orateur romain a lancé : « Jusqu'à quand, Catilina, abuseras-tu de notre patience ? »",
+    "reponses": [
+     "Cicéron",
+     "Ciceron"
+    ],
+    "explication": "Cicéron, en 63 avant J.-C., dans la première Catilinaire."
+   },
+   {
+    "type": "scenario",
+    "situation": "Un message viral demande : « Pourquoi les autorités cachent-elles les vrais chiffres de l'épidémie ? »",
+    "question": "Que fais-tu ?",
+    "choix": [
+     "Je partage : la question est légitime",
+     "Je repère le présupposé (des chiffres cachés) et je cherche s'il est prouvé",
+     "Je réponds en expliquant pourquoi elles les cachent"
+    ],
+    "reponse": 1,
+    "retours": [
+     "Partager diffuse le présupposé sans vérification.",
+     "Juste : la question tient pour acquis ce qu'elle devrait prouver.",
+     "Expliquer le « pourquoi », c'est déjà admettre que les chiffres sont cachés."
+    ],
+    "explication": "Une question à présupposé glisse une affirmation non prouvée."
+   }
+  ]
+ },
+ "sources": [
+  {
+   "nom": "Clément Viktorovitch",
+   "titre": "Le Pouvoir rhétorique (Seuil, 2021)",
+   "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9ment_Viktorovitch"
+  },
+  {
+   "nom": "Arthur Schopenhauer",
+   "titre": "L'Art d'avoir toujours raison",
+   "url": "https://fr.wikipedia.org/wiki/L%27Art_d%27avoir_toujours_raison"
+  },
+  {
+   "nom": "Wikipédia",
+   "titre": "Question rhétorique",
+   "url": "https://fr.wikipedia.org/wiki/Question_rh%C3%A9torique"
+  }
+ ]
+}

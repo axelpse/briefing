@@ -1,6 +1,11 @@
 {
   "regles": [
     {
+      "id": "question-rhetorique",
+      "titre": "La question rhétorique",
+      "debut": "2026-12-07"
+    },
+    {
       "id": "ethos-pathos-logos",
       "titre": "Ethos, pathos, logos : les trois leviers pour convaincre",
       "debut": "2026-11-29"
