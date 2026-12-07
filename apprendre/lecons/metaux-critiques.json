@@ -1,0 +1,460 @@
+{
+ "id": "metaux-critiques",
+ "titre": "Lithium, cobalt, terres rares",
+ "temps_lecture": 5,
+ "accroche": "Votre téléphone contient du cobalt du Congo, du lithium d'Australie et des aimants chinois. Pourquoi ces métaux discrets sont-ils devenus aussi stratégiques que le pétrole, et pourquoi la Chine en tient-elle presque toutes les clés ?",
+ "carte_mentale": {
+  "centre": "Les métaux critiques",
+  "sous_titre": "les métaux de la transition",
+  "branches": [
+   {
+    "titre": "À quoi ça sert ?",
+    "ico": "🔋",
+    "points": [
+     "**Lithium, cobalt, nickel** : batteries",
+     "**Terres rares** : aimants des moteurs et éoliennes",
+     "**Cuivre** : câbles et réseaux"
+    ]
+   },
+   {
+    "titre": "Où on les extrait",
+    "ico": "⛏️",
+    "points": [
+     "Cobalt : **RDC** (≈ 3/4 du monde)",
+     "Lithium : Australie, Chili, Chine",
+     "Terres rares : Chine (≈ 70 %)"
+    ]
+   },
+   {
+    "titre": "Où on les raffine",
+    "ico": "🏭",
+    "points": [
+     "**Chine** : ≈ 90 % des terres rares raffinées",
+     "94 % des aimants permanents",
+     "Le vrai goulet, c'est le raffinage"
+    ]
+   },
+   {
+    "titre": "L'arme chinoise",
+    "ico": "🔒",
+    "points": [
+     "Restrictions d'exportation (avril et octobre 2025)",
+     "Une partie suspendue jusqu'en novembre 2026"
+    ]
+   },
+   {
+    "titre": "La riposte",
+    "ico": "🇪🇺",
+    "points": [
+     "UE : 10 % extraits, 40 % raffinés, 25 % recyclés en 2030",
+     "Pas plus de 65 % d'un seul pays"
+    ]
+   }
+  ],
+  "mnemo": {
+   "phrase": "Le Lion Couché Range ses Terres : la Chine garde la Clé",
+   "liste": "**L**ithium, **C**obalt, **T**erres rares ; la **C**hine contrôle le raffinage",
+   "image": "🦁🔋🔑",
+   "explication": "Le lion couché, c'est la mine ; la clé, c'est l'usine de raffinage, presque toujours chinoise."
+  }
+ },
+ "sections": [
+  {
+   "titre": "🔋 Les métaux de la transition",
+   "texte": "Une voiture électrique contient environ six fois plus de minerais qu'une voiture thermique, selon l'Agence internationale de l'énergie (AIE). Batteries, éoliennes, panneaux solaires, réseaux électriques : la transition énergétique remplace une dépendance au pétrole par une dépendance aux métaux.\n\nLes plus surveillés sont le lithium, le cobalt et le nickel pour les batteries, le graphite pour leurs électrodes, le cuivre pour les câbles, et les terres rares, un groupe de 17 éléments aux noms étranges (néodyme, dysprosium, terbium…) indispensables aux aimants puissants des moteurs électriques, des éoliennes et des missiles. On les dit « critiques » parce qu'ils sont à la fois essentiels et exposés à un risque de rupture d'approvisionnement.\n\nComme on l'a vu avec le pétrole et le gaz, une ressource devient géopolitique quand peu de pays la contrôlent. C'est exactement le cas ici."
+  },
+  {
+   "titre": "⛏️ Où sont les mines ?",
+   "texte": "La géographie des mines est très concentrée. Selon l'Institut d'études géologiques des États-Unis (USGS), la République démocratique du Congo a produit en 2025 environ 230 000 tonnes de cobalt sur 310 000 dans le monde, soit près des trois quarts. Le lithium vient surtout d'Australie (92 000 tonnes en 2025), de Chine et du Chili, ce dernier formant avec l'Argentine et la Bolivie le « triangle du lithium ». La Chine extrait à elle seule 270 000 des 390 000 tonnes de terres rares produites dans le monde en 2025, soit environ 70 %.\n\nCes chiffres cachent des réalités humaines : au Congo, une partie du cobalt est extraite à la main dans des mines artisanales, parfois par des enfants, et les revenus miniers alimentent les groupes armés de l'Est.",
+   "carte": {
+    "titre": "Les grands pays miniers des métaux critiques",
+    "groupes": [
+     {
+      "nom": "RD Congo, près des 3/4 du cobalt mondial",
+      "pays": [
+       "CD"
+      ]
+     },
+     {
+      "nom": "Chine, environ 70 % des terres rares extraites",
+      "pays": [
+       "CN"
+      ]
+     },
+     {
+      "nom": "Australie, premier producteur de lithium",
+      "pays": [
+       "AU"
+      ]
+     },
+     {
+      "nom": "Chili et Argentine, le « triangle du lithium » avec la Bolivie",
+      "pays": [
+       "CL",
+       "AR",
+       "BO"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Kolwezi (cobalt, RDC)",
+      "lat": -10.72,
+      "lon": 25.47
+     },
+     {
+      "nom": "Bayan Obo (terres rares, Chine)",
+      "lat": 41.78,
+      "lon": 109.97
+     },
+     {
+      "nom": "Salar d'Atacama (lithium, Chili)",
+      "lat": -23.5,
+      "lon": -68.25
+     }
+    ],
+    "legende": "Trois métaux, trois géographies : l'Afrique centrale pour le cobalt, l'hémisphère sud pour le lithium, la Chine pour les terres rares. Sur ce planisphère, les points sont numérotés."
+   }
+  },
+  {
+   "titre": "🏭 Le vrai pouvoir : le raffinage",
+   "texte": "Extraire ne suffit pas : il faut séparer, purifier, transformer le minerai en produit utilisable. C'est là que la Chine domine. Selon l'AIE, elle est le premier raffineur pour 19 des 20 minerais énergétiques stratégiques, avec une part moyenne d'environ 70 %. Elle sépare environ 91 % des terres rares et fabrique 94 % des aimants permanents du monde.\n\nCette avance n'est pas un hasard. Dès les années 1990, Pékin a subventionné ses usines et accepté une pollution que les pays occidentaux refusaient. Pendant que les États-Unis et l'Europe fermaient leurs mines jugées peu rentables, la Chine construisait toute la chaîne, de la mine à la batterie. Même le cobalt congolais est en majorité raffiné en Chine, souvent par des entreprises chinoises qui possèdent les mines."
+  },
+  {
+   "titre": "🔒 Une arme commerciale",
+   "texte": "En avril 2025, la Chine a soumis à licence l'exportation de sept terres rares lourdes, puis en octobre de cinq autres et de technologies de raffinage. Des usines automobiles européennes et américaines ont manqué d'aimants en quelques semaines. Les restrictions d'octobre ont été suspendues pour un an en novembre 2025, dans le cadre d'une trêve commerciale avec Washington, mais celles d'avril restent en vigueur.\n\nLes pays producteurs jouent aussi leur carte : la RDC a interdit l'exportation de cobalt en février 2025, puis l'a remplacée par des quotas ; selon l'AIE, le prix du cobalt a bondi d'environ 130 %. En face, l'Union européenne s'est fixé avec le règlement sur les matières premières critiques des objectifs pour 2030 : extraire 10 % de sa consommation, en raffiner 40 %, en recycler 25 %, et ne dépendre d'aucun pays tiers pour plus de 65 %. Les États-Unis multiplient de leur côté les accords miniers, de l'Ukraine au Congo."
+  },
+  {
+   "titre": "📍 Et nous, dans l'océan Indien ?",
+   "texte": "Notre région est au cœur de cette course. Madagascar exploite du nickel et du cobalt à Ambatovy, près de Moramanga, et produit de petites quantités de terres rares. Le Mozambique possède de grands gisements de graphite, à Balama, dans le nord du pays, pas très loin des côtes face aux Comores. La Tanzanie et le Malawi attirent aussi les investisseurs.\n\nPour ces pays, c'est une chance de revenus et d'emplois, mais aussi un risque : routes et ports construits pour l'exportation, faible transformation sur place, conflits pour la terre. À Mayotte, les effets sont indirects : prix des appareils électroniques, des batteries et, demain, des voitures électriques ou du stockage d'électricité solaire, utile sur une île qui dépend du fioul.",
+   "carte": {
+    "titre": "Les métaux critiques autour de Mayotte",
+    "bbox": [
+     28,
+     -27,
+     56,
+     -5
+    ],
+    "groupes": [
+     {
+      "nom": "Madagascar (nickel, cobalt, terres rares)",
+      "pays": [
+       "MG"
+      ]
+     },
+     {
+      "nom": "Mozambique (graphite)",
+      "pays": [
+       "MZ"
+      ]
+     },
+     {
+      "nom": "Tanzanie et Malawi, nouveaux projets miniers",
+      "pays": [
+       "TZ",
+       "MW"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Ambatovy (nickel, cobalt)",
+      "lat": -18.85,
+      "lon": 48.3,
+      "cote": "droite"
+     },
+     {
+      "nom": "Balama (graphite)",
+      "lat": -13.33,
+      "lon": 38.6,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Mayotte",
+      "lat": -12.78,
+      "lon": 45.15,
+      "cote": "droite"
+     }
+    ],
+    "legende": "Mayotte se trouve entre deux pays miniers : le graphite du nord du Mozambique et le nickel-cobalt de Madagascar sont à quelques centaines de kilomètres."
+   }
+  }
+ ],
+ "chiffres": [
+  {
+   "valeur": "≈ 74 %",
+   "legende": "Part de la RDC dans la production mondiale de cobalt (2025, USGS)",
+   "sens": "Presque chaque batterie lithium-ion contenant du cobalt dépend d'un pays en guerre dans son est."
+  },
+  {
+   "valeur": "≈ 70 %",
+   "legende": "Part de la Chine dans l'extraction des terres rares (2025, USGS)",
+   "sens": "Une seule décision de Pékin peut ralentir les usines automobiles du monde entier."
+  },
+  {
+   "valeur": "94 %",
+   "legende": "Part de la Chine dans la fabrication des aimants permanents (2025, AIE)",
+   "sens": "Même avec des mines ailleurs, il faut passer par la Chine pour fabriquer moteurs et éoliennes."
+  },
+  {
+   "valeur": "65 %",
+   "legende": "Part maximale d'un seul pays tiers visée par l'UE pour chaque matière stratégique (objectif 2030)",
+   "sens": "L'Europe ne cherche pas l'autosuffisance, mais à ne plus dépendre d'un seul fournisseur."
+  }
+ ],
+ "racines": {
+  "origines": "Les métaux ont toujours fait la puissance : l'étain et le cuivre à l'âge du bronze, le fer et le charbon lors de la révolution industrielle, le pétrole au XXe siècle. Le Congo, lui, a été pillé pour son caoutchouc puis son cuivre et son uranium à l'époque coloniale belge. La nouveauté est l'électrification, qui fait des petits métaux des batteries et des aimants les nouvelles ressources stratégiques.",
+  "dates_cles": [
+   {
+    "date": "1992",
+    "fait": "Deng Xiaoping aurait déclaré : « Le Moyen-Orient a le pétrole, la Chine a les terres rares », une phrase citée depuis comme le symbole de la stratégie chinoise."
+   },
+   {
+    "date": "2010",
+    "fait": "La Chine suspend ses exportations de terres rares vers le Japon lors d'une crise en mer de Chine orientale : premier usage de cette arme."
+   },
+   {
+    "date": "2015",
+    "fait": "Accord de Paris sur le climat : l'électrification accélère la demande en métaux."
+   },
+   {
+    "date": "2024",
+    "fait": "Adoption du règlement européen sur les matières premières critiques."
+   },
+   {
+    "date": "Février 2025",
+    "fait": "La RDC interdit temporairement l'exportation de cobalt, puis instaure des quotas en octobre."
+   },
+   {
+    "date": "Avril et octobre 2025",
+    "fait": "La Chine restreint l'exportation de terres rares ; une partie est suspendue un an en novembre."
+   }
+  ],
+  "precedent": "En 1973, les pays arabes producteurs de pétrole avaient utilisé l'embargo comme arme contre les alliés d'Israël, provoquant le premier choc pétrolier. Les pays importateurs avaient alors créé l'AIE, des stocks stratégiques et diversifié leurs sources. Aujourd'hui, les mêmes réflexes reviennent pour les métaux, mais la domination chinoise porte surtout sur le raffinage, plus long à reconstruire qu'un puits de pétrole."
+ },
+ "a_retenir": [
+  "Les métaux critiques (lithium, cobalt, nickel, graphite, terres rares, cuivre) sont aux batteries et aux moteurs électriques ce que le pétrole était aux moteurs thermiques.",
+  "Les mines sont concentrées (RDC pour le cobalt, Chine pour les terres rares), mais le vrai pouvoir est dans le raffinage, dominé à environ 70 % en moyenne par la Chine.",
+  "Pékin s'en sert déjà comme arme commerciale ; l'Europe et les États-Unis tentent de diversifier leurs fournisseurs, notamment en Afrique."
+ ],
+ "dans_l_actu": "Le briefing du 7 décembre montre les rebelles du FRN, dont le M23, aux portes d'Uvira dans l'est du Congo, une région riche en coltan et en étain. Celui du 6 décembre évoquait huit otages tués dans la mine géante de Reko Diq, au Pakistan, l'un des plus grands gisements de cuivre du monde : les métaux de la transition se trouvent souvent dans des zones instables.",
+ "quiz": [
+  {
+   "question": "Quel pays produit près des trois quarts du cobalt mondial ?",
+   "choix": [
+    "L'Australie",
+    "La République démocratique du Congo",
+    "La Chine"
+   ],
+   "reponse": 1,
+   "explication": "Selon l'USGS, la RDC a produit environ 230 000 des 310 000 tonnes de cobalt extraites en 2025."
+  },
+  {
+   "question": "Où se situe le principal levier de puissance de la Chine sur les métaux critiques ?",
+   "choix": [
+    "Dans les mines uniquement",
+    "Dans le raffinage et la transformation",
+    "Dans le transport maritime"
+   ],
+   "reponse": 1,
+   "explication": "La Chine extrait beaucoup, mais elle domine surtout le raffinage : environ 91 % des terres rares séparées et 94 % des aimants."
+  },
+  {
+   "question": "À quoi servent principalement les terres rares ?",
+   "choix": [
+    "À fabriquer des aimants pour les moteurs et les éoliennes",
+    "À produire de l'essence",
+    "À fabriquer du verre"
+   ],
+   "reponse": 0,
+   "explication": "Le néodyme ou le dysprosium donnent des aimants très puissants, au cœur des moteurs électriques, des éoliennes et de nombreux systèmes d'armes."
+  },
+  {
+   "question": "Quel objectif l'Union européenne s'est-elle fixé pour 2030 ?",
+   "choix": [
+    "Produire 100 % de ses métaux",
+    "Ne dépendre d'aucun pays tiers pour plus de 65 % d'une matière stratégique",
+    "Interdire les importations chinoises"
+   ],
+   "reponse": 1,
+   "explication": "Le règlement sur les matières premières critiques vise la diversification, pas l'autarcie : 10 % extraits, 40 % raffinés, 25 % recyclés en Europe."
+  }
+ ],
+ "etapes": {
+  "memoriser": [
+   {
+    "type": "association",
+    "consigne": "Associe chaque chiffre à ce qu'il mesure.",
+    "paires": [
+     [
+      "≈ 74 %",
+      "Part de la RDC dans le cobalt mondial"
+     ],
+     [
+      "≈ 70 %",
+      "Part de la Chine dans l'extraction des terres rares"
+     ],
+     [
+      "94 %",
+      "Part de la Chine dans les aimants permanents"
+     ],
+     [
+      "65 %",
+      "Plafond de dépendance à un seul pays visé par l'UE"
+     ]
+    ],
+    "explication": "Retiens l'idée : un pays domine chaque étape, et l'UE veut qu'aucun ne dépasse 65 % de ses approvisionnements."
+   },
+   {
+    "type": "classement",
+    "consigne": "Classe chaque métal selon son usage principal.",
+    "categories": [
+     "Batteries",
+     "Aimants des moteurs et éoliennes",
+     "Câbles et réseaux électriques"
+    ],
+    "elements": [
+     {
+      "t": "Lithium",
+      "c": 0
+     },
+     {
+      "t": "Cobalt",
+      "c": 0
+     },
+     {
+      "t": "Graphite",
+      "c": 0
+     },
+     {
+      "t": "Néodyme (terre rare)",
+      "c": 1
+     },
+     {
+      "t": "Dysprosium (terre rare)",
+      "c": 1
+     },
+     {
+      "t": "Cuivre",
+      "c": 2
+     }
+    ],
+    "explication": "Batteries : lithium, cobalt, nickel, graphite. Aimants : terres rares. Transport de l'électricité : cuivre."
+   }
+  ],
+  "comprendre": [
+   {
+    "type": "scenario",
+    "situation": "Un constructeur automobile européen apprend que la Chine soumet à licence l'exportation de plusieurs terres rares. Ses stocks d'aimants ne couvrent que six semaines de production.",
+    "question": "Quelle solution réduit le plus durablement sa dépendance ?",
+    "choix": [
+     "Acheter une mine de terres rares en Australie, sans rien changer d'autre",
+     "Financer des usines de raffinage et d'aimants hors de Chine, et développer le recyclage",
+     "Attendre que la Chine lève les restrictions"
+    ],
+    "reponse": 1,
+    "retours": [
+     "Une mine seule ne suffit pas : le minerai devrait encore être raffiné… en Chine.",
+     "Oui : le goulet est le raffinage et la fabrication d'aimants ; le recyclage réduit aussi les besoins en minerai.",
+     "Attendre laisse l'entreprise à la merci de la prochaine décision de Pékin."
+    ],
+    "explication": "Le pouvoir chinois se situe au milieu de la chaîne : c'est là qu'il faut diversifier."
+   },
+   {
+    "type": "ordre",
+    "consigne": "Remets ces événements dans l'ordre chronologique.",
+    "elements": [
+     "La Chine suspend ses exportations de terres rares vers le Japon (2010)",
+     "Accord de Paris sur le climat (2015)",
+     "Règlement européen sur les matières premières critiques (2024)",
+     "La RDC interdit l'exportation de cobalt (février 2025)",
+     "La Chine étend ses restrictions sur les terres rares (octobre 2025)"
+    ],
+    "explication": "De 2010 à 2025, les métaux critiques sont passés d'un sujet technique à une arme commerciale assumée."
+   }
+  ],
+  "verifier": [
+   {
+    "type": "qcm",
+    "question": "Pourquoi dit-on que ces métaux sont « critiques » ?",
+    "choix": [
+     "Parce qu'ils sont radioactifs",
+     "Parce qu'ils sont essentiels et exposés à un risque de rupture d'approvisionnement",
+     "Parce qu'ils sont très lourds"
+    ],
+    "reponse": 1,
+    "explication": "Critique = indispensable à l'économie et dont l'approvisionnement peut être coupé."
+   },
+   {
+    "type": "vrai_faux",
+    "affirmation": "Le cobalt congolais est en majorité raffiné au Congo.",
+    "reponse": false,
+    "explication": "Faux : il est surtout exporté puis raffiné en Chine, souvent par des entreprises chinoises."
+   },
+   {
+    "type": "reponse_courte",
+    "question": "Quel pays fabrique 94 % des aimants permanents du monde ?",
+    "reponses": [
+     "la Chine",
+     "Chine"
+    ],
+    "explication": "Selon l'AIE, la Chine fabrique 94 % des aimants permanents frittés, contre environ 50 % il y a vingt ans."
+   },
+   {
+    "type": "qcm",
+    "question": "Quel pays de notre région possède de grands gisements de graphite ?",
+    "choix": [
+     "Le Mozambique",
+     "Les Seychelles",
+     "Maurice"
+    ],
+    "reponse": 0,
+    "explication": "Le nord du Mozambique, à Balama, abrite l'un des plus grands gisements de graphite au monde."
+   },
+   {
+    "type": "trous",
+    "texte": "L'Union européenne veut, d'ici 2030, extraire ___ % de sa consommation de matières stratégiques, en raffiner ___ % et en recycler 25 %.",
+    "reponses": [
+     "10",
+     "40"
+    ],
+    "intrus": [
+     "90"
+    ],
+    "explication": "10 % extraits, 40 % raffinés, 25 % recyclés, et pas plus de 65 % venant d'un seul pays tiers."
+   }
+  ]
+ },
+ "sources": [
+  {
+   "nom": "Agence internationale de l'énergie (AIE)",
+   "titre": "Perspectives mondiales des minerais critiques 2025 : résumé",
+   "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary"
+  },
+  {
+   "nom": "Agence internationale de l'énergie (AIE)",
+   "titre": "Avec les nouveaux contrôles à l'exportation, les risques de concentration de l'offre deviennent réalité",
+   "url": "https://iea.org/commentaries/with-new-export-controls-on-critical-minerals-supply-concentration-risks-become-reality"
+  },
+  {
+   "nom": "USGS",
+   "titre": "Mineral Commodity Summaries 2026 : cobalt",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cobalt.pdf"
+  },
+  {
+   "nom": "USGS",
+   "titre": "Mineral Commodity Summaries 2026 : lithium",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf"
+  },
+  {
+   "nom": "USGS",
+   "titre": "Mineral Commodity Summaries 2026 : terres rares",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf"
+  },
+  {
+   "nom": "Commission européenne",
+   "titre": "Le règlement sur les matières premières critiques",
+   "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials/critical-raw-materials-act_en"
+  }
+ ]
+}
