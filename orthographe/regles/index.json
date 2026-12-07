@@ -1,6 +1,11 @@
 {
   "regles": [
     {
+      "id": "pluriel-noms",
+      "titre": "Le pluriel des noms (-al, -ail, -eu, -ou)",
+      "debut": "2026-12-07"
+    },
+    {
       "id": "accord-adjectif",
       "titre": "L'accord de l'adjectif",
       "debut": "2026-12-04"

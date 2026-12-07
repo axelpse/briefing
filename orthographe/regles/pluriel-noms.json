@@ -1,0 +1,736 @@
+{
+ "id": "pluriel-noms",
+ "titre": "Le pluriel des noms (-al, -ail, -eu, -ou)",
+ "debut": "2026-12-07",
+ "accroche": "« Des festivaux » ou « des festivals » ? « Des travails » ou « des travaux » ? « Des pneux » ou « des pneus » ? La plupart des noms prennent un s au pluriel, mais quatre terminaisons cachent des pièges : voici comment ne plus hésiter.",
+ "rappel": {
+  "regle": "La plupart des noms prennent un s au pluriel. Les noms en -al font -aux, ceux en -au et -eu font -x, ceux en -ail et -ou font -s, sauf une courte liste d'exceptions.",
+  "astuce": "Retiens les listes d'exceptions par leurs phrases : « Bal, carnaval, chacal, festival, récital, régal » font -als ; « Viens mon chou, mon bijou, mon joujou, sur mes genoux, et jette des cailloux à ce hibou plein de poux » font -oux."
+ },
+ "carte_mentale": {
+  "centre": "Le pluriel des noms",
+  "sous_titre": "-al, -ail, -eu, -ou",
+  "branches": [
+   {
+    "titre": "La règle générale",
+    "ico": "➕",
+    "points": [
+     "On ajoute un **s** : un accord → des [accords]",
+     "-s, -x, -z ne changent pas : un prix → des [prix]"
+    ]
+   },
+   {
+    "titre": "-al → -aux",
+    "ico": "🐴",
+    "points": [
+     "un journal → des [journaux]",
+     "Sauf 6 : bals, carnavals, chacals, festivals, récitals, régals"
+    ]
+   },
+   {
+    "titre": "-ail → -ails",
+    "ico": "🧩",
+    "points": [
+     "un détail → des [détails]",
+     "Sauf 7 en -aux : bail, corail, émail, soupirail, travail, vantail, vitrail"
+    ]
+   },
+   {
+    "titre": "-au, -eu → -x",
+    "ico": "🔥",
+    "points": [
+     "un tuyau → des [tuyaux], un jeu → des [jeux]",
+     "Sauf : landaus, sarraus, bleus, pneus, émeus"
+    ]
+   },
+   {
+    "titre": "-ou → -ous",
+    "ico": "🦉",
+    "points": [
+     "un trou → des [trous]",
+     "Sauf 7 en -oux : bijou, caillou, chou, genou, hibou, joujou, pou"
+    ]
+   }
+  ],
+  "mnemo": {
+   "phrase": "Viens mon chou, mon bijou, mon joujou, sur mes genoux, et jette des cailloux à ce hibou plein de poux",
+   "liste": "bijou, caillou, chou, genou, hibou, joujou, pou → -oux",
+   "image": "🦉💎🪨",
+   "explication": "La phrase classique de l'école : les sept noms en -ou qui prennent un x au pluriel."
+  }
+ },
+ "regle": [
+  {
+   "titre": "📌 La règle",
+   "texte": "Au pluriel, la plupart des noms prennent un s : un accord, des accords ; une île, des îles. Les noms terminés par -s, -x ou -z ne changent pas : un pays, des pays ; un prix, des prix ; un nez, des nez.\n\nQuatre familles de terminaisons ont leur propre règle :\n- les noms en -al font -aux : un journal, des journaux ; un hôpital, des hôpitaux ;\n- les noms en -au et en -eu prennent un x : un bateau, des bateaux ; un enjeu, des enjeux ;\n- les noms en -ail et en -ou prennent un s, comme les autres : un détail, des détails ; un trou, des trous.\n\nChaque famille a une petite liste d'exceptions à connaître par cœur.",
+   "schema": {
+    "type": "tableau",
+    "titre": "Quatre terminaisons, quatre règles",
+    "colonnes": [
+     "Au singulier",
+     "En général",
+     "Exceptions"
+    ],
+    "lignes": [
+     [
+      "-al",
+      "des journ*aux*",
+      "bals, carnavals, chacals, festivals, récitals, régals"
+     ],
+     [
+      "-ail",
+      "des détail*s*",
+      "baux, coraux, émaux, soupiraux, travaux, vantaux, vitraux"
+     ],
+     [
+      "-au, -eu",
+      "des bateau*x*, des jeu*x*",
+      "landaus, sarraus, bleus, pneus, émeus"
+     ],
+     [
+      "-ou",
+      "des trou*s*",
+      "bijoux, cailloux, choux, genoux, hiboux, joujoux, poux"
+     ]
+    ],
+    "legende": "Les exceptions d'une ligne font exactement l'inverse de la règle de cette ligne."
+   }
+  },
+  {
+   "titre": "🔍 « Tous les mots en -al font -aux » : faux !",
+   "texte": "Beaucoup de gens croient que tout nom en -al fait automatiquement -aux. D'où des fautes fréquentes, même dans la presse : « des festivaux », « des carnavaux », « des récitaux ».\n\nEn réalité, six noms courants gardent un simple s : des bals, des carnavals, des chacals, des festivals, des récitals, des régals. Le cas de « idéal » est particulier : « des idéals » et « des idéaux » sont tous deux admis.\n\nL'erreur inverse existe aussi avec -ail : comme « travail » fait « travaux », on croit que tous les -ail font -aux. Faux : on écrit des détails, des rails, des portails, des éventails. Seuls sept noms en -ail font -aux : bail, corail, émail, soupirail, travail, vantail, vitrail.",
+   "schema": {
+    "type": "manip",
+    "titre": "Le test du pluriel",
+    "lignes": [
+     {
+      "avant": "un festival",
+      "geste": "pluriel",
+      "apres": "des festiv*aux*",
+      "ok": false,
+      "verdict": "Faux : festival est une exception, il garde -als."
+     },
+     {
+      "avant": "un festival",
+      "geste": "pluriel",
+      "apres": "des festiv*als*",
+      "verdict": "Juste : bal, carnaval, chacal, festival, récital, régal."
+     },
+     {
+      "avant": "un détail",
+      "geste": "pluriel",
+      "apres": "des détail*s*",
+      "verdict": "Juste : -ail prend un s, sauf les 7 de la liste."
+     },
+     {
+      "avant": "un travail",
+      "geste": "pluriel",
+      "apres": "des trav*aux*",
+      "verdict": "Juste : travail fait partie des 7 exceptions."
+     }
+    ],
+    "legende": "Ne généralise pas : -al n'est pas toujours -aux, et -ail n'est pas toujours -aux non plus."
+   }
+  },
+  {
+   "titre": "💡 L'astuce pour ne plus se tromper",
+   "texte": "Commence par la terminaison du nom au singulier, puis demande-toi s'il fait partie d'une liste d'exceptions.\n\nPour les listes, apprends une phrase :\n- -al → -als : « Au bal du carnaval, le chacal du festival offre un récital et un régal. »\n- -ou → -oux : « Viens mon chou, mon bijou, mon joujou, sur mes genoux, et jette des cailloux à ce hibou plein de poux. »\n- -ail → -aux : « Le travail du vitrail et de l'émail sur le corail, sous le soupirail, près du vantail, malgré le bail. »\n\nSi le nom n'est dans aucune liste, applique la règle de sa famille.",
+   "schema": {
+    "type": "etapes",
+    "titre": "La méthode en 3 questions",
+    "etapes": [
+     {
+      "question": "Le nom finit-il déjà par -s, -x ou -z ?",
+      "oui": "Il ne change pas : des prix, des pays.",
+      "nature": "nom"
+     },
+     {
+      "question": "Finit-il par -al, -ail, -au, -eu ou -ou ?",
+      "non": "Ajoute simplement un s."
+     },
+     {
+      "question": "Est-il dans la liste d'exceptions de sa terminaison ?",
+      "oui": "Fais l'inverse de la règle (des festivals, des travaux, des pneus, des bijoux).",
+      "nature": "nom",
+      "non": "Applique la règle (des journaux, des détails, des jeux, des trous)."
+     }
+    ],
+    "legende": "Trois questions suffisent : la terminaison, puis la liste d'exceptions."
+   }
+  },
+  {
+   "titre": "⚠️ Les pièges",
+   "texte": "Quelques noms ont un pluriel irrégulier : un œil, des yeux ; un ciel, des cieux (mais « des ciels » en peinture ou pour les ciels de lit) ; un aïeul, des aïeux (les ancêtres).\n\n« Bleu » prend un s quand c'est un nom (des bleus sur les bras) comme quand c'est un adjectif (des yeux bleus). « Pneu » aussi : des pneus.\n\nLes noms en -au font -aux, sauf « landau » et « sarrau » : des landaus.\n\nAttention à ne pas confondre le nom et l'adjectif : « des accords bilatéraux » suit la règle des adjectifs en -al, qui ont aussi leurs exceptions (naval → navals, fatal → fatals, banal → banals). Ici, on ne s'occupe que des noms."
+  }
+ ],
+ "exemples": [
+  {
+   "bon": "Les travaux de l'usine de dessalement ont pris du retard.",
+   "pourquoi": "Travail fait partie des 7 noms en -ail qui font -aux."
+  },
+  {
+   "bon": "Les festivals de musique reprennent à Mamoudzou.",
+   "pourquoi": "Festival est l'une des 6 exceptions en -al : il prend un s."
+  },
+  {
+   "bon": "Les coraux du lagon souffrent de la chaleur de l'eau.",
+   "pourquoi": "Corail fait partie des exceptions en -ail : des coraux."
+  }
+ ],
+ "exercices": [
+  {
+   "jour": 1,
+   "titre": "Découverte : les quatre familles",
+   "items": [
+    {
+     "phrase": "Les ___ comoriens annoncent les résultats du scrutin.",
+     "choix": [
+      "journals",
+      "journaux"
+     ],
+     "reponse": 1,
+     "explication": "Journal finit par -al et n'est pas une exception : des journaux."
+    },
+    {
+     "phrase": "Les ___ des îles ont été reportés à cause des pluies.",
+     "choix": [
+      "jeux",
+      "jeus"
+     ],
+     "reponse": 0,
+     "explication": "Jeu finit par -eu : il prend un x. Des jeux."
+    },
+    {
+     "phrase": "Le ministre a donné tous les ___ de l'accord.",
+     "choix": [
+      "détaux",
+      "détails"
+     ],
+     "reponse": 1,
+     "explication": "Détail finit par -ail et n'est pas dans la liste des 7 : des détails."
+    },
+    {
+     "phrase": "Les routes sont pleines de ___ après les pluies.",
+     "choix": [
+      "trous",
+      "troux"
+     ],
+     "reponse": 0,
+     "explication": "Trou finit par -ou et n'est pas dans la liste des 7 : des trous."
+    },
+    {
+     "phrase": "Les ___ de pêche sont restés au port.",
+     "choix": [
+      "bateaus",
+      "bateaux"
+     ],
+     "reponse": 1,
+     "explication": "Bateau finit par -au : il prend un x. Des bateaux."
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "titre": "Les noms en -al et leurs 6 exceptions",
+   "items": [
+    {
+     "phrase": "Les ___ de la région accueillent de nombreux blessés.",
+     "choix": [
+      "hôpitaux",
+      "hôpitals"
+     ],
+     "reponse": 0,
+     "explication": "Hôpital n'est pas dans la liste bal, carnaval, chacal, festival, récital, régal : des hôpitaux."
+    },
+    {
+     "phrase": "Les ___ de jazz se multiplient en Afrique de l'Est.",
+     "choix": [
+      "festivaux",
+      "festivals"
+     ],
+     "reponse": 1,
+     "explication": "Festival est une des 6 exceptions : des festivals."
+    },
+    {
+     "phrase": "Les ___ de Cannes et de Venise attirent les stars.",
+     "choix": [
+      "festivals",
+      "festivaux"
+     ],
+     "reponse": 0,
+     "explication": "Bal, carnaval, chacal, festival, récital, régal : festival garde -als."
+    },
+    {
+     "phrase": "Les ___ américains ont été reçus à l'état-major.",
+     "choix": [
+      "générals",
+      "généraux"
+     ],
+     "reponse": 1,
+     "explication": "Général n'est pas une exception : des généraux."
+    },
+    {
+     "phrase": "Les ___ de Rio et de Nice ont attiré des milliers de visiteurs.",
+     "choix": [
+      "carnavals",
+      "carnavaux"
+     ],
+     "reponse": 0,
+     "explication": "Carnaval fait partie des 6 exceptions : des carnavals."
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "titre": "Les noms en -ail et leurs 7 exceptions",
+   "items": [
+    {
+     "phrase": "Les ___ de la route nationale bloquent la circulation.",
+     "choix": [
+      "travails",
+      "travaux"
+     ],
+     "reponse": 1,
+     "explication": "Travail est l'une des 7 exceptions en -ail : des travaux."
+    },
+    {
+     "phrase": "Les ___ du lagon blanchissent avec la hausse de la température.",
+     "choix": [
+      "corails",
+      "coraux"
+     ],
+     "reponse": 1,
+     "explication": "Corail fait partie de la liste : des coraux."
+    },
+    {
+     "phrase": "La police a installé des ___ devant l'ambassade.",
+     "choix": [
+      "portails",
+      "portaux"
+     ],
+     "reponse": 0,
+     "explication": "Portail n'est pas dans la liste des 7 : des portails."
+    },
+    {
+     "phrase": "Les ___ de la cathédrale ont été restaurés.",
+     "choix": [
+      "vitrails",
+      "vitraux"
+     ],
+     "reponse": 1,
+     "explication": "Vitrail est une exception : des vitraux."
+    },
+    {
+     "phrase": "Les ___ du chemin de fer ont été sabotés.",
+     "choix": [
+      "rails",
+      "raux"
+     ],
+     "reponse": 0,
+     "explication": "Rail n'est pas une exception : des rails."
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "titre": "Les noms en -au et -eu, et leurs exceptions",
+   "items": [
+    {
+     "phrase": "Les ___ de cette crise sont considérables.",
+     "choix": [
+      "enjeus",
+      "enjeux"
+     ],
+     "reponse": 1,
+     "explication": "Enjeu finit par -eu : il prend un x. Des enjeux."
+    },
+    {
+     "phrase": "Les ___ des taxis-brousse sont usés.",
+     "choix": [
+      "pneux",
+      "pneus"
+     ],
+     "reponse": 1,
+     "explication": "Pneu est une exception : des pneus."
+    },
+    {
+     "phrase": "Les ___ d'eau ont cédé dans le quartier.",
+     "choix": [
+      "tuyaux",
+      "tuyaus"
+     ],
+     "reponse": 0,
+     "explication": "Tuyau finit par -au : il prend un x. Des tuyaux."
+    },
+    {
+     "phrase": "Il avait des ___ partout après la manifestation.",
+     "choix": [
+      "bleux",
+      "bleus"
+     ],
+     "reponse": 1,
+     "explication": "Bleu est une exception : des bleus."
+    },
+    {
+     "phrase": "Les ___ de forêt menacent l'Australie.",
+     "choix": [
+      "feux",
+      "feus"
+     ],
+     "reponse": 0,
+     "explication": "Feu finit par -eu : des feux."
+    }
+   ]
+  },
+  {
+   "jour": 5,
+   "titre": "Les noms en -ou et leurs 7 exceptions",
+   "items": [
+    {
+     "phrase": "Les manifestants ont jeté des ___ sur les policiers.",
+     "choix": [
+      "caillous",
+      "cailloux"
+     ],
+     "reponse": 1,
+     "explication": "Caillou fait partie des 7 (chou, bijou, joujou, genou, caillou, hibou, pou) : des cailloux."
+    },
+    {
+     "phrase": "Les ___ de la reine ont été volés au Louvre.",
+     "choix": [
+      "bijous",
+      "bijoux"
+     ],
+     "reponse": 1,
+     "explication": "Bijou fait partie de la liste : des bijoux."
+    },
+    {
+     "phrase": "Les ___ de la vieille coque ont rouillé.",
+     "choix": [
+      "clous",
+      "cloux"
+     ],
+     "reponse": 0,
+     "explication": "Clou n'est pas dans la liste des 7 : des clous."
+    },
+    {
+     "phrase": "Les ___ autour de ce sujet sont difficiles à lever.",
+     "choix": [
+      "tabous",
+      "taboux"
+     ],
+     "reponse": 0,
+     "explication": "Tabou n'est pas dans la liste : des tabous."
+    },
+    {
+     "phrase": "Les ___ de la mairie ont été changés après le cambriolage.",
+     "choix": [
+      "verroux",
+      "verrous"
+     ],
+     "reponse": 1,
+     "explication": "Verrou n'est pas dans la liste : des verrous."
+    }
+   ]
+  },
+  {
+   "jour": 6,
+   "titre": "La fausse croyance : tout ne fait pas -aux",
+   "items": [
+    {
+     "phrase": "Les ___ de piano de l'opéra affichent complet.",
+     "choix": [
+      "récitals",
+      "récitaux"
+     ],
+     "reponse": 0,
+     "explication": "Récital fait partie des 6 exceptions en -al : des récitals."
+    },
+    {
+     "phrase": "Les ___ de fin d'année animent les villages de Grande-Terre.",
+     "choix": [
+      "baux",
+      "bals"
+     ],
+     "reponse": 1,
+     "explication": "Bal est l'une des 6 exceptions en -al : des bals (des baux est le pluriel de bail, le contrat de location)."
+    },
+    {
+     "phrase": "Les ___ de l'histoire montrent que l'accord est fragile.",
+     "choix": [
+      "détails",
+      "détaux"
+     ],
+     "reponse": 0,
+     "explication": "Comme travail fait travaux, on croit que tout -ail fait -aux : faux. Détail n'est pas dans la liste."
+    },
+    {
+     "phrase": "Les ___ de ce nouveau bâtiment sont longs.",
+     "choix": [
+      "baux",
+      "bails"
+     ],
+     "reponse": 0,
+     "explication": "Bail fait partie des 7 exceptions en -ail : des baux."
+    },
+    {
+     "phrase": "Les ___ rôdent autour des campements dans la savane.",
+     "choix": [
+      "chacaux",
+      "chacals"
+     ],
+     "reponse": 1,
+     "explication": "Chacal est une des 6 exceptions en -al : des chacals."
+    }
+   ]
+  },
+  {
+   "jour": 7,
+   "titre": "Bilan : deux trous et rappels",
+   "items": [
+    {
+     "phrase": "Les ___ ont salué les ___ du chantier.",
+     "choix": [
+      "journaux / travails",
+      "journaux / travaux",
+      "journals / travaux"
+     ],
+     "reponse": 1,
+     "explication": "Journal → journaux ; travail fait partie des 7 exceptions → travaux."
+    },
+    {
+     "phrase": "Après les ___, il reste des ___ sur la plage.",
+     "choix": [
+      "festivals / trous",
+      "festivaux / trous",
+      "festivals / troux"
+     ],
+     "reponse": 0,
+     "explication": "Festival est une exception en -al ; trou n'est pas dans la liste des -oux."
+    },
+    {
+     "phrase": "Les ___ des voitures et les ___ de la route s'usent vite.",
+     "choix": [
+      "pneus / rails",
+      "pneux / rails",
+      "pneus / raux"
+     ],
+     "reponse": 0,
+     "explication": "Pneu est une exception en -eu (pneus) ; rail prend un s."
+    },
+    {
+     "phrase": "Les délégations sont ___ hier à Moroni.",
+     "choix": [
+      "arrivés",
+      "arrivées"
+     ],
+     "reponse": 1,
+     "explication": "Rappel : avec être, le participe s'accorde avec le sujet. Les délégations, féminin pluriel : arrivées."
+    },
+    {
+     "phrase": "Les ___ qu'on a ___ au musée sont anciens.",
+     "choix": [
+      "vitraux / restaurés",
+      "vitrails / restauré",
+      "vitraux / restauré"
+     ],
+     "reponse": 0,
+     "explication": "Vitrail → vitraux. Rappel : avec avoir, accord avec le COD placé avant (« qu' », mis pour les vitraux) : restaurés."
+    }
+   ]
+  }
+ ],
+ "etapes": {
+  "memoriser": [
+   {
+    "type": "classement",
+    "consigne": "Classe chaque nom selon son pluriel.",
+    "categories": [
+     "Pluriel en -aux",
+     "Pluriel en -s",
+     "Pluriel en -x (sans -aux)"
+    ],
+    "elements": [
+     {
+      "t": "journal",
+      "c": 0
+     },
+     {
+      "t": "festival",
+      "c": 1
+     },
+     {
+      "t": "travail",
+      "c": 0
+     },
+     {
+      "t": "détail",
+      "c": 1
+     },
+     {
+      "t": "bijou",
+      "c": 2
+     },
+     {
+      "t": "pneu",
+      "c": 1
+     },
+     {
+      "t": "enjeu",
+      "c": 2
+     },
+     {
+      "t": "clou",
+      "c": 1
+     }
+    ],
+    "explication": "journaux, travaux ; festivals, détails, pneus, clous ; bijoux, enjeux."
+   },
+   {
+    "type": "trous",
+    "texte": "Viens mon chou, mon ___, mon joujou, sur mes ___, et jette des cailloux à ce ___ plein de poux.",
+    "reponses": [
+     "bijou",
+     "genoux",
+     "hibou"
+    ],
+    "intrus": [
+     "clou"
+    ],
+    "explication": "La phrase des 7 noms en -ou qui font -oux : bijou, caillou, chou, genou, hibou, joujou, pou."
+   }
+  ],
+  "comprendre": [
+   {
+    "type": "scenario",
+    "situation": "Tu rédiges l'affiche d'un événement culturel à Mamoudzou : plusieurs concerts, des spectacles de danse et deux défilés costumés.",
+    "question": "Quel titre est correctement écrit ?",
+    "choix": [
+     "Les festivaux de l'été",
+     "Les festivals et carnavals de l'été",
+     "Les festivals et carnavaux de l'été"
+    ],
+    "reponse": 1,
+    "retours": [
+     "Festival est une exception : il garde -als.",
+     "Juste : festival et carnaval font partie des 6 noms en -al qui prennent un s.",
+     "Carnaval est aussi une exception : des carnavals."
+    ],
+    "explication": "Bal, carnaval, chacal, festival, récital, régal : -als."
+   },
+   {
+    "type": "tri",
+    "consigne": "Sélectionne les phrases correctement écrites.",
+    "elements": [
+     {
+      "t": "Les travaux du port reprennent.",
+      "ok": true,
+      "pourquoi": "Travail → travaux (exception)."
+     },
+     {
+      "t": "Les coraux du lagon sont protégés.",
+      "ok": true,
+      "pourquoi": "Corail → coraux (exception)."
+     },
+     {
+      "t": "Les détaux de l'accord restent secrets.",
+      "ok": false,
+      "pourquoi": "Détail n'est pas une exception : des détails."
+     },
+     {
+      "t": "Les pneux du camion ont éclaté.",
+      "ok": false,
+      "pourquoi": "Pneu est une exception : des pneus."
+     },
+     {
+      "t": "Les hiboux chassent la nuit.",
+      "ok": true,
+      "pourquoi": "Hibou est dans la liste des 7 : hiboux."
+     }
+    ],
+    "explication": "Pour chaque nom, repère la terminaison puis vérifie la liste d'exceptions."
+   }
+  ],
+  "verifier": [
+   {
+    "type": "qcm",
+    "phrase": "Les ___ de musique se multiplient.",
+    "choix": [
+     "festivals",
+     "festivaux"
+    ],
+    "reponse": 0,
+    "explication": "Festival fait partie des 6 exceptions en -al."
+   },
+   {
+    "type": "vrai_faux",
+    "affirmation": "Tous les noms en -ail font leur pluriel en -aux.",
+    "reponse": false,
+    "explication": "Faux : seuls 7 noms (bail, corail, émail, soupirail, travail, vantail, vitrail). Les autres prennent un s : des détails."
+   },
+   {
+    "type": "reponse_courte",
+    "question": "Quel est le pluriel de « caillou » ?",
+    "reponses": [
+     "cailloux",
+     "des cailloux"
+    ],
+    "explication": "Caillou fait partie des 7 noms en -ou qui prennent un x."
+   },
+   {
+    "type": "association",
+    "consigne": "Associe chaque nom à son pluriel.",
+    "paires": [
+     [
+      "hôpital",
+      "hôpitaux"
+     ],
+     [
+      "bal",
+      "bals"
+     ],
+     [
+      "vitrail",
+      "vitraux"
+     ],
+     [
+      "pneu",
+      "pneus"
+     ],
+     [
+      "genou",
+      "genoux"
+     ]
+    ],
+    "explication": "hôpitaux (règle), bals (exception), vitraux (exception), pneus (exception), genoux (exception)."
+   },
+   {
+    "type": "qcm",
+    "phrase": "Les ___ de la crise sont multiples.",
+    "choix": [
+     "enjeus",
+     "enjeux"
+    ],
+    "reponse": 1,
+    "explication": "Enjeu finit par -eu et n'est pas une exception : enjeux."
+   }
+  ]
+ },
+ "sources": [
+  {
+   "nom": "Académie française",
+   "titre": "Dire, ne pas dire",
+   "url": "https://www.academie-francaise.fr/dire-ne-pas-dire"
+  },
+  {
+   "nom": "Projet Voltaire",
+   "titre": "Ressources orthographe",
+   "url": "https://www.projet-voltaire.fr/"
+  },
+  {
+   "nom": "Bescherelle",
+   "titre": "Grammaire et conjugaison",
+   "url": "https://www.bescherelle.com/"
+  }
+ ]
+}
