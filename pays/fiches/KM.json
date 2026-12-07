@@ -1,0 +1,535 @@
+{
+ "id": "KM",
+ "nom": "Comores",
+ "drapeau": "🇰🇲",
+ "date": "2026-12-07",
+ "accroche": "Trois îles volcaniques à 70 km de Mayotte, avec la même langue, la même religion et souvent les mêmes familles. Un pays indépendant depuis 1975, qui a connu une vingtaine de coups d'État ou tentatives, vit en grande partie de l'argent envoyé par sa diaspora, et revendique toujours Mayotte.",
+ "identite": [
+  {
+   "label": "Nom officiel",
+   "valeur": "Union des Comores"
+  },
+  {
+   "label": "Capitale",
+   "valeur": "Moroni (Grande Comore)"
+  },
+  {
+   "label": "Population",
+   "valeur": "≈ 883 000 habitants (Banque mondiale, 2025), sans compter une diaspora d'environ 400 000 personnes en France, dont 120 000 à Mayotte (ministère des Affaires étrangères)"
+  },
+  {
+   "label": "Superficie",
+   "valeur": "≈ 1 860 km² pour les trois îles (≈ 2 236 km² en comptant Mayotte, que les Comores revendiquent)"
+  },
+  {
+   "label": "Les îles",
+   "valeur": "Grande Comore (Ngazidja), Anjouan (Ndzuani), Mohéli (Mwali) ; Mayotte (Maoré) est revendiquée"
+  },
+  {
+   "label": "Langues officielles",
+   "valeur": "Comorien (shikomori), arabe et français"
+  },
+  {
+   "label": "Religion",
+   "valeur": "Islam sunnite (≈ 98 %), religion d'État"
+  },
+  {
+   "label": "Monnaie",
+   "valeur": "Franc comorien, à parité fixe avec l'euro"
+  },
+  {
+   "label": "Régime",
+   "valeur": "République présidentielle ; pas de Premier ministre"
+  },
+  {
+   "label": "Président",
+   "valeur": "Azali Assoumani (au pouvoir de 1999 à 2006 puis depuis 2016 ; réélu en 2024, mandat jusqu'en 2029)"
+  },
+  {
+   "label": "Secrétaire général du gouvernement",
+   "valeur": "Nour El-Fath Azali, fils du président, doté de larges pouvoirs depuis août 2024 (fonction vérifiée en décembre 2026)"
+  },
+  {
+   "label": "Organisations",
+   "valeur": "Union africaine, Ligue arabe, Organisation de la coopération islamique, Francophonie, Commission de l'océan Indien, SADC, COMESA"
+  }
+ ],
+ "carte": {
+  "points": [
+   {
+    "nom": "Moroni",
+    "lat": -11.7,
+    "lon": 43.26
+   },
+   {
+    "nom": "Mutsamudu (Anjouan)",
+    "lat": -12.17,
+    "lon": 44.4
+   },
+   {
+    "nom": "Fomboni (Mohéli)",
+    "lat": -12.28,
+    "lon": 43.74
+   },
+   {
+    "nom": "Mayotte (revendiquée)",
+    "lat": -12.8,
+    "lon": 45.15
+   }
+  ],
+  "zoom": {
+   "titre": "Zoom : l'archipel des Comores",
+   "bbox": [
+    42.8,
+    -13.4,
+    45.8,
+    -11.2
+   ],
+   "points": [
+    {
+     "nom": "Moroni",
+     "lat": -11.7,
+     "lon": 43.26
+    },
+    {
+     "nom": "Karthala",
+     "lat": -11.75,
+     "lon": 43.38
+    },
+    {
+     "nom": "Fomboni",
+     "lat": -12.28,
+     "lon": 43.74
+    },
+    {
+     "nom": "Mutsamudu",
+     "lat": -12.17,
+     "lon": 44.4
+    },
+    {
+     "nom": "Mamoudzou (Mayotte)",
+     "lat": -12.78,
+     "lon": 45.23
+    }
+   ]
+  }
+ },
+ "sections": [
+  {
+   "titre": "🗺️ Géographie",
+   "texte": "L'archipel des Comores se trouve à l'entrée nord du canal du Mozambique, entre Madagascar (à environ 300 km à l'est) et la côte africaine (Mozambique, Tanzanie). Il compte quatre îles volcaniques principales : la Grande Comore (Ngazidja), la plus grande et la plus jeune, Mohéli (Mwali), la plus petite et la plus verte, Anjouan (Ndzuani), très montagneuse et très peuplée, et Mayotte (Maoré), la plus ancienne, entourée d'un grand lagon, restée française.\n\nLa Grande Comore est dominée par le Karthala (2 361 m), l'un des plus grands volcans actifs du monde, dont la dernière grande éruption date de 2005-2006. Le climat est tropical humide : saison chaude et pluvieuse de novembre à avril, avec le risque de cyclones (Kenneth en 2019, Chido qui a dévasté Mayotte en décembre 2024), saison plus fraîche et sèche de mai à octobre. Il n'y a pas de grand fleuve ; sur la Grande Comore, au sol volcanique poreux, l'eau douce est rare et vient surtout des citernes.\n\nLes mers comoriennes sont riches : c'est là qu'on a redécouvert le cœlacanthe, un « poisson fossile » qu'on croyait disparu, et le parc national de Mohéli protège tortues marines et baleines à bosse. Une partie de l'espace maritime revendiqué par les Comores chevauche celui de Mayotte, et donc de la France : une conséquence directe du différend sur l'île. La France conteste aussi les revendications comoriennes sur les eaux autour des Glorieuses, au nord de Madagascar."
+  },
+  {
+   "titre": "🏛️ Le système politique",
+   "texte": "Sur le papier, les Comores sont une république présidentielle fédérale : chaque île a un gouverneur, et l'Assemblée de l'Union compte 33 députés. Jusqu'en 2018, la présidence « tournait » entre les îles tous les cinq ans, un système inventé en 2001 pour mettre fin aux sécessions.\n\nDans les faits, le pouvoir est très concentré. Azali Assoumani, officier arrivé au pouvoir par un coup d'État en 1999, puis élu, revenu en 2016, a fait adopter en 2018 par référendum une réforme qui supprime les vice-présidents et permet deux mandats consécutifs. Il a été réélu en 2019 puis en janvier 2024, lors d'un scrutin dénoncé comme frauduleux par l'opposition et suivi de violences à Moroni. Aux législatives de janvier 2025, son parti, la Convention pour le renouveau des Comores (CRC), a obtenu 28 des 33 sièges ; l'opposition a rejeté les résultats.\n\nEn août 2024, le président a confié à son fils, Nour El-Fath Azali, secrétaire général du gouvernement, le pouvoir d'intervenir à toutes les étapes de l'action gouvernementale : beaucoup y voient la préparation d'une succession. La prochaine présidentielle est prévue en 2029. Des opposants et des journalistes ont été emprisonnés ces dernières années, et les ONG de défense des droits humains critiquent un recul des libertés ; le gouvernement affirme défendre la stabilité du pays."
+  },
+  {
+   "titre": "💶 Économie et ressources",
+   "texte": "Les Comores sont l'un des pays les plus pauvres de l'océan Indien, même si la pauvreté recule : selon la Banque mondiale, 18 % des habitants vivaient avec moins de 4,20 dollars par jour en 2024, contre 26 % en 2020. La croissance est estimée à 3,2 % en 2026.\n\nRépartition du PIB par secteur (Banque mondiale, 2025) : services ≈ 49 % (commerce, administration, transport, télécommunications), agriculture, pêche et forêt ≈ 37 %, industrie et construction ≈ 10 %, le reste correspondant aux taxes. L'agriculture emploie la majorité de la population, souvent pour se nourrir. Les trois grandes cultures d'exportation sont la vanille, le girofle et l'ylang-ylang, une fleur dont l'huile essentielle sert aux grands parfums : les Comores en sont l'un des premiers producteurs mondiaux.\n\nLe vrai moteur de l'économie est la diaspora. Les transferts d'argent des Comoriens de l'étranger, surtout de France, représentaient environ 21 % du PIB en 2023 : bien plus que toutes les exportations. Cet argent finance la consommation, les maisons et les « grands mariages », cérémonies coutumières très coûteuses de la Grande Comore.\n\nLe pays importe presque tout : riz, viande, carburant, matériaux. Ses principaux partenaires sont la France, les Émirats arabes unis, la Chine, l'Inde et Madagascar. La dette publique reste modérée (≈ 27 % du PIB en 2025), mais le FMI et la Banque mondiale jugent le risque de surendettement élevé, car l'État a peu de recettes : environ 60 % viennent des taxes sur le commerce."
+  },
+  {
+   "titre": "📉 Pourquoi les Comores restent fragiles",
+   "texte": "Plusieurs causes se cumulent. D'abord la géographie : des petites îles éloignées, sans grand marché intérieur, où tout ce qui est importé coûte cher et où les cyclones peuvent détruire une partie de l'économie (Kenneth en 2019 a causé des dégâts équivalents à 14 % du PIB, selon la Banque mondiale).\n\nEnsuite l'instabilité politique : depuis l'indépendance, une vingtaine de coups d'État ou tentatives, dont plusieurs menés par le mercenaire français Bob Denard, puis la sécession d'Anjouan et de Mohéli en 1997. Les investisseurs se méfient d'un pays où les règles changent souvent.\n\nEnfin une économie de rente : l'argent de la diaspora fait vivre les familles mais finance peu d'entreprises productives, et les cultures de rente (vanille, girofle, ylang) dépendent de prix mondiaux très instables. Beaucoup de jeunes diplômés ne trouvent pas d'emploi et partent, vers Mayotte, La Réunion ou la France, ce qui renforce encore la dépendance aux transferts. Le gouvernement mise sur le plan « Comores émergentes 2030 », le tourisme et l'économie bleue (pêche, aquaculture) pour sortir de ce cercle."
+  },
+  {
+   "titre": "🌐 Place dans le monde",
+   "texte": "Petit pays, les Comores ont une diplomatie active qui joue sur plusieurs appartenances : africaine, arabe, musulmane, francophone et océan Indien. Azali Assoumani a présidé l'Union africaine en 2023, une première pour l'archipel.\n\nLes pays du Golfe, Arabie saoudite et Émirats en tête, financent mosquées, routes et budget ; la Chine a construit des bâtiments publics et accorde des prêts ; la France reste le premier partenaire bilatéral par l'aide, l'éducation et la diaspora. Les Comores sont membres de la Ligue arabe depuis 1993, ce qui leur apporte des soutiens, notamment sur Mayotte.\n\nLe différend sur Mayotte structure toute la relation avec la France. L'ONU a, dans plusieurs résolutions de l'Assemblée générale à partir de 1976, reconnu la souveraineté des Comores sur Mayotte ; la France, qui a opposé son veto à un projet de résolution du Conseil de sécurité en 1976, considère que les Mahorais ont librement choisi de rester français par référendum. Les deux pays coopèrent pourtant, notamment sur l'éducation, la santé et les migrations, dans un rapport où Moroni dénonce régulièrement les opérations françaises comme « Wuambushu » en 2023."
+  },
+  {
+   "titre": "📍 Et pour Mayotte ?",
+   "texte": "C'est le pays le plus important pour Mayotte. Les quatre îles partagent une langue proche (le shimaoré est un dialecte du comorien), l'islam, les coutumes et de nombreuses familles. Mais depuis 1974, elles ont pris des chemins opposés : Mayotte a voté pour rester française et est devenue département en 2011, les trois autres îles sont indépendantes.\n\nL'écart de niveau de vie est énorme, et Anjouan n'est qu'à 70 km : chaque année, des milliers de personnes tentent la traversée en kwassa-kwassa, des barques de pêche surchargées. Des milliers sont mortes en mer depuis l'instauration du « visa Balladur » en 1995. Environ la moitié des habitants de Mayotte sont de nationalité étrangère, en majorité comorienne, selon l'Insee.\n\nPour les Comores, ces départs sont à la fois une perte de jeunes et une source de revenus. Pour Mayotte, l'immigration pèse sur les écoles, l'hôpital et le logement, et alimente des tensions. Toute décision prise à Moroni (contrôle des départs, acceptation des reconduites) a donc un effet direct sur Mayotte, et inversement."
+  }
+ ],
+ "chiffres": [
+  {
+   "valeur": "≈ 21 %",
+   "legende": "du PIB vient des transferts de la diaspora (Banque mondiale, 2023)",
+   "sens": "Un cinquième de la richesse du pays est envoyé de l'étranger : sans la diaspora, beaucoup de familles ne pourraient pas vivre."
+  },
+  {
+   "valeur": "≈ 37 %",
+   "legende": "du PIB vient de l'agriculture, de la pêche et de la forêt (Banque mondiale, 2025)",
+   "sens": "Une part très élevée (environ 2 % en France) : le pays dépend des récoltes et des prix mondiaux de la vanille, du girofle et de l'ylang-ylang."
+  },
+  {
+   "valeur": "70 km",
+   "legende": "séparent Anjouan de Mayotte",
+   "sens": "Assez proche pour une traversée en barque, assez loin pour qu'elle soit mortelle : c'est le cœur de la question migratoire."
+  },
+  {
+   "valeur": "18 %",
+   "legende": "de la population sous le seuil de pauvreté de 4,20 dollars par jour (Banque mondiale, 2024)",
+   "sens": "La pauvreté recule (26 % en 2020), mais reste bien plus forte qu'à Mayotte, d'où l'attrait de l'île voisine."
+  }
+ ],
+ "racines": {
+  "origines": "Peuplées par des marins bantous, austronésiens et arabo-persans, les Comores ont été organisées en sultanats rivaux, liés au commerce swahili de l'océan Indien. La France prend Mayotte en 1841, puis place les trois autres îles sous protectorat à la fin du XIXe siècle. À l'indépendance, Mayotte choisit de rester française : c'est l'origine du différend actuel et d'une longue instabilité politique.",
+  "en_une_phrase": "Carrefour de sultanats swahilis et arabes, l'archipel passe sous domination française au XIXe siècle, se déchire en 1975 quand Mayotte reste française et que les trois autres îles proclament l'indépendance, puis enchaîne coups d'État et sécessions avant de se stabiliser autour du pouvoir d'Azali Assoumani.",
+  "dates_cles": [
+   {
+    "date": "1841",
+    "fait": "Le sultan de Mayotte cède l'île à la France, qui y prend pied avant de placer Anjouan, Mohéli et la Grande Comore sous protectorat dans les années 1880."
+   },
+   {
+    "date": "1974",
+    "fait": "Lors du référendum d'autodétermination, les trois îles votent massivement pour l'indépendance, mais Mayotte vote à environ 64 % pour rester française."
+   },
+   {
+    "date": "6 juillet 1975",
+    "fait": "Le président Ahmed Abdallah proclame l'indépendance de tout l'archipel ; la France ne reconnaît que celle des trois îles, et Mayotte reste française, ce qui ouvre le différend toujours actuel."
+   },
+   {
+    "date": "1978",
+    "fait": "Le mercenaire français Bob Denard renverse le régime d'Ali Soilih et devient pendant onze ans l'homme fort du pays, ce qui installe une culture du coup d'État."
+   },
+   {
+    "date": "1997",
+    "fait": "Anjouan et Mohéli proclament leur sécession et certains Anjouanais demandent même à redevenir français, ce qui menace l'existence du pays."
+   },
+   {
+    "date": "1999",
+    "fait": "Le colonel Azali Assoumani prend le pouvoir par un coup d'État et engage une réconciliation qui aboutit à l'accord de Fomboni."
+   },
+   {
+    "date": "2001",
+    "fait": "Une nouvelle Constitution crée l'Union des Comores, avec une large autonomie des îles et une présidence tournante pour éviter de nouvelles sécessions."
+   },
+   {
+    "date": "2008",
+    "fait": "L'armée comorienne, soutenue par l'Union africaine, débarque à Anjouan et chasse le colonel Mohamed Bacar, qui refusait l'autorité de Moroni."
+   },
+   {
+    "date": "2018",
+    "fait": "Un référendum supprime de fait la présidence tournante et permet deux mandats consécutifs, ce qui ouvre la voie à la réélection d'Azali Assoumani en 2019 et 2024."
+   }
+  ],
+  "precedent": "Le cas des Comores rappelle d'autres décolonisations où une partie d'un territoire a choisi un autre destin, comme les îles Malouines ou, dans l'océan Indien, l'archipel des Chagos détaché de Maurice par le Royaume-Uni en 1965. Pour les Chagos, la Cour internationale de justice a donné raison à Maurice en 2019, et Londres a accepté en 2025 de lui rendre la souveraineté. La différence avec Mayotte : ses habitants ont voté à plusieurs reprises pour rester français, ce qui est l'argument central de Paris."
+ },
+ "a_retenir": [
+  "Un petit archipel de trois îles volcaniques, très lié à Mayotte par la langue, la religion et les familles, mais séparé d'elle par l'histoire depuis 1974-1975.",
+  "Une économie qui vit largement de sa diaspora (environ un cinquième du PIB) et de l'agriculture (vanille, girofle, ylang-ylang), dans un pays longtemps instable.",
+  "Un pouvoir concentré autour d'Azali Assoumani et de son fils, et une revendication sur Mayotte soutenue par l'ONU, l'Union africaine et la Ligue arabe."
+ ],
+ "sources": [
+  {
+   "nom": "Banque mondiale",
+   "titre": "Comores : vue d'ensemble",
+   "url": "https://www.worldbank.org/en/country/comoros/overview"
+  },
+  {
+   "nom": "Banque mondiale (données)",
+   "titre": "Population totale des Comores",
+   "url": "https://api.worldbank.org/v2/country/KM/indicator/SP.POP.TOTL?format=json&date=2022:2025"
+  },
+  {
+   "nom": "Ministère de l'Europe et des Affaires étrangères",
+   "titre": "Comores : relations bilatérales",
+   "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/comores/relations-bilaterales"
+  },
+  {
+   "nom": "Wikipédia",
+   "titre": "Comores (pays)",
+   "url": "https://fr.wikipedia.org/wiki/Comores_(pays)"
+  },
+  {
+   "nom": "Wikipédia",
+   "titre": "Azali Assoumani",
+   "url": "https://en.wikipedia.org/wiki/Azali_Assoumani"
+  },
+  {
+   "nom": "Habari za Comores",
+   "titre": "À Tanger, Nour El-Fath Azali défend la souveraineté des États insulaires et évoque Mayotte (novembre 2026)",
+   "url": "https://www.habarizacomores.com/2026/11/diplomatie-tanger-nour-el-fath-azali.html"
+  }
+ ],
+ "jours": [
+  {
+   "jour": 1,
+   "titre": "Carte d'identité et carte",
+   "contenu": [
+    "accroche",
+    "identite",
+    "carte"
+   ],
+   "quiz": [
+    {
+     "question": "Quelle est la capitale des Comores ?",
+     "choix": [
+      "Mutsamudu",
+      "Moroni",
+      "Fomboni"
+     ],
+     "reponse": 1,
+     "explication": "Moroni, sur la Grande Comore. Mutsamudu est le chef-lieu d'Anjouan, Fomboni celui de Mohéli."
+    },
+    {
+     "question": "Combien d'habitants comptent les Comores ?",
+     "choix": [
+      "≈ 300 000",
+      "≈ 880 000",
+      "≈ 3 millions"
+     ],
+     "reponse": 1,
+     "explication": "Environ 883 000 en 2025 selon la Banque mondiale, sans compter la diaspora."
+    },
+    {
+     "question": "Qui est le président des Comores ?",
+     "choix": [
+      "Azali Assoumani",
+      "Ahmed Abdallah Sambi",
+      "Nour El-Fath Azali"
+     ],
+     "reponse": 0,
+     "explication": "Azali Assoumani, réélu en 2024. Son fils Nour El-Fath est secrétaire général du gouvernement."
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "titre": "Géographie",
+   "contenu": [
+    "section:0"
+   ],
+   "quiz": [
+    {
+     "question": "Comment s'appelle le volcan actif de la Grande Comore ?",
+     "choix": [
+      "Le Piton de la Fournaise",
+      "Le Karthala",
+      "Le Kilimandjaro"
+     ],
+     "reponse": 1,
+     "explication": "Le Karthala culmine à 2 361 m ; le Piton de la Fournaise est à La Réunion."
+    },
+    {
+     "question": "Quelle est l'île la plus petite de l'Union des Comores ?",
+     "choix": [
+      "Mohéli",
+      "Anjouan",
+      "Grande Comore"
+     ],
+     "reponse": 0,
+     "explication": "Mohéli (Mwali), la plus petite et la plus verte, abrite un parc national marin."
+    },
+    {
+     "question": "Quel « poisson fossile » a été redécouvert dans les eaux comoriennes ?",
+     "choix": [
+      "Le requin-baleine",
+      "Le cœlacanthe",
+      "Le dugong"
+     ],
+     "reponse": 1,
+     "explication": "Le cœlacanthe, qu'on croyait disparu depuis des millions d'années."
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "titre": "Histoire",
+   "contenu": [
+    "racines"
+   ],
+   "quiz": [
+    {
+     "question": "Qu'a voté Mayotte au référendum de 1974 ?",
+     "choix": [
+      "L'indépendance avec les autres îles",
+      "Le maintien dans la France",
+      "Le rattachement à Madagascar"
+     ],
+     "reponse": 1,
+     "explication": "Environ 64 % des votants de Mayotte ont choisi de rester français, contrairement aux trois autres îles."
+    },
+    {
+     "question": "Qui était Bob Denard ?",
+     "choix": [
+      "Un président élu",
+      "Un mercenaire français auteur de plusieurs coups d'État",
+      "Un sultan d'Anjouan"
+     ],
+     "reponse": 1,
+     "explication": "Il a renversé plusieurs régimes et dominé le pays pendant des années, installant une culture du coup d'État."
+    },
+    {
+     "question": "Que s'est-il passé à Anjouan en 1997 ?",
+     "choix": [
+      "Une éruption volcanique",
+      "Une sécession",
+      "L'arrivée de la France"
+     ],
+     "reponse": 1,
+     "explication": "Anjouan et Mohéli ont proclamé leur sécession ; l'armée a repris Anjouan en 2008."
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "titre": "Le système politique",
+   "contenu": [
+    "section:1"
+   ],
+   "quiz": [
+    {
+     "question": "Qu'était la « présidence tournante » ?",
+     "choix": [
+      "Un président différent chaque année",
+      "Une présidence qui passait d'une île à l'autre tous les cinq ans",
+      "Un président choisi par la France"
+     ],
+     "reponse": 1,
+     "explication": "Inventée en 2001 pour calmer les sécessions, elle a été remise en cause par la réforme de 2018."
+    },
+    {
+     "question": "Quel rôle joue Nour El-Fath Azali ?",
+     "choix": [
+      "Chef de l'opposition",
+      "Secrétaire général du gouvernement aux larges pouvoirs, vu comme successeur possible",
+      "Gouverneur de Mohéli"
+     ],
+     "reponse": 1,
+     "explication": "Depuis août 2024, le fils du président peut intervenir à toutes les étapes de l'action gouvernementale."
+    },
+    {
+     "question": "Combien de sièges sur 33 le parti présidentiel a-t-il obtenus en 2025 ?",
+     "choix": [
+      "12",
+      "20",
+      "28"
+     ],
+     "reponse": 2,
+     "explication": "La CRC a obtenu 28 sièges ; l'opposition a rejeté les résultats."
+    }
+   ]
+  },
+  {
+   "jour": 5,
+   "titre": "Économie",
+   "contenu": [
+    "section:2",
+    "section:3"
+   ],
+   "quiz": [
+    {
+     "question": "Quelle est la principale source d'argent extérieur des Comores ?",
+     "choix": [
+      "Le pétrole",
+      "Les transferts de la diaspora",
+      "Le tourisme"
+     ],
+     "reponse": 1,
+     "explication": "Environ 21 % du PIB en 2023, bien plus que les exportations."
+    },
+    {
+     "question": "Laquelle de ces cultures est une spécialité comorienne ?",
+     "choix": [
+      "Le café",
+      "L'ylang-ylang",
+      "Le cacao"
+     ],
+     "reponse": 1,
+     "explication": "Avec la vanille et le girofle, l'ylang-ylang, utilisé en parfumerie, est une grande exportation."
+    },
+    {
+     "question": "Pourquoi les Comores restent-elles fragiles économiquement ?",
+     "choix": [
+      "Elles ont trop d'industries",
+      "Isolement, cyclones, instabilité politique et dépendance aux transferts",
+      "Elles exportent trop de pétrole"
+     ],
+     "reponse": 1,
+     "explication": "Ces causes se cumulent et freinent l'investissement productif."
+    }
+   ]
+  },
+  {
+   "jour": 6,
+   "titre": "Place dans le monde et Mayotte",
+   "contenu": [
+    "section:4",
+    "section:5"
+   ],
+   "quiz": [
+    {
+     "question": "Quelle organisation les Comores ont-elles présidée en 2023 ?",
+     "choix": [
+      "L'Union africaine",
+      "L'ONU",
+      "La Ligue arabe"
+     ],
+     "reponse": 0,
+     "explication": "Azali Assoumani a présidé l'Union africaine en 2023."
+    },
+    {
+     "question": "Que dit l'Assemblée générale de l'ONU sur Mayotte depuis 1976 ?",
+     "choix": [
+      "Que Mayotte est française",
+      "Qu'elle relève de la souveraineté des Comores",
+      "Elle ne s'est jamais prononcée"
+     ],
+     "reponse": 1,
+     "explication": "Plusieurs résolutions de l'Assemblée générale reconnaissent la souveraineté comorienne ; la France s'appuie sur le vote des Mahorais."
+    },
+    {
+     "question": "Quelle distance sépare Anjouan de Mayotte ?",
+     "choix": [
+      "≈ 7 km",
+      "≈ 70 km",
+      "≈ 700 km"
+     ],
+     "reponse": 1,
+     "explication": "Environ 70 km, la traversée des kwassa-kwassa, souvent mortelle."
+    }
+   ]
+  },
+  {
+   "jour": 7,
+   "titre": "Bilan : chiffres clés et à retenir",
+   "contenu": [
+    "chiffres",
+    "a_retenir"
+   ],
+   "quiz": [
+    {
+     "question": "Quelle part du PIB vient de l'agriculture, de la pêche et de la forêt ?",
+     "choix": [
+      "≈ 2 %",
+      "≈ 37 %",
+      "≈ 80 %"
+     ],
+     "reponse": 1,
+     "explication": "Environ 37 % en 2025 selon la Banque mondiale, une part très élevée."
+    },
+    {
+     "question": "Depuis quand les Comores sont-elles indépendantes ?",
+     "choix": [
+      "1960",
+      "1975",
+      "2011"
+     ],
+     "reponse": 1,
+     "explication": "Depuis le 6 juillet 1975 ; 2011 est l'année de la départementalisation de Mayotte."
+    },
+    {
+     "question": "Combien de Comoriens vivent en France, Mayotte comprise, selon le ministère des Affaires étrangères ?",
+     "choix": [
+      "≈ 40 000",
+      "≈ 400 000",
+      "≈ 4 millions"
+     ],
+     "reponse": 1,
+     "explication": "Environ 400 000, dont 120 000 à Mayotte et 40 000 à La Réunion."
+    },
+    {
+     "question": "Pourquoi la pauvreté pousse-t-elle à partir vers Mayotte ?",
+     "choix": [
+      "Parce que Mayotte est plus pauvre",
+      "Parce que l'écart de niveau de vie avec l'île voisine est très grand",
+      "Parce que la traversée est sans danger"
+     ],
+     "reponse": 1,
+     "explication": "18 % de pauvres au seuil de 4,20 dollars par jour aux Comores en 2024 : l'île française voisine attire, malgré les risques."
+    }
+   ]
+  }
+ ]
+}
