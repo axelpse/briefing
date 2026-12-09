@@ -1,0 +1,458 @@
+{
+ "id": "eau",
+ "titre": "L'eau : la ressource des futurs conflits ?",
+ "temps_lecture": 5,
+ "accroche": "Une personne sur quatre dans le monde n'a toujours pas accès à une eau potable sûre. Et l'Égypte tire 97 % de son eau d'un seul fleuve, dont la source est dans un autre pays. Que se passe-t-il quand ce pays construit un barrage ?",
+ "carte_mentale": {
+  "centre": "L'eau",
+  "sous_titre": "une ressource partagée",
+  "branches": [
+   {
+    "titre": "Le manque",
+    "ico": "🚱",
+    "points": [
+     "**2,1 milliards** de personnes sans eau potable sûre",
+     "**3,4 milliards** sans assainissement sûr"
+    ]
+   },
+   {
+    "titre": "Amont contre aval",
+    "ico": "⛰️",
+    "points": [
+     "Celui qui est en **amont** contrôle le débit",
+     "Celui qui est en **aval** subit les barrages"
+    ]
+   },
+   {
+    "titre": "Le Nil",
+    "ico": "🇪🇬",
+    "points": [
+     "Égypte : 97 % de son eau vient du Nil",
+     "Barrage éthiopien de la Renaissance (2025)"
+    ]
+   },
+   {
+    "titre": "L'Indus",
+    "ico": "🇵🇰",
+    "points": [
+     "Traité de 1960, arbitré par la Banque mondiale",
+     "Suspendu par l'Inde en avril 2025"
+    ]
+   },
+   {
+    "titre": "Plus de coopération que de guerres",
+    "ico": "🤝",
+    "points": [
+     "Peu de guerres pour l'eau seule",
+     "Mais l'eau **aggrave** les tensions existantes"
+    ]
+   }
+  ],
+  "mnemo": {
+   "phrase": "Qui tient la source tient la course",
+   "liste": "Le pays en **amont** (la source) a l'avantage sur le pays en **aval** : il peut retenir, détourner ou relâcher l'eau.",
+   "image": "⛰️💧🏃",
+   "explication": "Éthiopie en amont du Nil, Égypte en aval ; Inde en amont de l'Indus, Pakistan en aval."
+  }
+ },
+ "sections": [
+  {
+   "titre": "💧 Une ressource abondante, mais mal répartie",
+   "texte": "La Terre est couverte d'eau, mais 97 % est salée. L'eau douce facilement utilisable (fleuves, lacs, nappes souterraines) est une petite fraction, et elle est très inégalement répartie : le Brésil, le Canada ou la Russie en ont en abondance, le Moyen-Orient et le Sahel très peu.\n\nSelon l'OMS et l'UNICEF (rapport 2025), 2,1 milliards de personnes, soit une sur quatre, n'ont pas accès à une eau potable gérée en toute sécurité, et 106 millions boivent directement l'eau des rivières ou des mares. 3,4 milliards n'ont pas d'assainissement sûr. On parle de « stress hydrique » quand un pays prélève une trop grande part de ses ressources renouvelables : en moyenne 18 % dans le monde en 2023 selon l'ONU, mais plus de 75 % dans deux régions, dont l'Afrique du Nord et l'Asie de l'Ouest.\n\nComme le pétrole et les métaux vus dans les leçons précédentes, l'eau devient géopolitique quand elle est rare et que plusieurs acteurs en dépendent. Mais elle a une particularité : elle coule, et ignore les frontières."
+  },
+  {
+   "titre": "⛰️ Amont contre aval : le Nil",
+   "texte": "Un fleuve qui traverse plusieurs pays crée une inégalité naturelle. Le pays situé en amont, près de la source, peut construire des barrages, retenir ou détourner l'eau. Le pays en aval subit. Selon l'ONU, 153 pays partagent des cours d'eau ou des nappes avec leurs voisins, mais seuls 43 ont des accords couvrant la quasi-totalité de leurs bassins.\n\nLe Nil en est l'exemple le plus célèbre. L'Égypte tire 97 % de son eau du fleuve, mais il naît ailleurs : le Nil Bleu, qui fournit jusqu'à 85 % de son débit, prend sa source en Éthiopie. Des accords de l'époque coloniale (1929) puis de 1959 entre l'Égypte et le Soudan se partageaient presque toute l'eau, sans l'Éthiopie.\n\nEn septembre 2025, l'Éthiopie a inauguré le Grand barrage de la Renaissance (GERD) : 5 150 mégawatts, plus du double de sa production électrique d'avant, et un réservoir de 74 milliards de mètres cubes. Pour Addis-Abeba, c'est une question de développement : la moitié de sa population n'avait pas l'électricité. Pour Le Caire, c'est une menace existentielle : l'Égypte a dénoncé devant le Conseil de sécurité une « mesure unilatérale contraire au droit international ».",
+   "carte": {
+    "titre": "Le Nil, de l'Éthiopie à la Méditerranée",
+    "bbox": [
+     20,
+     3,
+     50,
+     33
+    ],
+    "groupes": [
+     {
+      "nom": "Éthiopie, en amont : source du Nil Bleu et barrage",
+      "pays": [
+       "ET"
+      ]
+     },
+     {
+      "nom": "Soudan et Égypte, en aval",
+      "pays": [
+       "SD",
+       "EG"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Barrage de la Renaissance",
+      "lat": 11.21,
+      "lon": 35.09,
+      "cote": "droite"
+     },
+     {
+      "nom": "Khartoum (confluence des deux Nils)",
+      "lat": 15.5,
+      "lon": 32.56,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Barrage d'Assouan",
+      "lat": 23.97,
+      "lon": 32.88,
+      "cote": "droite"
+     },
+     {
+      "nom": "Le Caire",
+      "lat": 30.04,
+      "lon": 31.24,
+      "cote": "gauche"
+     }
+    ],
+    "legende": "Le barrage éthiopien est à environ 2 000 km du Caire, mais c'est lui qui règle désormais une grande partie du débit qui arrive en Égypte."
+   }
+  },
+  {
+   "titre": "🇮🇳🇵🇰 L'Indus, un traité qui avait survécu aux guerres",
+   "texte": "L'Indus et ses affluents descendent de l'Himalaya, traversent le Cachemire disputé, puis irriguent le Pakistan. En 1960, après neuf ans de négociations menées par la Banque mondiale, l'Inde et le Pakistan ont signé le traité des eaux de l'Indus : à l'Inde les trois rivières de l'est, au Pakistan les trois de l'ouest (Indus, Jhelum, Chenab), que l'Inde ne doit ni bloquer ni détourner.\n\nCe traité a survécu à trois guerres. Mais le 23 avril 2025, après un attentat qui a tué au moins 26 personnes à Pahalgam, au Cachemire indien, New Delhi l'a « mis en suspens ». Le Pakistan, dont l'agriculture pèse 24 % du PIB et dépend presque entièrement de ces rivières, a répondu que toute coupure de son eau serait « un acte de guerre ».\n\nEn pratique, l'Inde n'a pas encore les barrages nécessaires pour retenir l'eau : la suspension est surtout un levier de pression. Mais l'eau est devenue une arme diplomatique entre deux puissances nucléaires.",
+   "carte": {
+    "titre": "Le bassin de l'Indus partagé",
+    "bbox": [
+     60,
+     22,
+     84,
+     37
+    ],
+    "groupes": [
+     {
+      "nom": "Inde, en amont des rivières de l'ouest",
+      "pays": [
+       "IN"
+      ]
+     },
+     {
+      "nom": "Pakistan, en aval, dépendant de l'Indus",
+      "pays": [
+       "PK"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Pahalgam (attentat d'avril 2025)",
+      "lat": 34.01,
+      "lon": 75.32,
+      "cote": "droite"
+     },
+     {
+      "nom": "Lahore",
+      "lat": 31.55,
+      "lon": 74.34,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Karachi (embouchure de l'Indus)",
+      "lat": 24.86,
+      "lon": 67.01
+     }
+    ],
+    "legende": "Les rivières de l'ouest passent par le Cachemire sous contrôle indien avant d'irriguer le Pendjab pakistanais. Tracés approximatifs."
+   }
+  },
+  {
+   "titre": "🤝 Guerres de l'eau, ou coopération forcée ?",
+   "texte": "On annonce depuis les années 1990 des « guerres de l'eau ». En réalité, les guerres déclenchées pour l'eau seule sont très rares. Les chercheurs constatent que les pays riverains coopèrent bien plus souvent qu'ils ne se battent : un barrage en amont a besoin de bonnes relations pour vendre son électricité, et un conflit armé ne fait pas pleuvoir.\n\nMais l'eau aggrave les tensions existantes. Dans les années 1960, Israël a bombardé les travaux syriens qui devaient détourner les sources du Jourdain, une des étincelles de la guerre des Six Jours (1967). Le changement climatique (sécheresses plus longues, glaciers de l'Himalaya qui fondent) et la croissance démographique augmentent la pression.\n\nLes solutions existent : réduire les fuites, réutiliser les eaux usées (seulement 56 % des eaux usées domestiques sont traitées correctement dans le monde), dessaler l'eau de mer, et surtout signer des accords de partage. L'ONU tient justement du 8 au 10 décembre 2026 à Abou Dhabi sa conférence sur l'eau, coorganisée par les Émirats arabes unis et le Sénégal."
+  },
+  {
+   "titre": "📍 Et pour Mayotte ?",
+   "texte": "Mayotte a vécu en 2023 sa pire crise de l'eau : après une sécheresse historique, les habitants n'avaient l'eau au robinet qu'un jour sur trois, et l'État a distribué des bouteilles. L'île dépend à environ 80 % de deux retenues collinaires, des réservoirs remplis par la pluie, et perd près de 40 % de sa production dans les fuites du réseau. Un troisième réservoir est attendu depuis plus de dix ans, et une usine de dessalement doit compléter l'offre.\n\nCe n'est pas un conflit entre États, mais c'est la même logique : quand l'eau manque, la question devient politique (qui paie, qui est servi en premier) et sociale. Et l'aide aux pays voisins, comme les Comores ou Madagascar, passe aussi par l'accès à l'eau potable."
+  }
+ ],
+ "chiffres": [
+  {
+   "valeur": "2,1 milliards",
+   "legende": "Personnes sans eau potable gérée en toute sécurité (OMS-UNICEF, rapport 2025)",
+   "sens": "Une personne sur quatre risque de tomber malade en buvant : l'eau est d'abord un enjeu de santé."
+  },
+  {
+   "valeur": "97 %",
+   "legende": "Part de l'eau de l'Égypte qui vient du Nil (2025)",
+   "sens": "Tout barrage en amont touche directement l'agriculture et l'eau potable de plus de 100 millions d'Égyptiens."
+  },
+  {
+   "valeur": "153",
+   "legende": "Pays qui partagent des eaux transfrontalières (ONU)",
+   "sens": "La plupart des pays dépendent en partie d'un voisin pour leur eau : la coopération est obligatoire."
+  },
+  {
+   "valeur": "≈ 80 %",
+   "legende": "Part de l'eau de Mayotte fournie par deux retenues collinaires (2024)",
+   "sens": "Une saison des pluies ratée suffit à provoquer des coupures."
+  }
+ ],
+ "racines": {
+  "origines": "L'eau a toujours structuré la puissance : les premières civilisations sont nées le long des fleuves (Nil, Tigre et Euphrate, Indus). Les frontières tracées à l'époque coloniale ont souvent coupé les bassins des fleuves, et les accords de partage hérités de cette période ignoraient les pays en amont. Au XXe siècle, les grands barrages ont donné aux pays d'amont un pouvoir nouveau.",
+  "dates_cles": [
+   {
+    "date": "Vers 2500 av. J.-C.",
+    "fait": "Les cités de Lagash et d'Oumma, en Mésopotamie, se disputent des canaux d'irrigation : le plus ancien conflit de l'eau connu."
+   },
+   {
+    "date": "1959",
+    "fait": "Accord entre l'Égypte et le Soudan sur le partage du Nil, sans l'Éthiopie."
+   },
+   {
+    "date": "1960",
+    "fait": "Traité des eaux de l'Indus entre l'Inde et le Pakistan."
+   },
+   {
+    "date": "1965-1967",
+    "fait": "Frappes israéliennes contre le projet syrien de détournement des sources du Jourdain."
+   },
+   {
+    "date": "Avril 2025",
+    "fait": "L'Inde suspend le traité de l'Indus."
+   },
+   {
+    "date": "Septembre 2025",
+    "fait": "Inauguration du barrage éthiopien de la Renaissance."
+   }
+  ],
+  "precedent": "Le traité de l'Indus avait tenu malgré les guerres de 1965, 1971 et 1999 : il montrait que l'eau pouvait rester à part des conflits. Sa suspension en 2025 rompt cette exception."
+ },
+ "a_retenir": [
+  "L'eau est abondante sur Terre, mais l'eau douce est rare et mal répartie : 2,1 milliards de personnes n'ont pas d'eau potable sûre.",
+  "Sur un fleuve partagé, le pays d'amont a l'avantage : barrages et détournements inquiètent ceux d'aval (Égypte, Pakistan).",
+  "Les guerres pour l'eau seule sont rares, mais l'eau aggrave les tensions existantes, surtout avec le changement climatique."
+ ],
+ "dans_l_actu": "La conférence des Nations unies sur l'eau se tient à Abou Dhabi du 8 au 10 décembre 2026. Et le briefing du 9 décembre montre le Pakistan frapper l'Afghanistan : avec l'Inde, Islamabad a aussi un conflit de l'eau ouvert depuis la suspension du traité de l'Indus en 2025.",
+ "quiz": [
+  {
+   "question": "Combien de personnes n'ont pas accès à une eau potable gérée en toute sécurité ?",
+   "choix": [
+    "Environ 200 millions",
+    "Environ 2,1 milliards",
+    "Environ 5 milliards"
+   ],
+   "reponse": 1,
+   "explication": "Selon l'OMS et l'UNICEF (2025), 2,1 milliards de personnes, soit une sur quatre."
+  },
+  {
+   "question": "Pourquoi l'Égypte s'inquiète-t-elle du barrage de la Renaissance ?",
+   "choix": [
+    "Parce qu'il est construit en Égypte",
+    "Parce qu'il est en amont sur le Nil Bleu, qui fournit l'essentiel de l'eau du Nil",
+    "Parce qu'il produit du pétrole"
+   ],
+   "reponse": 1,
+   "explication": "L'Éthiopie, en amont, contrôle désormais une grande partie du débit qui arrive en Égypte, qui dépend du Nil à 97 %."
+  },
+  {
+   "question": "Quel organisme a servi de médiateur pour le traité de l'Indus en 1960 ?",
+   "choix": [
+    "La Banque mondiale",
+    "L'OTAN",
+    "L'Union africaine"
+   ],
+   "reponse": 0,
+   "explication": "Le traité a été négocié pendant neuf ans sous l'égide de la Banque mondiale."
+  },
+  {
+   "question": "Que constatent la plupart des chercheurs sur les « guerres de l'eau » ?",
+   "choix": [
+    "Elles sont la première cause de guerre",
+    "Les pays riverains coopèrent bien plus souvent qu'ils ne se battent",
+    "L'eau n'a jamais joué de rôle dans un conflit"
+   ],
+   "reponse": 1,
+   "explication": "Les guerres pour l'eau seule sont rares ; l'eau aggrave plutôt des tensions existantes."
+  }
+ ],
+ "etapes": {
+  "memoriser": [
+   {
+    "type": "association",
+    "consigne": "Associe chaque chiffre à ce qu'il mesure.",
+    "paires": [
+     [
+      "2,1 milliards",
+      "Personnes sans eau potable sûre"
+     ],
+     [
+      "97 %",
+      "Part de l'eau de l'Égypte venant du Nil"
+     ],
+     [
+      "153",
+      "Pays qui partagent des eaux transfrontalières"
+     ],
+     [
+      "1960",
+      "Signature du traité de l'Indus"
+     ]
+    ],
+    "explication": "Le manque (2,1 milliards), la dépendance (97 %), le partage (153 pays) et la coopération (1960)."
+   },
+   {
+    "type": "classement",
+    "consigne": "Classe chaque pays selon sa position sur le fleuve cité.",
+    "categories": [
+     "En amont",
+     "En aval"
+    ],
+    "elements": [
+     {
+      "t": "Éthiopie (Nil)",
+      "c": 0
+     },
+     {
+      "t": "Égypte (Nil)",
+      "c": 1
+     },
+     {
+      "t": "Inde (rivières de l'ouest de l'Indus)",
+      "c": 0
+     },
+     {
+      "t": "Pakistan (Indus)",
+      "c": 1
+     },
+     {
+      "t": "Soudan (Nil, par rapport à l'Éthiopie)",
+      "c": 1
+     }
+    ],
+    "explication": "Qui tient la source tient la course : l'Éthiopie et l'Inde sont en amont, l'Égypte, le Soudan et le Pakistan en aval."
+   }
+  ],
+  "comprendre": [
+   {
+    "type": "scenario",
+    "situation": "Un pays construit un grand barrage sur un fleuve qui traverse ensuite deux voisins. Le remplissage du réservoir doit durer plusieurs années, pendant une période de sécheresse.",
+    "question": "Quelle solution réduit le plus le risque de conflit ?",
+    "choix": [
+     "Remplir le réservoir le plus vite possible, sans prévenir les voisins",
+     "Négocier un rythme de remplissage et un partage des données de débit avec les pays en aval",
+     "Demander aux voisins de construire eux aussi des barrages"
+    ],
+    "reponse": 1,
+    "retours": [
+     "Un remplissage rapide en pleine sécheresse prive brutalement les pays d'aval : c'est la recette d'une crise.",
+     "Oui : un accord sur le rythme et l'échange de données rassure l'aval et protège l'investissement de l'amont.",
+     "Multiplier les barrages ne crée pas d'eau en plus et peut aggraver la pénurie."
+    ],
+    "explication": "C'est tout l'enjeu des négociations entre l'Éthiopie, le Soudan et l'Égypte, qui n'ont jamais abouti à un accord contraignant."
+   },
+   {
+    "type": "ordre",
+    "consigne": "Remets ces événements dans l'ordre chronologique.",
+    "elements": [
+     "Conflit de Lagash et d'Oumma pour des canaux (vers 2500 av. J.-C.)",
+     "Accord Égypte–Soudan sur le Nil (1959)",
+     "Traité des eaux de l'Indus (1960)",
+     "L'Inde suspend le traité de l'Indus (avril 2025)",
+     "Inauguration du barrage éthiopien de la Renaissance (septembre 2025)"
+    ],
+    "explication": "Des canaux mésopotamiens aux grands barrages, l'eau partagée est un sujet politique depuis des millénaires."
+   }
+  ],
+  "verifier": [
+   {
+    "type": "qcm",
+    "question": "Que veut dire « stress hydrique » ?",
+    "choix": [
+     "Un pays prélève une trop grande part de ses ressources en eau renouvelables",
+     "Un pays a trop de pluie",
+     "Une eau trop salée pour être bue"
+    ],
+    "reponse": 0,
+    "explication": "Le stress hydrique mesure la pression sur la ressource : au-delà de 75 %, la situation est critique."
+   },
+   {
+    "type": "vrai_faux",
+    "affirmation": "En 2025, l'Inde a déjà coupé l'eau des rivières de l'ouest qui coulent vers le Pakistan.",
+    "reponse": false,
+    "explication": "Faux : l'Inde a suspendu le traité, mais n'a pas encore les barrages nécessaires pour retenir l'eau. C'est surtout un levier de pression."
+   },
+   {
+    "type": "reponse_courte",
+    "question": "Quel pays a construit le Grand barrage de la Renaissance ?",
+    "reponses": [
+     "l'Éthiopie",
+     "Éthiopie",
+     "Ethiopie",
+     "l'Ethiopie"
+    ],
+    "explication": "L'Éthiopie l'a inauguré en septembre 2025 sur le Nil Bleu."
+   },
+   {
+    "type": "tri",
+    "consigne": "Sélectionne les solutions qui augmentent vraiment l'eau disponible ou mieux partagée.",
+    "elements": [
+     {
+      "t": "Réparer les fuites du réseau",
+      "ok": true,
+      "pourquoi": "À Mayotte, près de 40 % de la production se perd dans les fuites."
+     },
+     {
+      "t": "Dessaler l'eau de mer",
+      "ok": true,
+      "pourquoi": "C'est coûteux en énergie, mais cela crée une ressource nouvelle."
+     },
+     {
+      "t": "Signer un accord de partage entre pays riverains",
+      "ok": true,
+      "pourquoi": "Il réduit le risque de conflit et rend le partage prévisible."
+     },
+     {
+      "t": "Détourner le fleuve sans prévenir le voisin",
+      "ok": false,
+      "pourquoi": "Cela déplace le manque chez le voisin et provoque des tensions."
+     }
+    ],
+    "explication": "Les vraies solutions sont techniques (fuites, dessalement, réutilisation) et diplomatiques (accords)."
+   },
+   {
+    "type": "qcm",
+    "question": "D'où vient l'essentiel de l'eau du robinet à Mayotte ?",
+    "choix": [
+     "D'une grande rivière",
+     "De deux retenues collinaires remplies par la pluie",
+     "D'un glacier"
+    ],
+    "reponse": 1,
+    "explication": "Environ 80 % viennent de deux réservoirs : une saison des pluies ratée suffit à provoquer des coupures."
+   }
+  ]
+ },
+ "sources": [
+  {
+   "nom": "OMS",
+   "titre": "Une personne sur quatre dans le monde n'a toujours pas accès à une eau potable sûre (OMS, UNICEF, 2025)",
+   "url": "https://www.who.int/news/item/26-08-2025-1-in-4-people-globally-still-lack-access-to-safe-drinking-water---who--unicef"
+  },
+  {
+   "nom": "Smart Water Magazine",
+   "titre": "La conférence de l'ONU sur l'eau s'ouvre à Abou Dhabi, avec 2,1 milliards de personnes sans eau potable sûre",
+   "url": "https://smartwatermagazine.com/news/smart-water-magazine/un-water-conference-meets-in-abu-dhabi-with-2-1-billion-people-lacking-safely-managed-drinking-water"
+  },
+  {
+   "nom": "Dawn",
+   "titre": "L'Éthiopie inaugure le plus grand barrage d'Afrique",
+   "url": "https://www.dawn.com/news/1940869"
+  },
+  {
+   "nom": "Al Jazeera",
+   "titre": "Attentat au Cachemire : le gel du traité de l'Indus par l'Inde menace-t-il le Pakistan ?",
+   "url": "https://aljazeera.com/news/2025/4/24/kashmir-attack-does-indias-indus-waters-treaty-freeze-threaten-pakistan"
+  },
+  {
+   "nom": "Reporterre",
+   "titre": "À Mayotte, la crise de l'eau perdure",
+   "url": "https://reporterre.net/A-Mayotte-la-crise-de-l-eau-perdure-sur-fond-de-gabegie-gouvernementale"
+  }
+ ]
+}
