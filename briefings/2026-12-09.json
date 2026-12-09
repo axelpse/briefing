@@ -1,0 +1,834 @@
+{
+ "date": "2026-12-09",
+ "titre_du_jour": "L'extrême droite prend un Land allemand, Washington menace l'Europe de retirer ses troupes si son budget bloque, le Pakistan frappe en Afghanistan",
+ "temps_lecture": 3,
+ "essentiel": [
+  {
+   "id": "allemagne-afd-saxe-anhalt",
+   "titre": "Allemagne : l'AfD prend la tête d'un Land, une première depuis 1945",
+   "faits": "Ulrich Siegmund, 36 ans, tête de liste de l'AfD (extrême droite), a été élu mardi ministre-président de Saxe-Anhalt par le Parlement régional, au second tour d'un vote secret. Des milliers d'opposants ont manifesté à Magdebourg.",
+   "pourquoi": "Pour la première fois, l'extrême droite dirige une région allemande : le « cordon sanitaire » des autres partis a cédé.",
+   "non_confirme": "Selon l'agence danoise Ritzau, il a obtenu 44 voix sur 83 alors que l'AfD n'a que 39 sièges : au moins cinq élus d'autres partis ont donc voté pour lui en secret, sans qu'on sache lesquels. Le chancelier Friedrich Merz parle d'« une césure profonde » (France 24).",
+   "regards": [
+    {
+     "media": "France Info (France)",
+     "angle": "Raconte le choc des Allemands (« Je suis sous le choc ») et le parallèle avec 1945."
+    },
+    {
+     "media": "The Copenhagen Post / Ritzau (Danemark)",
+     "angle": "S'attarde sur l'arithmétique du vote secret et les perturbations en séance (manifestants évacués, alarme incendie)."
+    }
+   ],
+   "comprendre": {
+    "cest_quoi": "L'Allemagne est un État fédéral de 16 Länder, qui ont chacun leur gouvernement, leur police, leurs écoles et leurs universités. La Saxe-Anhalt (2,2 millions d'habitants, capitale Magdebourg) faisait partie de la RDA communiste jusqu'en 1990. L'AfD (Alternative pour l'Allemagne), fondée en 2013 contre l'euro puis centrée sur l'immigration, y est arrivée en tête aux élections régionales de septembre avec 43,8 %. Le ministre-président est l'équivalent d'un chef de gouvernement régional.",
+    "racines": {
+     "origines": "Après le nazisme, les partis allemands ont fait de l'exclusion de l'extrême droite un principe (le « mur pare-feu », Brandmauer). Dans l'ex-RDA, la désindustrialisation après la réunification, l'exode des jeunes et le sentiment d'être des citoyens de seconde zone ont nourri un vote protestataire. Le service de renseignement de Saxe-Anhalt classe la branche locale de l'AfD comme « extrémiste de droite avérée » depuis 2023.",
+     "dates_cles": [
+      {
+       "date": "1930",
+       "fait": "En Thuringe, Wilhelm Frick devient le premier ministre nazi d'un gouvernement régional."
+      },
+      {
+       "date": "1990",
+       "fait": "Réunification : la Saxe-Anhalt devient un Land de l'Allemagne unie."
+      },
+      {
+       "date": "2013",
+       "fait": "Création de l'AfD."
+      },
+      {
+       "date": "Février 2020",
+       "fait": "En Thuringe, un libéral élu grâce aux voix de l'AfD démissionne sous la pression au bout de quelques jours."
+      },
+      {
+       "date": "Septembre 2026",
+       "fait": "L'AfD arrive en tête en Saxe-Anhalt avec 43,8 % des voix."
+      },
+      {
+       "date": "8 décembre 2026",
+       "fait": "Ulrich Siegmund est élu ministre-président."
+      }
+     ],
+     "precedent": "En 2020, l'élection en Thuringe d'un ministre-président avec les voix de l'AfD avait provoqué un tel scandale qu'il avait démissionné en quelques jours. Cette fois, c'est un membre de l'AfD lui-même qui est élu, et rien n'indique qu'il va renoncer."
+    },
+    "pourquoi_maintenant": "Le score de septembre rendait toute majorité sans l'AfD très difficile. Le vote secret a permis à quelques élus d'autres partis de franchir la ligne sans se montrer.",
+    "gagnants": [
+     "L'AfD, qui prouve qu'elle peut gouverner",
+     "Les partis d'extrême droite européens, qui y voient une normalisation"
+    ],
+    "perdants": [
+     "La CDU de Friedrich Merz, prise entre son refus de l'AfD et la fuite de ses électeurs",
+     "Le « mur pare-feu », principe central de la politique allemande depuis 1945"
+    ],
+    "liens": [
+     {
+      "sujet": "Extrême droite en Europe",
+      "explication": "Le 7 décembre, Marine Le Pen cherchait à Rome des alliés avec Giorgia Meloni : l'AfD gagne désormais un pouvoir réel."
+     }
+    ],
+    "pour_moi": "L'Allemagne est le premier partenaire de la France dans l'Union européenne : une AfD plus forte pèserait sur l'Europe (budget, migrations, aide à l'Ukraine). Pas d'effet direct à Mayotte.",
+    "a_retenir": "Un Land n'est pas le pays, mais le tabou qui tenait depuis 1945 est tombé."
+   },
+   "sources": [
+    {
+     "nom": "France 24",
+     "pays": "France",
+     "titre": "Allemagne : l'extrême droite au pouvoir en Saxe-Anhalt avec l'élection d'Ulrich Siegmund",
+     "url": "https://www.france24.com/fr/europe/20261208-en-saxe-anhalt-l-extr%C3%AAme-droite-allemande-pour-la-premi%C3%A8re-fois-aux-portes-du-pouvoir"
+    },
+    {
+     "nom": "France 24",
+     "pays": "France",
+     "titre": "L'arrivée de l'AfD à la tête d'un Land marque « une césure profonde », dit Merz",
+     "url": "https://www.france24.com/fr/europe/20261208-en-direct-allemagne-milliers-opposants-afd-d%C3%A9filent-magdebourg-apr%C3%A8s-%C3%A9lection-ulrich-siegmund-saxe-anhalt"
+    },
+    {
+     "nom": "France Info",
+     "pays": "France",
+     "titre": "Allemagne : l'extrême droite accède au pouvoir en Saxe-Anhalt pour la première fois depuis 1945",
+     "url": "https://www.franceinfo.fr/monde/europe/allemagne/allemagne-l-extreme-droite-accede-au-pouvoir-en-saxe-anhalt-pour-la-premiere-fois-depuis-1945_8320689.html"
+    },
+    {
+     "nom": "France Info",
+     "pays": "France",
+     "titre": "« Je suis sous le choc » : la victoire d'Ulrich Siegmund est un coup de massue pour certains Allemands",
+     "url": "https://www.franceinfo.fr/monde/europe/allemagne/je-suis-sous-le-choc-la-victoire-d-ulrich-siegmund-candidat-afd-est-un-coup-de-massue-pour-certains-allemands_8320578.html"
+    },
+    {
+     "nom": "The Copenhagen Post (agence Ritzau)",
+     "pays": "Danemark",
+     "titre": "Ulrich Siegmund devient le premier membre de l'AfD à diriger un Land",
+     "url": "https://cphpost.dk/2026-12-08/global/afds-ulrich-siegmund-becomes-first-party-member-to-lead-a-german-state/"
+    }
+   ],
+   "carte": {
+    "titre": "La Saxe-Anhalt, dans l'ex-Allemagne de l'Est",
+    "bbox": [
+     0,
+     46,
+     24,
+     57
+    ],
+    "groupes": [
+     {
+      "nom": "Allemagne : 16 Länder, dont un désormais dirigé par l'AfD",
+      "pays": [
+       "DE"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Magdebourg (capitale de la Saxe-Anhalt)",
+      "lat": 52.13,
+      "lon": 11.63,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Berlin",
+      "lat": 52.52,
+      "lon": 13.4,
+      "cote": "droite"
+     }
+    ],
+    "legende": "Magdebourg n'est qu'à 130 km de Berlin : la Saxe-Anhalt est au cœur de l'ancienne RDA, où l'AfD fait ses meilleurs scores."
+   }
+  },
+  {
+   "id": "usa-shutdown-europe-ukraine",
+   "titre": "États-Unis : sans budget vendredi, le Pentagone couperait l'aide à l'Ukraine",
+   "faits": "Un projet de note du ministre de la Défense Pete Hegseth, révélé par Reuters, ordonne de suspendre tout soutien à l'Ukraine et de commencer à rapatrier des soldats d'Europe si le gouvernement fédéral se retrouve sans budget (« shutdown »). Le financement expire vendredi à minuit. Donald Trump menace aussi de retirer des troupes d'Asie et d'Afrique.",
+   "pourquoi": "L'Ukraine et la sécurité de l'Europe deviennent une monnaie d'échange dans une bataille budgétaire américaine.",
+   "non_confirme": "Le nombre de soldats concernés n'est pas précisé : la note renvoie à la « cinquième option » d'un plan du commandement européen. Selon CBC, le soutien en renseignement à l'Ukraine serait aussi suspendu. Les États-Unis ont environ 80 000 militaires en Europe (Reuters).",
+   "regards": [
+    {
+     "media": "Reuters (agence)",
+     "angle": "Rappelle que Trump demande 1 500 milliards de dollars pour la défense en 2027, contre 901 milliards en 2026 : c'est aussi un bras de fer sur ce budget."
+    },
+    {
+     "media": "CBC (Canada)",
+     "angle": "Met en avant la coupure du renseignement, vitale pour l'Ukraine face aux frappes russes."
+    }
+   ],
+   "comprendre": {
+    "cest_quoi": "Aux États-Unis, le Congrès vote le budget de l'État fédéral. Sans accord, les administrations ferment en partie : c'est le « shutdown ». Ce serait le quatrième depuis le retour de Trump au pouvoir. Les soldats américains sont stationnés en Europe depuis 1945, surtout en Allemagne, en Italie, au Royaume-Uni et en Pologne, dans le cadre de l'OTAN.",
+    "racines": {
+     "origines": "La présence américaine en Europe est née de la victoire de 1945 puis de la guerre froide : elle devait dissuader l'URSS. Depuis la fin de celle-ci, Washington demande aux Européens de payer davantage pour leur défense. Trump en fait un levier de négociation depuis son premier mandat.",
+     "dates_cles": [
+      {
+       "date": "1949",
+       "fait": "Création de l'OTAN."
+      },
+      {
+       "date": "1966-1971",
+       "fait": "Le sénateur Mike Mansfield propose plusieurs fois de réduire les troupes en Europe ; le Sénat refuse."
+      },
+      {
+       "date": "2020",
+       "fait": "Trump annonce le retrait de 12 000 soldats d'Allemagne ; Joe Biden annule la décision en 2021."
+      },
+      {
+       "date": "Février 2022",
+       "fait": "Invasion russe de l'Ukraine ; renforts américains en Europe de l'Est."
+      },
+      {
+       "date": "11 décembre 2026",
+       "fait": "Date limite du budget fédéral."
+      }
+     ],
+     "precedent": "Dans les années 1970, les menaces de retrait de Mansfield avaient poussé les Européens à payer plus, sans retrait massif. La différence : aujourd'hui une guerre fait rage en Ukraine, et le retrait serait décidé par l'exécutif lui-même."
+    },
+    "pourquoi_maintenant": "Le Congrès n'a pas voté le budget et les démocrates refusent les priorités de la Maison-Blanche. Menacer l'Europe et l'Ukraine, que soutiennent beaucoup d'élus, est une façon de les faire céder.",
+    "gagnants": [
+     "La Russie, si l'Ukraine perd le renseignement américain",
+     "Trump, s'il obtient son budget de défense record"
+    ],
+    "perdants": [
+     "L'Ukraine, très dépendante du renseignement américain",
+     "Les pays européens, surtout ceux de l'Est, qui comptent sur ces troupes"
+    ],
+    "liens": [
+     {
+      "sujet": "Ukraine",
+      "explication": "Le 8 décembre, Zelensky cherchait à Londres des missiles et pressait Washington : la menace arrive au pire moment."
+     },
+     {
+      "sujet": "Chine–Russie",
+      "explication": "Le même jour, Pékin et Moscou promettaient de resserrer leur coordination (voir ci-dessous)."
+     }
+    ],
+    "pour_moi": "La France, seule puissance nucléaire de l'UE, serait en première ligne pour remplacer l'aide américaine, ce qui pèserait sur son budget. Pas d'effet direct à Mayotte.",
+    "a_retenir": "Il s'agit d'un plan en cas de blocage, pas d'une décision : tout dépend du vote du Congrès d'ici vendredi."
+   },
+   "sources": [
+    {
+     "nom": "Reuters (via The Jerusalem Post)",
+     "pays": "International",
+     "titre": "Un shutdown pourrait déclencher le gel de l'aide à l'Ukraine et un retrait de troupes d'Europe",
+     "url": "https://www.jpost.com/international/article-917457"
+    },
+    {
+     "nom": "CBC",
+     "pays": "Canada",
+     "titre": "L'administration Trump prête à couper le renseignement à l'Ukraine et à retirer des troupes d'Europe en cas de shutdown",
+     "url": "https://www.cbc.ca/news/world/us-defence-memo-shutdown-ukraine-war-9.7452167"
+    },
+    {
+     "nom": "The Washington Post",
+     "pays": "États-Unis",
+     "titre": "Trump menace de stopper l'aide à l'Ukraine et de retirer des troupes en cas de shutdown",
+     "url": "https://www.washingtonpost.com/world/2026/12/08/trump-threatens-halt-ukraine-aid-withdraw-troops-case-shutdown/"
+    },
+    {
+     "nom": "Politico",
+     "pays": "États-Unis",
+     "titre": "Hegseth : sans accord budgétaire, fin de l'aide à l'Ukraine et retrait de troupes d'Europe",
+     "url": "https://www.politico.com/news/2026/12/07/hegseth-says-no-budget-deal-means-end-of-ukraine-aid-european-troop-withdrawals-01197336"
+    }
+   ],
+   "carte": {
+    "titre": "Les troupes américaines en Europe et l'Ukraine",
+    "bbox": [
+     -12,
+     34,
+     45,
+     62
+    ],
+    "groupes": [
+     {
+      "nom": "Principaux pays qui accueillent des soldats américains",
+      "pays": [
+       "DE",
+       "IT",
+       "GB",
+       "PL"
+      ]
+     },
+     {
+      "nom": "Ukraine, dont le soutien serait suspendu",
+      "pays": [
+       "UA"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Ramstein (grande base aérienne américaine)",
+      "lat": 49.44,
+      "lon": 7.6
+     },
+     {
+      "nom": "Kiev",
+      "lat": 50.45,
+      "lon": 30.52
+     }
+    ],
+    "legende": "Environ 80 000 militaires américains sont en Europe. La base de Ramstein, en Allemagne, est la plaque tournante de l'aide envoyée à l'Ukraine."
+   }
+  },
+  {
+   "id": "pakistan-afghanistan-nimroz",
+   "titre": "Pakistan : des frappes en Afghanistan après l'attaque de la mine géante",
+   "faits": "Le Pakistan a bombardé la province afghane de Nimroz, visant selon lui les auteurs de l'attaque de la mine de cuivre et d'or de Reko Diq, qui a fait huit morts la semaine dernière. Kaboul dit avoir perdu des membres de ses forces de sécurité.",
+   "pourquoi": "Une nouvelle escalade entre deux voisins, dont l'un est une puissance nucléaire, autour d'un des plus grands projets miniers du monde.",
+   "non_confirme": "Les bilans divergent : Islamabad dit avoir tué plus de 36 « terroristes » ; un responsable afghan parle de trois soldats tués et quatre blessés dans un bâtiment du renseignement. Al Jazeera n'a pu vérifier aucun des deux chiffres.",
+   "regards": [
+    {
+     "media": "Al Jazeera (Qatar)",
+     "angle": "Rappelle que le Pakistan accuse aussi l'Inde, qui dément, et que les talibans parlent d'un problème intérieur pakistanais."
+    },
+    {
+     "media": "AP (agence)",
+     "angle": "Met en avant la version afghane : un poste de sécurité frappé, des soldats tués."
+    }
+   ],
+   "comprendre": {
+    "cest_quoi": "La mine de Reko Diq, au Baloutchistan (sud-ouest du Pakistan), est l'un des plus grands gisements de cuivre et d'or inexploités au monde, développé par le groupe canadien Barrick. Le Baloutchistan est la province la plus pauvre du Pakistan, alors qu'elle est riche en minerais et en gaz. Des groupes armés baloutches, comme le Front de libération du Baloutchistan (BLF) qui a revendiqué l'attaque, réclament l'indépendance et accusent Islamabad de piller la région.",
+    "racines": {
+     "origines": "Le Baloutchistan a été rattaché au Pakistan en 1948, en partie contre la volonté de son souverain : plusieurs insurrections ont suivi. La frontière avec l'Afghanistan, la ligne Durand tracée par les Britanniques en 1893, n'a jamais été reconnue par Kaboul. Depuis le retour des talibans, Islamabad les accuse d'abriter des groupes armés.",
+     "dates_cles": [
+      {
+       "date": "1893",
+       "fait": "Les Britanniques tracent la ligne Durand, frontière contestée."
+      },
+      {
+       "date": "1948",
+       "fait": "Rattachement du Baloutchistan au Pakistan, suivi d'une première révolte."
+      },
+      {
+       "date": "Août 2021",
+       "fait": "Les talibans reprennent le pouvoir à Kaboul."
+      },
+      {
+       "date": "Février 2026",
+       "fait": "Affrontements meurtriers entre les deux pays."
+      },
+      {
+       "date": "Décembre 2026",
+       "fait": "Attaque de Reko Diq puis frappes pakistanaises à Nimroz."
+      }
+     ],
+     "precedent": "Le Pakistan avait déjà frappé l'Afghanistan à plusieurs reprises, par exemple en 2022 et en 2026, sans faire cesser les attaques. La différence : cette fois, c'est un projet minier vital pour l'économie pakistanaise et ses investisseurs étrangers qui est visé."
+    },
+    "pourquoi_maintenant": "L'attaque de Reko Diq menace un projet clé pour faire entrer des devises au Pakistan. Islamabad veut montrer aux investisseurs qu'il réagit.",
+    "gagnants": [
+     "Les groupes armés baloutches, qui gagnent en visibilité"
+    ],
+    "perdants": [
+     "Les populations frontalières, prises entre deux feux",
+     "Barrick et ses partenaires, dont le projet devient plus risqué",
+     "Le Pakistan, qui a besoin de ces revenus miniers"
+    ],
+    "liens": [
+     {
+      "sujet": "Métaux de la transition énergétique",
+      "explication": "Le cuivre est indispensable aux réseaux électriques et aux véhicules électriques : l'insécurité à Reko Diq touche un marché mondial tendu."
+     },
+     {
+      "sujet": "Iran",
+      "explication": "Nimroz et le Baloutchistan bordent aussi l'Iran en guerre : toute la zone est instable."
+     }
+    ],
+    "pour_moi": "Pas d'effet direct en France ni à Mayotte. Indirectement, une offre de cuivre plus incertaine peut renchérir les équipements électriques.",
+    "a_retenir": "Au Baloutchistan, richesse minière et rébellion vont de pair, et chaque attaque déborde désormais sur l'Afghanistan."
+   },
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "pays": "Qatar",
+     "titre": "Une frappe aérienne pakistanaise tue trois soldats afghans à Nimroz, selon un responsable",
+     "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"
+    },
+    {
+     "nom": "AP (via ABC News)",
+     "pays": "International",
+     "titre": "Une frappe pakistanaise sur un poste de sécurité afghan tue 3 personnes et en blesse 4",
+     "url": "https://abcnews.com/International/wireStory/pakistan-airstrike-afghanistan-security-post-kills-3-wounds-138746405"
+    },
+    {
+     "nom": "Reuters",
+     "pays": "International",
+     "titre": "Des frappes pakistanaises tuent au moins trois membres des forces de sécurité dans la province afghane de Nimroz",
+     "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/"
+    }
+   ],
+   "carte": {
+    "titre": "De la mine de Reko Diq à Nimroz",
+    "bbox": [
+     52,
+     23,
+     80,
+     37
+    ],
+    "groupes": [
+     {
+      "nom": "Pakistan, qui a frappé",
+      "pays": [
+       "PK"
+      ]
+     },
+     {
+      "nom": "Afghanistan, pays visé",
+      "pays": [
+       "AF"
+      ]
+     },
+     {
+      "nom": "Iran, voisin en guerre",
+      "pays": [
+       "IR"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Reko Diq",
+      "lat": 29.07,
+      "lon": 62.05,
+      "cote": "droite"
+     },
+     {
+      "nom": "Zaranj (Nimroz)",
+      "lat": 30.96,
+      "lon": 61.86,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Islamabad",
+      "lat": 33.69,
+      "lon": 73.05
+     },
+     {
+      "nom": "Kaboul",
+      "lat": 34.53,
+      "lon": 69.17
+     }
+    ],
+    "legende": "La mine et la province frappée sont à une centaine de kilomètres l'une de l'autre, au point de rencontre de trois pays. Emplacements approximatifs."
+   }
+  },
+  {
+   "id": "chine-russie-securite",
+   "titre": "Chine et Russie promettent une coordination plus étroite",
+   "faits": "Le chef de la diplomatie chinoise Wang Yi et le secrétaire du Conseil de sécurité russe Sergueï Choïgou ont tenu à Pékin leur 21e consultation sur la sécurité stratégique. Ils promettent de se coordonner davantage, notamment à l'ONU.",
+   "pourquoi": "Les deux grands rivaux des États-Unis affichent leur alliance au moment où Washington menace de réduire sa présence en Europe.",
+   "non_confirme": "Selon Al Jazeera, les deux pays se sont engagés à s'opposer au « réarmement » du Japon, mais le compte rendu russe ne mentionne pas le Japon : c'est surtout la position chinoise.",
+   "regards": [
+    {
+     "media": "Al Jazeera (Qatar)",
+     "angle": "Relève la phrase de Choïgou sur la lutte contre les « pratiques coloniales » de l'Occident, un discours tourné vers les pays du Sud."
+    },
+    {
+     "media": "Ministère chinois des Affaires étrangères (position officielle)",
+     "angle": "Insiste sur la « stabilité stratégique mondiale », sans mot sur l'Ukraine."
+    }
+   ],
+   "comprendre": {
+    "cest_quoi": "La Chine et la Russie, deux membres permanents du Conseil de sécurité de l'ONU avec droit de veto, partagent 4 200 km de frontière. Elles ne sont pas liées par une alliance militaire formelle comme l'OTAN, mais coordonnent leurs votes à l'ONU, organisent des exercices communs et commercent de plus en plus : la Chine achète le pétrole russe et vend à la Russie des biens utiles à sa guerre.",
+    "racines": {
+     "origines": "Alliées sous Mao et Staline, la Chine et l'URSS se sont brouillées dans les années 1960 jusqu'à s'affronter à la frontière en 1969. Le rapprochement est venu après la guerre froide, sur une base commune : refuser un monde dominé par les États-Unis. La guerre en Ukraine a rendu Moscou plus dépendante de Pékin.",
+     "dates_cles": [
+      {
+       "date": "1950",
+       "fait": "Traité d'alliance sino-soviétique."
+      },
+      {
+       "date": "1969",
+       "fait": "Affrontements armés sur le fleuve Oussouri."
+      },
+      {
+       "date": "2001",
+       "fait": "Traité de bon voisinage et de coopération amicale."
+      },
+      {
+       "date": "Février 2022",
+       "fait": "Partenariat « sans limites », juste avant l'invasion de l'Ukraine."
+      },
+      {
+       "date": "Décembre 2026",
+       "fait": "21e consultation sur la sécurité stratégique à Pékin."
+      }
+     ],
+     "precedent": "L'alliance de 1950 visait déjà les États-Unis et le Japon, mais elle s'est brisée en dix ans sur une rivalité de leadership. Aujourd'hui les rôles sont inversés : c'est la Chine qui domine, avec une économie près de dix fois plus grosse que celle de la Russie."
+    },
+    "pourquoi_maintenant": "La rencontre de Xi Jinping et Vladimir Poutine au sommet de l'APEC à Shenzhen a préparé ces discussions, selon Choïgou. Le G20 de la mi-décembre, auquel participera Sergueï Lavrov, est aussi en ligne de mire.",
+    "gagnants": [
+     "La Russie, qui obtient un appui diplomatique malgré la guerre",
+     "La Chine, qui renforce son poids face au Japon et aux États-Unis"
+    ],
+    "perdants": [
+     "Le Japon, accusé de « réarmement »",
+     "L'Ukraine, si Pékin continue de soutenir l'économie de guerre russe"
+    ],
+    "liens": [
+     {
+      "sujet": "Shutdown américain",
+      "explication": "Pendant que Washington menace de retirer ses troupes d'Europe, Pékin et Moscou affichent leur unité."
+     },
+     {
+      "sujet": "Iran",
+      "explication": "Des ingénieurs chinois auraient aidé une usine aéronautique iranienne (voir Défense)."
+     }
+    ],
+    "pour_moi": "Une Chine et une Russie unies à l'ONU peuvent bloquer des résolutions, y compris sur des crises africaines. Pas d'effet direct à Mayotte.",
+    "a_retenir": "Ce n'est pas une alliance militaire, mais un front diplomatique de plus en plus coordonné."
+   },
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "pays": "Qatar",
+     "titre": "La Chine et la Russie promettent des liens de sécurité plus étroits à Pékin",
+     "url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks"
+    },
+    {
+     "nom": "Reuters",
+     "pays": "International",
+     "titre": "Chine et Russie promettent une coordination stratégique plus étroite lors de pourparlers à Pékin",
+     "url": "https://www.reuters.com/world/china/china-russia-pledge-closer-strategic-coordination-security-talks-beijing-2026-12-08/"
+    },
+    {
+     "nom": "Ministère chinois des Affaires étrangères (position officielle)",
+     "pays": "Chine",
+     "titre": "La Chine et la Russie tiennent leur 21e consultation sur la sécurité stratégique",
+     "url": "https://www.fmprc.gov.cn/eng/xw/wsrc/202612/t20261207_12074613.html"
+    }
+   ],
+   "carte": {
+    "titre": "Pékin, Moscou et le Japon visé",
+    "bbox": [
+     20,
+     15,
+     160,
+     75
+    ],
+    "groupes": [
+     {
+      "nom": "Chine et Russie, qui resserrent leur coordination",
+      "pays": [
+       "CN",
+       "RU"
+      ]
+     },
+     {
+      "nom": "Japon, dont elles dénoncent le « réarmement »",
+      "pays": [
+       "JP"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Pékin",
+      "lat": 39.9,
+      "lon": 116.4
+     },
+     {
+      "nom": "Moscou",
+      "lat": 55.76,
+      "lon": 37.62
+     },
+     {
+      "nom": "Tokyo",
+      "lat": 35.68,
+      "lon": 139.69
+     }
+    ],
+    "legende": "Ensemble, la Chine et la Russie couvrent un bloc continu de l'Europe au Pacifique ; le Japon est leur voisin maritime commun."
+   }
+  },
+  {
+   "id": "kenya-accord-sante-usa",
+   "titre": "Kenya : la justice annule l'accord de santé « America First » avec Washington",
+   "faits": "La Haute Cour du Kenya a annulé mardi l'accord de santé de 2,45 milliards de dollars signé avec les États-Unis en décembre 2025, le jugeant contraire à la Constitution. En cause : l'absence de consultation du public et le partage des données médicales des Kényans. Nairobi fera appel.",
+   "pourquoi": "Premier accord du nouveau modèle d'aide américain, il finançait la lutte contre le VIH, le paludisme et la tuberculose.",
+   "non_confirme": "Selon le média nigérian Premium Times, le Nigeria, le Rwanda et l'Ouganda ont signé des accords similaires. Aucune réaction américaine n'était rapportée par AP mardi soir.",
+   "regards": [
+    {
+     "media": "AP (agence)",
+     "angle": "Insiste sur la protection des données médicales et cite le sénateur Okiya Omtatah : « Il est temps que les Américains respectent les lois locales »."
+    },
+    {
+     "media": "Premium Times (Nigeria)",
+     "angle": "Regarde l'effet domino possible sur les autres pays africains signataires."
+    }
+   ],
+   "comprendre": {
+    "cest_quoi": "En 2025, l'administration Trump a démantelé l'USAID, l'agence américaine d'aide au développement, qui finançait une grande partie de la santé publique en Afrique. Elle l'a remplacée par des accords bilatéraux « America First » : les États-Unis paient une part (1,6 milliard de dollars ici), le pays une autre (850 millions), avec des conditions, dont l'accès aux données de santé. Le Kenya, 55 millions d'habitants, compte parmi les pays les plus touchés par le VIH.",
+    "racines": {
+     "origines": "Depuis le plan PEPFAR lancé par George W. Bush en 2003, les États-Unis financent massivement la lutte contre le sida en Afrique, ce qui a sauvé des millions de vies. Le Kenya s'est doté en 2010 d'une Constitution qui impose la consultation du public, et en 2019 d'une loi sur la protection des données. Ce sont ces textes que la justice a fait valoir.",
+     "dates_cles": [
+      {
+       "date": "2003",
+       "fait": "Lancement du PEPFAR, le plan américain contre le sida."
+      },
+      {
+       "date": "2010",
+       "fait": "Nouvelle Constitution du Kenya, qui renforce la participation du public."
+      },
+      {
+       "date": "2019",
+       "fait": "Loi kényane sur la protection des données personnelles."
+      },
+      {
+       "date": "2025",
+       "fait": "Démantèlement de l'USAID par l'administration Trump."
+      },
+      {
+       "date": "Décembre 2025",
+       "fait": "Signature de l'accord de santé Kenya–États-Unis."
+      },
+      {
+       "date": "8 décembre 2026",
+       "fait": "La Haute Cour l'annule."
+      }
+     ],
+     "precedent": "En 2003, le Nigeria et d'autres pays avaient déjà résisté à des programmes de santé étrangers (refus du vaccin contre la polio dans le nord du Nigeria), au nom de la méfiance envers l'Occident. La différence : ici, c'est la justice qui protège un droit, celui des données personnelles, et non une rumeur."
+    },
+    "pourquoi_maintenant": "Des associations kényanes ont saisi la justice dès la signature. La Cour a refusé la suspension de 30 jours que demandait le gouvernement pour renégocier.",
+    "gagnants": [
+     "Les défenseurs de la vie privée et des données de santé",
+     "La justice kényane, qui affirme son indépendance"
+    ],
+    "perdants": [
+     "Les malades, si les financements sont gelés le temps de l'appel",
+     "L'administration Trump, dont le modèle d'aide est fragilisé"
+    ],
+    "liens": [
+     {
+      "sujet": "Ebola en RDC",
+      "explication": "Avec plus de 12 000 cas d'Ebola chez le voisin congolais, la région a besoin de systèmes de santé solides."
+     }
+    ],
+    "pour_moi": "Le Kenya est un acteur majeur de l'Afrique de l'Est : une rupture des financements pourrait aggraver le VIH et le paludisme dans la région, jusqu'aux Comores. Pas d'effet direct immédiat à Mayotte.",
+    "a_retenir": "L'aide de santé a changé de modèle : elle se négocie désormais contre des conditions, que les tribunaux africains peuvent contester."
+   },
+   "sources": [
+    {
+     "nom": "AP (via PBS NewsHour)",
+     "pays": "International",
+     "titre": "Un tribunal kényan annule un accord de santé « America First » de 2,5 milliards de dollars",
+     "url": "https://www.pbs.org/newshour/health/kenyan-court-nullifies-2-5b-america-first-health-deal-with-trump-administration"
+    },
+    {
+     "nom": "Bloomberg",
+     "pays": "États-Unis",
+     "titre": "Pour la justice kényane, l'accord de santé « America First » de Trump a violé la loi",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/kenya-court-rules-trump-america-first-health-deal-violated-law"
+    },
+    {
+     "nom": "Citizen Digital",
+     "pays": "Kenya",
+     "titre": "Le tribunal annule l'accord de santé Kenya–États-Unis, non conforme à la Constitution et aux lois sur les données",
+     "url": "https://citizen.digital/article/court-nullifies-us-kenya-health-deal-for-non-compliance-with-constitution-data-laws-n395266"
+    },
+    {
+     "nom": "Premium Times",
+     "pays": "Nigeria",
+     "titre": "La justice kényane annule l'accord de santé américain de 2,45 milliards de dollars, validé par le Nigeria, le Rwanda et l'Ouganda",
+     "url": "https://premiumtimesng.com/health/health-news/931150-kenyan-court-voids-2-45-billion-us-health-deal-okayed-by-nigeria-rwanda-uganda.html"
+    }
+   ],
+   "carte": {
+    "titre": "Le Kenya et ses voisins signataires",
+    "bbox": [
+     15,
+     -22,
+     65,
+     6
+    ],
+    "groupes": [
+     {
+      "nom": "Kenya, où l'accord est annulé",
+      "pays": [
+       "KE"
+      ]
+     },
+     {
+      "nom": "Voisins qui ont signé un accord similaire (selon Premium Times)",
+      "pays": [
+       "RW",
+       "UG"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Nairobi",
+      "lat": -1.29,
+      "lon": 36.82
+     },
+     {
+      "nom": "Mayotte",
+      "lat": -12.78,
+      "lon": 45.23
+     }
+    ],
+    "legende": "Nairobi est à environ 1 700 km de Mayotte : le Kenya est la grande puissance sanitaire et économique de l'Afrique de l'Est. Le Nigeria, autre signataire, est hors du cadre."
+   }
+  }
+ ],
+ "economie": [
+  {
+   "id": "iran-sanctions-bessent",
+   "titre": "Iran : Washington dit que l'économie iranienne « s'effondre »",
+   "faits": "Le secrétaire au Trésor Scott Bessent a annoncé de nouvelles sanctions contre un réseau maritime accusé de transporter du pétrole iranien. La veille, le Trésor avait retiré de sa liste huit vieux pétroliers hors d'usage.",
+   "pourquoi": "Sous blocus naval américain, l'Iran perd sa principale source de devises ; Washington prévoit une chute de 25 % de son activité sur un an.",
+   "non_confirme": "Le chiffre de -25 % est une estimation du Trésor américain ; le FMI prévoyait en octobre -7,6 % pour 2026. L'Iran qualifie ces mesures de « crime contre l'humanité ».",
+   "sources": [
+    {
+     "nom": "Reuters (via Yahoo News)",
+     "pays": "International",
+     "titre": "Bessent dit que l'économie iranienne s'effondre, de nouvelles sanctions visent le transport de pétrole",
+     "url": "https://sg.news.yahoo.com/us-issues-fresh-iran-sanctions-141306300.html"
+    },
+    {
+     "nom": "The National",
+     "pays": "Émirats arabes unis",
+     "titre": "Les États-Unis retirent des pétroliers liés à l'Iran de leur liste de sanctions",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/08/us-removes-iran-linked-tankers-from-sanctions-list/"
+    },
+    {
+     "nom": "Reuters",
+     "pays": "International",
+     "titre": "Les États-Unis retirent 8 pétroliers liés à l'Iran de la liste des sanctions",
+     "url": "https://www.reuters.com/business/energy/us-removes-8-iran-linked-tankers-sanctions-list-appearing-clear-way-scrapping-2026-12-07/"
+    }
+   ]
+  },
+  {
+   "id": "petrole-baisse",
+   "titre": "Pétrole : les prix baissent malgré les attaques à Ormuz",
+   "faits": "Le Brent est tombé autour de 89,5 dollars le baril mardi, quatrième séance de baisse et plus bas niveau depuis fin novembre. L'OPEP+ maintiendra ses quotas en 2027 et l'Arabie saoudite baisse ses prix pour l'Asie.",
+   "pourquoi": "Le marché juge l'offre suffisante : la peur d'une pénurie recule, ce qui peut freiner l'inflation et les prix à la pompe.",
+   "sources": [
+    {
+     "nom": "Reuters (via Arab News)",
+     "pays": "International",
+     "titre": "Le pétrole prolonge sa baisse, l'excédent d'offre pèse plus que le risque à Ormuz",
+     "url": "https://www.arabnews.com/energy/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-3015608"
+    },
+    {
+     "nom": "The National",
+     "pays": "Émirats arabes unis",
+     "titre": "Les États-Unis retirent des pétroliers liés à l'Iran de leur liste de sanctions (point marchés)",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/08/us-removes-iran-linked-tankers-from-sanctions-list/"
+    }
+   ]
+  }
+ ],
+ "defense": [
+  {
+   "id": "ormuz-umm-slal",
+   "titre": "Ormuz : le Qatar accuse l'Iran d'avoir frappé un de ses méthaniers",
+   "faits": "Le méthanier qatari Umm Slal a été touché lundi par un « objet non identifié » dans le Golfe, sans blessé. Doha y voit une « grave escalade » et se réserve le droit de réagir. L'Iran dit que le détroit ne rouvrira pas tant que le blocus américain ne sera pas levé.",
+   "pourquoi": "Le Qatar, qui jouait les médiateurs avec Téhéran, devient à son tour une cible : la diplomatie se complique.",
+   "non_confirme": "L'Iran n'a pas réagi à l'accusation. Le lieu exact n'est pas confirmé : l'agence britannique UKMTO signalait lundi un méthanier touché au nord-est de Khasab (Oman).",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "pays": "Qatar",
+     "titre": "Le Qatar condamne fermement les attaques de l'Iran contre le méthanier Umm Slal",
+     "url": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm"
+    },
+    {
+     "nom": "Arab News",
+     "pays": "Arabie saoudite",
+     "titre": "Le Qatar condamne l'attaque iranienne contre son méthanier dans le Golfe",
+     "url": "https://www.arabnews.com/middle-east/qatar-condemns-iranian-attack-on-its-lng-tanker-in-gulf-3015623"
+    },
+    {
+     "nom": "Gulf Times",
+     "pays": "Qatar",
+     "titre": "Le Qatar condamne dans les termes les plus forts l'attaque iranienne contre le méthanier Umm Slal",
+     "url": "https://www.gulf-times.com/article/739776/qatar/qatar-condemns-in-strongest-terms-iranian-attack-on-lng-carrier-umm-slal"
+    }
+   ],
+   "carte": {
+    "titre": "Du Qatar au détroit d'Ormuz",
+    "bbox": [
+     47,
+     22,
+     62,
+     30
+    ],
+    "groupes": [
+     {
+      "nom": "Qatar, pays du méthanier",
+      "pays": [
+       "QA"
+      ]
+     },
+     {
+      "nom": "Iran, accusé par Doha",
+      "pays": [
+       "IR"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Ras Laffan (terminal gazier)",
+      "lat": 25.93,
+      "lon": 51.53
+     },
+     {
+      "nom": "Khasab (zone probable)",
+      "lat": 26.18,
+      "lon": 56.25
+     }
+    ],
+    "legende": "Tout le gaz qatari doit franchir le détroit d'Ormuz pour sortir du Golfe. Le point de Khasab est approximatif."
+   }
+  },
+  {
+   "id": "chine-iran-moteurs",
+   "titre": "Iran : des ingénieurs chinois auraient équipé une usine de moteurs d'avions",
+   "faits": "Selon Reuters, cinq personnes venues de Chine ont aidé à installer des machines de fonderie de précision dans une usine iranienne de moteurs d'avions sous sanctions américaines, pour remplacer des capacités détruites en juin 2025. Pékin dit ne pas être au courant.",
+   "pourquoi": "Si c'est confirmé, la Chine aiderait l'industrie militaire iranienne malgré la guerre et les sanctions.",
+   "non_confirme": "Enquête exclusive de Reuters, reprise par d'autres médias sans confirmation indépendante. Reuters n'a pas pu vérifier l'emplacement de l'usine ni l'usage prévu des machines.",
+   "sources": [
+    {
+     "nom": "Reuters (via Yahoo News)",
+     "pays": "International",
+     "titre": "Des experts chinois ont installé des machines dans une usine iranienne gérée par une entreprise sous sanctions",
+     "url": "https://www.yahoo.com/news/world/articles/exclusive-chinese-experts-installed-machinery-071257125.html"
+    },
+    {
+     "nom": "Arab News Pakistan",
+     "pays": "Pakistan",
+     "titre": "Des experts chinois ont installé des machines dans une usine aéronautique iranienne sous sanctions",
+     "url": "https://www.arabnews.pk/world/chinese-experts-installed-machinery-at-iranian-factory-run-by-aerospace-firm-subject-to-us-sanctions-sources-say-3009361"
+    }
+   ]
+  }
+ ],
+ "signaux_faibles": [
+  {
+   "id": "canada-exercices",
+   "titre": "Le Pentagone envisage d'exclure le Canada de certains exercices militaires",
+   "faits": "Selon le New York Times, le ministère américain de la Défense a préparé des plans pour retirer les forces canadiennes de certains exercices menés par les États-Unis, sur fond de tensions entre les deux voisins.",
+   "pourquoi": "Le Canada est l'allié militaire le plus proche des États-Unis (ils défendent ensemble le ciel nord-américain) : une telle rupture serait inédite.",
+   "non_confirme": "Information d'une seule source, le New York Times, citant un courriel interne du 3 décembre ; les autres médias la reprennent sans la confirmer. Les exercices concernés et le calendrier ne sont pas connus.",
+   "sources": [
+    {
+     "nom": "The New York Times",
+     "pays": "États-Unis",
+     "titre": "Le Pentagone prépare des plans pour écarter les forces canadiennes d'exercices militaires",
+     "url": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html"
+    }
+   ]
+  }
+ ],
+ "a_surveiller": [
+  {
+   "quand": "Mer. 9 déc. (dans la nuit à Mayotte)",
+   "evenement": "Décision de la Réserve fédérale américaine sur ses taux.",
+   "enjeu": "Une nouvelle hausse renchérirait le dollar et le crédit dans le monde, alors que le pétrole recule."
+  },
+  {
+   "quand": "Ven. 11 déc., minuit à Washington",
+   "evenement": "Fin du financement de l'État fédéral américain.",
+   "enjeu": "Sans accord, le Pentagone suspendrait l'aide à l'Ukraine et commencerait à retirer des troupes d'Europe."
+  }
+ ]
+}
