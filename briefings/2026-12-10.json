@@ -1,0 +1,968 @@
+{
+  "date": "2026-12-10",
+  "titre_du_jour": "Israël vote aujourd'hui pour tourner la page Netanyahou, les étudiants serbes choisissent leur Premier ministre, Washington lie l'Ukraine à son budget",
+  "temps_lecture": 3,
+  "essentiel": [
+    {
+      "id": "israel-vote-eisenkot",
+      "titre": "Israël : la Knesset vote aujourd'hui sur le gouvernement Eisenkot",
+      "faits": "Le parti ultra-orthodoxe Judaïsme unifié de la Torah a signé mercredi un accord avec Gadi Eisenkot, rompant sa longue alliance avec le Likoud. Eisenkot pourrait réunir jusqu'à 54 voix sur 120 pour un gouvernement minoritaire. Si la Knesset l'approuve ce jeudi, il remplace aussitôt Benyamin Netanyahou.",
+      "pourquoi": "Netanyahou a dirigé Israël 19 des 30 dernières années : son départ peut changer la politique en Cisjordanie et l'enquête sur le 7-Octobre.",
+      "non_confirme": "Le décompte reste incertain : selon Ynet, deux députés ultra-orthodoxes et un élu du parti d'Eisenkot pourraient voter contre, et une égalité à 51-51 ferait échouer le vote. Haaretz (cité par Al Jazeera) rapporte que l'armée veut retirer à Bezalel Smotrich ses pouvoirs sur les colonies.",
+      "regards": [
+        {
+          "media": "AP (agence)",
+          "angle": "Insiste sur la fragilité d'un gouvernement minoritaire qui dépendra de l'abstention des partis arabes."
+        },
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "S'intéresse d'abord à la Cisjordanie : la fin probable de l'« administration des colonies » de Smotrich."
+        },
+        {
+          "media": "RFI (France)",
+          "angle": "Raconte que la décision finale revenait à deux rabbins de 96 et 90 ans, guides spirituels du parti."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Israël est une démocratie parlementaire : le Premier ministre doit obtenir la confiance de la Knesset (120 députés). Aux élections du 27 octobre, ni le bloc de Netanyahou ni celui de Gadi Eisenkot, ancien chef d'état-major de l'armée, n'a obtenu la majorité de 61 sièges. Le président a confié à Eisenkot la formation du gouvernement. Un gouvernement minoritaire peut être investi si plus de députés votent pour que contre, d'où l'importance des abstentions.",
+        "racines": {
+          "origines": "Depuis 1948, les étudiants des écoles talmudiques (yeshivas) sont dispensés de service militaire, une exception accordée par David Ben Gourion à quelques centaines de jeunes qui concerne aujourd'hui des dizaines de milliers d'hommes. Cette question divise la société, surtout depuis la guerre de Gaza qui a épuisé les réservistes. Les partis ultra-orthodoxes, alliés historiques de la droite, servent souvent de faiseurs de rois.",
+          "dates_cles": [
+            {
+              "date": "1948",
+              "fait": "Création d'Israël ; Ben Gourion exempte de service militaire quelques centaines d'étudiants religieux."
+            },
+            {
+              "date": "1967",
+              "fait": "Israël occupe la Cisjordanie, où vivent aujourd'hui environ 700 000 colons (Al Jazeera)."
+            },
+            {
+              "date": "2022",
+              "fait": "Netanyahou revient au pouvoir avec l'extrême droite ; Smotrich obtient la tutelle civile des colonies."
+            },
+            {
+              "date": "7 octobre 2023",
+              "fait": "Attaque du Hamas, la plus meurtrière de l'histoire d'Israël, puis guerre à Gaza."
+            },
+            {
+              "date": "27 octobre 2026",
+              "fait": "Élections législatives sans majorité claire."
+            }
+          ],
+          "precedent": "En juin 2021, une coalition hétéroclite menée par Naftali Bennett et Yaïr Lapid, avec pour la première fois un parti arabe (Ra'am), avait déjà écarté Netanyahou. Elle s'était effondrée un an plus tard. La différence : cette fois, ce sont des ultra-orthodoxes, ses alliés de toujours, qui font basculer la majorité."
+        },
+        "pourquoi_maintenant": "Le délai pour former un gouvernement arrivait à son terme et Eisenkot devait trouver des voix au-delà de son camp. Les ultra-orthodoxes ont obtenu en échange un cadre pour le statut des étudiants religieux et l'autonomie de leurs écoles.",
+        "gagnants": [
+          "Gadi Eisenkot, qui promet une commission d'enquête d'État sur le 7-Octobre",
+          "Les ultra-orthodoxes, qui gardent leurs écoles financées par l'État",
+          "Les partis arabes, devenus indispensables par leur abstention"
+        ],
+        "perdants": [
+          "Benyamin Netanyahou, qui perdrait son immunité politique alors que son procès pour corruption se poursuit",
+          "Bezalel Smotrich et les colons radicaux, si leurs pouvoirs en Cisjordanie sont retirés"
+        ],
+        "liens": [
+          {
+            "sujet": "Golfe et Iran",
+            "explication": "Le nouveau gouvernement héritera de la guerre avec l'Iran et des attaques houthies sur l'Arabie saoudite (briefing du 7 décembre)."
+          },
+          {
+            "sujet": "États-Unis",
+            "explication": "Washington reste le premier soutien militaire d'Israël ; un changement de dirigeant redistribue les cartes de cette relation."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. Pour la France, un gouvernement plus centriste pourrait faciliter le dialogue sur la Cisjordanie et Gaza, sujets de tension avec Paris depuis la reconnaissance de l'État de Palestine en 2025.",
+        "a_retenir": "Netanyahou n'est pas battu par l'opposition seule, mais par la défection de ses alliés ultra-orthodoxes."
+      },
+      "sources": [
+        {
+          "nom": "AP (via WSAV)",
+          "pays": "International",
+          "titre": "Gadi Eisenkot conclut un accord avec un parti ultra-orthodoxe, renforçant sa candidature au poste de Premier ministre",
+          "url": "https://www.wsav.com/news/international-news/ap-israeli-parliament-schedules-vote-for-eisenkot-government/amp/"
+        },
+        {
+          "nom": "Ynet",
+          "pays": "Israël",
+          "titre": "Eisenkot signe un accord de coalition avec Judaïsme unifié de la Torah avant un vote crucial",
+          "url": "https://www.ynetnews.com/article/b1jy06iexe"
+        },
+        {
+          "nom": "RFI",
+          "pays": "France",
+          "titre": "Israël : deux rabbins nonagénaires tiennent la clé du futur gouvernement Eisenkot",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261208-isra%C3%ABl-deux-rabbins-nonag%C3%A9naires-tiennent-la-cl%C3%A9-du-futur-gouvernement-eisenkot"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Israël pourrait retirer à Smotrich ses pouvoirs sur les colonies de Cisjordanie : et ensuite ?",
+          "url": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next"
+        }
+      ],
+      "carte": {
+        "titre": "Israël et les territoires palestiniens",
+        "bbox": [
+          32.5,
+          29.3,
+          37.5,
+          33.6
+        ],
+        "groupes": [
+          {
+            "nom": "Israël, où la Knesset vote ce jeudi",
+            "pays": [
+              "IL"
+            ]
+          },
+          {
+            "nom": "Territoires palestiniens (Cisjordanie et Gaza)",
+            "pays": [
+              "PS"
+            ]
+          },
+          {
+            "nom": "Voisins arabes",
+            "pays": [
+              "JO",
+              "EG",
+              "LB",
+              "SY"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Jérusalem (Knesset)",
+            "lat": 31.78,
+            "lon": 35.2,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Ramallah",
+            "lat": 31.9,
+            "lon": 35.2,
+            "cote": "droite"
+          },
+          {
+            "nom": "Gaza",
+            "lat": 31.5,
+            "lon": 34.47,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "La Cisjordanie, où vivent environ 700 000 colons israéliens, touche Jérusalem : c'est là que le nouveau gouvernement devra trancher le sort des pouvoirs de Smotrich."
+      }
+    },
+    {
+      "id": "serbie-etudiants-premier-ministre",
+      "titre": "Serbie : les étudiants vainqueurs des élections choisissent un médecin pour diriger le pays",
+      "faits": "La « Liste étudiante », née des manifestations contre la corruption, a gagné les législatives d'octobre avec 140 sièges sur 250, mettant fin à 14 ans de pouvoir du parti d'Aleksandar Vučić. Elle a désigné mercredi Jugoslav Gašić, médecin de 48 ans, comme candidat au poste de Premier ministre.",
+      "pourquoi": "Un mouvement étudiant sans parti prend le pouvoir dans un pays candidat à l'UE et proche de Moscou : un cas rare en Europe.",
+      "non_confirme": "Selon Reuters, ce choix « n'est pas définitif » et les députés étudiants doivent encore le valider. Le Kyiv Post affirme que l'ancien gouverneur de la Banque centrale Dejan Šoškić était le favori.",
+      "regards": [
+        {
+          "media": "Reuters (agence)",
+          "angle": "Souligne que Gašić refuse l'indépendance du Kosovo et juge l'adhésion à l'UE « non prioritaire » : la rupture avec Vučić est surtout intérieure."
+        },
+        {
+          "media": "Deutsche Welle (Allemagne)",
+          "angle": "Décrit une campagne présidentielle sans l'euphorie d'octobre, après un « séisme politique »."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "La Serbie, 6,6 millions d'habitants, est le plus grand pays des Balkans occidentaux. Candidate à l'Union européenne depuis 2012, elle garde des liens étroits avec la Russie et la Chine. Le Parti progressiste serbe (SNS) d'Aleksandar Vučić dominait la vie politique depuis 2012. Le Premier ministre dirige le gouvernement ; le président a surtout un rôle de représentation, mais Vučić en avait fait le vrai centre du pouvoir.",
+        "racines": {
+          "origines": "Les manifestations ont commencé après l'effondrement de l'auvent de la gare de Novi Sad, rénovée par des entreprises chinoises, qui a tué 16 personnes le 1er novembre 2024. Les étudiants y ont vu le symbole de la corruption dans les marchés publics et ont bloqué les universités pendant des mois. Le mouvement a refusé de s'allier aux partis d'opposition traditionnels, jugés discrédités.",
+          "dates_cles": [
+            {
+              "date": "5 octobre 2000",
+              "fait": "Chute de Slobodan Milošević, poussée notamment par le mouvement étudiant Otpor."
+            },
+            {
+              "date": "2012",
+              "fait": "Le parti de Vučić arrive au pouvoir ; il devient président en 2017."
+            },
+            {
+              "date": "1er novembre 2024",
+              "fait": "L'auvent de la gare de Novi Sad s'effondre : 16 morts, début de la contestation."
+            },
+            {
+              "date": "25 octobre 2026",
+              "fait": "La Liste étudiante gagne les législatives avec 140 sièges sur 250."
+            },
+            {
+              "date": "27 décembre 2026",
+              "fait": "Présidentielle anticipée ; le parti de Vučić ne présente pas de candidat (Kyiv Post)."
+            }
+          ],
+          "precedent": "En 2000, les étudiants d'Otpor avaient contribué à renverser Milošević, mais ce sont des partis d'opposition qui avaient gouverné ensuite, avant de décevoir. La différence : cette fois, les étudiants gouvernent eux-mêmes, sans expérience du pouvoir."
+        },
+        "pourquoi_maintenant": "La Liste étudiante a été choisie parmi quatre finalistes, les députés les mieux élus, par les assemblées des universités. Un gouvernement doit être formé avant le 15 février, sinon de nouvelles élections auront lieu.",
+        "gagnants": [
+          "Le mouvement étudiant, qui prouve qu'une contestation de rue peut gagner les urnes",
+          "L'Union européenne, si la lutte anticorruption rapproche la Serbie de ses normes"
+        ],
+        "perdants": [
+          "Aleksandar Vučić et son parti, écartés après 14 ans",
+          "Les entreprises proches de l'ancien pouvoir, visées par les enquêtes promises"
+        ],
+        "liens": [
+          {
+            "sujet": "Russie",
+            "explication": "La Serbie n'applique pas les sanctions européennes contre Moscou ; le nouveau pouvoir n'a pas annoncé de changement."
+          },
+          {
+            "sujet": "Extrême droite en Europe",
+            "explication": "Le même mois, l'AfD prend un Land allemand (briefing du 9 décembre) : l'Europe vit des ruptures politiques dans des directions opposées."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. Pour la France, partenaire de la Serbie (vente de 12 Rafale en 2024), le changement de pouvoir pourrait rouvrir les contrats signés par l'ancien gouvernement.",
+        "a_retenir": "La Serbie est l'un des rares pays où un mouvement étudiant est passé de la rue au gouvernement par les urnes."
+      },
+      "sources": [
+        {
+          "nom": "Reuters (via Boursorama)",
+          "pays": "International",
+          "titre": "Les étudiants serbes proposent un médecin inconnu au poste de Premier ministre",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/les-etudiants-serbes-proposent-un-medecin-inconnu-au-poste-de-premier-ministre-4e31c86c2c24f71d75e6af35e75e9c1a"
+        },
+        {
+          "nom": "Deutsche Welle",
+          "pays": "Allemagne",
+          "titre": "Serbie : une présidentielle en sourdine après un séisme politique",
+          "url": "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991"
+        },
+        {
+          "nom": "Kyiv Post",
+          "pays": "Ukraine",
+          "titre": "Pas le favori : pourquoi la Liste étudiante serbe a préféré un médecin à un ancien gouverneur de la Banque centrale",
+          "url": "https://www.kyivpost.com/post/92495"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Les étudiants serbes choisissent un médecin comme candidat au poste de Premier ministre",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/serbias-students-pick-medical-doctor-as-pm-candidate"
+        }
+      ],
+      "carte": {
+        "titre": "La Serbie au cœur des Balkans",
+        "bbox": [
+          12,
+          39.5,
+          30,
+          48
+        ],
+        "groupes": [
+          {
+            "nom": "Serbie, où les étudiants prennent le pouvoir",
+            "pays": [
+              "RS"
+            ]
+          },
+          {
+            "nom": "Kosovo, dont la Serbie refuse l'indépendance",
+            "pays": [
+              "XK"
+            ]
+          },
+          {
+            "nom": "Voisins membres de l'UE",
+            "pays": [
+              "HU",
+              "RO",
+              "BG",
+              "HR"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Belgrade",
+            "lat": 44.82,
+            "lon": 20.46,
+            "cote": "droite"
+          },
+          {
+            "nom": "Novi Sad (drame de la gare)",
+            "lat": 45.27,
+            "lon": 19.83,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Mitrovica (où enseigne Gašić)",
+            "lat": 42.89,
+            "lon": 20.87,
+            "cote": "droite"
+          }
+        ],
+        "legende": "La Serbie est entourée de pays de l'UE mais n'en fait pas partie. Le futur Premier ministre enseigne à Mitrovica, ville du nord du Kosovo peuplée de Serbes."
+      }
+    },
+    {
+      "id": "usa-ukraine-budget-rubio",
+      "titre": "États-Unis : Rubio assume la menace de couper l'aide à l'Ukraine",
+      "faits": "Marco Rubio soutient la menace de Donald Trump de retirer des troupes d'Europe et de stopper l'aide à l'Ukraine si le budget n'est pas voté vendredi. Il a jugé « ingrat » Volodymyr Zelensky, qui accuse Washington de ne pas vouloir la victoire ukrainienne. Le Sénat n'a pas encore adopté le budget provisoire voté par la Chambre.",
+      "pourquoi": "La sécurité de l'Ukraine et de l'Europe dépend désormais d'un bras de fer budgétaire à Washington.",
+      "non_confirme": "Selon Al Jazeera, le Sénat préfère un texte plus large et des démocrates veulent y limiter le financement de la guerre contre l'Iran ; l'issue d'ici vendredi minuit reste incertaine.",
+      "regards": [
+        {
+          "media": "Defense News (États-Unis)",
+          "angle": "Relaie la réponse de Zelensky : la Russie aggrave les tensions mondiales en se rapprochant des adversaires de l'Amérique."
+        },
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Lie le blocage au débat sur la guerre contre l'Iran, que des démocrates veulent encadrer."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Le Congrès américain doit voter le budget de l'État fédéral. Sans accord, les administrations ferment en partie : c'est le « shutdown ». La Maison-Blanche menace de faire payer ce blocage aux alliés : soldats en Europe, en Asie et en Afrique, et aide à l'Ukraine. La Chambre des représentants a adopté mercredi par 344 voix contre 74 un financement provisoire jusqu'au 19 mars.",
+        "racines": {
+          "origines": "Depuis 1945, les États-Unis garantissent la sécurité de l'Europe via l'OTAN. Depuis son premier mandat, Donald Trump utilise cette protection comme levier pour obtenir des concessions, des alliés comme du Congrès.",
+          "dates_cles": [
+            {
+              "date": "1949",
+              "fait": "Création de l'OTAN."
+            },
+            {
+              "date": "2018-2019",
+              "fait": "Plus long shutdown de l'histoire américaine : 35 jours."
+            },
+            {
+              "date": "Février 2022",
+              "fait": "Invasion russe de l'Ukraine."
+            },
+            {
+              "date": "Février 2025",
+              "fait": "Altercation entre Trump, Vance et Zelensky dans le Bureau ovale sur la « gratitude » ukrainienne."
+            },
+            {
+              "date": "11 décembre 2026",
+              "fait": "Date limite du budget fédéral."
+            }
+          ],
+          "precedent": "En février 2025, la Maison-Blanche avait déjà reproché à Zelensky son manque de gratitude, avant de suspendre brièvement l'aide et le renseignement. La différence : cette fois, la coupure serait liée à un blocage budgétaire intérieur."
+        },
+        "pourquoi_maintenant": "Le financement expire vendredi à minuit (samedi 8 h à Mayotte). Rubio dit aussi aux alliés de l'OTAN de ne pas compter sur une fin de guerre en Ukraine dans les prochaines semaines.",
+        "gagnants": [
+          "La Russie, si l'aide et le renseignement américains s'arrêtent",
+          "La Maison-Blanche, si la menace fait céder les démocrates"
+        ],
+        "perdants": [
+          "L'Ukraine, qui dépend du renseignement américain",
+          "Les Européens de l'Est, qui comptent sur les soldats américains"
+        ],
+        "liens": [
+          {
+            "sujet": "Briefing du 9 décembre",
+            "explication": "Hier, une note du Pentagone prévoyait déjà ce scénario ; aujourd'hui, la diplomatie américaine l'assume publiquement."
+          },
+          {
+            "sujet": "Iran",
+            "explication": "Le financement de la guerre contre l'Iran est l'un des points de blocage au Congrès."
+          }
+        ],
+        "pour_moi": "Si l'aide américaine s'arrête, la France et l'Europe devront compenser, ce qui pèserait sur un budget français déjà contesté. Pas d'effet direct à Mayotte.",
+        "a_retenir": "Rien n'est décidé : tout dépend du vote du Sénat d'ici vendredi minuit."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Rubio soutient les menaces de Trump sur les troupes et l'aide à l'Ukraine : « C'est tout à fait logique »",
+          "url": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the"
+        },
+        {
+          "nom": "Reuters (via US News)",
+          "pays": "International",
+          "titre": "Rubio reproche à Zelensky un commentaire « ingrat » et l'appelle à la gratitude",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-09/top-us-diplomat-rubio-raps-ukraines-zelenskiy-for-ungrateful-comment-urges-gratitude"
+        },
+        {
+          "nom": "Defense News",
+          "pays": "États-Unis",
+          "titre": "La Russie aggrave les tensions mondiales en se rapprochant des adversaires de l'Amérique, selon Zelensky",
+          "url": "https://www.defensenews.com/global/europe/2026/12/09/russia-escalates-global-tensions-by-deepening-ties-with-american-adversaries-zelenskyy-says/"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "La Chambre adopte un budget provisoire alors qu'un shutdown menace",
+          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
+        }
+      ]
+    },
+    {
+      "id": "colombie-drone-president",
+      "titre": "Colombie : un drone visant l'hélicoptère du président tue une femme",
+      "faits": "Mercredi à Pasto, dans le sud du pays, un drone a manqué l'hélicoptère du président Abelardo de la Espriella et s'est écrasé sur une maison, tuant une femme. Le président, élu en juin sur une promesse de fermeté, accuse les dissidents des FARC d'Iván Mordisco.",
+      "pourquoi": "Les groupes armés colombiens utilisent désormais des drones jusque contre le chef de l'État, signe que la guerre de la drogue se militarise.",
+      "non_confirme": "L'attribution aux dissidents de Mordisco vient du seul président (AFP) ; Al Jazeera note qu'aucun groupe n'a été formellement identifié. Que le président lui-même ait été visé reste sa version.",
+      "regards": [
+        {
+          "media": "AFP (France)",
+          "angle": "Rappelle que la Colombie vit ses pires violences depuis l'accord de paix de 2016 et cite les témoins du quartier touché."
+        },
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Met en avant les critiques : la ligne dure du président n'a pas réduit la violence et fait craindre des abus contre les civils."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "La Colombie est le premier producteur mondial de cocaïne. Le département de Nariño, à la frontière de l'Équateur, est un couloir clé pour l'exporter. Après l'accord de paix de 2016 avec les FARC, des groupes dissidents ont repris les armes et se disputent la drogue, l'or illégal et le racket. Abelardo de la Espriella, avocat sans expérience politique, a pris ses fonctions en août 2026 et refuse toute négociation avec eux.",
+        "racines": {
+          "origines": "Le conflit colombien est né dans les années 1960 de la lutte pour la terre entre guérillas marxistes, État et paramilitaires. Le trafic de cocaïne l'a ensuite financé. L'accord de 2016 a désarmé la plus grande guérilla, mais l'État n'a pas occupé les territoires qu'elle a laissés.",
+          "dates_cles": [
+            {
+              "date": "1964",
+              "fait": "Naissance des FARC, guérilla marxiste."
+            },
+            {
+              "date": "2016",
+              "fait": "Accord de paix entre l'État et les FARC ; des dissidents refusent de déposer les armes."
+            },
+            {
+              "date": "2022",
+              "fait": "Gustavo Petro, premier président de gauche, lance la « paix totale » par la négociation."
+            },
+            {
+              "date": "Août 2026",
+              "fait": "Abelardo de la Espriella, à droite toute, devient président."
+            },
+            {
+              "date": "9 décembre 2026",
+              "fait": "Attaque de drone à Pasto."
+            }
+          ],
+          "precedent": "En 2002, les FARC avaient tiré au mortier sur le palais présidentiel lors de l'investiture d'Álvaro Uribe, qui avait ensuite mené une offensive militaire massive. La différence : les drones bon marché, appris en partie de la guerre en Ukraine, donnent aujourd'hui à de petits groupes une capacité de frappe à distance."
+        },
+        "pourquoi_maintenant": "Le président mène une offensive contre les groupes armés, qui répondent par des attentats : voiture piégée le mois dernier à Villavicencio, attaques contre des médias début décembre.",
+        "gagnants": [
+          "Les groupes armés, qui montrent qu'ils peuvent frapper au plus près du pouvoir",
+          "Le président, dont le discours de fermeté se trouve renforcé"
+        ],
+        "perdants": [
+          "Les civils de Nariño, pris entre les groupes armés et l'armée",
+          "Les partisans d'une solution négociée"
+        ],
+        "liens": [
+          {
+            "sujet": "Guerre des drones",
+            "explication": "Comme les Houthis contre Riyad (briefing du 7 décembre), des groupes non étatiques frappent désormais loin avec des drones bon marché."
+          },
+          {
+            "sujet": "États-Unis",
+            "explication": "Washington soutient la ligne dure du président et frappe lui-même des bateaux soupçonnés de transporter de la drogue."
+          }
+        ],
+        "pour_moi": "La cocaïne colombienne arrive en Europe, notamment par les ports et les Antilles françaises. Pas d'effet direct à Mayotte.",
+        "a_retenir": "Huit ans après la paix avec les FARC, la Colombie revit une guerre armée, désormais avec des drones."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Un mort dans une attaque de drone qui visait le président, selon celui-ci",
+          "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him"
+        },
+        {
+          "nom": "AFP (via Courthouse News)",
+          "pays": "France",
+          "titre": "Le président colombien affirme que son hélicoptère a été visé par un drone, un mort",
+          "url": "https://www.courthousenews.com/colombian-president-says-his-helicopter-targeted-by-drone-strike-one-dead/"
+        },
+        {
+          "nom": "Colombia Reports",
+          "pays": "Colombie",
+          "titre": "Le président colombien affirme qu'un drone des dissidents des FARC a tenté de le tuer",
+          "url": "https://colombiareports.com/colombias-president-claims-farc-dissident-tried-to-kill-him/"
+        }
+      ],
+      "carte": {
+        "titre": "Pasto, au carrefour de la cocaïne",
+        "bbox": [
+          -82,
+          -5,
+          -66,
+          12.5
+        ],
+        "groupes": [
+          {
+            "nom": "Colombie, premier producteur de cocaïne",
+            "pays": [
+              "CO"
+            ]
+          },
+          {
+            "nom": "Équateur, voie de sortie de la drogue vers le Pacifique",
+            "pays": [
+              "EC"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Pasto (attaque)",
+            "lat": 1.21,
+            "lon": -77.28,
+            "cote": "droite"
+          },
+          {
+            "nom": "Bogotá",
+            "lat": 4.71,
+            "lon": -74.07,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Pasto, capitale du Nariño, est à moins de 100 km de l'Équateur : la région est un couloir de sortie de la cocaïne vers le Pacifique."
+      }
+    },
+    {
+      "id": "coree-du-nord-missiles",
+      "titre": "Corée du Nord : des missiles tirés juste après la visite de Kim en Chine",
+      "faits": "La Corée du Nord a tiré mercredi plusieurs missiles balistiques de courte portée depuis la région de Pyongyang vers la mer du Japon ; ils ont parcouru plus de 800 km selon Séoul. Ce sont les premiers tirs publics depuis environ 40 jours, quelques jours après la première visite d'État de Kim Jong-un en Chine.",
+      "pourquoi": "Pyongyang montre que le soutien chinois ne le rend pas plus docile, à l'approche d'un sommet Trump-Xi en Floride.",
+      "non_confirme": "Le nombre exact de missiles n'est pas connu. Selon l'agence japonaise Kyodo, citée par Al Jazeera, l'un d'eux serait tombé hors de la zone économique exclusive du Japon.",
+      "regards": [
+        {
+          "media": "AP (agence)",
+          "angle": "Insiste sur l'alliance de Kim avec Poutine, à qui il fournit armes et soldats."
+        },
+        {
+          "media": "AFP, via le South China Morning Post (Hong Kong)",
+          "angle": "Voit la Chine comme un intermédiaire possible entre Kim et Trump avant le sommet de Miami."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "La Corée du Nord est une dictature dynastique dotée de l'arme nucléaire, sous sanctions de l'ONU. Elle tire régulièrement des missiles pour tester ses armes et envoyer des messages politiques. La Chine est son premier partenaire commercial et son seul allié de traité ; la Russie est devenue un soutien majeur depuis que Pyongyang l'aide en Ukraine.",
+        "racines": {
+          "origines": "La péninsule coréenne a été divisée en 1945 entre zones soviétique et américaine. La guerre de Corée (1950-1953) s'est terminée par un simple armistice : les deux Corées sont toujours techniquement en guerre. Le régime voit l'arme nucléaire comme son assurance-vie face aux États-Unis.",
+          "dates_cles": [
+            {
+              "date": "1953",
+              "fait": "Armistice de la guerre de Corée, sans traité de paix."
+            },
+            {
+              "date": "2006",
+              "fait": "Premier essai nucléaire nord-coréen."
+            },
+            {
+              "date": "2018-2019",
+              "fait": "Sommets Trump-Kim à Singapour puis Hanoï, qui échouent."
+            },
+            {
+              "date": "2024",
+              "fait": "Traité de défense mutuelle avec la Russie."
+            },
+            {
+              "date": "Décembre 2026",
+              "fait": "Première visite d'État de Kim en Chine."
+            }
+          ],
+          "precedent": "En 2018, Kim s'était rendu en Chine avant chaque sommet avec Trump, Pékin servant de parrain. La différence : Kim exige désormais que Washington accepte son statut nucléaire avant toute discussion."
+        },
+        "pourquoi_maintenant": "Après avoir obtenu le soutien de Pékin, Kim rappelle qu'il garde la main sur son agenda militaire. Donald Trump doit recevoir Xi Jinping en Floride ce mois-ci.",
+        "gagnants": [
+          "Kim Jong-un, qui affiche son indépendance tout en étant soutenu par Pékin et Moscou",
+          "La Chine, qui se pose en intermédiaire indispensable"
+        ],
+        "perdants": [
+          "La Corée du Sud et le Japon, sous la menace directe",
+          "Le régime de sanctions de l'ONU, de moins en moins appliqué"
+        ],
+        "liens": [
+          {
+            "sujet": "Chine-Russie",
+            "explication": "Pékin et Moscou ont promis le 8 décembre de resserrer leur coordination (briefing du 9 décembre)."
+          },
+          {
+            "sujet": "Ukraine",
+            "explication": "Les soldats et obus nord-coréens envoyés en Russie valent à Kim le soutien de Poutine."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct en France ni à Mayotte, mais la France a des militaires dans le Pacifique et participe à la surveillance des sanctions contre Pyongyang.",
+        "a_retenir": "La visite à Pékin n'a pas calmé Kim : il parle à Washington par ses missiles."
+      },
+      "sources": [
+        {
+          "nom": "AP (via CP24)",
+          "pays": "International",
+          "titre": "La Corée du Nord reprend ses essais de missiles, quelques jours après la visite de Kim en Chine",
+          "url": "https://www.cp24.com/news/world/2026/12/09/north-korea-resumes-missile-tests-days-after-leader-kims-visit-to-china/"
+        },
+        {
+          "nom": "South China Morning Post",
+          "pays": "Hong Kong",
+          "titre": "La Corée du Nord tire plusieurs missiles balistiques vers la mer de l'Est, selon Séoul",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3377444/north-korea-fires-multiple-ballistic-missiles-towards-east-sea-seoul-says"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "La Corée du Nord tire plusieurs missiles balistiques de courte portée",
+          "url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea"
+        }
+      ],
+      "carte": {
+        "titre": "Les tirs nord-coréens vers la mer du Japon",
+        "bbox": [
+          112,
+          30,
+          145,
+          45
+        ],
+        "groupes": [
+          {
+            "nom": "Corée du Nord",
+            "pays": [
+              "KP"
+            ]
+          },
+          {
+            "nom": "Chine, allié et premier partenaire",
+            "pays": [
+              "CN"
+            ]
+          },
+          {
+            "nom": "Corée du Sud et Japon, alliés des États-Unis",
+            "pays": [
+              "KR",
+              "JP"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Pyongyang",
+            "lat": 39.03,
+            "lon": 125.75,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Pékin",
+            "lat": 39.9,
+            "lon": 116.4,
+            "cote": "droite"
+          },
+          {
+            "nom": "Séoul",
+            "lat": 37.57,
+            "lon": 126.98,
+            "cote": "gauche"
+          }
+        ],
+        "fleches": [
+          {
+            "nom": "Trajectoire vers la mer du Japon, plus de 800 km (schématique)",
+            "de": [
+              39.03,
+              125.75
+            ],
+            "vers": [
+              40.5,
+              135.0
+            ]
+          }
+        ],
+        "legende": "Les missiles partis de Pyongyang ont parcouru plus de 800 km vers l'est. La trajectoire et le point de chute sont approximatifs."
+      }
+    }
+  ],
+  "economie": [
+    {
+      "id": "fed-hausse-taux",
+      "titre": "États-Unis : la Fed relève encore ses taux, malgré Trump",
+      "faits": "La Réserve fédérale a relevé mercredi son taux directeur d'un quart de point, à 4-4,25 %, sa deuxième hausse de 2026. Son président Kevin Warsh défend l'indépendance de la banque centrale face à Donald Trump, qui réclamait une « gigantesque » baisse.",
+      "pourquoi": "Des taux américains plus élevés renforcent le dollar et renchérissent le crédit et le pétrole pour le reste du monde.",
+      "non_confirme": "Selon ABC News et Yahoo Finance, la Fed prévoit au moins deux autres hausses en 2027 ; Al Jazeera ne mentionne pas ces projections.",
+      "regards": [
+        {
+          "media": "The Washington Post (États-Unis)",
+          "angle": "Met l'accent sur le bras de fer entre la Maison-Blanche et la Fed."
+        },
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Souligne que le marché du travail ralentit : 6 000 emplois perdus en novembre."
+        }
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "La Réserve fédérale relève ses taux lors de sa dernière réunion de l'année",
+          "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+        },
+        {
+          "nom": "The Washington Post",
+          "pays": "États-Unis",
+          "titre": "La Fed relève encore ses taux, alors que Trump exige des baisses",
+          "url": "https://www.washingtonpost.com/business/2026/12/09/fed-raises-interest-rates-again-trump-demands-cuts/"
+        },
+        {
+          "nom": "ABC News",
+          "pays": "États-Unis",
+          "titre": "La Réserve fédérale relève à nouveau ses taux, deux hausses attendues en 2027",
+          "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377"
+        }
+      ]
+    },
+    {
+      "id": "iran-penurie-gaz",
+      "titre": "Iran : le pays mis à l'arrêt une journée faute de gaz",
+      "faits": "L'Iran a fermé mercredi ses administrations et basculé écoles et universités en ligne. Les autorités prévoient un déficit de gaz de 250 à 300 millions de m³ par jour, aggravé par la guerre commencée en février et le blocus naval américain.",
+      "pourquoi": "Deuxième réserve de gaz au monde, l'Iran manque de gaz : c'est la mesure de l'effet de la guerre et du blocus sur la vie quotidienne.",
+      "non_confirme": "La porte-parole du gouvernement a présenté la grippe comme raison principale (Al Jazeera) ; l'AFP et Reuters mettent en avant la pénurie d'énergie.",
+      "regards": [
+        {
+          "media": "AFP et Reuters (via RTÉ, Irlande)",
+          "angle": "Insistent sur les chiffres de la pénurie et sur la pression américaine sur l'Irak voisin."
+        },
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Donne la parole à des experts qui nient un effondrement de l'État."
+        }
+      ],
+      "sources": [
+        {
+          "nom": "AFP et Reuters (via RTÉ)",
+          "pays": "Irlande",
+          "titre": "Journée d'arrêt en Iran pour économiser le carburant",
+          "url": "https://www.rte.ie/news/middle-east/2026/1209/1602258-iran-shut-down/"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "L'Iran décrète une journée d'arrêt face à la grippe et à la pénurie de carburant",
+          "url": "https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages"
+        },
+        {
+          "nom": "The Hindu",
+          "pays": "Inde",
+          "titre": "L'Iran déclare le 9 décembre jour férié pour économiser le carburant",
+          "url": "https://www.thehindu.com/news/international/iran-declares-december-9-a-public-holiday-to-conserve-fuel/article71792905.ece"
+        }
+      ]
+    }
+  ],
+  "defense": [
+    {
+      "id": "france-missile-balistique",
+      "titre": "France : lancement d'un missile balistique conventionnel de 2 500 km",
+      "faits": "La DGA a commandé à ArianeGroup une étude pour un missile balistique terrestre non nucléaire d'une portée de 2 500 km. Le développement doit commencer en 2028, pour une première capacité vers 2035.",
+      "pourquoi": "La France veut pouvoir frapper très loin sans recourir à l'arme nucléaire, comme la Russie avec son missile Oreshnik.",
+      "comprendre": {
+        "cest_quoi": "Un missile balistique monte très haut puis retombe à très grande vitesse, ce qui le rend difficile à intercepter. La France n'en possède aujourd'hui que dans sa version nucléaire (M51, sur les sous-marins). Ce nouveau missile, tiré depuis le sol, porterait une charge classique. 2 500 km, c'est la distance Paris-Moscou.",
+        "racines": {
+          "origines": "Le traité FNI de 1987 interdisait aux États-Unis et à l'URSS les missiles terrestres de 500 à 5 500 km. Washington s'en est retiré en 2019 en accusant Moscou de le violer. La Russie a depuis déployé ce type d'armes, y compris l'Oreshnik, tiré sur l'Ukraine en novembre 2024.",
+          "dates_cles": [
+            {
+              "date": "1987",
+              "fait": "Traité FNI sur les missiles terrestres de portée intermédiaire."
+            },
+            {
+              "date": "2019",
+              "fait": "Fin du traité FNI."
+            },
+            {
+              "date": "Novembre 2024",
+              "fait": "La Russie tire un missile Oreshnik sur Dnipro, en Ukraine."
+            },
+            {
+              "date": "Mars 2026",
+              "fait": "Emmanuel Macron annonce une « dissuasion avancée » à l'île Longue."
+            },
+            {
+              "date": "9 décembre 2026",
+              "fait": "Commande de l'étude à ArianeGroup."
+            }
+          ],
+          "precedent": "Dans les années 1970-1990, la France avait des missiles sol-sol nucléaires sur le plateau d'Albion et les missiles Hadès, retirés après la guerre froide. La différence : le nouveau missile serait conventionnel."
+        },
+        "pourquoi_maintenant": "Le Kremlin peut désormais frapper l'Europe avec des missiles conventionnels longue portée ; Paris veut une réponse « symétrique » qui ne passe pas par le nucléaire.",
+        "gagnants": [
+          "ArianeGroup et la filière spatiale-missiles française",
+          "La dissuasion française, épaulée par un échelon conventionnel"
+        ],
+        "perdants": [
+          "Le budget de la défense, déjà sous tension",
+          "Le contrôle des armements, qui recule encore"
+        ],
+        "liens": [
+          {
+            "sujet": "Défense européenne",
+            "explication": "Paris étudie une coopération avec l'Allemagne et le Royaume-Uni, qui préparent leur propre arme de plus de 2 000 km."
+          }
+        ],
+        "pour_moi": "Le financement dépend du budget 2027, toujours contesté à l'Assemblée. Pas d'effet direct à Mayotte.",
+        "a_retenir": "La France prépare une arme pour frapper loin sans franchir le seuil nucléaire."
+      },
+      "sources": [
+        {
+          "nom": "Defense News",
+          "pays": "États-Unis",
+          "titre": "La France lance un missile balistique sol-sol de frappe en profondeur pour 2035",
+          "url": "https://www.defensenews.com/global/europe/2026/12/09/france-starts-work-on-ground-launched-deep-strike-ballistic-missile-for-2035/"
+        },
+        {
+          "nom": "20 Minutes (via Yahoo Actualités)",
+          "pays": "France",
+          "titre": "Défense : la France lance son programme pour se doter d'un missile balistique conventionnel",
+          "url": "https://fr.news.yahoo.com/sport/d%C3%A9fense-france-lance-programme-doter-140425149.html"
+        },
+        {
+          "nom": "Forces Operations Blog",
+          "pays": "France",
+          "titre": "Un missile balistique « manœuvrant » et « à coût raisonnable » dans le viseur de la DGA",
+          "url": "https://forcesoperations.com/un-missile-balistique-manoeuvrant-et-a-cout-raisonnable-dans-le-viseur-de-la-dga/"
+        }
+      ],
+      "carte": {
+        "titre": "Ce que couvrent 2 500 km depuis la France",
+        "bbox": [
+          -12,
+          35,
+          50,
+          62
+        ],
+        "groupes": [
+          {
+            "nom": "France, qui développe le missile",
+            "pays": [
+              "FR"
+            ]
+          },
+          {
+            "nom": "Russie, qui possède l'Oreshnik",
+            "pays": [
+              "RU"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Paris",
+            "lat": 48.86,
+            "lon": 2.35,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Moscou (environ 2 500 km de Paris)",
+            "lat": 55.76,
+            "lon": 37.62,
+            "cote": "droite"
+          }
+        ],
+        "fleches": [
+          {
+            "nom": "Portée de 2 500 km (schématique)",
+            "de": [
+              48.86,
+              2.35
+            ],
+            "vers": [
+              55.76,
+              37.62
+            ]
+          }
+        ],
+        "legende": "Depuis l'est de la France, 2 500 km permettent d'atteindre l'ouest de la Russie. La flèche illustre une distance, pas une cible annoncée."
+      }
+    },
+    {
+      "id": "rdc-mercenaires",
+      "titre": "RDC : la guerre de l'Est se privatise",
+      "faits": "Les experts de l'ONU ont documenté l'appui de sociétés militaires privées étrangères à l'armée congolaise au Kivu : coordination de frappes de drones et d'artillerie, renseignement. Le 5 décembre, le Groupe de contact pour les Grands Lacs, présidé par la France, a demandé l'arrêt des drones et des contractuels autour d'Uvira.",
+      "pourquoi": "Kinshasa compense la faiblesse de son armée par des acteurs privés, au risque de crimes difficiles à poursuivre.",
+      "non_confirme": "Kinshasa nie employer des mercenaires et parle de formateurs ; le Rwanda et les rebelles accusent Erik Prince, fondateur de Blackwater, de diriger ces opérations.",
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Qui sont les contractuels militaires étrangers dans l'est de la RDC ?",
+          "url": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc"
+        },
+        {
+          "nom": "The Africa Report (groupe Jeune Afrique)",
+          "pays": "France",
+          "titre": "Erik Prince, conseillers israéliens et mercenaires roumains : comment Tshisekedi a sous-traité la guerre contre le M23",
+          "url": "https://www.theafricareport.com/432013/erik-prince-israeli-advisers-and-romanian-mercenaries-how-drcs-tshisekedi-outsourced-the-war-on-m23/"
+        }
+      ],
+      "carte": {
+        "titre": "Uvira, entre RDC, Rwanda et Burundi",
+        "bbox": [
+          24,
+          -7,
+          34,
+          1
+        ],
+        "groupes": [
+          {
+            "nom": "RDC",
+            "pays": [
+              "CD"
+            ]
+          },
+          {
+            "nom": "Rwanda, accusé de soutenir le M23",
+            "pays": [
+              "RW"
+            ]
+          },
+          {
+            "nom": "Burundi, allié de Kinshasa",
+            "pays": [
+              "BI"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Uvira",
+            "lat": -3.4,
+            "lon": 29.14,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Goma",
+            "lat": -1.68,
+            "lon": 29.22,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Uvira, au bord du lac Tanganyika, fait face à Bujumbura : sa chute couperait le lien entre Kinshasa et le Burundi."
+      }
+    }
+  ],
+  "signaux_faibles": [
+    {
+      "id": "mayotte-electricite-delestage",
+      "titre": "Mayotte : la consommation d'électricité bat un record, des délestages évoqués",
+      "faits": "La demande a atteint 79 mégawatts le 2 décembre, un record. La production augmentant à peine, Électricité de Mayotte demande de réduire la consommation le soir.",
+      "pourquoi": "Sans nouvelles capacités, la saison chaude pourrait apporter des coupures tournantes.",
+      "non_confirme": "Information rapportée par le seul Journal de Mayotte ; aucun calendrier de délestage n'est annoncé.",
+      "sources": [
+        {
+          "nom": "Le Journal de Mayotte",
+          "pays": "France (Mayotte)",
+          "titre": "Électricité : Mayotte au bord du délestage ?",
+          "url": "https://lejournaldemayotte.yt/articles/electricite-mayotte-au-bord-du-delestage"
+        }
+      ]
+    }
+  ],
+  "a_surveiller": [
+    {
+      "quand": "Jeu. 10 déc., 15 h à Mayotte",
+      "evenement": "Vote de confiance de la Knesset sur le gouvernement Eisenkot.",
+      "enjeu": "S'il passe, Netanyahou quitte le pouvoir le jour même."
+    },
+    {
+      "quand": "Ven. 11 déc., minuit à Washington (sam. 8 h à Mayotte)",
+      "evenement": "Fin du financement de l'État fédéral américain.",
+      "enjeu": "Sans vote du Sénat, Washington menace de couper l'aide à l'Ukraine."
+    }
+  ]
+}
