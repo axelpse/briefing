@@ -1,0 +1,252 @@
+{
+  "id": "alimentation",
+  "titre": "Blé, riz, engrais : nourrir le monde",
+  "temps_lecture": 5,
+  "accroche": "En juillet 2023, l'Inde a interdit l'essentiel de ses exportations de riz blanc. À des milliers de kilomètres, des familles africaines ont payé leur riz plus cher pendant plus d'un an. Comment une décision prise à New Delhi arrive-t-elle dans l'assiette des autres ?",
+  "carte_mentale": {
+    "centre": "Nourrir le monde",
+    "sous_titre": "blé, riz, engrais",
+    "branches": [
+      { "titre": "La faim", "ico": "🍽️", "points": ["**673 millions** de personnes ont faim (2024)", "Plus de 20 % de la population en Afrique"] },
+      { "titre": "Le blé", "ico": "🌾", "points": ["Russie, premier exportateur mondial", "Mer Noire : un couloir vital pour l'Égypte"] },
+      { "titre": "Le riz", "ico": "🍚", "points": ["Peu de riz voyage : un marché **étroit**", "L'Inde, premier exportateur, a fermé le robinet en 2023"] },
+      { "titre": "Les engrais", "ico": "🧪", "points": ["**N** : fabriqué avec du gaz", "**P** : phosphate, ≈ 68 % des réserves au Maroc", "**K** : potasse (Canada, Russie, Biélorussie)"] },
+      { "titre": "Les armes", "ico": "⚔️", "points": ["Embargos, interdictions d'exporter, blocus", "La faim alimente les révoltes (2008, 2011)"] }
+    ],
+    "mnemo": {
+      "phrase": "N, P, K : Nourrir les Plantes, c'est Képital",
+      "liste": "Les trois engrais de base : **azote** (N, tiré du gaz), **phosphore** (P, tiré du phosphate) et **potassium** (K, tiré de la potasse).",
+      "image": "🌱🧪🌍",
+      "explication": "Qui contrôle le gaz, le phosphate ou la potasse pèse sur les récoltes du monde entier."
+    }
+  },
+  "sections": [
+    {
+      "titre": "🌾 Trois céréales pour huit milliards d'humains",
+      "texte": "Le blé, le riz et le maïs fournissent à eux seuls une grande partie des calories consommées dans le monde. Le blé domine en Europe, au Moyen-Orient et en Afrique du Nord ; le riz en Asie, à Madagascar et aux Comores ; le maïs en Amérique et en Afrique australe.\n\nLa planète produit assez pour nourrir tout le monde, et pourtant la faim persiste. Selon le rapport de l'ONU sur la sécurité alimentaire (SOFI 2025), 8,2 % de l'humanité, soit environ 673 millions de personnes, avaient faim en 2024. Le chiffre baisse dans le monde mais monte en Afrique, où plus de 20 % de la population est touchée, soit 307 millions de personnes. Le problème n'est donc pas seulement de produire : c'est d'acheter, de transporter et de partager.\n\nC'est là que la nourriture devient géopolitique. Comme le pétrole ou le gaz vus dans les leçons précédentes, quelques pays exportent, beaucoup importent, et ceux qui importent sont à la merci des prix et des décisions des autres."
+    },
+    {
+      "titre": "🚢 Le blé, une arme et un bouclier",
+      "texte": "La Russie est le premier exportateur mondial de blé, et l'Ukraine un grand fournisseur de blé, de maïs et d'huile de tournesol. Les deux passent par la mer Noire puis le détroit du Bosphore. De l'autre côté, des pays comme l'Égypte, parmi les plus gros importateurs de blé au monde, dépendent de ces cargaisons pour le pain subventionné qui nourrit des dizaines de millions de personnes.\n\nEn 2022, l'invasion de l'Ukraine a bloqué ses ports. Les prix alimentaires mondiaux ont atteint un record en mars 2022, selon l'indice de la FAO (l'organisation de l'ONU pour l'alimentation). En juillet 2022, l'ONU et la Turquie ont négocié l'Initiative céréalière de la mer Noire : près de 33 millions de tonnes de grain ont pu sortir, dont 64 % du blé vers des pays en développement, selon la CNUCED. La Russie s'en est retirée en juillet 2023.\n\nLe blé est donc à la fois une arme (bloquer, menacer) et un outil d'influence : Moscou offre du grain à des pays africains amis pour gagner leur soutien diplomatique.",
+      "carte": {
+        "titre": "La route du blé de la mer Noire",
+        "bbox": [10, 20, 50, 55],
+        "groupes": [
+          { "nom": "Grands exportateurs de blé de la mer Noire", "pays": ["RU", "UA"] },
+          { "nom": "Turquie, gardienne du Bosphore", "pays": ["TR"] },
+          { "nom": "Égypte, grand importateur", "pays": ["EG"] }
+        ],
+        "points": [
+          { "nom": "Odessa", "lat": 46.48, "lon": 30.73, "cote": "gauche" },
+          { "nom": "Novorossiïsk", "lat": 44.72, "lon": 37.77, "cote": "droite" },
+          { "nom": "Bosphore", "lat": 41.12, "lon": 29.06, "cote": "gauche" },
+          { "nom": "Alexandrie", "lat": 31.2, "lon": 29.92, "cote": "gauche" }
+        ],
+        "fleches": [
+          { "nom": "Route du blé vers l'Égypte (schématique)", "de": [46.48, 30.73], "vers": [41.12, 29.06] },
+          { "nom": "Puis vers la Méditerranée (schématique)", "de": [41.12, 29.06], "vers": [31.2, 29.92] }
+        ],
+        "legende": "Tout le blé exporté par la mer Noire passe par un seul goulet, le Bosphore, contrôlé par la Turquie. C'est pourquoi Ankara a pu jouer les médiateurs en 2022."
+      }
+    },
+    {
+      "titre": "🍚 Le riz, un marché étroit",
+      "texte": "Contrairement au blé, l'essentiel du riz est mangé dans le pays qui le cultive : relativement peu traverse les frontières. Ce marché mondial étroit est donc très sensible : il suffit qu'un grand exportateur se retire pour que les prix bondissent.\n\nC'est ce qui s'est passé avec l'Inde, premier exportateur mondial. Pour protéger ses consommateurs avant des élections, New Delhi a restreint ses ventes en septembre 2022, puis interdit en juillet 2023 les exportations de riz blanc non basmati. Selon l'IFPRI, un institut de recherche sur l'alimentation, les exportations indiennes vers l'Afrique ont chuté de 43 % et le riz thaïlandais s'est vendu environ 20 % plus cher. Les consommateurs d'Afrique subsaharienne auraient payé environ 3,8 milliards de dollars de plus. L'Inde a levé l'essentiel de ces restrictions en septembre et octobre 2024.\n\nLa leçon : protéger sa population peut affamer celle des autres. On appelle cela le « nationalisme alimentaire ».",
+      "carte": {
+        "titre": "Le riz indien vers l'Afrique",
+        "bbox": [20, -30, 100, 35],
+        "groupes": [
+          { "nom": "Inde, premier exportateur de riz", "pays": ["IN"] },
+          { "nom": "Autres exportateurs asiatiques", "pays": ["TH", "VN", "PK"] },
+          { "nom": "Gros consommateurs de riz importé dans notre région", "pays": ["MG", "KM"] }
+        ],
+        "points": [
+          { "nom": "Mayotte", "lat": -12.82, "lon": 45.17, "cote": "gauche" }
+        ],
+        "fleches": [
+          { "nom": "Exportations de riz vers l'Afrique (schématique)", "de": [19.0, 72.8], "vers": [-6.8, 39.3] }
+        ],
+        "legende": "L'Afrique reçoit d'habitude plus de la moitié du riz exporté par l'Inde (IFPRI) : une décision à New Delhi se ressent jusqu'à Madagascar et aux Comores."
+      }
+    },
+    {
+      "titre": "🧪 Les engrais, la face cachée de l'assiette",
+      "texte": "Les plantes ont besoin de trois éléments : l'azote (N), le phosphore (P) et le potassium (K). Sans engrais, les rendements chuteraient fortement : une bonne partie de l'humanité est nourrie grâce à eux.\n\nL'azote est fabriqué à partir de l'air et de gaz naturel, grâce au procédé Haber-Bosch, inventé en Allemagne au début du XXe siècle. Résultat : quand le gaz devient cher, les engrais aussi, comme on l'a vu dans la leçon sur le gaz. Le phosphore vient de roches de phosphate : selon l'USGS (le service géologique américain), le Maroc détient environ 68 % des réserves mondiales, ce qui en fait une puissance agricole discrète. Le potassium vient de la potasse, dominée par le Canada, la Russie et la Biélorussie.\n\nLes engrais sont donc une dépendance aussi stratégique que le pétrole. En 2026, l'Union européenne taxe les engrais russes, mais d'autres continuent d'arriver sans droits de douane.",
+      "carte": {
+        "titre": "Qui tient les engrais ?",
+        "bbox": [-130, 10, 60, 72],
+        "groupes": [
+          { "nom": "Maroc, environ 68 % des réserves de phosphate", "pays": ["MA"] },
+          { "nom": "Grands producteurs de potasse", "pays": ["CA", "RU", "BY"] }
+        ],
+        "points": [
+          { "nom": "Khouribga (grand bassin de phosphate)", "lat": 32.88, "lon": -6.91, "cote": "gauche" }
+        ],
+        "legende": "Trois pays tiennent l'essentiel de la potasse et un seul l'essentiel des réserves de phosphate : les agriculteurs du monde entier en dépendent."
+      }
+    },
+    {
+      "titre": "📍 Et pour Mayotte ?",
+      "texte": "Mayotte et les Comores mangent beaucoup de riz, et presque tout est importé d'Asie. L'île produit des bananes, du manioc et des brèdes, mais pas assez de céréales pour se nourrir. Comme toutes les îles, elle dépend du transport maritime : la moindre hausse des prix mondiaux, du fret ou du carburant se retrouve dans le prix du sac de riz.\n\nC'est la même logique que pour l'eau vue dans la leçon précédente : une île très peuplée, aux ressources limitées, est vulnérable aux décisions prises ailleurs. Développer les cultures locales et diversifier les fournisseurs réduit ce risque, sans pouvoir l'effacer."
+    }
+  ],
+  "chiffres": [
+    { "valeur": "673 millions", "legende": "Personnes qui avaient faim dans le monde en 2024 (SOFI 2025, ONU)", "sens": "Une personne sur douze : la faim n'est pas un problème de production mondiale, mais d'accès et de prix." },
+    { "valeur": "≈ 33 millions de tonnes", "legende": "Grain exporté d'Ukraine grâce à l'Initiative de la mer Noire (2022-2023, CNUCED)", "sens": "Un accord diplomatique a suffi à faire baisser les prix pour les pays pauvres." },
+    { "valeur": "3,8 milliards $", "legende": "Surcoût payé par l'Afrique subsaharienne pendant l'interdiction indienne sur le riz (2023-2024, IFPRI)", "sens": "Une décision nationale a un coût très concret à l'autre bout de l'océan Indien." },
+    { "valeur": "≈ 68 %", "legende": "Part du Maroc dans les réserves mondiales de phosphate (USGS, 2025)", "sens": "Le Maroc pèse sur l'agriculture mondiale comme l'Arabie saoudite sur le pétrole." }
+  ],
+  "racines": {
+    "origines": "Nourrir les villes a toujours été une affaire de pouvoir : Rome importait le blé d'Égypte et le distribuait pour acheter la paix sociale. Au XXe siècle, la « révolution verte » (semences sélectionnées, irrigation, engrais) a permis à l'Inde et à l'Asie d'éviter les famines annoncées. Mais elle a rendu l'agriculture dépendante des engrais, donc du gaz et des mines.",
+    "dates_cles": [
+      { "date": "Vers 1909-1913", "fait": "Le procédé Haber-Bosch permet de fabriquer de l'engrais azoté à partir de l'air : la production agricole peut exploser." },
+      { "date": "Années 1960", "fait": "La révolution verte multiplie les rendements en Inde et en Asie." },
+      { "date": "1980", "fait": "Les États-Unis imposent un embargo sur leurs céréales vers l'URSS après l'invasion de l'Afghanistan." },
+      { "date": "2007-2008", "fait": "Flambée des prix : émeutes de la faim dans de nombreux pays d'Afrique, d'Asie et des Caraïbes." },
+      { "date": "2010-2011", "fait": "La Russie interdit d'exporter son blé après une sécheresse ; la hausse du pain nourrit la colère des printemps arabes." },
+      { "date": "2022-2023", "fait": "Guerre en Ukraine, Initiative céréalière de la mer Noire puis retrait russe ; l'Inde ferme ses exportations de riz." }
+    ],
+    "precedent": "En 1973, les États-Unis ont brièvement interdit d'exporter leur soja. Le Japon, très dépendant, a alors financé l'essor de l'agriculture au Brésil pour diversifier ses fournisseurs : aujourd'hui, le Brésil est le premier exportateur mondial de soja. Une crise d'approvisionnement peut redessiner la carte agricole du monde pour des décennies."
+  },
+  "a_retenir": [
+    "Le monde produit assez pour nourrir tout le monde, mais 673 millions de personnes ont encore faim (2024) : la faim est une question d'accès, de prix et de conflits.",
+    "Quelques exportateurs (Russie pour le blé, Inde pour le riz) peuvent faire flamber les prix mondiaux par une seule décision.",
+    "Les engrais (N, P, K) relient l'alimentation au gaz et aux mines : ils sont aussi stratégiques que le pétrole."
+  ],
+  "dans_l_actu": "Le briefing du 10 décembre 2026 montre l'Iran à court de gaz : or le gaz sert aussi à fabriquer les engrais azotés. Le 8 décembre, Euronews révélait que des engrais russes continuent d'entrer dans l'Union européenne malgré les droits de douane, par des produits non taxés comme la potasse et le phosphate.",
+  "quiz": [
+    {
+      "question": "Combien de personnes avaient faim dans le monde en 2024, selon l'ONU ?",
+      "choix": ["Environ 67 millions", "Environ 673 millions", "Environ 3 milliards"],
+      "reponse": 1,
+      "explication": "Selon le rapport SOFI 2025, environ 673 millions de personnes, soit 8,2 % de l'humanité."
+    },
+    {
+      "question": "Pourquoi le marché mondial du riz est-il dit « étroit » ?",
+      "choix": ["Parce qu'il ne pousse que dans un pays", "Parce que l'essentiel du riz est consommé là où il est produit, et peu est exporté", "Parce qu'il est interdit d'en exporter"],
+      "reponse": 1,
+      "explication": "Peu de riz traverse les frontières : quand un grand exportateur comme l'Inde se retire, les prix bondissent."
+    },
+    {
+      "question": "De quoi a-t-on besoin pour fabriquer les engrais azotés ?",
+      "choix": ["De gaz naturel", "De phosphate", "De potasse"],
+      "reponse": 0,
+      "explication": "Le procédé Haber-Bosch utilise l'azote de l'air et du gaz naturel : quand le gaz flambe, les engrais aussi."
+    },
+    {
+      "question": "Quel pays détient environ 68 % des réserves mondiales de phosphate ?",
+      "choix": ["La Chine", "Le Maroc", "Le Canada"],
+      "reponse": 1,
+      "explication": "Selon l'USGS (2025), le Maroc détient environ 50 milliards de tonnes sur 74."
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "association",
+        "consigne": "Associe chaque chiffre à ce qu'il mesure.",
+        "paires": [
+          ["673 millions", "Personnes qui ont faim (2024)"],
+          ["≈ 68 %", "Part du Maroc dans les réserves de phosphate"],
+          ["≈ 33 millions de tonnes", "Grain exporté grâce à l'Initiative de la mer Noire"],
+          ["3,8 milliards $", "Surcoût du riz pour l'Afrique subsaharienne (2023-2024)"]
+        ],
+        "explication": "La faim (673 millions), la dépendance aux engrais (68 %), la diplomatie du blé (33 Mt) et le coût du nationalisme alimentaire (3,8 milliards)."
+      },
+      {
+        "type": "classement",
+        "consigne": "Classe chaque ressource selon l'engrais qu'elle permet de fabriquer.",
+        "categories": ["Azote (N)", "Phosphore (P)", "Potassium (K)"],
+        "elements": [
+          { "t": "Gaz naturel", "c": 0 },
+          { "t": "Roche de phosphate du Maroc", "c": 1 },
+          { "t": "Potasse du Canada", "c": 2 },
+          { "t": "Potasse de Biélorussie", "c": 2 },
+          { "t": "Air (procédé Haber-Bosch)", "c": 0 }
+        ],
+        "explication": "N, P, K : Nourrir les Plantes, c'est Képital. L'azote vient de l'air et du gaz, le phosphore des roches, le potassium de la potasse."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Une mauvaise mousson fait craindre une hausse du prix du riz en Inde à quelques mois d'élections. Le gouvernement envisage d'interdire les exportations. Aux Comores, presque tout le riz est importé d'Asie.",
+        "question": "Quelle est la conséquence la plus probable pour les Comores ?",
+        "choix": [
+          "Aucune, car le riz est produit sur place",
+          "Le riz devient plus cher, même s'il est acheté à un autre pays que l'Inde",
+          "Le riz devient moins cher, car l'Inde garde son riz"
+        ],
+        "reponse": 1,
+        "retours": [
+          "Non : les Comores importent presque tout leur riz, elles dépendent donc du marché mondial.",
+          "Oui : sur un marché étroit, le retrait de l'Inde fait monter les prix chez tous les vendeurs, comme en 2023-2024 avec le riz thaïlandais.",
+          "Non : moins de riz sur le marché mondial fait monter les prix, pas baisser."
+        ],
+        "explication": "En 2023-2024, l'interdiction indienne a coûté environ 3,8 milliards de dollars aux consommateurs d'Afrique subsaharienne (IFPRI)."
+      },
+      {
+        "type": "ordre",
+        "consigne": "Remets ces événements dans l'ordre chronologique.",
+        "elements": [
+          "Invention du procédé Haber-Bosch (vers 1909-1913)",
+          "Embargo américain sur les céréales vers l'URSS (1980)",
+          "Émeutes de la faim (2007-2008)",
+          "Initiative céréalière de la mer Noire (juillet 2022)",
+          "L'Inde lève ses restrictions sur le riz (septembre-octobre 2024)"
+        ],
+        "explication": "Des engrais chimiques aux crises récentes, la nourriture est devenue un enjeu de puissance."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "qcm",
+        "question": "Par quel détroit passe le blé exporté depuis la mer Noire ?",
+        "choix": ["Le détroit d'Ormuz", "Le Bosphore", "Le détroit de Gibraltar seulement"],
+        "reponse": 1,
+        "explication": "Le Bosphore, contrôlé par la Turquie, relie la mer Noire à la Méditerranée."
+      },
+      {
+        "type": "vrai_faux",
+        "affirmation": "La faim dans le monde s'explique surtout par une production mondiale insuffisante.",
+        "reponse": false,
+        "explication": "Faux : la planète produit assez ; la faim vient surtout de la pauvreté, des prix, des conflits et du transport."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "Quel pays, premier exportateur mondial de riz, a interdit en 2023 l'exportation de son riz blanc non basmati ?",
+        "reponses": ["l'Inde", "Inde"],
+        "explication": "L'Inde a levé l'essentiel de ces restrictions en septembre et octobre 2024."
+      },
+      {
+        "type": "tri",
+        "consigne": "Sélectionne les mesures qui réduisent la dépendance alimentaire d'une île comme Mayotte.",
+        "elements": [
+          { "t": "Développer les cultures locales (manioc, bananes, maraîchage)", "ok": true, "pourquoi": "Chaque calorie produite sur place n'a pas à être importée." },
+          { "t": "Acheter son riz à plusieurs pays fournisseurs", "ok": true, "pourquoi": "Diversifier limite l'effet d'une décision d'un seul exportateur." },
+          { "t": "Constituer des stocks de sécurité", "ok": true, "pourquoi": "Des réserves permettent de passer une crise de quelques semaines." },
+          { "t": "Acheter tout son riz à un seul pays, le moins cher", "ok": false, "pourquoi": "C'est le moyen le plus sûr d'être pris au piège en cas d'interdiction d'exporter." }
+        ],
+        "explication": "Produire localement, diversifier et stocker : les trois réponses classiques à la dépendance alimentaire."
+      },
+      {
+        "type": "qcm",
+        "question": "Pourquoi une flambée du prix du gaz fait-elle monter le prix de la nourriture ?",
+        "choix": [
+          "Parce que les tracteurs roulent au gaz",
+          "Parce que le gaz sert à fabriquer les engrais azotés",
+          "Parce que le riz est cuit au gaz"
+        ],
+        "reponse": 1,
+        "explication": "Le procédé Haber-Bosch utilise du gaz naturel : engrais plus chers, récoltes plus chères."
+      }
+    ]
+  },
+  "sources": [
+    { "nom": "Organisation mondiale de la santé (rapport SOFI 2025, ONU)", "titre": "La faim recule dans le monde mais progresse en Afrique et en Asie de l'Ouest", "url": "https://www.who.int/news/item/28-07-2025-global-hunger-declines-but-rises-in-africa-and-western-asia-un-report" },
+    { "nom": "CNUCED (ONU)", "titre": "L'Initiative de la mer Noire", "url": "https://unctad.org/global-crisis/black-sea-initiative" },
+    { "nom": "IFPRI", "titre": "L'Inde lève ses restrictions sur les exportations de riz", "url": "https://www.ifpri.org/blog/india-lifts-export-restrictions-on-rice/" },
+    { "nom": "USGS", "titre": "Mineral Commodity Summaries 2025 : la roche de phosphate", "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-phosphate.pdf" },
+    { "nom": "Euronews", "titre": "Les engrais russes continuent d'entrer dans l'UE malgré les droits de douane", "url": "https://www.euronews.com/2026/12/08/russian-fertilisers-keep-flowing-into-eu-despite-tariffs-exposing-gaps-in-sanctions" }
+  ]
+}
