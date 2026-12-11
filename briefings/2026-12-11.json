@@ -1,0 +1,966 @@
+{
+  "date": "2026-12-11",
+  "titre_du_jour": "Netanyahou quitte le pouvoir en Israël, Poutine fait du Donbass sa condition de paix, l'OMS réclame une trêve pour stopper Ebola en RDC",
+  "temps_lecture": 3,
+  "essentiel": [
+    {
+      "id": "israel-eisenkot-premier-ministre",
+      "titre": "Israël : Gadi Eisenkot devient Premier ministre, Netanyahou passe dans l'opposition",
+      "faits": "La Knesset a approuvé jeudi le gouvernement de Gadi Eisenkot par 58 voix contre 50, grâce au soutien du parti arabe Ra'am et à l'abstention de la Liste unifiée. Benyamin Netanyahou, au pouvoir 19 ans au total, passe dans l'opposition et promet de revenir.",
+      "pourquoi": "Israël n'est plus gouverné avec l'extrême droite : la gestion de Gaza, de la Cisjordanie et de l'Iran peut changer.",
+      "non_confirme": "Al Jazeera rapporte qu'Eisenkot a qualifié de « mauvaise idée » le principe de deux États ; ce point n'apparaît pas dans les autres sources consultées. Le Hamas affirme que le nouveau gouvernement ne change rien pour les Palestiniens.",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Insiste sur Gaza : plus de 74 800 morts selon le ministère de la Santé local, et peu de signes que la politique envers les Palestiniens change."
+        },
+        {
+          "media": "The Times of Israel (Israël)",
+          "angle": "Détaille l'arithmétique du vote et les défections, dont celle de Naftali Bennett, hostile aux concessions aux ultra-orthodoxes."
+        },
+        {
+          "media": "franceinfo (France)",
+          "angle": "Raconte comment un « novice » en politique a réussi à négocier une coalition aussi hétéroclite."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Gadi Eisenkot, 66 ans, est un ancien chef d'état-major de l'armée israélienne entré en politique en 2022. Aux élections du 27 octobre, aucun bloc n'a obtenu la majorité de 61 sièges sur 120. Il a donc formé un gouvernement minoritaire qui réunit le centre (Yesh Atid de Lapid), la gauche (les Démocrates de Yaïr Golan), la droite laïque (Israël Beytenou de Lieberman) et une partie des ultra-orthodoxes. En Israël, il suffit d'avoir plus de voix pour que contre : les 11 abstentions de la Liste unifiée ont fait la différence.",
+        "racines": {
+          "origines": "Benyamin Netanyahou domine la vie politique israélienne depuis 1996 grâce à une alliance stable entre la droite, les nationalistes religieux et les partis ultra-orthodoxes. Son procès pour corruption, ouvert en 2020, et l'attaque du Hamas du 7 octobre 2023, survenue sous son gouvernement, ont fissuré ce bloc. La question du service militaire des ultra-orthodoxes, exemptés depuis 1948, reste la ligne de fracture qui fait et défait les coalitions.",
+          "dates_cles": [
+            {
+              "date": "1996",
+              "fait": "Netanyahou devient Premier ministre pour la première fois."
+            },
+            {
+              "date": "2009-2021",
+              "fait": "Douze ans de pouvoir continu, un record en Israël."
+            },
+            {
+              "date": "Juin 2021",
+              "fait": "La coalition Bennett-Lapid, avec Ra'am, l'écarte pendant un an et demi."
+            },
+            {
+              "date": "Décembre 2022",
+              "fait": "Retour au pouvoir avec l'extrême droite (Smotrich, Ben Gvir)."
+            },
+            {
+              "date": "7 octobre 2023",
+              "fait": "Attaque du Hamas, puis guerre à Gaza."
+            },
+            {
+              "date": "10 décembre 2026",
+              "fait": "Investiture du gouvernement Eisenkot."
+            }
+          ],
+          "precedent": "En 2021, une coalition « tout sauf Netanyahou » avait déjà réuni la droite, la gauche et un parti arabe ; elle était tombée au bout d'un an et Netanyahou était revenu. La différence : Eisenkot a rallié une partie des ultra-orthodoxes, alliés historiques de Netanyahou, mais sa majorité reste plus fragile qu'en 2021."
+        },
+        "pourquoi_maintenant": "Le délai légal pour former un gouvernement arrivait à échéance et un nouvel échec aurait conduit à de nouvelles élections. L'accord signé la veille avec le parti ultra-orthodoxe Judaïsme unifié de la Torah a fourni les voix manquantes.",
+        "gagnants": [
+          "Gadi Eisenkot, qui promet une commission d'enquête sur le 7-Octobre dès sa première semaine",
+          "Les partis arabes, dont le vote ou l'abstention est devenu décisif",
+          "Les familles de détenus palestiniens, si la fin du ministère Ben Gvir adoucit les conditions de détention (selon Al Jazeera)"
+        ],
+        "perdants": [
+          "Benyamin Netanyahou, qui affronte son procès sans le pouvoir",
+          "L'extrême droite (Smotrich, Ben Gvir), qui perd ses ministères",
+          "Naftali Bennett, qui a voté contre et se retrouve isolé"
+        ],
+        "liens": [
+          {
+            "sujet": "Iran",
+            "explication": "Eisenkot veut empêcher l'Iran d'avoir l'arme nucléaire mais ne voit pas d'urgence à reprendre les frappes avec les États-Unis (Al Jazeera)."
+          },
+          {
+            "sujet": "Briefings des 8 et 10 décembre",
+            "explication": "L'annonce du gouvernement, puis le ralliement des ultra-orthodoxes, ont mené à ce vote."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. Pour la France, qui a reconnu l'État de Palestine en 2025, le dialogue avec un gouvernement centriste devrait être moins tendu, même si Eisenkot ne soutient pas la solution à deux États.",
+        "a_retenir": "Netanyahou est écarté, mais par une coalition si disparate que sa survie dépendra des abstentions des partis arabes."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Gadi Eisenkot devient le nouveau Premier ministre d'Israël et remplace Netanyahou",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+        },
+        {
+          "nom": "The Times of Israel",
+          "pays": "Israël",
+          "titre": "Gadi Eisenkot élu 15e Premier ministre d'Israël, Benyamin Netanyahou évincé",
+          "url": "https://www.timesofisrael.com/liveblog_entry/gadi-eisenkot-voted-in-as-israels-15th-prime-minister-ousting-benjamin-netanyahu/"
+        },
+        {
+          "nom": "ABC News",
+          "pays": "États-Unis",
+          "titre": "Gadi Eisenkot évince Netanyahou du poste de Premier ministre israélien",
+          "url": "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606"
+        },
+        {
+          "nom": "franceinfo",
+          "pays": "France",
+          "titre": "Gadi Eisenkot devient officiellement Premier ministre d'Israël : comment ce novice en politique a réussi à obtenir la confiance des députés pour écarter Benyamin Nétanyahou",
+          "url": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html"
+        }
+      ],
+      "carte": {
+        "titre": "Israël, Gaza et la Cisjordanie",
+        "bbox": [
+          32.5,
+          29.3,
+          37.5,
+          33.6
+        ],
+        "groupes": [
+          {
+            "nom": "Israël, qui change de gouvernement",
+            "pays": [
+              "IL"
+            ]
+          },
+          {
+            "nom": "Territoires palestiniens (Gaza et Cisjordanie)",
+            "pays": [
+              "PS"
+            ]
+          },
+          {
+            "nom": "Voisins arabes",
+            "pays": [
+              "JO",
+              "EG",
+              "LB",
+              "SY"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Jérusalem (Knesset)",
+            "lat": 31.78,
+            "lon": 35.2,
+            "cote": "droite"
+          },
+          {
+            "nom": "Gaza",
+            "lat": 31.5,
+            "lon": 34.47,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Le nouveau gouvernement hérite de deux dossiers très proches de Jérusalem : la guerre à Gaza, sous cessez-le-feu fragile depuis octobre 2025, et les colonies de Cisjordanie."
+      }
+    },
+    {
+      "id": "russie-poutine-conference-donbass",
+      "titre": "Russie : Poutine ne promet la paix qu'après la prise de tout le Donbass",
+      "faits": "Lors de sa conférence de presse annuelle, Vladimir Poutine a affirmé que la guerre ne finirait qu'une fois tout le Donbass conquis, ce qu'il juge « inévitable ». Il a vanté l'arsenal nucléaire russe et promis de renforcer les forces à Kaliningrad, sans donner de date de fin du conflit.",
+      "pourquoi": "Moscou garde des exigences maximales alors que Washington menace de couper l'aide à Kiev : l'Europe est en première ligne.",
+      "non_confirme": "Selon NBC News, Poutine revendique environ 8 000 km² conquis en 2026 ; ABC News rappelle que Kiev et des analystes indépendants jugent les gains russes de l'année peu significatifs. France 24 retient qu'il se dit prêt à travailler avec le prochain président français.",
+      "regards": [
+        {
+          "media": "AP (agence)",
+          "angle": "Montre un Poutine qui projette la force, alors que la guerre pèse de plus en plus sur l'économie russe."
+        },
+        {
+          "media": "France 24 (France)",
+          "angle": "Retient d'abord ce qu'il dit de la France et de sa présidentielle de 2027."
+        },
+        {
+          "media": "La Presse (Canada)",
+          "angle": "Souligne son refus de donner la moindre date pour la fin de la guerre."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Le Donbass est le bassin minier et industriel de l'est de l'Ukraine, formé des régions de Donetsk et de Louhansk. La Russie contrôle presque toute la région de Louhansk et une grande partie de celle de Donetsk, mais pas les villes fortifiées de Kramatorsk et Sloviansk. Kaliningrad est une enclave russe sur la Baltique, coincée entre la Pologne et la Lituanie, deux membres de l'OTAN : c'est la base de la flotte russe de la Baltique. Chaque décembre, Poutine répond pendant des heures aux journalistes et aux citoyens, un exercice très mis en scène.",
+        "racines": {
+          "origines": "Le Donbass, très russophone, a été industrialisé à l'époque soviétique. En 2014, après la révolution pro-européenne de Kiev, des séparatistes soutenus par Moscou y ont pris le pouvoir. Kaliningrad, l'ancienne Königsberg allemande, a été donnée à l'URSS en 1945 ; à la chute de l'URSS, elle s'est retrouvée séparée du reste de la Russie.",
+          "dates_cles": [
+            {
+              "date": "1945",
+              "fait": "Königsberg, en Prusse orientale, devient soviétique et prend le nom de Kaliningrad."
+            },
+            {
+              "date": "2014",
+              "fait": "Annexion de la Crimée et début de la guerre dans le Donbass."
+            },
+            {
+              "date": "Février 2022",
+              "fait": "Invasion à grande échelle de l'Ukraine."
+            },
+            {
+              "date": "Septembre 2022",
+              "fait": "Moscou proclame l'annexion de quatre régions, dont Donetsk et Louhansk."
+            },
+            {
+              "date": "10 décembre 2026",
+              "fait": "Poutine fait de la prise de tout le Donbass la condition de la fin de la guerre."
+            }
+          ],
+          "precedent": "En 2014-2015, les accords de Minsk avaient gelé le front du Donbass sans régler le conflit, qui a repris en 2022. Aujourd'hui, Moscou ne veut plus geler le front : il exige le territoire entier avant toute paix."
+        },
+        "pourquoi_maintenant": "Les négociations sous médiation américaine sont dans l'impasse, et Washington lie désormais son aide militaire à Kiev au vote de son budget (briefing du 10 décembre). Poutine cherche à montrer que le temps joue pour lui.",
+        "gagnants": [
+          "Le Kremlin, qui affiche sa fermeté devant l'opinion russe",
+          "Les partisans d'un désengagement américain, qui y voient la preuve qu'aucune paix rapide n'est possible"
+        ],
+        "perdants": [
+          "Les civils de l'est de l'Ukraine, exposés à la poursuite des combats",
+          "La Pologne et les pays baltes, visés par le renforcement militaire à Kaliningrad",
+          "L'économie russe, qui supporte une cinquième année de guerre"
+        ],
+        "liens": [
+          {
+            "sujet": "Budget américain",
+            "explication": "Sans accord budgétaire ce vendredi, le Pentagone pourrait suspendre l'aide à l'Ukraine (voir À surveiller)."
+          },
+          {
+            "sujet": "Frappe sur Taganrog (Défense)",
+            "explication": "L'Ukraine répond en frappant les usines de drones russes, sur le sol russe."
+          }
+        ],
+        "pour_moi": "En France, la guerre pèse sur le budget de la défense et sur le débat de la présidentielle de 2027, que Poutine dit suivre de près. Pas d'effet direct à Mayotte, hormis les prix de l'énergie et des engrais, liés au conflit.",
+        "a_retenir": "Pour Moscou, la paix passe par la conquête de tout le Donbass, ce que Kiev refuse : aucune issue rapide n'est en vue."
+      },
+      "sources": [
+        {
+          "nom": "ABC News",
+          "pays": "États-Unis",
+          "titre": "Poutine affirme que la guerre ne prendra fin qu'avec la prise de la région de l'est de l'Ukraine",
+          "url": "https://abcnews.com/International/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845"
+        },
+        {
+          "nom": "AP (via CTV News)",
+          "pays": "International",
+          "titre": "Poutine vante les gains russes en Ukraine et l'arsenal nucléaire lors de sa conférence de fin d'année",
+          "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/putin-boasts-about-russias-gains-in-ukraine-and-its-nuclear-arsenal-in-his-year-end-news-conference/"
+        },
+        {
+          "nom": "France 24",
+          "pays": "France",
+          "titre": "La Russie est prête à travailler avec le prochain président français, affirme Poutine",
+          "url": "https://www.france24.com/fr/europe/20261210-en-direct-ukraine-russie-conference-annuelle-vladimir-poutine-zelensky"
+        },
+        {
+          "nom": "La Presse",
+          "pays": "Canada",
+          "titre": "Poutine refuse de donner une date sur la fin de la guerre en Ukraine",
+          "url": "https://www.lapresse.ca/international/europe/2026-12-10/conference-de-presse-annuelle/poutine-refuse-de-donner-une-date-sur-la-fin-de-la-guerre-en-ukraine.php"
+        },
+        {
+          "nom": "NBC News",
+          "pays": "États-Unis",
+          "titre": "Poutine vante sa puissance nucléaire et ses avancées en Ukraine lors de sa conférence annuelle",
+          "url": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650"
+        }
+      ],
+      "carte": {
+        "titre": "Le Donbass et Kaliningrad, les deux fronts de Poutine",
+        "bbox": [
+          12,
+          44,
+          46,
+          60
+        ],
+        "groupes": [
+          {
+            "nom": "Russie et Biélorussie",
+            "pays": [
+              "RU",
+              "BY"
+            ]
+          },
+          {
+            "nom": "Ukraine",
+            "pays": [
+              "UA"
+            ]
+          },
+          {
+            "nom": "Membres de l'OTAN voisins de Kaliningrad",
+            "pays": [
+              "PL",
+              "LT"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Kaliningrad",
+            "lat": 54.71,
+            "lon": 20.51,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Kramatorsk (Donbass)",
+            "lat": 48.72,
+            "lon": 37.56,
+            "cote": "droite"
+          },
+          {
+            "nom": "Kiev",
+            "lat": 50.45,
+            "lon": 30.52,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Le Donbass est à l'extrême est de l'Ukraine, Kaliningrad à 1 500 km de là, isolée entre deux pays de l'OTAN : Poutine menace sur ces deux points à la fois."
+      }
+    },
+    {
+      "id": "rdc-ebola-treve-oms",
+      "titre": "RDC : l'OMS demande six mois de trêve pour arrêter Ebola",
+      "faits": "Devant le Conseil de sécurité, le directeur de l'OMS a réclamé des trêves d'au moins six mois dans l'est de la RDC. L'épidémie, déclarée en mai, compte plus de 12 700 cas et 6 300 morts. Elle s'est arrêtée dans les provinces en paix, pas dans celles où l'on se bat.",
+      "pourquoi": "C'est déjà la deuxième épidémie d'Ebola la plus meurtrière de l'histoire, et les combats empêchent les soignants d'atteindre les malades.",
+      "non_confirme": "Al Jazeera la décrit tantôt comme la plus meurtrière de l'histoire de la RDC, tantôt comme la deuxième au monde ; la souche du virus et l'état des stocks de vaccins ne sont pas précisés par les sources consultées.",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Met en avant les 119 attaques vérifiées contre des soignants et des centres de soins."
+        },
+        {
+          "media": "ONU Info (Nations unies)",
+          "angle": "Présente une épidémie « hors de contrôle » et l'appel comme un test pour le Conseil de sécurité."
+        },
+        {
+          "media": "Radio Okapi (RDC)",
+          "angle": "Se concentre sur la riposte sur le terrain, que les trêves doivent faciliter."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Ebola est une fièvre hémorragique très mortelle, qui se transmet par les fluides corporels (sang, vomissements) d'un malade ou d'un mort. On sait l'arrêter : isoler les malades, suivre leurs contacts, vacciner autour d'eux, organiser des enterrements sécurisés. Mais tout cela suppose de pouvoir circuler. Or l'est de la RDC (Nord-Kivu, Sud-Kivu, Ituri) est ravagé depuis trente ans par des groupes armés, dont le M23, soutenu par le Rwanda selon les experts de l'ONU. En novembre, les combats ont encore déplacé près de 34 000 personnes au Nord-Kivu, dont des malades et plus de 1 000 personnes contacts.",
+        "racines": {
+          "origines": "Le virus a été identifié en 1976 près de la rivière Ebola, dans l'actuelle RDC. L'est du pays est en guerre presque continue depuis le génocide rwandais de 1994, qui a fait fuir des milliers de combattants et de réfugiés au Congo. Les minerais (or, coltan) financent les milices et entretiennent l'instabilité.",
+          "dates_cles": [
+            {
+              "date": "1976",
+              "fait": "Identification du virus Ebola au Zaïre (actuelle RDC)."
+            },
+            {
+              "date": "2014-2016",
+              "fait": "Épidémie en Afrique de l'Ouest : plus de 11 000 morts, la plus meurtrière."
+            },
+            {
+              "date": "2018-2020",
+              "fait": "Épidémie au Nord-Kivu, déjà freinée par la guerre : près de 2 300 morts."
+            },
+            {
+              "date": "Juillet 2020",
+              "fait": "Le Conseil de sécurité exige une pause humanitaire de 90 jours dans les conflits face au Covid."
+            },
+            {
+              "date": "Mai 2026",
+              "fait": "Début de l'épidémie actuelle."
+            }
+          ],
+          "precedent": "En 2018-2020, au Nord-Kivu, les attaques contre les centres de traitement avaient déjà prolongé l'épidémie, finalement vaincue grâce au premier vaccin homologué. La différence : celle-ci a déjà fait près de trois fois plus de morts, et les combats se sont étendus."
+        },
+        "pourquoi_maintenant": "L'épidémie a reculé là où règne la paix, ce qui montre que la violence est le principal obstacle. L'OMS reprend un précédent : la pause humanitaire votée par le Conseil de sécurité pendant le Covid.",
+        "gagnants": [
+          "Les populations de l'est de la RDC, si des trêves sont respectées",
+          "Les équipes de santé, qui pourraient enfin atteindre les foyers"
+        ],
+        "perdants": [
+          "Les malades des zones de combat, privés de soins",
+          "Les soignants, ciblés par 119 attaques vérifiées",
+          "Les pays voisins (Ouganda, Rwanda, Burundi), exposés à une propagation"
+        ],
+        "liens": [
+          {
+            "sujet": "RDC (briefing du 10 décembre)",
+            "explication": "La guerre de l'Est s'appuie de plus en plus sur des sociétés militaires privées, ce qui complique toute trêve."
+          },
+          {
+            "sujet": "Aide internationale",
+            "explication": "Les coupes dans l'aide américaine à la santé pèsent sur la riposte en Afrique (voir l'accord annulé au Kenya, briefing du 9 décembre)."
+          }
+        ],
+        "pour_moi": "Le risque pour Mayotte et la France est très faible : il n'y a pas de liaison directe avec l'est de la RDC, et les contrôles sanitaires existent. Pour l'Afrique de l'Est (Ouganda, Rwanda, Tanzanie), le danger est réel à cause des déplacements de population.",
+        "a_retenir": "On sait soigner et contenir Ebola ; ce qui manque en RDC, c'est la paix pour pouvoir le faire."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "L'OMS appelle à une trêve de six mois pour contenir l'épidémie d'Ebola en RDC",
+          "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak"
+        },
+        {
+          "nom": "ONU Info",
+          "pays": "Nations unies",
+          "titre": "Ebola en RDC : face à une épidémie hors de contrôle, l'OMS réclame six mois de trêve",
+          "url": "https://news.un.org/fr/story/2026/12/1159983"
+        },
+        {
+          "nom": "AP (via ABC News)",
+          "pays": "International",
+          "titre": "Le chef de l'OMS demande à l'ONU d'exiger une trêve pour lutter contre Ebola au Congo",
+          "url": "https://abcnews.com/US/wireStory/health-chief-urges-demand-truce-tackle-ebola-epidemic-138798437"
+        },
+        {
+          "nom": "Radio Okapi",
+          "pays": "RDC",
+          "titre": "Ebola en RDC : l'OMS réclame des trêves d'au moins 6 mois pour faciliter la riposte",
+          "url": "https://www.radiookapi.net/2026/12/10/actualite/sante/ebola-en-rdc-loms-reclame-des-treves-dau-moins-6-mois-pour-faciliter-la"
+        }
+      ],
+      "carte": {
+        "titre": "L'est de la RDC, où Ebola et la guerre se croisent",
+        "bbox": [
+          20,
+          -8,
+          36,
+          4
+        ],
+        "groupes": [
+          {
+            "nom": "RDC, foyer de l'épidémie",
+            "pays": [
+              "CD"
+            ]
+          },
+          {
+            "nom": "Voisins exposés à une propagation",
+            "pays": [
+              "UG",
+              "RW",
+              "BI"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Goma (Nord-Kivu)",
+            "lat": -1.68,
+            "lon": 29.22,
+            "cote": "droite"
+          },
+          {
+            "nom": "Kinshasa",
+            "lat": -4.32,
+            "lon": 15.31,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Les combats se concentrent à l'est, le long des frontières avec l'Ouganda, le Rwanda et le Burundi, à plus de 1 500 km de la capitale Kinshasa (hors cadre, à l'ouest)."
+      }
+    },
+    {
+      "id": "coree-sud-destitution-juge",
+      "titre": "Corée du Sud : le président de la Cour suprême destitué, une première",
+      "faits": "Le Parlement a voté jeudi la destitution du président de la Cour suprême, Jo Hee-de, par 169 voix sur 180, l'opposition boycottant le vote. La majorité lui reproche son silence pendant la loi martiale de 2024 et un procès accéléré contre Lee Jae-myung, alors candidat.",
+      "pourquoi": "Le pouvoir politique s'attaque à la tête de la justice dans une démocratie clé face à la Corée du Nord et à la Chine.",
+      "non_confirme": "Selon Al Jazeera, des élus d'opposition ont été bousculés et plusieurs hospitalisés avant la séance ; le JoongAng Daily décrit des sit-in et des cris de « traître ». Le nombre exact de blessés n'est pas confirmé.",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Relaie l'inquiétude de 46 juges et d'une rapporteuse de l'ONU pour l'indépendance de la justice."
+        },
+        {
+          "media": "The Korea Herald (Corée du Sud)",
+          "angle": "Souligne le caractère historique : jamais un président de la Cour suprême n'avait été destitué."
+        },
+        {
+          "media": "UPI (États-Unis)",
+          "angle": "Replace le vote dans la suite de la crise ouverte par la loi martiale de Yoon Suk-yeol."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "En Corée du Sud, le Parlement peut voter la « destitution » (impeachment) d'un haut responsable ; il est alors suspendu, et la Cour constitutionnelle, neuf juges, décide de le révoquer ou non, à la majorité de six. Jo Hee-de a été nommé en 2023 par le président conservateur Yoon Suk-yeol. Le Parti démocrate du président Lee Jae-myung, majoritaire, l'accuse d'avoir servi le camp conservateur.",
+        "racines": {
+          "origines": "La Corée du Sud est une démocratie depuis 1987 seulement, après des décennies de régimes militaires. La vie politique y est très polarisée entre conservateurs et démocrates, et la destitution est devenue une arme fréquente. Le 3 décembre 2024, Yoon Suk-yeol a tenté d'imposer la loi martiale, provoquant une crise qui n'est pas refermée.",
+          "dates_cles": [
+            {
+              "date": "1987",
+              "fait": "Fin de la dictature militaire et nouvelle Constitution démocratique."
+            },
+            {
+              "date": "2017",
+              "fait": "La présidente Park Geun-hye est destituée pour corruption."
+            },
+            {
+              "date": "3 décembre 2024",
+              "fait": "Yoon Suk-yeol proclame la loi martiale, levée quelques heures plus tard par le Parlement."
+            },
+            {
+              "date": "Mai 2025",
+              "fait": "La Cour suprême annule l'acquittement de Lee Jae-myung, un mois avant la présidentielle."
+            },
+            {
+              "date": "Juin 2025",
+              "fait": "Lee Jae-myung est élu président."
+            },
+            {
+              "date": "10 décembre 2026",
+              "fait": "Destitution du président de la Cour suprême."
+            }
+          ],
+          "precedent": "En 2021, le Parlement avait destitué pour la première fois un juge, Lim Seong-geun ; la Cour constitutionnelle avait classé l'affaire car son mandat était terminé. Cette fois, c'est le plus haut magistrat du pays qui est visé, et la procédure peut aller au bout."
+        },
+        "pourquoi_maintenant": "Le camp démocrate, qui contrôle la présidence et le Parlement, poursuit la « liquidation » de l'héritage de la loi martiale. Il reproche aussi au juge son refus de témoigner sous serment devant les députés.",
+        "gagnants": [
+          "Le Parti démocrate, qui écarte un juge jugé hostile",
+          "Le juge par intérim Chun Dae-yup, qui dirige la Cour"
+        ],
+        "perdants": [
+          "Jo Hee-de, suspendu, qui dénonce des motifs « injustes »",
+          "L'image d'indépendance de la justice coréenne",
+          "Le Parti du pouvoir du peuple (opposition), impuissant au Parlement"
+        ],
+        "liens": [
+          {
+            "sujet": "Corée du Nord (briefing du 10 décembre)",
+            "explication": "Pyongyang multiplie les tirs de missiles pendant que Séoul se déchire."
+          },
+          {
+            "sujet": "Israël",
+            "explication": "Comme en Israël avant 2023, la bataille entre gouvernement et juges devient un enjeu démocratique central."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct en France ni à Mayotte. Mais la Corée du Sud est un partenaire industriel majeur (batteries, semi-conducteurs, armement) : sa stabilité politique compte pour l'Europe.",
+        "a_retenir": "Deux ans après la loi martiale, la Corée du Sud règle ses comptes jusque dans sa plus haute juridiction."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Le Parlement sud-coréen vote la destitution du président de la Cour suprême",
+          "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice"
+        },
+        {
+          "nom": "The Korea Herald",
+          "pays": "Corée du Sud",
+          "titre": "La Corée vote pour la première fois de son histoire la destitution du président de la Cour suprême",
+          "url": "https://www.koreaherald.com/article/10966022"
+        },
+        {
+          "nom": "UPI",
+          "pays": "États-Unis",
+          "titre": "L'Assemblée nationale sud-coréenne vote la destitution du président de la Cour suprême",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/10/korea-South-Korea-impeach-Supreme-Court-justice-Jo-Hee-de/4901796894034/"
+        },
+        {
+          "nom": "Korea JoongAng Daily",
+          "pays": "Corée du Sud",
+          "titre": "Sit-in, bousculades et cris de « traître » lors de la destitution du président de la Cour suprême",
+          "url": "https://www.koreajoongangdaily.com/korea/sitins-scuffles-and-shouts-of-traitor-as-assembly-impeaches-chief-justice/13018069"
+        }
+      ],
+      "carte": {
+        "titre": "La péninsule coréenne",
+        "bbox": [
+          118,
+          32,
+          136,
+          43
+        ],
+        "groupes": [
+          {
+            "nom": "Corée du Sud, en crise institutionnelle",
+            "pays": [
+              "KR"
+            ]
+          },
+          {
+            "nom": "Corée du Nord, qui vient de tirer des missiles",
+            "pays": [
+              "KP"
+            ]
+          },
+          {
+            "nom": "Grands voisins",
+            "pays": [
+              "CN",
+              "JP"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Séoul",
+            "lat": 37.57,
+            "lon": 126.98,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Pyongyang",
+            "lat": 39.03,
+            "lon": 125.75,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Séoul n'est qu'à 200 km environ de Pyongyang : la stabilité politique du Sud se joue sous la menace directe du Nord."
+      }
+    },
+    {
+      "id": "chypre-points-de-passage",
+      "titre": "Chypre : deux nouveaux points de passage, dernier geste de Guterres",
+      "faits": "Réunis à New York par António Guterres, le président chypriote Nikos Christodoulides et le dirigeant chypriote turc Tufan Erhürman ont convenu d'ouvrir deux nouveaux points de passage sur la ligne de démarcation. Ils feront le point dans trois mois.",
+      "pourquoi": "Après neuf ans de blocage, l'île divisée depuis 1974 retrouve un début de dialogue, au moment où le nord vient de voter pour la réunification.",
+      "non_confirme": "Selon le Cyprus Mail, Christodoulides a proposé de placer la ville fantôme de Varosha sous contrôle de l'ONU, ce que la partie chypriote turque a refusé ; Erhürman ne s'est pas exprimé publiquement après la réunion.",
+      "regards": [
+        {
+          "media": "Cyprus Mail (Chypre)",
+          "angle": "Raconte la réunion du point de vue chypriote grec, en insistant sur les propositions refusées par le nord."
+        },
+        {
+          "media": "Hürriyet Daily News (Turquie)",
+          "angle": "Présente la rencontre comme l'ultime effort d'un secrétaire général sur le départ."
+        },
+        {
+          "media": "To Vima (Grèce)",
+          "angle": "Lie la relance au changement politique dans le nord « occupé »."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Chypre, île de Méditerranée orientale, est coupée en deux depuis 1974 : au sud, la République de Chypre (chypriote grecque), membre de l'UE ; au nord, la « République turque de Chypre du Nord », reconnue par la seule Turquie, qui y stationne des troupes. Entre les deux, une « ligne verte » surveillée par les Casques bleus de l'ONU depuis 1964. Les points de passage permettent aux habitants de traverser ; il en existe une dizaine. Tufan Erhürman, élu en 2025, est favorable à une fédération, contrairement à son prédécesseur.",
+        "racines": {
+          "origines": "Ancienne colonie britannique, Chypre devient indépendante en 1960 avec un partage du pouvoir entre Grecs et Turcs qui échoue vite. Les violences de 1963-1964 amènent l'ONU. En 1974, un coup d'État soutenu par la junte d'Athènes pour rattacher l'île à la Grèce provoque l'intervention de l'armée turque, qui occupe le nord.",
+          "dates_cles": [
+            {
+              "date": "1960",
+              "fait": "Indépendance de Chypre, garantie par le Royaume-Uni, la Grèce et la Turquie."
+            },
+            {
+              "date": "1974",
+              "fait": "Coup d'État pro-grec puis intervention turque : l'île est coupée en deux."
+            },
+            {
+              "date": "1983",
+              "fait": "Proclamation de la République turque de Chypre du Nord, reconnue par la seule Turquie."
+            },
+            {
+              "date": "2004",
+              "fait": "Les Chypriotes grecs rejettent le plan de réunification de l'ONU ; Chypre entre dans l'UE."
+            },
+            {
+              "date": "2017",
+              "fait": "Échec des négociations de Crans-Montana, en Suisse."
+            },
+            {
+              "date": "10 décembre 2026",
+              "fait": "Accord sur deux nouveaux points de passage à New York."
+            }
+          ],
+          "precedent": "En 2003, l'ouverture surprise des premiers points de passage avait permis à des milliers de Chypriotes de revoir leur maison d'avant 1974 et préparé le plan Annan, rejeté un an plus tard. Aujourd'hui, les deux dirigeants se disent tous deux favorables à une solution, ce qui n'était pas le cas en 2004."
+        },
+        "pourquoi_maintenant": "Guterres quitte l'ONU le 31 décembre et voulait laisser une base à son successeur. Les législatives du nord, gagnées par les partisans de la réunification (briefing du 8 décembre), ont renforcé Erhürman.",
+        "gagnants": [
+          "Les habitants des villages proches des nouveaux passages",
+          "Tufan Erhürman, qui montre que le dialogue produit des résultats",
+          "L'ONU, qui garde le dossier ouvert"
+        ],
+        "perdants": [
+          "Les partisans d'une partition définitive, au nord comme en Turquie",
+          "Les anciens habitants de Varosha, toujours sans perspective de retour"
+        ],
+        "liens": [
+          {
+            "sujet": "Turquie et UE",
+            "explication": "Nicosie propose de lier Varosha à une modernisation de l'union douanière entre la Turquie et l'UE."
+          },
+          {
+            "sujet": "Succession à l'ONU",
+            "explication": "Le dossier sera l'un des premiers tests du nouveau secrétaire général en mars."
+          }
+        ],
+        "pour_moi": "Chypre est membre de l'UE : sa réunification changerait les relations entre l'Europe et la Turquie. Pas d'effet direct à Mayotte.",
+        "a_retenir": "Petits pas concrets, mais le fond du problème chypriote reste entier."
+      },
+      "sources": [
+        {
+          "nom": "Cyprus Mail",
+          "pays": "Chypre",
+          "titre": "Les points de passage de Mia Milia et d'Athienou décidés lors des discussions de New York",
+          "url": "https://cyprus-mail.com/2026/12/11/mia-milia-and-athienou-crossing-points-agreed-at-new-york-talks"
+        },
+        {
+          "nom": "Cyprus Mail",
+          "pays": "Chypre",
+          "titre": "Christodoulides a proposé 5 millions d'euros pour un contrôle de Varosha par l'ONU après l'accord sur les passages",
+          "url": "https://cyprus-mail.com/2026/12/11/christodoulides-offered-e5m-for-un-control-of-varosha-after-crossings-agreed"
+        },
+        {
+          "nom": "Hürriyet Daily News",
+          "pays": "Turquie",
+          "titre": "Le chef sortant de l'ONU reçoit les dirigeants chypriotes pour un dernier effort",
+          "url": "https://hurriyetdailynews.com/outgoing-un-chief-to-host-cypriot-leaders-in-final-push-230359"
+        },
+        {
+          "nom": "To Vima",
+          "pays": "Grèce",
+          "titre": "La réunion trilatérale de New York veut relancer les pourparlers sur Chypre sur fond de changement politique au nord",
+          "url": "https://www.tovima.com/politics/nyc-trilateral-seeks-to-revive-cyprus-talks-amid-political-shift-in-occupied-north"
+        }
+      ],
+      "carte": {
+        "titre": "Chypre, une île coupée en deux",
+        "bbox": [
+          31.5,
+          34.3,
+          35,
+          36
+        ],
+        "groupes": [
+          {
+            "nom": "République de Chypre (sud, membre de l'UE)",
+            "pays": [
+              "CY"
+            ]
+          },
+          {
+            "nom": "Chypre du Nord (reconnue par la seule Turquie)",
+            "pays": [
+              "_N. Cyprus"
+            ]
+          },
+          {
+            "nom": "Turquie, puissance protectrice du nord",
+            "pays": [
+              "TR"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Nicosie",
+            "lat": 35.17,
+            "lon": 33.36,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Athienou",
+            "lat": 35.06,
+            "lon": 33.54,
+            "cote": "droite"
+          },
+          {
+            "nom": "Varosha",
+            "lat": 35.11,
+            "lon": 33.96,
+            "cote": "droite"
+          }
+        ],
+        "legende": "La ligne de démarcation traverse l'île et la capitale Nicosie. Les nouveaux passages se trouvent au nord-est et au sud-est de Nicosie ; Varosha, ville fantôme, est près de Famagouste à l'est."
+      }
+    }
+  ],
+  "economie": [
+    {
+      "id": "ue-inde-libre-echange",
+      "titre": "UE-Inde : feu vert européen à « la mère de tous les accords »",
+      "faits": "Le Conseil de l'UE a autorisé mercredi la signature de l'accord de libre-échange avec l'Inde, prévue le 16 décembre à Bruxelles lors de la visite de Narendra Modi. L'Inde supprimera ses droits de douane sur 93 % des importations européennes, et les exportateurs européens économiseraient environ 4 milliards d'euros par an.",
+      "pourquoi": "L'Europe et l'Inde, un quart de l'humanité, se rapprochent pour moins dépendre des États-Unis de Trump et de la Chine.",
+      "regards": [
+        {
+          "media": "Business Today (Inde)",
+          "angle": "Célèbre un accord « historique » et détaille les baisses de droits."
+        },
+        {
+          "media": "The Brussels Times (Belgique)",
+          "angle": "Rappelle que l'accord doit encore franchir le vote du Parlement européen."
+        }
+      ],
+      "sources": [
+        {
+          "nom": "Business Today",
+          "pays": "Inde",
+          "titre": "Bruxelles approuve l'accord commercial historique UE-Inde, signature le 16 décembre",
+          "url": "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10"
+        },
+        {
+          "nom": "The Brussels Times",
+          "pays": "Belgique",
+          "titre": "L'accord UE-Inde promet 4 milliards d'euros d'économies de droits de douane, mais reste confronté à des obstacles",
+          "url": "https://www.brusselstimes.com/2313909/eu-india-trade-deal-promises-e4b-in-tariff-savings-still-faces-hurdles"
+        },
+        {
+          "nom": "Business Standard",
+          "pays": "Inde",
+          "titre": "L'accord commercial Inde-UE sera signé le 16 décembre pendant la visite de Modi à Bruxelles",
+          "url": "https://www.business-standard.com/economy/news/india-eu-trade-deal-to-be-signed-on-dec-16-during-pm-modi-s-brussels-visit-126120701332_1.html"
+        }
+      ]
+    },
+    {
+      "id": "taiwan-retour-nucleaire",
+      "titre": "Taïwan renonce à son objectif « zéro nucléaire » pour nourrir l'IA",
+      "faits": "Le gouvernement taïwanais a adopté cette semaine des projets de loi qui remplacent l'objectif d'une « patrie sans nucléaire » par celui de la neutralité carbone. Il répond au référendum de novembre favorable au nucléaire et à la hausse de la demande d'électricité des industries de l'intelligence artificielle.",
+      "pourquoi": "Taïwan fabrique l'essentiel des puces les plus avancées du monde : sans électricité abondante, toute l'industrie mondiale de l'IA est fragilisée.",
+      "non_confirme": "La date d'un éventuel redémarrage de la centrale de Maanshan, fermée en 2025, n'est pas fixée ; des associations antinucléaires contestent la nécessité de changer la loi.",
+      "sources": [
+        {
+          "nom": "Taipei Times",
+          "pays": "Taïwan",
+          "titre": "Le gouvernement met à jour sa politique énergétique en supprimant l'objectif « sans nucléaire »",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/11/2003869260"
+        },
+        {
+          "nom": "Focus Taiwan",
+          "pays": "Taïwan",
+          "titre": "Le gouvernement veut retirer des lois l'objectif d'une patrie sans nucléaire",
+          "url": "https://focustaiwan.tw/politics/202612100015"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Taïwan va-t-il voter pour relancer le nucléaire, et pourquoi est-ce important pour l'IA ?",
+          "url": "https://www.aljazeera.com/news/2026/11/27/will-taiwan-vote-to-revive-nuclear-power-and-why-does-that-matter-for-ai"
+        }
+      ]
+    }
+  ],
+  "defense": [
+    {
+      "id": "taganrog-usine-drones",
+      "titre": "Russie : l'Ukraine frappe une usine de drones à Taganrog, 9 morts",
+      "faits": "L'état-major ukrainien affirme avoir frappé mercredi l'usine Atlant Aero de Taganrog, qui fabrique les drones d'attaque Molniya. Le gouverneur de la région de Rostov fait état de 9 morts et de 78 blessés, et a décrété une journée de deuil.",
+      "pourquoi": "Kiev frappe la production de drones russes à la source, sur le sol russe, alors que l'aide américaine est menacée.",
+      "non_confirme": "Kiev dit avoir détruit trois ateliers ; le Kyiv Independent n'a pas pu le vérifier. Le Moscow Times cite un centre médical russe qui compte 92 blessés, et le gouverneur ne dit pas si l'usine a été touchée.",
+      "sources": [
+        {
+          "nom": "Kyiv Independent",
+          "pays": "Ukraine",
+          "titre": "L'Ukraine frappe une usine de drones à Taganrog, au moins 9 morts et 78 blessés",
+          "url": "https://kyivindependent.com/ukraine-reportedly-strikes-drone-factory-in-russias-taganrog-at-least-27-injured/"
+        },
+        {
+          "nom": "The Moscow Times",
+          "pays": "Pays-Bas (média russe en exil)",
+          "titre": "8 morts dans une frappe ukrainienne « majeure » sur Taganrog, selon les autorités",
+          "url": "https://www.themoscowtimes.com/2026/12/09/8-people-killed-in-major-ukrainian-strike-on-taganrog-officials-say-a812486"
+        },
+        {
+          "nom": "Meduza",
+          "pays": "Lettonie (média russe en exil)",
+          "titre": "Un missile ukrainien touche une usine russe de semi-conducteurs qui fournit l'industrie de défense",
+          "url": "https://meduza.io/en/news/2026/12/10/ukrainian-missile-strike-hits-russian-semiconductor-plant-supplying-defense-industry"
+        }
+      ],
+      "carte": {
+        "titre": "Taganrog, sur la mer d'Azov",
+        "bbox": [
+          30,
+          44,
+          44,
+          50.5
+        ],
+        "groupes": [
+          {
+            "nom": "Russie",
+            "pays": [
+              "RU"
+            ]
+          },
+          {
+            "nom": "Ukraine",
+            "pays": [
+              "UA"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Taganrog",
+            "lat": 47.21,
+            "lon": 38.94,
+            "cote": "droite"
+          },
+          {
+            "nom": "Rostov-sur-le-Don",
+            "lat": 47.23,
+            "lon": 39.72,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Taganrog est en Russie, au fond de la mer d'Azov, à une centaine de kilomètres seulement du Donbass occupé."
+      }
+    },
+    {
+      "id": "philippines-vietnam-logistique",
+      "titre": "Mer de Chine : Manille et Hanoï signent un pacte logistique militaire",
+      "faits": "Les ministres de la Défense des Philippines et du Vietnam ont signé mercredi à Hanoï un accord de soutien logistique mutuel, le premier de ce type entre deux pays de l'ASEAN. Il couvre l'aide humanitaire et les catastrophes, mais exclut les armes.",
+      "pourquoi": "Deux pays en conflit territorial avec la Chine en mer de Chine méridionale coordonnent leurs armées, ce que Pékin cherche à empêcher.",
+      "sources": [
+        {
+          "nom": "Philstar",
+          "pays": "Philippines",
+          "titre": "Les Philippines signent un accord de soutien logistique mutuel avec le Vietnam",
+          "url": "https://www.philstar.com/headlines/2026/12/10/2575918/philippines-signs-mutual-logistics-support-vietnam"
+        },
+        {
+          "nom": "BusinessWorld",
+          "pays": "Philippines",
+          "titre": "Les Philippines et le Vietnam signent un accord de soutien logistique mutuel",
+          "url": "https://bworldonline.com/the-nation/2026/12/09/799906/philippines-vietnam-sign-mutual-logistics-support-agreement/"
+        },
+        {
+          "nom": "South China Morning Post (via KioskNews)",
+          "pays": "Hong Kong",
+          "titre": "Ce que le nouveau pacte militaire entre les Philippines et le Vietnam change pour les différends en mer de Chine méridionale",
+          "url": "https://kiosknews.app/article/3ef433197970561e"
+        }
+      ],
+      "carte": {
+        "titre": "Philippines et Vietnam face à la Chine",
+        "bbox": [
+          100,
+          2,
+          128,
+          25
+        ],
+        "groupes": [
+          {
+            "nom": "Signataires de l'accord",
+            "pays": [
+              "PH",
+              "VN"
+            ]
+          },
+          {
+            "nom": "Chine, qui revendique presque toute la mer",
+            "pays": [
+              "CN"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Hanoï",
+            "lat": 21.03,
+            "lon": 105.85,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Manille",
+            "lat": 14.6,
+            "lon": 120.98,
+            "cote": "droite"
+          },
+          {
+            "nom": "Îles Spratleys (approx.)",
+            "lat": 10.0,
+            "lon": 114.0,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Les Philippines et le Vietnam bordent la mer de Chine méridionale, que Pékin revendique presque entièrement. Le point des Spratleys, archipel disputé, est approximatif."
+      }
+    }
+  ],
+  "signaux_faibles": [],
+  "a_surveiller": [
+    {
+      "quand": "Ven. 11 déc., minuit à Washington (sam. 8 h à Mayotte)",
+      "evenement": "Fin du financement de l'État fédéral américain : le Sénat doit adopter le budget provisoire voté par la Chambre (344 voix contre 74).",
+      "enjeu": "Sans vote, paralysie de l'État et menace sur l'aide à l'Ukraine ; les démocrates veulent aussi limiter la guerre contre l'Iran."
+    },
+    {
+      "quand": "Mer. 16 déc., Bruxelles",
+      "evenement": "Signature de l'accord de libre-échange UE-Inde pendant la visite de Narendra Modi.",
+      "enjeu": "Le plus grand accord commercial de l'UE devra ensuite être approuvé par le Parlement européen."
+    }
+  ]
+}
