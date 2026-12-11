@@ -1,0 +1,242 @@
+{
+  "id": "routes-maritimes",
+  "titre": "Mers, détroits et routes maritimes",
+  "temps_lecture": 5,
+  "accroche": "Fin 2023, des rebelles yéménites ont commencé à tirer sur des cargos en mer Rouge. Résultat : des milliers de navires entre l'Asie et l'Europe ont fait le tour de l'Afrique, en passant au large de Mayotte. Comment un petit groupe armé peut-il dévier une partie du commerce mondial ?",
+  "carte_mentale": {
+    "centre": "Les routes maritimes",
+    "sous_titre": "les autoroutes du commerce mondial",
+    "branches": [
+      { "titre": "Le poids de la mer", "ico": "🚢", "points": ["Plus de **80 %** des marchandises voyagent par bateau", "Un porte-conteneurs coûte bien moins cher qu'un avion"] },
+      { "titre": "Les goulets", "ico": "🔒", "points": ["**Malacca** : ≈ 23 millions de barils par jour", "**Ormuz** : ≈ 1/4 du pétrole transporté par mer", "**Suez** et **Bab el-Mandeb** : la route Asie-Europe"] },
+      { "titre": "Les menaces", "ico": "⚠️", "points": ["Guerres et blocus (Ormuz)", "Missiles et drones (Houthis en mer Rouge)", "Piraterie, accidents, sécheresse (Panama)"] },
+      { "titre": "Les détours", "ico": "↪️", "points": ["Le cap de Bonne-Espérance : plus long, plus cher", "Des milliers de km et environ 10 jours de plus"] },
+      { "titre": "Les règles", "ico": "⚖️", "points": ["Convention de Montego Bay (1982) : droit de passage", "Montreux (1936) : la Turquie garde le Bosphore"] }
+    ],
+    "mnemo": {
+      "phrase": "Mon Bateau Suit l'Or",
+      "liste": "Les quatre goulets clés entre l'Asie et l'Europe, d'est en ouest : **M**alacca, **B**ab el-Mandeb, **S**uez, et l'**Or**muz du pétrole.",
+      "image": "🚢🔒🛢️",
+      "explication": "Le bateau suit l'or noir : ces quatre passages sont ceux du pétrole et des conteneurs."
+    }
+  },
+  "sections": [
+    {
+      "titre": "🌊 La mer, autoroute de la mondialisation",
+      "texte": "Tu as vu dans la leçon sur la mondialisation que les usines sont dispersées dans le monde, et dans « Lire une carte » qu'une carte peut tromper sur les distances. Ici, on va plus loin : par où passent concrètement les marchandises ?\n\nRéponse : par la mer. Selon l'ONU, plus de 80 % des marchandises échangées dans le monde voyagent par bateau. Un porte-conteneurs transporte des milliers de boîtes à la fois, pour un coût par objet très faible : c'est ce qui rend un téléphone fabriqué en Chine abordable en Europe.\n\nMais la mer n'est pas un espace ouvert partout. Pour aller d'un océan à l'autre, les navires doivent emprunter des passages étroits : des détroits naturels (Ormuz, Malacca, Bab el-Mandeb, le Bosphore) ou des canaux creusés par l'homme (Suez, Panama). Ces goulets d'étranglement concentrent le trafic, comme le péage d'une autoroute. Qui peut les bloquer, ou simplement les menacer, tient une partie de l'économie mondiale entre ses mains.",
+      "carte": {
+        "titre": "Les grands goulets du commerce maritime",
+        "groupes": [
+          { "nom": "Pays qui bordent un goulet majeur", "pays": ["IR", "OM", "YE", "DJ", "EG", "MY", "ID", "SG", "PA"] }
+        ],
+        "points": [
+          { "nom": "Détroit d'Ormuz", "lat": 26.57, "lon": 56.25 },
+          { "nom": "Bab el-Mandeb", "lat": 12.58, "lon": 43.33 },
+          { "nom": "Canal de Suez", "lat": 30.5, "lon": 32.35 },
+          { "nom": "Détroit de Malacca", "lat": 2.5, "lon": 101.5 },
+          { "nom": "Canal de Panama", "lat": 9.1, "lon": -79.7 }
+        ],
+        "legende": "Cinq passages étroits, souvent larges de quelques dizaines de kilomètres, voient défiler une grande part du commerce mondial. Quatre d'entre eux sont sur la route entre l'Asie et l'Europe."
+      }
+    },
+    {
+      "titre": "🛢️ Ormuz et Malacca : les robinets de l'Asie",
+      "texte": "Le détroit d'Ormuz sépare l'Iran de la péninsule arabique. Large d'à peine plus de 30 km à son point le plus étroit, il est la seule sortie maritime du golfe Persique. Selon l'Agence américaine d'information sur l'énergie (EIA), environ 21 millions de barils de pétrole y passaient chaque jour au premier semestre 2025, soit environ un quart du pétrole transporté par mer. L'Arabie saoudite, l'Irak, le Koweït, les Émirats et le Qatar (pour son gaz liquéfié) en dépendent.\n\nLe détroit de Malacca, entre la Malaisie, Singapour et l'île indonésienne de Sumatra, est encore plus fréquenté : environ 23 millions de barils par jour en 2025, presque 30 % du pétrole maritime, sans compter les conteneurs. C'est par là que la Chine, le Japon et la Corée du Sud reçoivent leur pétrole du Golfe. Pékin parle depuis les années 2000 de son « dilemme de Malacca » : une marine adverse pourrait couper ce passage et asphyxier son économie. C'est une des raisons pour lesquelles la Chine construit des ports et des oléoducs ailleurs, au Pakistan ou en Birmanie.",
+      "carte": {
+        "titre": "Le détroit d'Ormuz, seule sortie du Golfe",
+        "bbox": [44, 21, 62, 31],
+        "groupes": [
+          { "nom": "Iran, sur la rive nord", "pays": ["IR"] },
+          { "nom": "Exportateurs qui dépendent d'Ormuz", "pays": ["SA", "IQ", "KW", "AE", "QA", "BH"] },
+          { "nom": "Oman, sur la rive sud", "pays": ["OM"] }
+        ],
+        "points": [
+          { "nom": "Détroit d'Ormuz", "lat": 26.57, "lon": 56.25, "cote": "droite" },
+          { "nom": "Bandar Abbas", "lat": 27.18, "lon": 56.27, "cote": "gauche" }
+        ],
+        "legende": "Tous les pétroliers qui sortent du golfe Persique doivent passer entre l'Iran et Oman : il n'existe pas d'autre sortie par la mer."
+      }
+    },
+    {
+      "titre": "⚓ Suez, Bab el-Mandeb et le grand détour",
+      "texte": "Le canal de Suez, en Égypte, ouvert en 1869, relie la Méditerranée à la mer Rouge. Pour un navire qui va de Shanghai à Rotterdam, il évite le tour de l'Afrique. Mais pour l'atteindre depuis l'océan Indien, il faut d'abord franchir Bab el-Mandeb (la « porte des lamentations »), entre le Yémen et Djibouti.\n\nDepuis novembre 2023, les rebelles houthis du Yémen, soutenus par l'Iran, attaquent des navires dans cette zone. Les armateurs ont réagi en contournant l'Afrique par le cap de Bonne-Espérance. Selon l'EIA, les flux de pétrole par Bab el-Mandeb sont tombés d'environ 9 millions de barils par jour en 2023 à environ 4 millions en 2025, tandis que ceux qui passent par le Cap ont bondi. Selon la CNUCED, le tonnage passant par Suez restait en mai 2025 inférieur de 70 % à la moyenne de 2023.\n\nCe détour ajoute des milliers de kilomètres, une dizaine de jours de mer, du carburant et des assurances : les distances moyennes parcourues par les marchandises ont augmenté (CNUCED). Pour l'Égypte, c'est une perte de revenus considérable, car le canal est l'une de ses principales sources de devises. Le Panama a connu un problème différent : en 2023-2024, une sécheresse a fait baisser le niveau des lacs qui alimentent son canal, et le nombre de passages a dû être limité.",
+      "carte": {
+        "titre": "Le grand détour par le cap de Bonne-Espérance",
+        "bbox": [-20, -40, 70, 42],
+        "groupes": [
+          { "nom": "Yémen, d'où les Houthis attaquent les navires", "pays": ["YE"] },
+          { "nom": "Égypte, qui perd les revenus du canal", "pays": ["EG"] },
+          { "nom": "Afrique du Sud, sur la route de contournement", "pays": ["ZA"] }
+        ],
+        "points": [
+          { "nom": "Canal de Suez", "lat": 30.5, "lon": 32.35, "cote": "droite" },
+          { "nom": "Bab el-Mandeb", "lat": 12.58, "lon": 43.33, "cote": "droite" },
+          { "nom": "Cap de Bonne-Espérance", "lat": -34.36, "lon": 18.47, "cote": "gauche" },
+          { "nom": "Mayotte", "lat": -12.78, "lon": 45.23, "cote": "droite" }
+        ],
+        "fleches": [
+          { "nom": "Route habituelle par la mer Rouge (schématique)", "de": [12.58, 43.33], "vers": [30.5, 32.35] },
+          { "nom": "Détour par l'Afrique australe (schématique)", "de": [-5, 50], "vers": [-34.36, 18.47] }
+        ],
+        "legende": "Au lieu de remonter la mer Rouge vers Suez, une partie des navires descend le long de l'Afrique de l'Est, au large de Madagascar et de Mayotte, puis contourne le Cap. Les flèches sont schématiques."
+      }
+    },
+    {
+      "titre": "⚖️ Qui contrôle les détroits ?",
+      "texte": "Un détroit n'appartient pas vraiment à celui qui le borde. La convention des Nations unies sur le droit de la mer, signée à Montego Bay en 1982, garantit aux navires un « droit de passage en transit » dans les détroits internationaux : un pays riverain ne peut pas fermer le passage en temps de paix. Le Bosphore et les Dardanelles, en Turquie, ont un régime à part : la convention de Montreux de 1936 laisse passer librement les navires de commerce mais permet à Ankara de limiter le passage des navires de guerre, ce qu'elle a fait en 2022 après l'invasion de l'Ukraine.\n\nDans les faits, le droit ne suffit pas. Un pays ou un groupe armé n'a pas besoin de « fermer » un détroit : il lui suffit de le rendre dangereux. Les assureurs relèvent alors leurs tarifs, et les armateurs préfèrent faire le tour. C'est pourquoi les grandes puissances envoient des marines pour escorter les navires : l'opération européenne Aspides en mer Rouge depuis 2024, l'opération Atalante contre la piraterie au large de la Somalie depuis 2008, ou les patrouilles américaines dans le Golfe.\n\nPour Mayotte et La Réunion, cela compte directement. Elles bordent le canal du Mozambique, une route que les navires empruntent davantage quand la mer Rouge est fermée, et qui est elle-même surveillée pour la piraterie et les trafics. Les prix de ce qui arrive par bateau à Mayotte, c'est-à-dire presque tout, dépendent aussi du coût du transport maritime mondial."
+    }
+  ],
+  "chiffres": [
+    { "valeur": "> 80 %", "legende": "Part des marchandises échangées dans le monde transportées par la mer (ONU, 2025)", "sens": "Un blocage en mer touche presque tout ce que l'on achète, des vêtements aux médicaments." },
+    { "valeur": "≈ 21 millions de barils/jour", "legende": "Pétrole passé par le détroit d'Ormuz (EIA, 1er semestre 2025)", "sens": "Environ un quart du pétrole transporté par mer : une crise à Ormuz fait monter le prix de l'essence jusqu'à Mayotte." },
+    { "valeur": "≈ 23 millions de barils/jour", "legende": "Pétrole passé par le détroit de Malacca (EIA, 1er semestre 2025)", "sens": "Le passage le plus fréquenté du monde pour le pétrole, vital pour la Chine, le Japon et la Corée." },
+    { "valeur": "- 70 %", "legende": "Tonnage passant par Suez en mai 2025 par rapport à la moyenne de 2023 (CNUCED)", "sens": "Les attaques houthies ont privé l'Égypte d'une grande part des revenus du canal et allongé les trajets." }
+  ],
+  "racines": {
+    "origines": "Contrôler les passages maritimes est une vieille clé de la puissance. Venise, puis le Portugal et les Pays-Bas ont bâti leur richesse sur les routes des épices. Au XIXe siècle, le Royaume-Uni a pris position sur presque tous les goulets de sa route vers l'Inde : Gibraltar, Malte, Suez, Aden, Singapour. Les États-Unis ont pris le relais au XXe siècle avec la plus grande marine du monde.",
+    "dates_cles": [
+      { "date": "1869", "fait": "Ouverture du canal de Suez, qui évite le tour de l'Afrique." },
+      { "date": "1914", "fait": "Ouverture du canal de Panama, qui évite le tour de l'Amérique du Sud." },
+      { "date": "1956", "fait": "Nasser nationalise le canal de Suez ; crise avec la France, le Royaume-Uni et Israël." },
+      { "date": "1967-1975", "fait": "Le canal de Suez reste fermé huit ans après la guerre des Six Jours." },
+      { "date": "1982", "fait": "Convention de Montego Bay sur le droit de la mer et le passage dans les détroits." },
+      { "date": "Novembre 2023", "fait": "Début des attaques houthies contre les navires en mer Rouge." }
+    ],
+    "precedent": "Pendant la fermeture du canal de Suez (1967-1975), les armateurs avaient construit des pétroliers géants pour rendre rentable le tour de l'Afrique : le détour avait transformé la flotte mondiale. Aujourd'hui, le scénario se répète avec la mer Rouge, mais les navires sont déjà gigantesques et l'enjeu porte surtout sur le coût et les délais."
+  },
+  "a_retenir": [
+    "Plus de 80 % des marchandises voyagent par la mer, et une grande partie passe par quelques goulets : Malacca, Ormuz, Bab el-Mandeb, Suez, Panama.",
+    "Il n'est pas nécessaire de fermer un détroit pour perturber le commerce : il suffit de le rendre dangereux, comme les Houthis en mer Rouge depuis 2023.",
+    "Le droit de la mer garantit le passage, mais ce sont les marines de guerre qui le protègent : la mer reste un espace de puissance."
+  ],
+  "dans_l_actu": "Les briefings des 8 et 9 décembre 2026 parlaient d'attaques dans le détroit d'Ormuz, dont un méthanier qatari touché. Celui du 11 décembre montre les Philippines et le Vietnam qui s'organisent face à la Chine en mer de Chine méridionale, où passent les navires qui sortent de Malacca vers le nord, et une frappe ukrainienne sur Taganrog, port de la mer d'Azov.",
+  "quiz": [
+    {
+      "question": "Quelle part des marchandises échangées dans le monde voyage par la mer, selon l'ONU ?",
+      "choix": ["Environ 30 %", "Environ 50 %", "Plus de 80 %"],
+      "reponse": 2,
+      "explication": "Plus de 80 % : le transport maritime est de loin le moins cher par objet transporté."
+    },
+    {
+      "question": "Entre quels pays se trouve le détroit d'Ormuz ?",
+      "choix": ["L'Iran et Oman", "Le Yémen et Djibouti", "L'Égypte et l'Arabie saoudite"],
+      "reponse": 0,
+      "explication": "Ormuz sépare l'Iran, au nord, de la pointe d'Oman, au sud. Le Yémen et Djibouti bordent Bab el-Mandeb."
+    },
+    {
+      "question": "Pourquoi de nombreux navires contournent-ils l'Afrique depuis fin 2023 ?",
+      "choix": ["Le canal de Suez a été fermé par l'Égypte", "Les Houthis attaquent des navires près de Bab el-Mandeb", "Le cap de Bonne-Espérance est devenu plus court"],
+      "reponse": 1,
+      "explication": "Le canal reste ouvert, mais la route qui y mène passe par la mer Rouge, où les Houthis attaquent des navires."
+    },
+    {
+      "question": "Que garantit la convention de Montego Bay (1982) dans les détroits internationaux ?",
+      "choix": ["Un droit de passage en transit pour les navires", "Le droit pour chaque pays riverain de fermer le détroit", "Un péage versé à l'ONU"],
+      "reponse": 0,
+      "explication": "Le droit de passage en transit empêche un pays riverain de fermer un détroit international en temps de paix."
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "association",
+        "consigne": "Associe chaque passage aux pays qui le bordent.",
+        "paires": [
+          ["Détroit d'Ormuz", "Iran et Oman"],
+          ["Bab el-Mandeb", "Yémen et Djibouti"],
+          ["Détroit de Malacca", "Malaisie, Singapour et Indonésie"],
+          ["Canal de Suez", "Égypte"],
+          ["Bosphore", "Turquie"]
+        ],
+        "explication": "Mon Bateau Suit l'Or : Malacca, Bab el-Mandeb, Suez et Ormuz, les quatre goulets de la route Asie-Europe et du pétrole."
+      },
+      {
+        "type": "classement",
+        "consigne": "Classe chaque passage : détroit naturel ou canal creusé par l'homme ?",
+        "categories": ["Détroit naturel", "Canal artificiel"],
+        "elements": [
+          { "t": "Ormuz", "c": 0 },
+          { "t": "Malacca", "c": 0 },
+          { "t": "Bab el-Mandeb", "c": 0 },
+          { "t": "Suez", "c": 1 },
+          { "t": "Panama", "c": 1 },
+          { "t": "Bosphore", "c": 0 }
+        ],
+        "explication": "Suez (1869) et Panama (1914) ont été creusés ; les autres sont des bras de mer naturels entre deux terres."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Une entreprise de Mayotte attend un conteneur de matériaux de construction venu de Chine. Le jour du départ, de nouvelles attaques visent des navires en mer Rouge. L'armateur annonce un changement d'itinéraire.",
+        "question": "Quelle conséquence est la plus probable pour l'entreprise mahoraise ?",
+        "choix": ["Aucune, car le conteneur ne passe jamais par la mer Rouge", "Un fret plus cher, à cause de la hausse des assurances et des détours sur les routes maritimes", "Le conteneur arrive plus vite grâce au détour"],
+        "reponse": 1,
+        "retours": [
+          "Non : même si ce navire ne passe pas par la mer Rouge, une crise sur une route majeure désorganise tout le marché et fait grimper les prix.",
+          "Oui : quand la mer Rouge devient dangereuse, assurances et taux de fret montent, et la hausse se répercute sur tous les clients, même éloignés.",
+          "Non : un détour allonge le trajet, il ne le raccourcit pas."
+        ],
+        "explication": "Le coût du transport maritime est un prix mondial : une crise à un goulet se ressent jusque dans les petites îles très dépendantes des importations."
+      },
+      {
+        "type": "ordre",
+        "consigne": "Remets ces événements dans l'ordre chronologique.",
+        "elements": [
+          "Ouverture du canal de Suez (1869)",
+          "Ouverture du canal de Panama (1914)",
+          "Convention de Montreux sur les détroits turcs (1936)",
+          "Nationalisation du canal de Suez par Nasser (1956)",
+          "Convention de Montego Bay sur le droit de la mer (1982)",
+          "Début des attaques houthies en mer Rouge (2023)"
+        ],
+        "explication": "Des canaux du XIXe siècle aux attaques de 2023, les passages maritimes restent un enjeu de puissance."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "qcm",
+        "question": "Quel est le passage le plus fréquenté au monde pour le pétrole transporté par mer (EIA, 2025) ?",
+        "choix": ["Le canal de Panama", "Le détroit de Malacca", "Le Bosphore"],
+        "reponse": 1,
+        "explication": "Environ 23 millions de barils par jour passent par Malacca, devant Ormuz (environ 21 millions)."
+      },
+      {
+        "type": "vrai_faux",
+        "affirmation": "Pour perturber le commerce mondial, il faut obligatoirement fermer complètement un détroit.",
+        "reponse": false,
+        "explication": "Faux : il suffit de le rendre dangereux. Les assureurs et les armateurs font le reste, comme en mer Rouge depuis 2023."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "Comment s'appelle le cap au sud de l'Afrique que contournent les navires qui évitent la mer Rouge ?",
+        "reponses": ["cap de Bonne-Espérance", "Bonne-Espérance", "le cap de Bonne-Espérance", "Bonne Esperance", "cap de Bonne Esperance"],
+        "explication": "Le cap de Bonne-Espérance, en Afrique du Sud : un détour de plusieurs milliers de kilomètres."
+      },
+      {
+        "type": "tri",
+        "consigne": "Sélectionne les raisons pour lesquelles la Chine parle de « dilemme de Malacca ».",
+        "elements": [
+          { "t": "Une grande partie de son pétrole importé passe par ce détroit", "ok": true, "pourquoi": "Le pétrole du Golfe traverse Malacca pour rejoindre la Chine." },
+          { "t": "Une marine adverse pourrait bloquer ce passage étroit", "ok": true, "pourquoi": "C'est la crainte stratégique de Pékin en cas de conflit." },
+          { "t": "Le détroit appartient à la Chine, qui doit le surveiller seule", "ok": false, "pourquoi": "Faux : il est bordé par la Malaisie, Singapour et l'Indonésie." },
+          { "t": "Elle cherche des routes alternatives (ports et oléoducs au Pakistan ou en Birmanie)", "ok": true, "pourquoi": "C'est la réponse chinoise à cette dépendance." }
+        ],
+        "explication": "Dépendre d'un seul passage étroit, que d'autres pourraient fermer, est une faiblesse stratégique."
+      },
+      {
+        "type": "qcm",
+        "question": "Tu as vu dans « Lire une carte » que les distances trompent. Pourquoi le canal de Suez fait-il gagner autant de temps entre Shanghai et Rotterdam ?",
+        "choix": ["Parce qu'il évite le tour de l'Afrique par le cap de Bonne-Espérance", "Parce qu'il évite le tour de l'Amérique du Sud", "Parce qu'il traverse l'Asie centrale"],
+        "reponse": 0,
+        "explication": "Sans Suez, un navire entre l'Asie et l'Europe doit descendre jusqu'à la pointe de l'Afrique : des milliers de kilomètres et environ dix jours de plus."
+      }
+    ]
+  },
+  "sources": [
+    { "nom": "EIA (Agence américaine d'information sur l'énergie)", "titre": "Les goulets d'étranglement du transit pétrolier mondial (mise à jour 2026)", "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints" },
+    { "nom": "CNUCED (ONU)", "titre": "Étude sur les transports maritimes 2025 : vue d'ensemble", "url": "https://unctad.org/system/files/official-document/rmt2025overview_en.pdf" },
+    { "nom": "ONU Info", "titre": "Le transport maritime face à une « mer agitée » : le commerce ralentit et les coûts augmentent", "url": "https://news.un.org/en/story/2025/09/1165939" },
+    { "nom": "ISS Africa (Institut d'études de sécurité)", "titre": "Positionner l'Afrique du Sud comme gardienne de la route du Cap", "url": "https://issafrica.org/fr/iss-today/positionner-l-afrique-du-sud-comme-gardienne-de-la-route-du-cap" }
+  ]
+}
