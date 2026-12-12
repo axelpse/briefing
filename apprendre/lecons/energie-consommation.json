@@ -1,0 +1,387 @@
+{
+  "id": "energie-consommation",
+  "titre": "Qui consomme quoi ? Le bilan énergétique mondial",
+  "temps_lecture": 5,
+  "accroche": "En 2025, l'humanité a consommé plus de 600 exajoules d'énergie, un record. Mais un Américain en utilise environ dix fois plus qu'un Indien, et 600 millions d'Africains n'ont toujours pas l'électricité. Qui consomme vraiment l'énergie du monde, et qu'est-ce que ça change ?",
+  "carte_mentale": {
+    "centre": "Le bilan énergétique mondial",
+    "sous_titre": "qui consomme quoi, et combien",
+    "branches": [
+      {
+        "titre": "Le total",
+        "ico": "🌍",
+        "points": [
+          "Plus de **600 exajoules** en 2025, un record",
+          "**86 %** viennent encore du pétrole, du gaz et du charbon"
+        ]
+      },
+      {
+        "titre": "Les gros consommateurs",
+        "ico": "🏭",
+        "points": [
+          "**Chine** ≈ 27 %",
+          "**États-Unis** ≈ 16 %",
+          "**Inde** ≈ 6,5 %"
+        ]
+      },
+      {
+        "titre": "Par habitant",
+        "ico": "⚖️",
+        "points": [
+          "Un Américain ≈ 10 fois un Indien",
+          "≈ 600 millions d'Africains sans électricité"
+        ]
+      },
+      {
+        "titre": "Ce qui change",
+        "ico": "☀️",
+        "points": [
+          "Le solaire, 1re source de croissance en 2025",
+          "L'électricité croît deux fois plus vite que l'énergie totale",
+          "Les centres de données tirent la demande américaine"
+        ]
+      },
+      {
+        "titre": "Le climat",
+        "ico": "🌡️",
+        "points": [
+          "Émissions de CO2 de l'énergie : record à plus de 38 milliards de tonnes (AIE)"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "Le Dragon mange un quart, l'Aigle un sixième, l'Éléphant un quinzième",
+      "liste": "Chine ≈ 27 %, États-Unis ≈ 16 %, Inde ≈ 6,5 % de l'énergie consommée dans le monde (2025)",
+      "image": "🐉🦅🐘",
+      "explication": "Mais par habitant, c'est l'Aigle qui mange le plus et l'Éléphant le moins."
+    }
+  },
+  "sections": [
+    {
+      "titre": "⚡ Mesurer l'énergie du monde",
+      "texte": "Dans les leçons sur le pétrole, le gaz et l'uranium, tu as vu chaque source séparément. Ici, on fait le bilan : combien d'énergie l'humanité consomme-t-elle, et qui la consomme ?\n\nLes statisticiens parlent d'« énergie primaire » : l'énergie telle qu'on la trouve dans la nature, avant transformation (pétrole brut, charbon, gaz, uranium, vent, soleil, eau des barrages). On la mesure en exajoules (un milliard de milliards de joules) : une unité énorme pour des quantités énormes.\n\nSelon la Statistical Review de l'Energy Institute, la consommation mondiale a dépassé 600 exajoules en 2025, en hausse de 1,7 %. Toutes les grandes sources ont atteint un record. Et malgré l'essor du solaire, 86 % de cette énergie vient encore des combustibles fossiles : pétrole, gaz et charbon."
+    },
+    {
+      "titre": "🏭 Trois pays pour la moitié du monde",
+      "texte": "La Chine consomme à elle seule 27 % de l'énergie mondiale (162 exajoules en 2025), les États-Unis 15,6 % et l'Inde 6,5 %, selon l'Energy Institute. Ces trois pays pèsent ensemble près de la moitié du total.\n\nLa Chine a dépassé les États-Unis vers 2009, portée par ses usines et sa construction massive : acier, ciment, électronique. C'est aussi pour cela qu'elle importe 73 % de son pétrole et qu'elle tient tant à ses routes maritimes. L'Inde dépend encore plus de l'étranger : 86 % de son pétrole est importé. Les États-Unis, eux, sont devenus exportateurs nets d'énergie grâce au pétrole et au gaz de schiste.",
+      "carte": {
+        "titre": "Les trois géants de la consommation d'énergie (2025)",
+        "groupes": [
+          {
+            "nom": "Chine : 27 % de l'énergie mondiale",
+            "pays": [
+              "CN"
+            ]
+          },
+          {
+            "nom": "États-Unis : 15,6 %",
+            "pays": [
+              "US"
+            ]
+          },
+          {
+            "nom": "Inde : 6,5 %",
+            "pays": [
+              "IN"
+            ]
+          }
+        ],
+        "legende": "Trois pays consomment près de la moitié de l'énergie du monde ; l'Afrique entière, avec 1,5 milliard d'habitants, en consomme beaucoup moins que les États-Unis.",
+        "source": "Energy Institute, Statistical Review of World Energy 2026"
+      }
+    },
+    {
+      "titre": "⚖️ Par habitant : un monde très inégal",
+      "texte": "Rapporté à la population, le classement change complètement. En divisant la consommation par le nombre d'habitants, un Américain utilise environ 275 gigajoules par an, un Chinois environ 115 et un Indien environ 27 : dix fois moins qu'un Américain. Our World in Data résume : l'Américain moyen consomme en un an ce que l'Indien moyen consomme en douze.\n\nTout en bas de l'échelle, selon l'Agence internationale de l'énergie (AIE), près de deux Africains sur cinq, environ 600 millions de personnes, vivent sans électricité. Pour eux, l'énergie, c'est surtout du bois ou du charbon de bois pour cuisiner.\n\nCette inégalité est au cœur des négociations climatiques : les pays pauvres disent qu'ils ont le droit de consommer plus pour se développer, comme l'ont fait avant eux l'Europe et l'Amérique."
+    },
+    {
+      "titre": "☀️ Ce qui est en train de changer",
+      "texte": "Selon l'AIE, la demande mondiale d'énergie a augmenté de 1,3 % en 2025. Pour la première fois, une énergie renouvelable moderne, le solaire, a fourni la plus grosse part de cette hausse (plus d'un quart), devant le gaz.\n\nL'électricité grimpe deux fois plus vite que l'énergie totale (+3 %), tirée par les voitures électriques, la climatisation et les centres de données : aux États-Unis, ils expliquent la moitié de la hausse de la demande d'électricité. Le paradoxe : les États-Unis ont aussi brûlé 10 % de charbon de plus, alors que la consommation de charbon de la Chine a stagné.\n\nRésultat : les émissions de CO2 liées à l'énergie ont encore atteint un record, à plus de 38 milliards de tonnes, mais elles n'augmentent plus que lentement (+0,4 %, selon l'AIE)."
+    },
+    {
+      "titre": "📍 Et Mayotte dans tout ça ?",
+      "texte": "Mayotte ressemble à beaucoup de petites îles : pas de pétrole, pas de réseau relié à un continent, et une électricité produite surtout par des centrales qui brûlent du gazole importé. En 2023, 86 % de l'électricité de l'île venait de ces centrales thermiques, 13 % du solaire et 1 % du biogaz, selon le directeur d'Albioma Mayotte cité par Mayotte Hebdo.\n\nConséquence : quand le prix du pétrole monte à cause d'une crise à Ormuz ou en mer Rouge, c'est le coût de l'électricité mahoraise qui grimpe (une partie est compensée par la solidarité nationale). Et quand la population et les climatiseurs se multiplient, la demande bat des records, comme en décembre 2026."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "> 600 EJ",
+      "legende": "Consommation mondiale d'énergie primaire en 2025 (Energy Institute)",
+      "sens": "Un record : la transition énergétique ajoute des énergies propres sans encore remplacer les fossiles."
+    },
+    {
+      "valeur": "86 %",
+      "legende": "Part des combustibles fossiles dans l'énergie mondiale en 2025 (Energy Institute)",
+      "sens": "Le pétrole, le gaz et le charbon restent au cœur de l'économie : leurs crises touchent tout le monde."
+    },
+    {
+      "valeur": "27 %",
+      "legende": "Part de la Chine dans la consommation mondiale d'énergie en 2025 (Energy Institute)",
+      "sens": "Ce que la Chine décide (charbon, solaire, importations) pèse sur les prix et le climat de toute la planète."
+    },
+    {
+      "valeur": "≈ 600 millions",
+      "legende": "Africains sans accès à l'électricité (AIE)",
+      "sens": "Près de deux Africains sur cinq : un frein à l'école, à la santé et à l'emploi."
+    }
+  ],
+  "racines": {
+    "origines": "Pendant des millénaires, l'énergie venait des muscles, du bois, du vent et de l'eau. La révolution industrielle, au XIXe siècle, a ouvert l'ère du charbon en Europe, puis le pétrole a dominé le XXe siècle. Les pays qui maîtrisaient ces énergies sont devenus les puissances du monde, et la carte de la consommation reflète encore celle de l'industrialisation.",
+    "en_une_phrase": "Du charbon anglais au pétrole américain puis au solaire chinois, chaque grande puissance s'est construite sur une énergie.",
+    "dates_cles": [
+      {
+        "date": "1859",
+        "fait": "Premier puits de pétrole commercial en Pennsylvanie : début de l'ère pétrolière."
+      },
+      {
+        "date": "1882",
+        "fait": "Première centrale électrique publique à New York, par Thomas Edison."
+      },
+      {
+        "date": "1973",
+        "fait": "Premier choc pétrolier : les pays importateurs découvrent leur dépendance."
+      },
+      {
+        "date": "Vers 2009",
+        "fait": "La Chine dépasse les États-Unis comme premier consommateur d'énergie."
+      },
+      {
+        "date": "2015",
+        "fait": "Accord de Paris sur le climat."
+      },
+      {
+        "date": "2025",
+        "fait": "Le solaire devient la première source de croissance de la demande d'énergie."
+      }
+    ],
+    "precedent": "Au XIXe siècle, le Royaume-Uni consommait à lui seul une grande partie du charbon mondial et dominait le monde. Comme lui, la Chine bâtit aujourd'hui sa puissance sur une consommation massive, mais elle mise aussi sur le solaire et les batteries, qu'elle exporte partout."
+  },
+  "a_retenir": [
+    "Le monde consomme plus d'énergie que jamais, et 86 % vient encore des fossiles.",
+    "La Chine, les États-Unis et l'Inde consomment près de la moitié de l'énergie mondiale, mais par habitant les écarts vont de 1 à 10.",
+    "Le solaire et l'électricité progressent vite, sans encore faire baisser les émissions."
+  ],
+  "dans_l_actu": "Le briefing du 12 décembre montre Wall Street inquiète des dépenses géantes dans l'IA, dont les centres de données dévorent l'électricité. Celui du 10 décembre racontait l'Iran mis à l'arrêt faute de gaz, et Mayotte battant son record de consommation d'électricité.",
+  "quiz": [
+    {
+      "question": "Quel pays consomme le plus d'énergie dans le monde (2025) ?",
+      "choix": [
+        "Les États-Unis",
+        "La Chine",
+        "L'Inde"
+      ],
+      "reponse": 1,
+      "explication": "La Chine, avec environ 27 % du total mondial, loin devant les États-Unis (15,6 %)."
+    },
+    {
+      "question": "Quelle part de l'énergie mondiale vient encore des combustibles fossiles en 2025 ?",
+      "choix": [
+        "Environ la moitié",
+        "Environ deux tiers",
+        "Environ 86 %"
+      ],
+      "reponse": 2,
+      "explication": "86 % selon l'Energy Institute : pétrole, gaz et charbon dominent toujours."
+    },
+    {
+      "question": "Par habitant, un Américain consomme environ combien de fois plus d'énergie qu'un Indien ?",
+      "choix": [
+        "2 fois",
+        "10 fois",
+        "100 fois"
+      ],
+      "reponse": 1,
+      "explication": "Environ 10 fois : 275 gigajoules par an contre environ 27."
+    },
+    {
+      "question": "Quelle source a fourni la plus grosse part de la hausse de la demande d'énergie en 2025, selon l'AIE ?",
+      "choix": [
+        "Le charbon",
+        "Le solaire",
+        "Le nucléaire"
+      ],
+      "reponse": 1,
+      "explication": "Le solaire, avec plus d'un quart de la hausse : une première pour une énergie renouvelable moderne."
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "association",
+        "consigne": "Associe chaque chiffre à ce qu'il mesure (2025).",
+        "paires": [
+          [
+            "27 %",
+            "Part de la Chine dans l'énergie mondiale"
+          ],
+          [
+            "86 %",
+            "Part des fossiles dans l'énergie mondiale"
+          ],
+          [
+            "> 600 exajoules",
+            "Consommation mondiale d'énergie primaire"
+          ],
+          [
+            "≈ 600 millions",
+            "Africains sans électricité"
+          ],
+          [
+            "+3 %",
+            "Hausse de la demande mondiale d'électricité"
+          ]
+        ],
+        "explication": "Le Dragon mange un quart : la Chine pèse 27 % d'un total record de plus de 600 exajoules, encore à 86 % fossile."
+      },
+      {
+        "type": "classement",
+        "consigne": "Classe chaque source : énergie fossile ou bas carbone ?",
+        "categories": [
+          "Fossile",
+          "Bas carbone"
+        ],
+        "elements": [
+          {
+            "t": "Charbon",
+            "c": 0
+          },
+          {
+            "t": "Gaz naturel",
+            "c": 0
+          },
+          {
+            "t": "Pétrole",
+            "c": 0
+          },
+          {
+            "t": "Solaire",
+            "c": 1
+          },
+          {
+            "t": "Éolien",
+            "c": 1
+          },
+          {
+            "t": "Nucléaire",
+            "c": 1
+          },
+          {
+            "t": "Hydroélectricité",
+            "c": 1
+          }
+        ],
+        "explication": "Les fossiles viennent de matière organique enfouie et rejettent du CO2 en brûlant ; le nucléaire et les renouvelables en émettent très peu à l'usage."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Une crise au détroit d'Ormuz fait bondir le prix du pétrole. À Mayotte, l'électricité est produite en grande partie par des centrales qui brûlent du gazole importé.",
+        "question": "Quelle conséquence est la plus probable ?",
+        "choix": [
+          "Aucune : l'électricité de Mayotte vient surtout du solaire",
+          "Le coût de production de l'électricité mahoraise augmente",
+          "Mayotte se met à exporter de l'électricité"
+        ],
+        "reponse": 1,
+        "retours": [
+          "Non : en 2023, le solaire ne fournissait qu'environ 13 % de l'électricité de l'île.",
+          "Oui : avec environ 86 % d'électricité thermique, le prix du pétrole se répercute directement sur le coût de production.",
+          "Non : l'île n'est reliée à aucun autre réseau et produit à peine ce qu'elle consomme."
+        ],
+        "explication": "Une île qui dépend du gazole importé ressent chaque crise pétrolière mondiale."
+      },
+      {
+        "type": "ordre",
+        "consigne": "Remets ces étapes de l'histoire de l'énergie dans l'ordre.",
+        "elements": [
+          "Premier puits de pétrole commercial (1859)",
+          "Première centrale électrique publique à New York (1882)",
+          "Premier choc pétrolier (1973)",
+          "La Chine devient premier consommateur d'énergie (vers 2009)",
+          "Accord de Paris sur le climat (2015)",
+          "Le solaire, première source de croissance de la demande (2025)"
+        ],
+        "explication": "Charbon, pétrole, électricité, puis l'essor de la Chine et du solaire : chaque époque a son énergie dominante."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "qcm",
+        "question": "Quels trois pays consomment ensemble près de la moitié de l'énergie mondiale ?",
+        "choix": [
+          "Chine, États-Unis, Inde",
+          "Russie, Arabie saoudite, Iran",
+          "Allemagne, Japon, France"
+        ],
+        "reponse": 0,
+        "explication": "Le Dragon, l'Aigle et l'Éléphant : 27 % + 15,6 % + 6,5 %, soit près de la moitié."
+      },
+      {
+        "type": "vrai_faux",
+        "affirmation": "Le pays qui consomme le plus d'énergie au total est aussi celui qui en consomme le plus par habitant.",
+        "reponse": false,
+        "explication": "Faux : la Chine est première au total, mais un Américain consomme plus de deux fois plus qu'un Chinois."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "Selon l'AIE, combien d'Africains environ vivent sans électricité (en millions) ?",
+        "reponses": [
+          "600",
+          "600 millions"
+        ],
+        "tolerance": 50,
+        "explication": "Environ 600 millions, près de deux Africains sur cinq."
+      },
+      {
+        "type": "qcm",
+        "question": "Qu'est-ce que l'énergie « primaire » ?",
+        "choix": [
+          "L'énergie telle qu'on la trouve dans la nature, avant transformation",
+          "L'électricité qui arrive à la prise",
+          "L'énergie consommée par les écoles primaires"
+        ],
+        "reponse": 0,
+        "explication": "Pétrole brut, charbon, vent ou soleil avant transformation en carburant ou en électricité."
+      },
+      {
+        "type": "vrai_faux",
+        "affirmation": "En 2025, la demande d'électricité a augmenté plus vite que la demande totale d'énergie.",
+        "reponse": true,
+        "explication": "Vrai : environ +3 % pour l'électricité contre +1,3 % pour l'énergie totale, selon l'AIE."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "nom": "Energy Institute (via Rigzone)",
+      "titre": "Quel pays est le plus grand consommateur d'énergie du monde ? (Statistical Review 2026)",
+      "url": "https://www.rigzone.com/news/which_country_is_the_worlds_biggest_energy_supplier-06-jul-2026-184066-article/"
+    },
+    {
+      "nom": "Energy Institute (via DieselNet)",
+      "titre": "L'Energy Institute publie la Statistical Review of World Energy 2026",
+      "url": "https://dieselnet.com/news/2026/07energyreview.php"
+    },
+    {
+      "nom": "AIE (Agence internationale de l'énergie)",
+      "titre": "Global Energy Review 2026 : principaux résultats",
+      "url": "https://www.iea.org/reports/global-energy-review-2026/key-findings"
+    },
+    {
+      "nom": "AIE (Agence internationale de l'énergie)",
+      "titre": "Financer l'accès à l'électricité en Afrique",
+      "url": "https://www.iea.org/reports/financing-electricity-access-in-africa/executive-summary"
+    },
+    {
+      "nom": "Our World in Data",
+      "titre": "Consommation d'énergie par habitant",
+      "url": "https://ourworldindata.org/per-capita-energy"
+    },
+    {
+      "nom": "Mayotte Hebdo",
+      "titre": "« À Mayotte, 86 % de l'électricité provient de l'énergie thermique »",
+      "url": "https://www.mayottehebdo.com/?p=57000"
+    }
+  ]
+}
