@@ -1,0 +1,949 @@
+{
+  "date": "2026-12-13",
+  "titre_du_jour": "Une usine d'explosifs dévaste un village serbe, Moscou et Kiev acceptent deux trêves pour les fêtes, le Yémen s'enfonce dans la guerre saoudo-houthie",
+  "temps_lecture": 3,
+  "essentiel": [
+    {
+      "id": "serbie-explosion-baric",
+      "titre": "Serbie : une usine d'explosifs saute près de Belgrade, 11 morts et plus de 1 700 blessés",
+      "faits": "Samedi à l'aube, des explosions ont ravagé l'usine d'État Prva Iskra à Barič, près de Belgrade. Au moins 11 morts, dont un pompier, et plus de 1 700 blessés. Le village est évacué, trois jours de deuil sont décrétés.",
+      "pourquoi": "Le drame frappe un pays en pleine transition politique et une industrie d'armement qui exporte en Europe, aux États-Unis et en Israël.",
+      "non_confirme": "Les bilans de blessés varient : Euronews cite 1 642 puis 1 772 personnes soignées, Al Jazeera « plus de 1 700 ». La cause reste inconnue : le ministre de la Défense Bratislav Gašić n'exclut pas un sabotage, mais aucune preuve n'a été présentée. Radio Free Europe rappelle que des munitions serbes seraient arrivées en Ukraine par des intermédiaires, ce que Belgrade dément.",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Pose la question de la sécurité industrielle et des clients étrangers de l'armement serbe."
+        },
+        {
+          "media": "Euronews (Europe)",
+          "angle": "Raconte l'évacuation et la solidarité européenne, de von der Leyen à Macron."
+        },
+        {
+          "media": "Radio Free Europe (États-Unis)",
+          "angle": "Rappelle que les munitions serbes intéressent les deux camps de la guerre en Ukraine."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Prva Iskra est une entreprise publique fondée en 1938 à Barič, petite ville d'environ 6 000 habitants au bord de la Save, au sud-ouest de Belgrade. Elle fabrique des explosifs et des composants vendus surtout à d'autres industriels, civils ou militaires. La Serbie, qui n'est ni dans l'OTAN ni dans l'Union européenne, a hérité d'une partie de la puissante industrie d'armement yougoslave et en a fait un secteur d'exportation. Le pays est neutre militairement : il achète des avions Rafale à la France tout en gardant des liens avec la Russie.",
+        "racines": {
+          "origines": "Sous Tito, la Yougoslavie a bâti une industrie d'armement autonome pour rester à l'écart des deux blocs de la guerre froide. Après l'éclatement du pays dans les années 1990, la Serbie en a gardé de nombreuses usines, souvent vieillissantes. Depuis 2024, un mouvement étudiant né d'un accident meurtrier dénonce la corruption et le manque de contrôle des infrastructures publiques.",
+          "dates_cles": [
+            {
+              "date": "1938",
+              "fait": "Fondation de Prva Iskra à Barič."
+            },
+            {
+              "date": "1999",
+              "fait": "Les bombardements de l'OTAN pendant la guerre du Kosovo endommagent lourdement le site."
+            },
+            {
+              "date": "2006",
+              "fait": "Une première explosion tue trois ouvriers."
+            },
+            {
+              "date": "Novembre 2024",
+              "fait": "L'effondrement de l'auvent de la gare de Novi Sad (16 morts) lance la contestation étudiante."
+            },
+            {
+              "date": "Octobre 2026",
+              "fait": "Les élections mettent fin à la domination du camp d'Aleksandar Vučić."
+            },
+            {
+              "date": "12 décembre 2026",
+              "fait": "Explosion de Barič, avant même l'entrée en fonction du nouveau gouvernement."
+            }
+          ],
+          "precedent": "L'effondrement de Novi Sad en 2024 avait transformé un accident en crise politique, parce que les Serbes y voyaient le résultat de la corruption. Barič pourrait suivre le même chemin. La différence : cette fois, c'est un gouvernement issu de la contestation qui hérite de la crise et devra rendre des comptes."
+        },
+        "pourquoi_maintenant": "Le drame survient dans un entre-deux : le gouvernement sortant de Djuro Macut gère l'urgence alors que le nouveau Parlement, dominé par le mouvement étudiant, s'est réuni mais que le nouveau Premier ministre n'est pas encore en place. L'industrie d'armement tourne par ailleurs à plein régime depuis la guerre en Ukraine, la demande d'explosifs ayant explosé en Europe.",
+        "gagnants": [
+          "Aucun gagnant évident ; les concurrents européens de l'industrie serbe pourraient récupérer des commandes.",
+          "Le futur gouvernement, s'il fait la transparence, peut asseoir sa légitimité."
+        ],
+        "perdants": [
+          "Les habitants de Barič, dont presque toutes les maisons sont endommagées.",
+          "L'industrie d'armement serbe, qui perd un fournisseur clé et doit rassurer ses clients.",
+          "L'ancien pouvoir, qui risque d'être accusé d'avoir négligé la sécurité du site."
+        ],
+        "liens": [
+          {
+            "sujet": "Ukraine",
+            "explication": "La guerre a fait flamber la demande de munitions et d'explosifs en Europe, y compris dans les usines serbes."
+          },
+          {
+            "sujet": "Serbie (briefing du 10 décembre)",
+            "explication": "Les étudiants vainqueurs des élections avaient choisi un médecin pour diriger le pays : leur premier défi sera cette catastrophe."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. En France, le drame rappelle AZF à Toulouse (2001) et les débats sur les sites dangereux proches des habitations. La France est aussi un partenaire militaire de la Serbie, qui lui achète douze Rafale.",
+        "a_retenir": "Une usine d'armement vieillissante peut devenir une crise politique : en Serbie, chaque catastrophe est lue comme un test de la lutte contre la corruption."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Explosion d'une usine en Serbie : ce que l'on sait de la catastrophe et de ses conséquences",
+          "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"
+        },
+        {
+          "nom": "Euronews",
+          "pays": "Europe",
+          "titre": "Au moins onze morts et plus de 1 700 blessés dans l'explosion d'une usine en Serbie",
+          "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated"
+        },
+        {
+          "nom": "France 24",
+          "pays": "France",
+          "titre": "Explosion dans une usine en Serbie : plusieurs morts et plus de 1 600 blessés",
+          "url": "https://www.france24.com/fr/europe/20261212-serbie-explosions-usine-explosifs-environ-300-bless%C3%A9s-belgrade"
+        },
+        {
+          "nom": "Radio Free Europe",
+          "pays": "États-Unis",
+          "titre": "11 morts et des centaines de blessés dans les explosions d'une usine d'explosifs serbe",
+          "url": "https://www.rferl.org/a/explosions-baric-serbia-factory/33918339.html"
+        }
+      ],
+      "carte": {
+        "titre": "Barič, aux portes de Belgrade",
+        "bbox": [
+          13,
+          40,
+          29,
+          48
+        ],
+        "groupes": [
+          {
+            "nom": "Serbie, ni dans l'OTAN ni dans l'UE",
+            "pays": [
+              "RS"
+            ]
+          },
+          {
+            "nom": "Voisins qui ont proposé leur aide",
+            "pays": [
+              "HU",
+              "BG",
+              "ME"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Barič",
+            "lat": 44.65,
+            "lon": 20.26,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Belgrade",
+            "lat": 44.82,
+            "lon": 20.46,
+            "cote": "droite"
+          }
+        ],
+        "legende": "L'usine est à une vingtaine de kilomètres de la capitale : les explosions ont été ressenties comme un séisme de magnitude 3,1."
+      }
+    },
+    {
+      "id": "ukraine-treves-fetes",
+      "titre": "Ukraine : Moscou et Kiev acceptent deux trêves pour les fêtes et un échange record de prisonniers",
+      "faits": "Après des appels de Donald Trump à Poutine puis à Zelensky, les deux camps soutiennent deux pauses : du 31 décembre au 2 janvier et du 6 au 8 janvier (Noël orthodoxe). Un échange de 3 404 prisonniers est prévu. L'annonce suit 25 morts dans des frappes russes sur des bus à Zaporijia.",
+      "pourquoi": "Premier geste commun depuis des mois, mais toutes les trêves passées ont été violées des milliers de fois.",
+      "non_confirme": "Moscou affirme que l'idée vient de Poutine, Kiev l'attribue à Trump. Une troisième trêve du 24 au 26 décembre, importante pour Kiev, est « à l'étude » selon Trump. Selon le Kremlin, l'échange aurait lieu les 15 et 16 décembre, date non confirmée par Kiev. Moscou a obtenu la promesse de libérer un journaliste russe arrêté aux États-Unis.",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Doute que les trêves tiennent et rappelle les milliers de violations lors des précédentes."
+        },
+        {
+          "media": "RFI (France)",
+          "angle": "Souligne que c'est Trump qui annonce l'accord de Poutine, Moscou ne confirmant qu'ensuite."
+        },
+        {
+          "media": "El País (Espagne)",
+          "angle": "Présente une « trêve de Noël » obtenue par Trump, au milieu de l'une des pires journées de la guerre."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Depuis l'invasion russe de février 2022, la guerre n'a connu que de très courtes pauses. Les fêtes de fin d'année ont un poids symbolique : les orthodoxes russes fêtent Noël le 7 janvier (calendrier julien), alors que l'Ukraine a déplacé son Noël officiel au 25 décembre en 2023 pour s'éloigner de Moscou. C'est pourquoi Kiev tient à une trêve fin décembre. Les États-Unis servent d'intermédiaires, avec des pourparlers à Abou Dhabi.",
+        "racines": {
+          "origines": "La Russie n'a jamais accepté l'indépendance pleine de l'Ukraine, ni son rapprochement avec l'Europe et l'OTAN. Elle a annexé la Crimée en 2014 puis lancé l'invasion en 2022. Les trêves de fête sont devenues un outil de communication : chaque camp veut apparaître comme celui qui veut la paix.",
+          "dates_cles": [
+            {
+              "date": "Février 2022",
+              "fait": "Invasion de l'Ukraine par la Russie."
+            },
+            {
+              "date": "Janvier 2023",
+              "fait": "Poutine décrète une trêve de 36 heures pour Noël orthodoxe, rejetée par Kiev comme une ruse."
+            },
+            {
+              "date": "Mai 2025",
+              "fait": "Échange de 1 000 prisonniers contre 1 000 à Istanbul, le plus grand jusqu'ici."
+            },
+            {
+              "date": "Mai 2026",
+              "fait": "Trump obtient trois jours de cessez-le-feu autour du 9 mai."
+            },
+            {
+              "date": "11 décembre 2026",
+              "fait": "Accord sur deux trêves de fêtes et un échange de 3 404 prisonniers."
+            }
+          ],
+          "precedent": "À Noël 1914, des soldats britanniques et allemands avaient fraternisé spontanément entre les tranchées, avant que la guerre reprenne pour quatre ans. Ici, la trêve est négociée par les dirigeants, mais elle ne règle rien sur le fond : Poutine répétait encore cette semaine vouloir tout le Donbass et toute la région de Zaporijia."
+        },
+        "pourquoi_maintenant": "Trump veut montrer des résultats avant le G20 qu'il accueille lundi et mardi. Poutine, qui a fait du Donbass sa condition de paix (briefing du 11 décembre), peut se montrer conciliant sans rien céder. Zelensky, lui, ne peut pas refuser une proposition américaine alors que l'aide de Washington a été menacée.",
+        "gagnants": [
+          "Les 3 404 prisonniers et leurs familles.",
+          "Donald Trump, qui se pose en faiseur de paix avant le G20.",
+          "Le Kremlin, qui obtient la libération d'un journaliste et apparaît ouvert."
+        ],
+        "perdants": [
+          "Les civils de Zaporijia et de Kiev, frappés jusqu'à la dernière minute.",
+          "L'Ukraine si la pause sert à la Russie à regrouper ses troupes, comme Kiev le craignait en 2023."
+        ],
+        "liens": [
+          {
+            "sujet": "Défense : l'attentat de Kiev",
+            "explication": "La même journée, une voiture piégée a tué quatre officiers ukrainiens en plein Kiev."
+          },
+          {
+            "sujet": "G20 de Doral",
+            "explication": "Trump arrive au sommet avec un geste diplomatique à montrer à Xi Jinping et aux Européens."
+          }
+        ],
+        "pour_moi": "Pour la France, une pause renforcerait la diplomatie mais ne change rien à l'aide militaire. Pas d'effet direct à Mayotte, sinon via les prix de l'énergie et du blé, sensibles à toute perspective de paix.",
+        "a_retenir": "Une trêve de fête n'est pas un cessez-le-feu : c'est un test de confiance, que les précédentes ont toutes échoué."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "La Russie et l'Ukraine acceptent une trêve des fêtes : tiendra-t-elle ?",
+          "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+        },
+        {
+          "nom": "RFI",
+          "pays": "France",
+          "titre": "Ukraine : Vladimir Poutine accepte deux trêves pour les fêtes, selon Donald Trump",
+          "url": "https://www.rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump"
+        },
+        {
+          "nom": "Deutsche Welle",
+          "pays": "Allemagne",
+          "titre": "Ukraine : Zelensky soutient les trêves des fêtes annoncées par Trump",
+          "url": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878"
+        },
+        {
+          "nom": "El País",
+          "pays": "Espagne",
+          "titre": "Trump annonce une trêve de Noël entre la Russie et l'Ukraine",
+          "url": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html"
+        }
+      ],
+      "carte": {
+        "titre": "L'Ukraine, de Kiev au front de Zaporijia",
+        "bbox": [
+          20,
+          42,
+          44,
+          54
+        ],
+        "groupes": [
+          {
+            "nom": "Ukraine",
+            "pays": [
+              "UA"
+            ]
+          },
+          {
+            "nom": "Russie et son allié biélorusse",
+            "pays": [
+              "RU",
+              "BY"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Kiev (voiture piégée)",
+            "lat": 50.45,
+            "lon": 30.52,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Zaporijia (bus frappés)",
+            "lat": 47.84,
+            "lon": 35.14,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Les deux villes frappées jeudi sont à 450 km l'une de l'autre : aucune région n'est à l'abri, d'où l'enjeu d'une pause, même courte."
+      }
+    },
+    {
+      "id": "yemen-saada-prison",
+      "titre": "Yémen : 55 morts dans une prison houthie bombardée, la guerre saoudo-houthie s'emballe",
+      "faits": "Selon l'agence houthie Saba, des frappes saoudiennes ont tué au moins 55 personnes dans un centre de détention de Saada. Samedi, des drones houthis ont tué quatre personnes au siège des garde-côtes d'Aden ; Riyad a encore intercepté missiles et drones.",
+      "pourquoi": "La guerre menace le détroit de Bab el-Mandeb, sur la route maritime Asie-Europe.",
+      "non_confirme": "Le bilan vient des seuls Houthis : Reuters n'a pas pu le vérifier, mais des images satellites montrent des dégâts nouveaux sur le site. Le ministère de la Santé houthi avait d'abord annoncé 41 morts. L'Arabie saoudite n'a pas commenté. La date de reprise de la guerre diffère selon les médias : juillet pour The New Arab, août pour Al Jazeera.",
+      "regards": [
+        {
+          "media": "Reuters (agence)",
+          "angle": "Vérifie par satellite et rappelle que le bilan n'est pas confirmé de façon indépendante."
+        },
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Met l'accent sur le siège de Taïz par les Houthis, que Human Rights Watch compare à une arme de la faim."
+        },
+        {
+          "media": "AFP (agence)",
+          "angle": "Relate l'attaque houthie contre Aden et les menaces sur le port saoudien de Djeddah."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Le Yémen, pays le plus pauvre de la péninsule arabique, est coupé en deux. Les Houthis, mouvement armé chiite soutenu par l'Iran, tiennent la capitale Sanaa et le nord, dont Saada, leur berceau. Le gouvernement reconnu par l'ONU, soutenu par l'Arabie saoudite, siège à Aden, au sud. Depuis l'été, la guerre a repris : les Houthis ont avancé jusqu'au détroit de Bab el-Mandeb et frappent Riyad, l'Arabie saoudite bombarde de nouveau le nord du Yémen.",
+        "racines": {
+          "origines": "Les Houthis viennent des montagnes du nord, une région zaydite (branche du chiisme) longtemps marginalisée par le pouvoir central. Après le Printemps arabe, ils ont profité du chaos pour s'emparer de Sanaa. L'Arabie saoudite, qui voit en eux le bras de l'Iran à sa frontière sud, est intervenue en 2015. La guerre actuelle est aussi un débordement du conflit entre les États-Unis et l'Iran.",
+          "dates_cles": [
+            {
+              "date": "2004",
+              "fait": "Premières guerres entre les Houthis et le président Saleh, dans la région de Saada."
+            },
+            {
+              "date": "Septembre 2014",
+              "fait": "Les Houthis prennent Sanaa."
+            },
+            {
+              "date": "Mars 2015",
+              "fait": "Une coalition menée par l'Arabie saoudite intervient au Yémen."
+            },
+            {
+              "date": "Avril 2022",
+              "fait": "Trêve parrainée par l'ONU, suivie de quatre ans de calme relatif."
+            },
+            {
+              "date": "Été 2026",
+              "fait": "Reprise de la guerre dans le sillage de la guerre entre les États-Unis et l'Iran."
+            },
+            {
+              "date": "Décembre 2026",
+              "fait": "Les Houthis frappent deux gratte-ciel de Riyad ; Riyad bombarde Saada."
+            }
+          ],
+          "precedent": "En septembre 2019, une frappe de la coalition saoudienne sur un centre de détention houthi à Dhamar avait tué plus de 100 personnes, provoquant un tollé international. La pression avait poussé Riyad vers la négociation. Aujourd'hui, l'Arabie saoudite est elle-même frappée au cœur de sa capitale, ce qui rend un recul plus difficile."
+        },
+        "pourquoi_maintenant": "La semaine a été marquée par les frappes houthies contre la tour Faisaliah puis la Kingdom Tower de Riyad, et par des appels houthis à évacuer le port de Djeddah. Riyad riposte en frappant les lieux qu'il juge liés au renseignement houthi. L'Iran, sous blocus américain, a intérêt à ce que ses alliés ouvrent d'autres fronts.",
+        "gagnants": [
+          "L'Iran, qui fixe l'Arabie saoudite au Yémen sans s'exposer directement.",
+          "Les marchands d'armes qui fournissent la défense antiaérienne saoudienne."
+        ],
+        "perdants": [
+          "Les civils et les détenus yéménites, pris entre les bombes et les sièges.",
+          "Les 2,8 millions d'habitants de la région de Taïz, encerclés depuis octobre.",
+          "Mohammed ben Salmane, dont la vitrine de modernité est atteinte (il a renoncé au G20)."
+        ],
+        "liens": [
+          {
+            "sujet": "Arabie saoudite (briefing du 12 décembre)",
+            "explication": "La frappe sur la Kingdom Tower a précédé ces représailles."
+          },
+          {
+            "sujet": "Ormuz et le pétrole",
+            "explication": "Avec Ormuz et Bab el-Mandeb, ce sont les deux portes maritimes de la péninsule arabique qui sont en guerre."
+          }
+        ],
+        "pour_moi": "Les navires qui relient l'Asie à l'Europe par la mer Rouge passent par Bab el-Mandeb ; quand ils l'évitent, ils contournent l'Afrique par le canal du Mozambique, près de Mayotte, ce qui allonge les trajets et renchérit le fret. Les prix des produits importés à Mayotte et à La Réunion y sont sensibles.",
+        "a_retenir": "Le Yémen est redevenu un front de la confrontation entre l'Arabie saoudite et l'Iran, et ce sont les civils qui paient."
+      },
+      "sources": [
+        {
+          "nom": "Reuters (via ThePrint)",
+          "pays": "International",
+          "titre": "Des dizaines de morts dans une frappe saoudienne sur un centre de détention au Yémen, selon l'agence houthie",
+          "url": "https://theprint.in/world/dozens-killed-in-saudi-strike-on-detention-facility-in-yemen-houthi-run-agency-says/3125082/"
+        },
+        {
+          "nom": "L'essentiel (AFP)",
+          "pays": "Luxembourg",
+          "titre": "Yémen : une frappe saoudienne sur une prison fait 55 morts à Saada",
+          "url": "https://www.lessentiel.lu/fr/story/guerres-moyen-orient-yemen-55-morts-dans-une-frappe-sur-une-prison-103484349"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Les Houthis coupent les communications de Taïz : que se passe-t-il dans la ville assiégée ?",
+          "url": "https://aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city"
+        },
+        {
+          "nom": "The New Arab",
+          "pays": "Royaume-Uni",
+          "titre": "Les Houthis annoncent 55 morts dans la frappe d'une prison au Yémen",
+          "url": "https://www.newarab.com/news/houthis-say-55-killed-prison-strike-yemen"
+        }
+      ],
+      "carte": {
+        "titre": "Le Yémen coupé en deux, face à l'Arabie saoudite",
+        "bbox": [
+          34,
+          10,
+          58,
+          24
+        ],
+        "groupes": [
+          {
+            "nom": "Yémen, nord aux Houthis, sud au gouvernement",
+            "pays": [
+              "YE"
+            ]
+          },
+          {
+            "nom": "Arabie saoudite, qui bombarde et se fait frapper",
+            "pays": [
+              "SA"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Saada (prison frappée)",
+            "lat": 16.94,
+            "lon": 43.76,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Sanaa",
+            "lat": 15.37,
+            "lon": 44.19,
+            "cote": "droite"
+          },
+          {
+            "nom": "Taïz (assiégée)",
+            "lat": 13.58,
+            "lon": 44.02,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Aden",
+            "lat": 12.79,
+            "lon": 45.03,
+            "cote": "droite"
+          },
+          {
+            "nom": "Riyad",
+            "lat": 24.71,
+            "lon": 46.68,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Saada touche la frontière saoudienne ; Aden et Taïz sont tout près du détroit de Bab el-Mandeb, à la pointe sud-ouest, par où passe la route maritime Asie-Europe."
+      }
+    },
+    {
+      "id": "somalie-baidoa-dislocation",
+      "titre": "Somalie : Mogadiscio perd Baidoa et 13 hommes dans un crash, l'État fédéral vacille",
+      "faits": "Les forces d'Abdiaziz Laftagareen, ex-président de l'État régional du Sud-Ouest, ont chassé l'armée fédérale de Baidoa le 8 décembre. Jeudi, un appareil militaire revenant de la ville s'est écrasé : 13 morts.",
+      "pourquoi": "La Somalie se fracture entre Mogadiscio et ses régions avant des élections contestées, au risque de profiter aux shebabs.",
+      "non_confirme": "Selon des sources militaires et médicales citées par Al Jazeera, les combats ont fait jusqu'à 100 morts depuis le 6 décembre ; l'AFP et Reuters parlaient de 20 à 40 morts le 7. La cause du crash n'est pas donnée. Selon le seul site somalien Garowe Online, Mogadiscio a déclaré persona non grata le général éthiopien qui commande les troupes de l'Union africaine à Baidoa.",
+      "regards": [
+        {
+          "media": "Libération (France)",
+          "angle": "Parle d'un « État fédéral en voie de dislocation »."
+        },
+        {
+          "media": "RFI (France)",
+          "angle": "Note que Mogadiscio qualifie l'offensive d'« attaque terroriste » et assimile Laftagareen aux shebabs."
+        },
+        {
+          "media": "Garowe Online (Somalie)",
+          "angle": "Qualifie le gouvernement fédéral d'« expiré » et donne la parole à l'opposition."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "La Somalie est une fédération fragile : un gouvernement central à Mogadiscio et des États régionaux (Puntland, Jubaland, Sud-Ouest…) qui ont leurs propres forces. Baidoa, capitale du Sud-Ouest, à 245 km de Mogadiscio, accueille des centaines de milliers de déplacés et sert de base à l'aide humanitaire. En mars 2026, Mogadiscio y avait envoyé ses troupes pour chasser Laftagareen, dont il contestait la réélection, et installer Adan Madobe. Des soldats éthiopiens de la mission de l'Union africaine (AUSSOM) gardent l'aéroport.",
+        "racines": {
+          "origines": "Depuis la chute du dictateur Siad Barré en 1991, la Somalie n'a jamais retrouvé un État central fort. Le fédéralisme adopté en 2012 devait répartir le pouvoir entre clans et régions, mais les règles électorales restent disputées. Chaque élection devient une épreuve de force entre le président fédéral et les dirigeants régionaux.",
+          "dates_cles": [
+            {
+              "date": "1991",
+              "fait": "Chute de Siad Barré, effondrement de l'État et guerre des clans."
+            },
+            {
+              "date": "2012",
+              "fait": "Constitution provisoire et création d'un gouvernement fédéral."
+            },
+            {
+              "date": "2014",
+              "fait": "Naissance de l'État du Sud-Ouest, capitale Baidoa."
+            },
+            {
+              "date": "2022",
+              "fait": "Hassan Cheikh Mohamoud est élu président pour quatre ans."
+            },
+            {
+              "date": "Mars 2026",
+              "fait": "L'armée fédérale prend Baidoa pour évincer Laftagareen."
+            },
+            {
+              "date": "8 décembre 2026",
+              "fait": "Laftagareen reprend la ville."
+            }
+          ],
+          "precedent": "En décembre 2024, l'armée fédérale avait déjà été battue par les forces du Jubaland à Ras Kamboni, et des soldats s'étaient réfugiés au Kenya. Mogadiscio avait dû reculer. La différence : Baidoa est une ville bien plus grande, proche de la capitale, et la crise touche aussi les relations avec l'Éthiopie."
+        },
+        "pourquoi_maintenant": "Le mandat de Hassan Cheikh Mohamoud devait s'achever en 2026 ; ses opposants l'accusent de l'avoir prolongé et d'imposer une loi électorale sans consensus. Laftagareen dit vouloir peser sur la prochaine élection fédérale. La force de l'Union africaine, moins nombreuse et mal financée, ne peut pas arbitrer.",
+        "gagnants": [
+          "Abdiaziz Laftagareen et les États régionaux opposés à Mogadiscio.",
+          "Les shebabs, groupe jihadiste lié à al-Qaïda, qui profitent des divisions de leurs ennemis."
+        ],
+        "perdants": [
+          "Le président Hassan Cheikh Mohamoud, humilié militairement.",
+          "Les déplacés de Baidoa, dont l'aide est menacée.",
+          "La Turquie, principal soutien militaire de Mogadiscio."
+        ],
+        "liens": [
+          {
+            "sujet": "Signal faible du 7 décembre",
+            "explication": "Le briefing signalait les premiers combats à Baidoa : ils ont tourné à la défaite pour Mogadiscio."
+          },
+          {
+            "sujet": "Éthiopie et mer Rouge",
+            "explication": "La brouille avec l'Éthiopie s'ajoute à la rivalité entre Addis-Abeba et l'Égypte dans la Corne de l'Afrique."
+          }
+        ],
+        "pour_moi": "La Somalie est à environ 1 700 km au nord de Mayotte. L'instabilité somalienne a déjà nourri la piraterie dans l'océan Indien, jusqu'au large des Seychelles, ce qui avait conduit l'Union européenne à lancer l'opération navale Atalanta, à laquelle la France participe.",
+        "a_retenir": "En Somalie, la menace ne vient pas seulement des shebabs : la querelle entre Mogadiscio et ses régions fait vaciller l'État."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Le crash d'un hélicoptère de l'armée somalienne tue les 13 personnes à bord",
+          "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13"
+        },
+        {
+          "nom": "Libération",
+          "pays": "France",
+          "titre": "Somalie : après la bataille de Baidoa, l'État fédéral en voie de dislocation",
+          "url": "https://www.liberation.fr/international/afrique/somalie-apres-la-bataille-de-baidoa-letat-federal-en-voie-de-dislocation-20261210_G6CPZOQJLFES3DPLR674LYEBQE/"
+        },
+        {
+          "nom": "RFI (via allAfrica)",
+          "pays": "France",
+          "titre": "Somalie : de violents combats dans le Sud-Ouest, l'ancien président déchu revendique le contrôle d'une grande ville",
+          "url": "https://fr.allafrica.com/stories/202612080216.html"
+        },
+        {
+          "nom": "Garowe Online",
+          "pays": "Somalie",
+          "titre": "Les forces de Laftagareen revendiquent la base de Xaseey, les combats continuent à Baidoa",
+          "url": "https://www.garoweonline.com/en/live/heavy-fighting-in-baidoa"
+        }
+      ],
+      "carte": {
+        "titre": "Baidoa, entre Mogadiscio et l'Éthiopie",
+        "bbox": [
+          36,
+          -14,
+          54,
+          10
+        ],
+        "groupes": [
+          {
+            "nom": "Somalie",
+            "pays": [
+              "SO"
+            ]
+          },
+          {
+            "nom": "Éthiopie, dont les soldats de l'UA gardent l'aéroport de Baidoa",
+            "pays": [
+              "ET"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Baidoa",
+            "lat": 3.11,
+            "lon": 43.65,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Mogadiscio",
+            "lat": 2.05,
+            "lon": 45.32,
+            "cote": "droite"
+          },
+          {
+            "nom": "Mayotte",
+            "lat": -12.78,
+            "lon": 45.15,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Baidoa est à 245 km de la capitale, sur la route de l'Éthiopie. La Somalie est à environ 1 700 km au nord de Mayotte."
+      }
+    },
+    {
+      "id": "inde-bangladesh-gange",
+      "titre": "Inde-Bangladesh : le traité de partage du Gange expire sans successeur",
+      "faits": "Le traité de 1996 qui partageait les eaux du Gange en saison sèche a expiré samedi sans remplaçant. Dacca réclame un débit minimum garanti ; New Delhi juge la demande « irréalisable et régressive ».",
+      "pourquoi": "Moins d'eau en saison sèche, c'est plus de sel dans les rizières du Bangladesh, pays de 170 millions d'habitants.",
+      "non_confirme": "Dacca affirme avoir envoyé trois lettres à New Delhi pour ouvrir des négociations sans obtenir de réponse (The Hindu). On ignore comment l'eau sera partagée à partir du 1er janvier, début de la saison sèche couverte par le traité.",
+      "regards": [
+        {
+          "media": "The Hindu (Inde)",
+          "angle": "Donne la parole aux deux camps et rappelle l'appel de l'ancien Premier ministre signataire à renouveler le traité."
+        },
+        {
+          "media": "Deutsche Welle (Allemagne)",
+          "angle": "Analyse ce qui a fait échouer les négociations et ce qui peut suivre."
+        },
+        {
+          "media": "BBC (Royaume-Uni)",
+          "angle": "Insiste sur l'absence de tout accord en vue à la veille de l'échéance."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Le Gange naît dans l'Himalaya, traverse le nord de l'Inde puis entre au Bangladesh, où il prend le nom de Padma avant de se jeter dans le golfe du Bengale. Juste avant la frontière, l'Inde a construit en 1975 le barrage de Farakka pour détourner de l'eau vers le port de Calcutta. Le traité de 1996 fixait, du 1er janvier au 31 mai, la part de chacun selon le débit mesuré à Farakka. En aval, le Bangladesh dépend de ce fleuve pour l'agriculture, l'eau potable et pour repousser l'eau de mer dans le delta.",
+        "racines": {
+          "origines": "La partition de 1947 a tracé une frontière à travers un même bassin fluvial : l'Inde contrôle l'amont, le Bangladesh l'aval. Le partage de l'eau est devenu un baromètre des relations entre les deux pays, chaleureuses quand Dacca est proche de New Delhi, tendues sinon.",
+          "dates_cles": [
+            {
+              "date": "1947",
+              "fait": "Partition de l'Inde britannique ; le futur Bangladesh devient le Pakistan oriental."
+            },
+            {
+              "date": "1971",
+              "fait": "Indépendance du Bangladesh, avec l'aide de l'armée indienne."
+            },
+            {
+              "date": "1975",
+              "fait": "Mise en service du barrage indien de Farakka."
+            },
+            {
+              "date": "1977",
+              "fait": "Premier accord, qui garantit au Bangladesh 80 % de sa part par période de dix jours."
+            },
+            {
+              "date": "1996",
+              "fait": "Traité de 30 ans signé par Sheikh Hasina et H. D. Deve Gowda."
+            },
+            {
+              "date": "Août 2024",
+              "fait": "Sheikh Hasina, chassée par la rue, se réfugie en Inde."
+            }
+          ],
+          "precedent": "En avril 2025, l'Inde avait suspendu le traité de l'Indus de 1960 avec le Pakistan après un attentat au Cachemire, montrant qu'elle peut utiliser l'eau comme moyen de pression. La différence : avec le Bangladesh, il n'y a pas de conflit armé, mais une brouille politique depuis que l'Inde héberge Sheikh Hasina."
+        },
+        "pourquoi_maintenant": "Le traité arrivait au bout de ses 30 ans. Le nouveau pouvoir bangladais, issu des élections de 2026, est méfiant envers New Delhi, qui héberge Sheikh Hasina sans l'extrader. L'Inde, de son côté, invoque les besoins croissants de ses États (Bengale-Occidental, Bihar) face à la démographie et au changement climatique.",
+        "gagnants": [
+          "L'Inde à court terme, qui n'est plus liée par des quotas.",
+          "La Chine, qui finance des projets d'eau au Bangladesh et peut se poser en partenaire alternatif."
+        ],
+        "perdants": [
+          "Les agriculteurs du sud-ouest du Bangladesh, touchés par la salinisation.",
+          "La mangrove des Sundarbans, la plus grande du monde, qui dépend de l'eau douce.",
+          "La relation Inde-Bangladesh, déjà au plus bas."
+        ],
+        "liens": [
+          {
+            "sujet": "Leçon « L'eau : la ressource des futurs conflits ? »",
+            "explication": "Le Gange est un cas d'école de fleuve partagé entre un pays d'amont puissant et un pays d'aval vulnérable."
+          },
+          {
+            "sujet": "Chine et Asie du Sud",
+            "explication": "Pékin construit aussi des barrages en amont, sur le Brahmapoutre, ce qui inquiète l'Inde à son tour."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct en France ni à Mayotte. Mais la question est la même pour toute île ou tout pays qui dépend d'une ressource en eau limitée : Mayotte, qui a connu une grave crise de l'eau en 2023, sait à quel point le partage d'une ressource rare devient politique.",
+        "a_retenir": "Quand un fleuve traverse une frontière, celui qui tient l'amont tient un levier sur celui qui vit en aval."
+      },
+      "sources": [
+        {
+          "nom": "Deutsche Welle",
+          "pays": "Allemagne",
+          "titre": "Pourquoi l'Inde et le Bangladesh ont laissé tomber le pacte de partage du Gange",
+          "url": "https://www.dw.com/en/why-india-and-bangladesh-walked-away-from-ganges-water-sharing-pact/a-80191115"
+        },
+        {
+          "nom": "The Hindu",
+          "pays": "Inde",
+          "titre": "Le Bangladesh demande un nouveau traité du Gange avec la clause de garantie du pacte de 1977",
+          "url": "https://www.thehindu.com/news/international/bangladesh-proposes-new-ganges-water-pact-seeks-guarantee-clause-to-prevent-deprivation/article71795069.ece"
+        },
+        {
+          "nom": "BBC",
+          "pays": "Royaume-Uni",
+          "titre": "Le traité de l'eau entre l'Inde et le Bangladesh va expirer sans accord en vue",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o"
+        },
+        {
+          "nom": "India.com",
+          "pays": "Inde",
+          "titre": "Le traité du Gange expire après 30 ans faute d'accord sur le partage",
+          "url": "https://www.india.com/news/world/ganga-water-treaty-lapses-after-30-years-without-renewal-as-india-bangladesh-differ-on-allocation-8552489/"
+        }
+      ],
+      "carte": {
+        "titre": "Farakka, le robinet du Gange",
+        "bbox": [
+          78,
+          18,
+          96,
+          30
+        ],
+        "groupes": [
+          {
+            "nom": "Inde, en amont",
+            "pays": [
+              "IN"
+            ]
+          },
+          {
+            "nom": "Bangladesh, en aval",
+            "pays": [
+              "BD"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Barrage de Farakka",
+            "lat": 24.8,
+            "lon": 87.92,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Calcutta",
+            "lat": 22.57,
+            "lon": 88.36,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Dacca",
+            "lat": 23.81,
+            "lon": 90.41,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Le barrage est à quelques kilomètres de la frontière : l'Inde y décide de l'eau qui part vers Calcutta et de celle qui entre au Bangladesh."
+      }
+    }
+  ],
+  "economie": [
+    {
+      "id": "petrole-ormuz-blocus",
+      "titre": "Pétrole : au plus bas depuis août, malgré de nouveaux pétroliers touchés à Ormuz",
+      "faits": "Le baril est tombé jeudi au plus bas depuis août, sur l'espoir d'une désescalade avec l'Iran. Vendredi, un pétrolier a pourtant été touché à la sortie d'Ormuz, sans blessés. Washington affirme que son blocus a coupé le pétrole iranien vers la Chine.",
+      "pourquoi": "Privé de son premier client, l'Iran a intérêt à continuer de menacer le trafic.",
+      "non_confirme": "Bessent affirme que les importations chinoises de brut ont bondi de 20 % en novembre grâce à d'autres fournisseurs ; le chiffre n'a pas été vérifié par les médias qui le rapportent. L'auteur du tir contre le pétrolier n'est pas identifié.",
+      "regards": [
+        {
+          "media": "BBC (Royaume-Uni)",
+          "angle": "Relie la baisse du pétrole au départ de Netanyahou et aux pressions du Congrès contre la guerre."
+        },
+        {
+          "media": "Middle East Eye (Royaume-Uni)",
+          "angle": "Rapporte la déclaration de Bessent sans pouvoir la vérifier."
+        }
+      ],
+      "sources": [
+        {
+          "nom": "BBC",
+          "pays": "Royaume-Uni",
+          "titre": "Le pétrole au plus bas depuis août sur l'espoir de paix entre les États-Unis et l'Iran",
+          "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o"
+        },
+        {
+          "nom": "The Guardian",
+          "pays": "Royaume-Uni",
+          "titre": "Le pétrole au plus bas depuis août sur l'espoir d'une désescalade dans la guerre en Iran",
+          "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
+        },
+        {
+          "nom": "Al Arabiya (dépêche Reuters)",
+          "pays": "Arabie saoudite",
+          "titre": "Un pétrolier touché par un projectile inconnu près du détroit d'Ormuz, selon l'UKMTO",
+          "url": "https://english.alarabiya.net/News/gulf/2026/12/12/tanker-struck-by-unknown-projectile-near-strait-of-hormuz-ukmto-says"
+        },
+        {
+          "nom": "Middle East Eye",
+          "pays": "Royaume-Uni",
+          "titre": "L'Iran n'exporte plus de pétrole vers la Chine, selon le secrétaire américain au Trésor",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-no-longer-exporting-oil-china-says-us-treasury-secretary"
+        }
+      ],
+      "carte": {
+        "titre": "Le détroit d'Ormuz",
+        "bbox": [
+          48,
+          22,
+          64,
+          30
+        ],
+        "groupes": [
+          {
+            "nom": "Iran, sous blocus américain",
+            "pays": [
+              "IR"
+            ]
+          },
+          {
+            "nom": "Oman et Émirats, sur la rive sud",
+            "pays": [
+              "OM",
+              "AE"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Khasab (pétrolier touché au large)",
+            "lat": 26.18,
+            "lon": 56.25,
+            "cote": "droite"
+          },
+          {
+            "nom": "Île de Qeshm",
+            "lat": 26.85,
+            "lon": 55.9,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Le pétrolier a été touché à environ 28 km au nord-est de Khasab, à la pointe omanaise du détroit (position approximative). Avant la guerre, près d'un cinquième du pétrole mondial passait ici."
+      }
+    },
+    {
+      "id": "usa-quantique-exportations",
+      "titre": "Quantique : Washington soumet à licence quatre technologies clés",
+      "faits": "Dès lundi, exporter des réfrigérateurs à hélium, des logiciels de puces cryogéniques, certains lasers ultra-stables et un procédé de fabrication de puces exigera une licence américaine, sauf vers quelques alliés proches.",
+      "pourquoi": "Washington veut garder son avance sur la Chine dans l'ordinateur quantique, capable un jour de casser les codes secrets actuels.",
+      "regards": [
+        {
+          "media": "Le Monde (France)",
+          "angle": "Souligne l'argument de sécurité nationale et le cas des outils de refroidissement."
+        },
+        {
+          "media": "Bloomberg (États-Unis)",
+          "angle": "Révèle la mesure dès jeudi, avant sa publication officielle lundi."
+        }
+      ],
+      "sources": [
+        {
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "Les États-Unis durcissent les règles d'exportation sur l'informatique quantique pour protéger la sécurité nationale",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/12/les-etats-unis-durcissent-les-regles-d-exportation-sur-l-informatique-quantique-pour-proteger-la-securite-nationale_6820939_3234.html"
+        },
+        {
+          "nom": "Bloomberg",
+          "pays": "États-Unis",
+          "titre": "Les États-Unis vont restreindre l'exportation de technologies pour l'informatique quantique",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing"
+        },
+        {
+          "nom": "StockAnalysis (dépêche Reuters)",
+          "pays": "États-Unis",
+          "titre": "Les États-Unis exigeront des licences pour exporter quatre technologies quantiques et de fabrication de puces vers tous les pays",
+          "url": "https://stockanalysis.com/news/us-export-licenses-quantum-technology/"
+        }
+      ]
+    }
+  ],
+  "defense": [
+    {
+      "id": "kiev-voiture-piegee-general",
+      "titre": "Kiev : un général tué par une voiture piégée en plein centre",
+      "faits": "Jeudi, l'explosion d'une voiture piégée au centre de Kiev a tué quatre militaires ukrainiens, dont un général de brigade. Volodymyr Zelensky affirme que le suspect a « des liens avec la Russie ».",
+      "pourquoi": "Frapper des chefs militaires au cœur de la capitale montre que la guerre se joue aussi dans l'ombre, par le sabotage et les assassinats.",
+      "non_confirme": "Le rôle exact de Moscou n'est pas établi : seules les autorités ukrainiennes l'affirment, et la Russie n'a pas revendiqué. L'identité et les fonctions précises des victimes varient selon les médias.",
+      "regards": [
+        {
+          "media": "Le Monde (France)",
+          "angle": "Suit l'enquête et les accusations de Zelensky contre Moscou."
+        },
+        {
+          "media": "The Guardian (Royaume-Uni)",
+          "angle": "Traite l'attentat avec les frappes sur les bus de Zaporijia, survenus le même jour."
+        }
+      ],
+      "sources": [
+        {
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "À Kiev, un attentat à la voiture piégée tue quatre militaires ukrainiens en plein centre-ville",
+          "url": "https://www.lemonde.fr/international/article/2026/12/11/a-kiev-un-attentat-a-la-voiture-piegee-tue-quatre-militaires-ukrainiens-en-plein-centre-ville_6820765_3210.html"
+        },
+        {
+          "nom": "The Guardian",
+          "pays": "Royaume-Uni",
+          "titre": "Une frappe russe sur un bus tue 20 personnes, un général tué par une voiture piégée à Kiev",
+          "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine"
+        },
+        {
+          "nom": "Deutsche Welle",
+          "pays": "Allemagne",
+          "titre": "Un général ukrainien parmi les victimes d'une explosion de voiture à Kiev",
+          "url": "https://www.dw.com/en/ukrainian-general-among-those-killed-in-car-blast-in-kyiv/a-80200258"
+        }
+      ]
+    },
+    {
+      "id": "france-ia-quantique-armees",
+      "titre": "France : Macron annonce un « cinquième âge de la guerre »",
+      "faits": "Pour les 150 ans de l'École de guerre, Emmanuel Macron a jugé que l'IA ouvre un « cinquième âge de la guerre » et que le doublement du budget des armées depuis 2017 n'est « pas suffisant ». Le lendemain, trois start-up françaises ont été retenues pour l'ordinateur quantique militaire.",
+      "pourquoi": "Paris veut son autonomie dans des technologies que Washington verrouille.",
+      "regards": [
+        {
+          "media": "Opex360 (France)",
+          "angle": "Détaille le programme PROQCIMA et l'objectif d'un prototype opérationnel d'ici 2032."
+        },
+        {
+          "media": "AFP (agence)",
+          "angle": "Retient l'appel à une coopération européenne sur l'IA et le soutien appuyé à Mistral AI, face aux géants américains et chinois."
+        }
+      ],
+      "sources": [
+        {
+          "nom": "Élysée",
+          "pays": "France",
+          "titre": "150 ans de l'École de guerre",
+          "url": "https://www.elysee.fr/emmanuel-macron/2026/12/10/150-ans-de-lecole-de-guerre"
+        },
+        {
+          "nom": "Opex360",
+          "pays": "France",
+          "titre": "Le ministère des Armées accélère le développement de l'ordinateur quantique PROQCIMA",
+          "url": "https://www.opex360.com/2026/12/11/le-ministere-des-armees-accelere-le-developpement-de-lordinateur-quantique-proqcima/"
+        },
+        {
+          "nom": "Arab News Pakistan (AFP)",
+          "pays": "Pakistan",
+          "titre": "Macron voit l'IA ouvrir un nouvel âge de la guerre",
+          "url": "https://www.arabnews.pk/world/frances-macron-sees-ai-bringing-new-age-in-warfare-3009560"
+        },
+        {
+          "nom": "Domani",
+          "pays": "Italie",
+          "titre": "Le discours de Macron aux forces armées",
+          "url": "https://www.editorialedomani.it/politica/europa/macron-ucraina-guerra-ai-ia-mistral-fd8sk8zp"
+        }
+      ]
+    }
+  ],
+  "a_surveiller": [
+    {
+      "quand": "Lun. 14 déc., Bruxelles",
+      "evenement": "Réunion des ministres des Affaires étrangères de l'UE sur un 22e paquet de sanctions contre la Russie.",
+      "enjeu": "Montrer que l'Europe maintient la pression malgré les trêves négociées par Washington."
+    },
+    {
+      "quand": "Mar. 15 et mer. 16 déc. (date annoncée par Moscou)",
+      "evenement": "Échange de 3 404 prisonniers entre la Russie et l'Ukraine.",
+      "enjeu": "Premier test concret de l'accord obtenu par Trump avant les trêves des fêtes."
+    }
+  ]
+}
