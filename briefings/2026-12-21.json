@@ -8,15 +8,15 @@
       "titre": "Liban : le Hezbollah défie le gouvernement au cœur de Beyrouth",
       "faits": "Dimanche, des dizaines de milliers de partisans du Hezbollah se sont rassemblés près du siège du Premier ministre. Leur chef, Naïm Qassem, exige la levée de l'interdiction de ses activités militaires et la libération de suspects. Au moins une personne a été tuée par balle après la manifestation.",
       "pourquoi": "Pour la première fois, l'État tente vraiment de désarmer le Hezbollah : la rue devient le terrain du bras de fer.",
-      "non_confirme": "La foule est estimée à 75 000 personnes par Al Jazeera, plus de 150 000 par France Info et environ 200 000 par une source sécuritaire citée par l'AFP. Al Jazeera et France 24 parlent d'un mort (23 blessés selon Al Jazeera) ; d'autres médias, dont le Jerusalem Post, en comptent deux.",
+      "non_confirme": "La foule est estimée à 75 000 personnes (Al Jazeera), plus de 150 000 (France Info, RFI) ou environ 200 000 (une source sécuritaire citée par l'AFP, The Guardian). Al Jazeera, France 24 et la BBC parlent d'un mort ; Le Monde et Euronews en comptent deux.",
       "regards": [
         {
           "media": "Al Jazeera (Qatar)",
           "angle": "Raconte une lutte de pouvoir pour l'autorité de l'État, et donne la parole au président Aoun, qui dit que l'État « seul » décide de la guerre et de la paix."
         },
         {
-          "media": "Al-Monitor (États-Unis)",
-          "angle": "Insiste sur la mise en scène : discours télévisé de Qassem devant le siège du gouvernement, jugé « provocateur »."
+          "media": "Libération (France)",
+          "angle": "Souligne la solitude du Hezbollah : peu de drapeaux d'autres partis ou communautés dans l'immense cortège."
         },
         {
           "media": "France 24 (France)",
@@ -73,6 +73,10 @@
           {
             "sujet": "Guerre contre l'Iran",
             "explication": "Le Hezbollah a tiré sur Israël au début de la guerre américano-israélienne contre l'Iran ; son désarmement affaiblit tout l'« axe » iranien."
+          },
+          {
+            "sujet": "France",
+            "explication": "Emmanuel Macron est attendu ce lundi au Liban, auprès des soldats français de la Finul, alors que Paris défend un maintien temporaire des Casques bleus."
           }
         ],
         "pour_moi": "Pas d'effet direct à Mayotte. La France est très liée au Liban (histoire, francophonie, soldats de la Finul, diaspora) et soutient le plan de désarmement : une crise à Beyrouth la concerne directement.",
@@ -104,10 +108,22 @@
           "url": "https://www.usnews.com/news/world/articles/2026-12-20/hezbollah-stages-largest-anti-government-rally-yet-in-beirut"
         },
         {
-          "nom": "Al-Monitor",
-          "pays": "États-Unis",
-          "titre": "Le Hezbollah se rassemble pour une démonstration de force à Beyrouth",
-          "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-gathers-show-force-major-beirut-rally"
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "A Beyrouth, les partisans du Hezbollah défient les autorités libanaises : « Nous n'avons plus confiance en l'Etat »",
+          "url": "https://www.lemonde.fr/international/article/2026/12/20/nous-n-avons-plus-confiance-en-l-etat-a-beyrouth-les-partisans-du-hezbollah-defient-les-autorites-libanaises_6823779_3210.html"
+        },
+        {
+          "nom": "BBC",
+          "pays": "Royaume-Uni",
+          "titre": "Des dizaines de milliers de partisans du Hezbollah manifestent dans le centre de Beyrouth",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
+        },
+        {
+          "nom": "The Guardian",
+          "pays": "Royaume-Uni",
+          "titre": "Le chef du Hezbollah promet « aucune limite » après un mort lors d'une immense manifestation à Beyrouth",
+          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"
         }
       ],
       "carte": {
@@ -168,6 +184,10 @@
         {
           "media": "Sudan Tribune (Soudan)",
           "angle": "Explique la stratégie de l'armée : détruire l'aéroport de Nyala, point d'arrivée de l'aide venue de Libye et du Tchad, sous influence émiratie."
+        },
+        {
+          "media": "Le Monde (France)",
+          "angle": "Cite l'ONU : près de 75 % des civils tués cette année dans la guerre, plus de 1 600 personnes, l'ont été par des drones."
         }
       ],
       "comprendre": {
@@ -202,7 +222,7 @@
           ],
           "precedent": "Au Yémen, la coalition saoudienne a frappé pendant des années des marchés et des écoles au nom de la lutte contre les Houthis, sans victoire militaire. Les frappes aériennes sur des zones peuplées affaiblissent rarement un adversaire enraciné, mais elles alimentent sa propagande."
         },
-        "pourquoi_maintenant": "Selon des sources militaires citées par le Sudan Tribune, l'armée veut détruire les moyens des FSR avant des opérations au sol au Kordofan et au Darfour. Les drones, souvent d'origine turque selon plusieurs médias, lui permettent de frapper loin sans aviation lourde.",
+        "pourquoi_maintenant": "Selon des sources militaires citées par le Sudan Tribune, l'armée veut détruire les moyens des FSR avant des opérations au sol au Kordofan et au Darfour. Les drones, souvent d'origine turque selon plusieurs médias, lui permettent de frapper loin sans aviation lourde. Les deux camps en usent : selon l'ONU, citée par Le Monde, les drones ont causé près de trois quarts des morts civiles de l'année.",
         "gagnants": [
           "Les fournisseurs de drones et d'armes des deux camps.",
           "L'armée, si elle désorganise vraiment la logistique des FSR."
@@ -242,6 +262,18 @@
           "pays": "Soudan",
           "titre": "Des frappes de drones sur Nyala tuent et blessent des dizaines de civils, selon des sources",
           "url": "https://sudantribune.com/article/322526"
+        },
+        {
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "Au Soudan, des attaques de drones font des dizaines de morts, dont des enfants, dans un camp de déplacés du Darfour",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/20/au-soudan-des-attaques-de-drones-font-des-dizaines-de-morts-dont-des-enfants-dans-un-camp-de-deplaces-du-darfour_6823762_3212.html"
+        },
+        {
+          "nom": "RTBF",
+          "pays": "Belgique",
+          "titre": "Au Darfour, des frappes de drones font des dizaines de morts, dont des enfants qui jouaient au football",
+          "url": "https://www.rtbf.be/article/au-darfour-des-frappes-de-drones-font-des-dizaines-de-morts-dont-des-enfants-qui-jouaient-au-football-11833017"
         }
       ],
       "carte": {
@@ -518,8 +550,8 @@
         {
           "nom": "BBC",
           "pays": "Royaume-Uni",
-          "titre": "Les Maldives disent avoir des documents prouvant une revendication historique sur les Chagos (repris par Ada Derana)",
-          "url": "https://adaderana.lk/news/253653"
+          "titre": "Les Maldives disent avoir des documents prouvant une revendication historique sur les Chagos",
+          "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo"
         },
         {
           "nom": "The Nation",
@@ -592,7 +624,7 @@
       "titre": "France : la colère contre la vie chère défie l'interdiction de manifester",
       "faits": "Samedi, 73 000 personnes ont manifesté en France selon le ministère de l'Intérieur, malgré l'interdiction des cortèges dans les centres-villes et 70 000 policiers mobilisés. Il y a eu 662 interpellations. C'était l'« acte X » d'un mouvement contre la vie chère lancé à l'automne.",
       "pourquoi": "À quatre mois de la présidentielle, un mouvement social durable et des interdictions de manifester tendent le climat politique.",
-      "non_confirme": "L'Union étudiante revendique plus de 100 000 manifestants. Le chiffre d'une baisse de 50 % du chiffre d'affaires de Noël vient de commerçants interrogés par Euronews, sans étude globale.",
+      "non_confirme": "L'Union étudiante revendique plus de 100 000 manifestants. Pour les pertes des commerces, CCI France parle de 40 % de chiffre d'affaires en moins par rapport au même samedi de 2025 (Le Monde) ; des commerçants interrogés par Euronews évoquent 50 %.",
       "regards": [
         {
           "media": "Ouest-France (France)",
@@ -600,7 +632,7 @@
         },
         {
           "media": "Euronews (Europe)",
-          "angle": "Insiste sur les pertes des commerçants et l'initiative « Une journée sans nous » sur le rôle des travailleurs immigrés."
+          "angle": "Insiste sur les pertes des commerçants et sur l'initiative « Une journée sans nous », consacrée au rôle des travailleurs immigrés."
         }
       ],
       "comprendre": {
@@ -674,6 +706,12 @@
           "pays": "International",
           "titre": "Mobilisation du 19 décembre : Emmanuel Macron convoque un conseil de défense (BFMTV avec l'AFP)",
           "url": "https://fr.news.yahoo.com/mobilisation-19-d%C3%A9cembre-emmanuel-macron-060103828.html"
+        },
+        {
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "Manifestations du 19 décembre : pour le dernier samedi avant Noël, les commerçants ont perdu 40 % de chiffre d'affaires par rapport à 2025, selon CCI France",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/20/manifestations-du-19-decembre-pour-le-dernier-samedi-avant-noel-les-commercants-ont-perdu-40-de-chiffre-d-affaires-par-rapport-a-2025-selon-cci-france_6823745_3234.html"
         }
       ]
     }
@@ -822,6 +860,18 @@
           "pays": "Ukraine",
           "titre": "Le pont de Kertch endommagé par l'attaque de missiles du 20 décembre, selon des images satellites",
           "url": "https://english.nv.ua/nation/kerch-bridge-damaged-in-dec-20-missile-attack-satellite-images-show-50669651.html"
+        },
+        {
+          "nom": "BBC",
+          "pays": "Royaume-Uni",
+          "titre": "De nouvelles frappes sur le pont de Crimée de Poutine interrompent le trafic ferroviaire, selon l'Ukraine",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+        },
+        {
+          "nom": "The Guardian",
+          "pays": "Royaume-Uni",
+          "titre": "L'Ukraine lance une nouvelle attaque contre le pont de Kertch alors que les tensions Russie-Europe montent",
+          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
         }
       ],
       "carte": {
@@ -925,9 +975,9 @@
   ],
   "a_surveiller": [
     {
-      "quand": "Du jeu. 24 au sam. 26 déc.",
-      "evenement": "Première trêve de trois jours en Ukraine, négociée par Washington (une autre est prévue du 6 au 8 janvier).",
-      "enjeu": "Les frappes sur le pont de Crimée la fragilisent avant même son début."
+      "quand": "Lundi 21 déc., Liban",
+      "evenement": "Emmanuel Macron rend visite aux soldats français de la Finul.",
+      "enjeu": "Paris veut garder des Casques bleus au Sud-Liban en pleine crise avec le Hezbollah."
     },
     {
       "quand": "Fin janvier",
