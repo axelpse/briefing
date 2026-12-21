@@ -1,0 +1,938 @@
+{
+  "date": "2026-12-21",
+  "titre_du_jour": "Le Hezbollah défie l'État libanais dans la rue, le Soudan bombarde un camp de déplacés, les Maldives réclament les Chagos",
+  "temps_lecture": 3,
+  "essentiel": [
+    {
+      "id": "liban-hezbollah-rassemblement",
+      "titre": "Liban : le Hezbollah défie le gouvernement au cœur de Beyrouth",
+      "faits": "Dimanche, des dizaines de milliers de partisans du Hezbollah se sont rassemblés près du siège du Premier ministre. Leur chef, Naïm Qassem, exige la levée de l'interdiction de ses activités militaires et la libération de suspects. Au moins une personne a été tuée par balle après la manifestation.",
+      "pourquoi": "Pour la première fois, l'État tente vraiment de désarmer le Hezbollah : la rue devient le terrain du bras de fer.",
+      "non_confirme": "La foule est estimée à 75 000 personnes par Al Jazeera, plus de 150 000 par France Info et environ 200 000 par une source sécuritaire citée par l'AFP. Al Jazeera et France 24 parlent d'un mort (23 blessés selon Al Jazeera) ; d'autres médias, dont le Jerusalem Post, en comptent deux.",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Raconte une lutte de pouvoir pour l'autorité de l'État, et donne la parole au président Aoun, qui dit que l'État « seul » décide de la guerre et de la paix."
+        },
+        {
+          "media": "Al-Monitor (États-Unis)",
+          "angle": "Insiste sur la mise en scène : discours télévisé de Qassem devant le siège du gouvernement, jugé « provocateur »."
+        },
+        {
+          "media": "France 24 (France)",
+          "angle": "Met en avant la mort d'un partisan du Hezbollah et l'appel du Premier ministre à l'unité."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Le Hezbollah est à la fois un parti chiite représenté au Parlement et une milice armée, longtemps plus puissante que l'armée libanaise, financée et équipée par l'Iran. Le Liban est un petit pays de 10 000 km² où le pouvoir est partagé entre communautés (chrétiens, sunnites, chiites, druzes). Le président Joseph Aoun et le Premier ministre Nawaf Salam veulent que l'État ait le monopole des armes. En mars, le gouvernement a interdit les activités militaires du Hezbollah, après qu'il a entraîné le pays dans la guerre régionale contre Israël. Le 1er décembre, une affaire d'un demi-tonne d'explosifs saisis a été confiée à la plus haute juridiction pénale, ce qui a déclenché des manifestations quotidiennes.",
+        "racines": {
+          "origines": "Le Hezbollah naît pendant la guerre civile, après l'invasion israélienne de 1982, avec l'aide des Gardiens de la révolution iraniens. Les accords de Taëf de 1989 ont désarmé les milices, sauf lui, au nom de la « résistance » à l'occupation israélienne du Sud. Depuis, chaque tentative de désarmement s'est heurtée à sa force et à son poids dans la communauté chiite.",
+          "dates_cles": [
+            {
+              "date": "1975-1990",
+              "fait": "Guerre civile libanaise entre milices communautaires."
+            },
+            {
+              "date": "1982",
+              "fait": "Invasion israélienne du Liban ; naissance du Hezbollah avec le soutien de l'Iran."
+            },
+            {
+              "date": "1989",
+              "fait": "Accords de Taëf : les milices doivent rendre leurs armes, le Hezbollah garde les siennes."
+            },
+            {
+              "date": "2006",
+              "fait": "Guerre de 33 jours entre Israël et le Hezbollah."
+            },
+            {
+              "date": "2024",
+              "fait": "Nouvelle guerre avec Israël ; le chef historique Hassan Nasrallah est tué."
+            },
+            {
+              "date": "Mars 2026",
+              "fait": "Le gouvernement interdit les activités militaires et sécuritaires du Hezbollah."
+            }
+          ],
+          "precedent": "En mai 2008, quand le gouvernement avait voulu démanteler le réseau de télécommunications du Hezbollah, la milice avait pris le contrôle de Beyrouth-Ouest en quelques jours, forçant le gouvernement à reculer. La différence aujourd'hui : le Hezbollah sort affaibli des guerres avec Israël, et l'État bénéficie d'un fort soutien américain et saoudien."
+        },
+        "pourquoi_maintenant": "Le Hezbollah a été très affaibli militairement par Israël, qui occupe encore une partie du Sud. Le gouvernement profite de ce moment pour imposer son autorité, avec l'appui de Washington. Le Hezbollah répond par la rue pour montrer qu'il garde le soutien d'une grande partie des chiites.",
+        "gagnants": [
+          "L'État libanais, s'il obtient le monopole des armes sans guerre civile.",
+          "Israël et les États-Unis, qui réclament ce désarmement depuis des années."
+        ],
+        "perdants": [
+          "Le Hezbollah, qui risque de perdre ce qui fait sa force.",
+          "L'Iran, qui perdrait son principal allié armé au Proche-Orient.",
+          "Les Libanais, si la tension dégénère en affrontements entre communautés."
+        ],
+        "liens": [
+          {
+            "sujet": "Fin des Casques bleus",
+            "explication": "L'ONU organise le départ de la Finul du Sud-Liban (briefing du 19 déc.) : l'armée libanaise devra tenir seule la zone."
+          },
+          {
+            "sujet": "Guerre contre l'Iran",
+            "explication": "Le Hezbollah a tiré sur Israël au début de la guerre américano-israélienne contre l'Iran ; son désarmement affaiblit tout l'« axe » iranien."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. La France est très liée au Liban (histoire, francophonie, soldats de la Finul, diaspora) et soutient le plan de désarmement : une crise à Beyrouth la concerne directement.",
+        "a_retenir": "Le Liban tente ce qu'il n'a jamais réussi depuis 1989 : désarmer le Hezbollah ; la rue dira si l'État en a les moyens."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Le président libanais réplique au Hezbollah alors que la lutte de pouvoir s'intensifie",
+          "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+        },
+        {
+          "nom": "France 24",
+          "pays": "France",
+          "titre": "Au Liban, un partisan du Hezbollah tué après une manifestation massive à Beyrouth",
+          "url": "https://www.france24.com/fr/moyen-orient/20261220-liban-le-hezbollah-organise-une-d%C3%A9monstration-de-force-dans-le-centre-de-beyrouth"
+        },
+        {
+          "nom": "France Info",
+          "pays": "France",
+          "titre": "Plus de 150 000 partisans du Hezbollah ont manifesté au Liban, une personne tuée par balle en marge du cortège",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/plus-de-150-000-partisans-du-hezbollah-manifestent-au-liban_8337654.html"
+        },
+        {
+          "nom": "Reuters",
+          "pays": "International",
+          "titre": "Le Hezbollah organise son plus grand rassemblement antigouvernemental à Beyrouth",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-20/hezbollah-stages-largest-anti-government-rally-yet-in-beirut"
+        },
+        {
+          "nom": "Al-Monitor",
+          "pays": "États-Unis",
+          "titre": "Le Hezbollah se rassemble pour une démonstration de force à Beyrouth",
+          "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-gathers-show-force-major-beirut-rally"
+        }
+      ],
+      "carte": {
+        "titre": "Le Liban, entre Israël et la Syrie",
+        "bbox": [
+          32.5,
+          31.8,
+          38.5,
+          35
+        ],
+        "groupes": [
+          {
+            "nom": "Liban : l'État veut désarmer le Hezbollah",
+            "pays": [
+              "LB"
+            ]
+          },
+          {
+            "nom": "Israël, qui occupe encore une partie du Sud-Liban",
+            "pays": [
+              "IL"
+            ]
+          },
+          {
+            "nom": "Syrie",
+            "pays": [
+              "SY"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Beyrouth (rassemblement)",
+            "lat": 33.89,
+            "lon": 35.5
+          },
+          {
+            "nom": "Tyr",
+            "lat": 33.27,
+            "lon": 35.2,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Le Liban est minuscule : moins de 80 km séparent Beyrouth de la frontière israélienne. Le Hezbollah est surtout implanté dans le Sud, la plaine de la Bekaa et la banlieue sud de Beyrouth."
+      }
+    },
+    {
+      "id": "soudan-nyala-drones",
+      "titre": "Soudan : des drones frappent un camp de déplacés au Darfour",
+      "faits": "Samedi, des drones ont frappé Nyala, capitale du Sud-Darfour tenue par les paramilitaires des FSR, dont un camp de déplacés. L'ONU parle de dizaines de morts. Une ONG soudanaise accuse l'armée.",
+      "pourquoi": "L'armée veut casser la « capitale » des FSR avant une offensive au sol, mais ce sont des civils déjà déplacés qui meurent.",
+      "non_confirme": "Les Emergency Lawyers comptent 13 civils tués, dont quatre enfants, sur le terrain de football (Al Jazeera) ; le Sudan Tribune en compte au moins 10. L'armée n'a pas commenté. Selon Al Jazeera, des renforts pro-armée sont aussi arrivés à Gedaref, près de l'Éthiopie, accusée par Khartoum de soutenir les FSR, ce qu'Addis-Abeba dément.",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Relie les frappes à la montée des tensions avec l'Éthiopie et au bilan de plus de 200 000 morts depuis 2023."
+        },
+        {
+          "media": "Sudan Tribune (Soudan)",
+          "angle": "Explique la stratégie de l'armée : détruire l'aéroport de Nyala, point d'arrivée de l'aide venue de Libye et du Tchad, sous influence émiratie."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Depuis avril 2023, deux généraux se battent pour le pouvoir au Soudan : l'armée régulière (SAF) d'Abdel Fattah al-Burhan, basée à Port-Soudan, et les Forces de soutien rapide (FSR) de Mohamed Hamdan Daglo, dit « Hemedti ». Les FSR contrôlent presque tout le Darfour, à l'ouest, et ont fait de Nyala leur quartier général. L'armée, qui n'a pas d'avions en nombre suffisant, mène depuis des mois une campagne de drones sur la ville. Le Soudan est aujourd'hui la plus grande crise de déplacement au monde.",
+        "racines": {
+          "origines": "Le Darfour est marginalisé depuis l'indépendance. En 2003, le régime d'Omar el-Béchir arme des milices arabes, les Janjawid, contre des rebelles issus de populations non arabes : massacres, accusations de génocide. Ces milices deviennent les FSR en 2013. Après la chute de Béchir en 2019, armée et FSR partagent le pouvoir, puis se déchirent sur l'intégration des FSR dans l'armée.",
+          "dates_cles": [
+            {
+              "date": "1956",
+              "fait": "Indépendance du Soudan."
+            },
+            {
+              "date": "2003",
+              "fait": "Guerre du Darfour : les milices Janjawid sèment la terreur."
+            },
+            {
+              "date": "2013",
+              "fait": "Les Janjawid sont transformés en Forces de soutien rapide."
+            },
+            {
+              "date": "2019",
+              "fait": "Chute d'Omar el-Béchir après des mois de manifestations."
+            },
+            {
+              "date": "Avril 2023",
+              "fait": "Début de la guerre entre l'armée et les FSR."
+            },
+            {
+              "date": "Oct. 2023",
+              "fait": "Les FSR prennent Nyala, qui devient leur capitale de fait."
+            }
+          ],
+          "precedent": "Au Yémen, la coalition saoudienne a frappé pendant des années des marchés et des écoles au nom de la lutte contre les Houthis, sans victoire militaire. Les frappes aériennes sur des zones peuplées affaiblissent rarement un adversaire enraciné, mais elles alimentent sa propagande."
+        },
+        "pourquoi_maintenant": "Selon des sources militaires citées par le Sudan Tribune, l'armée veut détruire les moyens des FSR avant des opérations au sol au Kordofan et au Darfour. Les drones, souvent d'origine turque selon plusieurs médias, lui permettent de frapper loin sans aviation lourde.",
+        "gagnants": [
+          "Les fournisseurs de drones et d'armes des deux camps.",
+          "L'armée, si elle désorganise vraiment la logistique des FSR."
+        ],
+        "perdants": [
+          "Les déplacés du Darfour, frappés là où ils avaient fui.",
+          "Les pays voisins (Tchad, Soudan du Sud, Éthiopie), qui accueillent des réfugiés et risquent d'être entraînés."
+        ],
+        "liens": [
+          {
+            "sujet": "Éthiopie",
+            "explication": "Le G7 craignait déjà une guerre élargie à l'Éthiopie (briefing du 17 déc.) ; les renforts envoyés à Gedaref vont dans ce sens."
+          },
+          {
+            "sujet": "Russie et Africains",
+            "explication": "Le Soudan est aussi un terrain d'influence pour la Russie, les Émirats, l'Égypte et la Turquie, qui soutiennent l'un ou l'autre camp."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. La guerre déstabilise toute la mer Rouge et l'Afrique de l'Est, déjà touchées par la guerre au Yémen, et pousse des réfugiés vers le Tchad, où l'armée française est revenue.",
+        "a_retenir": "Au Soudan, l'armée frappe la capitale des FSR depuis le ciel, mais ce sont les civils déplacés qui paient le prix."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Une attaque de drone au Soudan tue 13 civils, selon une organisation de défense des droits",
+          "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says"
+        },
+        {
+          "nom": "France 24",
+          "pays": "France",
+          "titre": "Des frappes de drones tuent des dizaines de personnes dans un camp de déplacés au Soudan, selon l'ONU",
+          "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says"
+        },
+        {
+          "nom": "Sudan Tribune",
+          "pays": "Soudan",
+          "titre": "Des frappes de drones sur Nyala tuent et blessent des dizaines de civils, selon des sources",
+          "url": "https://sudantribune.com/article/322526"
+        }
+      ],
+      "carte": {
+        "titre": "Soudan : Nyala, capitale des FSR",
+        "bbox": [
+          18,
+          6,
+          42,
+          22
+        ],
+        "groupes": [
+          {
+            "nom": "Soudan, en guerre depuis avril 2023",
+            "pays": [
+              "SD"
+            ]
+          },
+          {
+            "nom": "Éthiopie, accusée par Khartoum de soutenir les FSR (elle dément)",
+            "pays": [
+              "ET"
+            ]
+          },
+          {
+            "nom": "Voisins par où passent, selon le Sudan Tribune, les approvisionnements des FSR",
+            "pays": [
+              "LY",
+              "TD"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Nyala (frappes)",
+            "lat": 12.05,
+            "lon": 24.88
+          },
+          {
+            "nom": "Khartoum",
+            "lat": 15.5,
+            "lon": 32.56
+          },
+          {
+            "nom": "Gedaref (renforts)",
+            "lat": 14.03,
+            "lon": 35.38,
+            "cote": "droite"
+          },
+          {
+            "nom": "Port-Soudan (siège de l'armée)",
+            "lat": 19.62,
+            "lon": 37.22,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Le pays est coupé en deux : l'armée tient l'est et la vallée du Nil, les FSR presque tout le Darfour, à l'ouest. Nyala est à plus de 1 000 km de Port-Soudan."
+      }
+    },
+    {
+      "id": "inde-pakistan-kasur",
+      "titre": "Inde-Pakistan : un paysan tué à la frontière, nouvelle crise diplomatique",
+      "faits": "Les deux pays ont convoqué dimanche chacun un diplomate de l'autre. Jeudi, des gardes-frontières indiens ont tué un Pakistanais près de Kasur, au Pendjab. Islamabad dénonce le meurtre d'un paysan désarmé ; New Delhi affirme qu'il avait franchi la frontière armé et avait tiré.",
+      "pourquoi": "Entre deux puissances nucléaires qui se sont affrontées en mai 2025, chaque incident peut relancer l'escalade.",
+      "non_confirme": "Les versions s'opposent : selon l'Inde (rapportée par AP), l'homme portait des armes et de la drogue, et le Pakistan refuse de récupérer le corps ; selon le Pakistan, il travaillait sa terre et n'avait pas franchi la frontière.",
+      "regards": [
+        {
+          "media": "AP (agence)",
+          "angle": "Rappelle que c'est le deuxième incident mortel au même endroit en moins de trois mois, après deux civils tués en octobre."
+        },
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Relie l'incident aux accusations pakistanaises contre le renseignement indien après une attaque contre une mine au Baloutchistan."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "L'Inde et le Pakistan sont nés en 1947 de la partition de l'Empire britannique des Indes. Ils partagent plus de 3 000 km de frontière. Le Pendjab, région agricole très peuplée, a été coupé en deux : Lahore côté pakistanais, Amritsar côté indien. Cette frontière internationale est d'habitude calme, contrairement à la « ligne de contrôle » du Cachemire, où les tirs sont fréquents.",
+        "racines": {
+          "origines": "La partition de 1947 a provoqué des millions de déplacés et des massacres, surtout au Pendjab. Le Cachemire, à majorité musulmane mais rattaché à l'Inde par son maharadja, est disputé depuis. Les deux pays ont la bombe atomique depuis 1998, ce qui rend chaque crise dangereuse.",
+          "dates_cles": [
+            {
+              "date": "1947",
+              "fait": "Partition : naissance de l'Inde et du Pakistan, et première guerre pour le Cachemire."
+            },
+            {
+              "date": "1965",
+              "fait": "Deuxième guerre indo-pakistanaise, déjà au Cachemire."
+            },
+            {
+              "date": "1971",
+              "fait": "Troisième guerre : le Pakistan oriental devient le Bangladesh."
+            },
+            {
+              "date": "1998",
+              "fait": "Essais nucléaires des deux pays."
+            },
+            {
+              "date": "Avril-mai 2025",
+              "fait": "Après le meurtre de 26 touristes au Cachemire, les deux pays s'affrontent militairement, leur crise la plus grave depuis des décennies."
+            },
+            {
+              "date": "Oct. 2026",
+              "fait": "Deux civils pakistanais tués par des gardes indiens près de Kasur."
+            }
+          ],
+          "precedent": "En 2019, un attentat au Cachemire avait conduit à des frappes aériennes indiennes au Pakistan et à un combat aérien. Une désescalade rapide avait suivi, sous pression internationale. Aujourd'hui, les relations sont plus dégradées et les canaux de dialogue presque inexistants."
+        },
+        "pourquoi_maintenant": "Depuis l'affrontement de 2025, la méfiance est totale. Le Pakistan accuse l'Inde d'attiser l'insurrection au Baloutchistan ; l'Inde accuse le Pakistan d'infiltrations et de trafics. Un incident local devient donc vite une affaire d'État.",
+        "gagnants": [
+          "Les nationalistes des deux côtés, qui se nourrissent de la confrontation."
+        ],
+        "perdants": [
+          "Les paysans des zones frontalières, qui vivent sous la menace.",
+          "Le commerce régional, quasi gelé entre les deux pays."
+        ],
+        "liens": [
+          {
+            "sujet": "Bangladesh",
+            "explication": "Né de la guerre de 1971 entre les deux pays, le Bangladesh traverse lui aussi des violences politiques (briefing du 20 déc.)."
+          },
+          {
+            "sujet": "Commerce indien",
+            "explication": "L'Inde multiplie les accords commerciaux (UE, États-Unis, Canada) : une crise avec le Pakistan nuirait à son image de puissance stable."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. Mais l'océan Indien vit sous l'influence de ces deux pays : une crise grave entre eux toucherait les routes maritimes et les communautés indiennes et pakistanaises de la région.",
+        "a_retenir": "Entre l'Inde et le Pakistan, un seul mort à la frontière suffit à rouvrir une crise entre deux puissances nucléaires."
+      },
+      "sources": [
+        {
+          "nom": "AP",
+          "pays": "International",
+          "titre": "Le Pakistan et l'Inde en conflit diplomatique après un meurtre à la frontière",
+          "url": "https://abcnews.com/International/wireStory/pakistan-india-diplomatic-spat-border-killing-139071272"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Le Pakistan et l'Inde convoquent des diplomates après un incident frontalier",
+          "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident"
+        },
+        {
+          "nom": "The New Arab",
+          "pays": "Royaume-Uni",
+          "titre": "Le Pakistan et l'Inde en conflit diplomatique après un meurtre à la frontière",
+          "url": "https://www.newarab.com/news/pakistan-and-india-diplomatic-spat-over-border-killing-0"
+        }
+      ],
+      "carte": {
+        "titre": "Le Pendjab coupé en deux",
+        "bbox": [
+          62,
+          22,
+          88,
+          37
+        ],
+        "groupes": [
+          {
+            "nom": "Pakistan",
+            "pays": [
+              "PK"
+            ]
+          },
+          {
+            "nom": "Inde",
+            "pays": [
+              "IN"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Kasur (incident)",
+            "lat": 31.12,
+            "lon": 74.45,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Amritsar",
+            "lat": 31.63,
+            "lon": 74.87,
+            "cote": "droite"
+          },
+          {
+            "nom": "Srinagar (Cachemire)",
+            "lat": 34.08,
+            "lon": 74.8
+          },
+          {
+            "nom": "New Delhi",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          {
+            "nom": "Islamabad",
+            "lat": 33.69,
+            "lon": 73.05,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Kasur est à quelques kilomètres de la frontière et à 50 km de Lahore. Le Cachemire, plus au nord, reste le cœur du conflit ; la frontière du Pendjab est d'habitude calme."
+      }
+    },
+    {
+      "id": "chagos-maldives",
+      "titre": "Chagos : les Maldives revendiquent l'archipel avant sa restitution",
+      "faits": "Les Maldives ont publié des documents, dont une lettre d'un sultan de 1560, censés prouver des droits historiques sur les Chagos antérieurs à ceux de Maurice. Elles demandent à Londres de les examiner avant tout transfert. Le Foreign Office répond que la souveraineté est « une affaire entre le Royaume-Uni et Maurice ».",
+      "pourquoi": "Un troisième prétendant complique un accord déjà gelé par Washington, qui tient à sa base de Diego Garcia.",
+      "non_confirme": "Selon la presse britannique, Malé consulte des juristes et envisage une action en justice ; ni Maurice ni le président maldivien ne se sont exprimés publiquement à ce stade.",
+      "regards": [
+        {
+          "media": "BBC (Royaume-Uni)",
+          "angle": "Rappelle l'opposition de nombreux Chagossiens à l'accord, qui préféreraient rester britanniques pour pouvoir rentrer."
+        },
+        {
+          "media": "The Nation (Pakistan)",
+          "angle": "Souligne que Maurice affirme avoir été forcée de céder l'archipel illégalement en 1965."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Les Chagos sont une soixantaine d'îles coralliennes au milieu de l'océan Indien, à environ 500 km au sud des Maldives et 2 000 km de Maurice. La plus grande, Diego Garcia, abrite une base militaire américano-britannique majeure, utilisée pour les opérations au Moyen-Orient et en Asie. Le Royaume-Uni a accepté en 2025 de rendre la souveraineté à Maurice, en louant la base environ 101 millions de livres par an. L'accord n'est pas ratifié : l'administration Trump a retiré son soutien.",
+        "racines": {
+          "origines": "Les Chagos étaient administrées depuis Maurice, colonie française puis britannique. En 1965, juste avant l'indépendance mauricienne, Londres les a détachées pour créer une colonie à part et y installer une base avec les États-Unis. Les habitants, les Chagossiens, ont été expulsés vers Maurice et les Seychelles. Les Maldives, elles, invoquent des liens plus anciens, d'avant la colonisation européenne.",
+          "dates_cles": [
+            {
+              "date": "1560",
+              "fait": "Lettre du sultan Hassan IX, « roi des Maldives et des sept îles de Pullobay », nom que Malé associe aux Chagos."
+            },
+            {
+              "date": "1814",
+              "fait": "Le traité de Paris donne Maurice et ses dépendances, dont les Chagos, au Royaume-Uni."
+            },
+            {
+              "date": "1965",
+              "fait": "Londres détache les Chagos de Maurice et crée le Territoire britannique de l'océan Indien."
+            },
+            {
+              "date": "1968-1973",
+              "fait": "Expulsion des Chagossiens pour construire la base de Diego Garcia."
+            },
+            {
+              "date": "2019",
+              "fait": "La Cour internationale de justice juge que Londres doit rendre l'archipel à Maurice."
+            },
+            {
+              "date": "2025",
+              "fait": "Accord de restitution à Maurice avec location de Diego Garcia, gelé ensuite par Washington."
+            }
+          ],
+          "precedent": "Mayotte elle-même est l'objet d'une revendication : les Comores la réclament depuis 1975 et l'ONU leur a donné raison à plusieurs reprises, sans que la France change de position. Les décolonisations inachevées laissent souvent des revendications concurrentes, fondées sur des droits historiques différents."
+        },
+        "pourquoi_maintenant": "Maurice a annoncé de nouvelles négociations avec Londres au début de 2027 et fixé une échéance à mi-février (briefing du 19 déc.). Les Maldives veulent être entendues avant que l'accord ne soit relancé, et profitent du flottement créé par le refus américain.",
+        "gagnants": [
+          "Les Maldives, qui se placent dans le jeu diplomatique.",
+          "Les opposants britanniques à l'accord, qui y voient une preuve qu'il ouvre une « boîte de Pandore »."
+        ],
+        "perdants": [
+          "Maurice, dont le dossier se complique.",
+          "Les Chagossiens, dont le retour s'éloigne encore."
+        ],
+        "liens": [
+          {
+            "sujet": "Mayotte et les Comores",
+            "explication": "Même débat de fond : qui est légitime sur une île détachée lors d'une décolonisation ?"
+          },
+          {
+            "sujet": "Guerre contre l'Iran",
+            "explication": "Diego Garcia sert de base arrière aux bombardiers américains : Washington ne veut aucun doute sur son avenir en pleine guerre dans le Golfe."
+          }
+        ],
+        "pour_moi": "C'est un sujet de notre océan. La querelle des Chagos ressemble à celle de Mayotte avec les Comores : un précédent juridique pour les Chagos peut être cité demain contre la France. Les Seychelles et Madagascar suivent aussi le dossier de près.",
+        "a_retenir": "Les Chagos ont désormais trois prétendants (Royaume-Uni, Maurice, Maldives), et l'avenir de la base de Diego Garcia reste suspendu à Washington."
+      },
+      "sources": [
+        {
+          "nom": "BBC",
+          "pays": "Royaume-Uni",
+          "titre": "Les Maldives disent avoir des documents prouvant une revendication historique sur les Chagos (repris par Ada Derana)",
+          "url": "https://adaderana.lk/news/253653"
+        },
+        {
+          "nom": "The Nation",
+          "pays": "Pakistan",
+          "titre": "Les Maldives disent avoir des documents prouvant une revendication historique sur les Chagos",
+          "url": "https://www.nation.com.pk/21-Dec-2026/maldives-says-documents-showing-historic-claim-chagos-islands"
+        },
+        {
+          "nom": "Periskopi",
+          "pays": "Grèce",
+          "titre": "Les Maldives contestent la restitution des Chagos avec une lettre royale de 1560",
+          "url": "https://periskopi.com/en/2026/12/maldives-challenges-chagos-handover-1560-royal-letter"
+        }
+      ],
+      "carte": {
+        "titre": "Les Chagos, au cœur de l'océan Indien",
+        "bbox": [
+          38,
+          -25,
+          82,
+          8
+        ],
+        "groupes": [
+          {
+            "nom": "Archipel des Chagos (britannique)",
+            "pays": [
+              "IO"
+            ]
+          },
+          {
+            "nom": "Maurice, à qui Londres veut le rendre",
+            "pays": [
+              "MU"
+            ]
+          },
+          {
+            "nom": "Maldives, nouveau prétendant",
+            "pays": [
+              "MV"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Diego Garcia (base)",
+            "lat": -7.31,
+            "lon": 72.41
+          },
+          {
+            "nom": "Malé",
+            "lat": 4.18,
+            "lon": 73.51
+          },
+          {
+            "nom": "Port-Louis",
+            "lat": -20.16,
+            "lon": 57.5
+          },
+          {
+            "nom": "Mamoudzou",
+            "lat": -12.78,
+            "lon": 45.23
+          }
+        ],
+        "legende": "Les Chagos sont bien plus proches des Maldives (environ 500 km) que de Maurice (environ 2 000 km). Mayotte est à près de 3 000 km de Diego Garcia."
+      }
+    },
+    {
+      "id": "france-vie-chere-19-decembre",
+      "titre": "France : la colère contre la vie chère défie l'interdiction de manifester",
+      "faits": "Samedi, 73 000 personnes ont manifesté en France selon le ministère de l'Intérieur, malgré l'interdiction des cortèges dans les centres-villes et 70 000 policiers mobilisés. Il y a eu 662 interpellations. C'était l'« acte X » d'un mouvement contre la vie chère lancé à l'automne.",
+      "pourquoi": "À quatre mois de la présidentielle, un mouvement social durable et des interdictions de manifester tendent le climat politique.",
+      "non_confirme": "L'Union étudiante revendique plus de 100 000 manifestants. Le chiffre d'une baisse de 50 % du chiffre d'affaires de Noël vient de commerçants interrogés par Euronews, sans étude globale.",
+      "regards": [
+        {
+          "media": "Ouest-France (France)",
+          "angle": "Détaille les dégradations ville par ville (Rennes, Caen, Marseille) et les enquêtes de l'IGPN sur les policiers."
+        },
+        {
+          "media": "Euronews (Europe)",
+          "angle": "Insiste sur les pertes des commerçants et l'initiative « Une journée sans nous » sur le rôle des travailleurs immigrés."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Depuis l'automne, des journées de mobilisation contre le coût de la vie (alimentation, énergie, logement) se succèdent. Elles réunissent des Gilets jaunes, des lycéens et étudiants, Solidaires et des sections de la CGT, mais pas la CFDT, FO ou la FSU. Le pic a eu lieu le 17 octobre, avec 565 000 à 800 000 manifestants et des violences urbaines estimées à 207 millions d'euros de dégâts par les assureurs. Le gouvernement répond par la fermeté : interdiction des cortèges en centre-ville et conseil de défense à l'Élysée.",
+        "racines": {
+          "origines": "La France a une longue tradition de révoltes contre l'impôt et la cherté de la vie. Le mouvement des Gilets jaunes, né en 2018 d'une hausse des taxes sur le carburant, a montré la colère des classes populaires des périphéries. L'inflation de 2022-2023, puis les hausses de taux récentes, ont réduit le pouvoir d'achat.",
+          "dates_cles": [
+            {
+              "date": "Nov. 2018",
+              "fait": "Naissance des Gilets jaunes contre la hausse des taxes sur le carburant."
+            },
+            {
+              "date": "2019",
+              "fait": "Grand débat national pour répondre à la crise."
+            },
+            {
+              "date": "2022-2023",
+              "fait": "Forte inflation en Europe après l'invasion de l'Ukraine."
+            },
+            {
+              "date": "17 oct. 2026",
+              "fait": "Pic du mouvement contre la vie chère, avec de graves violences urbaines."
+            },
+            {
+              "date": "23 oct. 2026",
+              "fait": "Premier conseil de défense consacré aux manifestations."
+            },
+            {
+              "date": "19 déc. 2026",
+              "fait": "« Acte X », sous le slogan « Le Noël du peuple »."
+            }
+          ],
+          "precedent": "En 2018-2019, les Gilets jaunes avaient tenu des samedis pendant des mois, avant de s'essouffler après des concessions (prime d'activité, annulation de la taxe carbone). Différence aujourd'hui : l'élection présidentielle approche, et les manifestations sont interdites en centre-ville."
+        },
+        "pourquoi_maintenant": "Les fêtes de fin d'année rendent la cherté plus visible, et le samedi 19 décembre était le premier jour des vacances scolaires, comme le 17 octobre. Selon une note du ministère de l'Intérieur, la mobilisation perd pourtant de son intensité.",
+        "gagnants": [
+          "Les partis d'opposition, qui capitalisent sur la colère sociale avant 2027."
+        ],
+        "perdants": [
+          "Les commerçants des centres-villes, en pleine période de Noël.",
+          "Le gouvernement, pris entre ordre public et accusations d'atteinte au droit de manifester."
+        ],
+        "liens": [
+          {
+            "sujet": "Taux d'intérêt",
+            "explication": "La BCE a encore relevé ses taux (briefing du 18 déc.) : le crédit coûte plus cher, ce qui pèse sur les ménages."
+          },
+          {
+            "sujet": "Pétrole et Golfe",
+            "explication": "Les attaques contre les pétroliers font monter le prix de l'énergie, au cœur de la vie chère (voir Économie)."
+          }
+        ],
+        "pour_moi": "À Mayotte, la vie chère est un sujet ancien et brûlant : la grève de 2011 contre les prix avait paralysé l'île pendant 44 jours, et les prix alimentaires y restent bien plus élevés qu'en métropole. Un mouvement national peut relancer ces revendications dans les outre-mer.",
+        "a_retenir": "La colère contre la vie chère s'installe en France ; le gouvernement mise sur l'interdiction, et le mouvement s'essouffle sans disparaître."
+      },
+      "sources": [
+        {
+          "nom": "Ouest-France",
+          "pays": "France",
+          "titre": "Manifestations du 19 décembre : un total de 662 interpellations en France, dont 163 à Paris",
+          "url": "https://www.ouest-france.fr/societe/manifestation/direct-manifestations-du-19-decembre-un-total-de-662-interpellations-en-france-annonce-laurent-nunez-90c87ac9-c15e-43d5-9335-ebc98875a123"
+        },
+        {
+          "nom": "Euronews",
+          "pays": "Europe",
+          "titre": "L'info du jour, 20 décembre 2026, soir",
+          "url": "https://fr.euronews.com/video/2026/12/20/linfo-du-jour-20-decembre-2026-soir"
+        },
+        {
+          "nom": "AFP",
+          "pays": "International",
+          "titre": "Mobilisation du 19 décembre : Emmanuel Macron convoque un conseil de défense (BFMTV avec l'AFP)",
+          "url": "https://fr.news.yahoo.com/mobilisation-19-d%C3%A9cembre-emmanuel-macron-060103828.html"
+        }
+      ]
+    }
+  ],
+  "economie": [
+    {
+      "id": "bassora-petrole-drones",
+      "titre": "Irak : Bassora suspend ses chargements de pétrole après un drone",
+      "faits": "Dimanche, un drone a touché un pétrolier dans les eaux irakiennes et des débris en ont atteint un second. Le pompage de brut au terminal de Bassora a été suspendu par précaution. Le trafic à Ormuz est 80 % sous son niveau d'avant-guerre.",
+      "pourquoi": "L'Irak vit presque entièrement de son pétrole : la guerre du Golfe frappe aussi les pays qui n'y participent pas.",
+      "non_confirme": "L'attaque n'a pas été revendiquée. L'agence Fars, proche des Gardiens de la révolution, affirme que les navires étaient émiratis. Les Gardiens disent aussi que deux pétroliers ont sauté sur des mines à Ormuz ; un décompte de l'AFP sur environ 200 attaques n'a trouvé aucune frappe par mine.",
+      "regards": [
+        {
+          "media": "Euronews (Europe)",
+          "angle": "Recense les attaques répétées contre des pétroliers autour de Bassora depuis le 15 décembre."
+        },
+        {
+          "media": "Gulf News (Émirats)",
+          "angle": "Met l'accent sur les sanctions américaines contre le pétrole iranien et les pourparlers sur la sécurité d'Ormuz."
+        }
+      ],
+      "sources": [
+        {
+          "nom": "Euronews",
+          "pays": "Europe",
+          "titre": "Une frappe de drone interrompt le pompage de pétrole à Bassora, les Gardiens signalent des explosions de pétroliers à Ormuz",
+          "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
+        },
+        {
+          "nom": "Gulf News",
+          "pays": "Émirats arabes unis",
+          "titre": "Guerre au Moyen-Orient : nouvelles sanctions américaines, attaques contre l'énergie saoudienne et pourparlers sur Ormuz",
+          "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
+        }
+      ],
+      "carte": {
+        "titre": "Le fond du Golfe, artère pétrolière",
+        "bbox": [
+          44,
+          23,
+          60,
+          32
+        ],
+        "groupes": [
+          {
+            "nom": "Irak, qui exporte son pétrole par Bassora",
+            "pays": [
+              "IQ"
+            ]
+          },
+          {
+            "nom": "Iran",
+            "pays": [
+              "IR"
+            ]
+          },
+          {
+            "nom": "Monarchies du Golfe visées par les frappes",
+            "pays": [
+              "KW",
+              "SA"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Bassora",
+            "lat": 30.51,
+            "lon": 47.81,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Fao",
+            "lat": 29.97,
+            "lon": 48.47,
+            "cote": "droite"
+          },
+          {
+            "nom": "Détroit d'Ormuz",
+            "lat": 26.57,
+            "lon": 56.25
+          }
+        ],
+        "legende": "Tout le pétrole irakien exporté par la mer doit traverser le Golfe puis le détroit d'Ormuz : deux points de passage désormais visés."
+      }
+    },
+    {
+      "id": "dollar-fed-hausse",
+      "titre": "Le dollar au plus haut depuis 21 mois",
+      "faits": "Le dollar reste proche de son plus haut depuis 21 mois face aux autres grandes monnaies ; l'euro est tombé vers 1,07 dollar. Les marchés estiment à environ 84 % la probabilité que la Réserve fédérale américaine relève ses taux fin janvier.",
+      "pourquoi": "Un dollar fort renchérit le pétrole et les importations payées en dollars, en Europe comme en Afrique.",
+      "regards": [
+        {
+          "media": "Reuters (agence)",
+          "angle": "Cite Goldman Sachs, qui prévoit un dollar plus faible l'an prochain si l'inflation recule."
+        }
+      ],
+      "sources": [
+        {
+          "nom": "Reuters",
+          "pays": "International",
+          "titre": "Le dollar recule de ses sommets mais reste soutenu avant la pause des fêtes",
+          "url": "https://kfgo.com/2026/12/20/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays/"
+        },
+        {
+          "nom": "FXStreet",
+          "pays": "Espagne",
+          "titre": "Le dollar près de son record sur 21 mois, avec 80 % de chances d'une hausse de la Fed en janvier",
+          "url": "https://www.fxstreet.com/analysis/us-dollar-sits-near-its-21-month-record-high-with-80-odds-of-a-january-fed-hike-202612141343"
+        }
+      ]
+    }
+  ],
+  "defense": [
+    {
+      "id": "pont-crimee-frappe",
+      "titre": "Ukraine : le pont de Crimée de nouveau frappé, la voie ferrée coupée",
+      "faits": "Dimanche, l'Ukraine a frappé une deuxième fois en trois jours le pont de Kertch, qui relie la Crimée à la Russie ; le trafic est suspendu. Moscou parle de plus de 200 drones et missiles. Des frappes russes ont tué quatre personnes dans la région de Zaporijjia.",
+      "pourquoi": "Depuis la chute de la partie routière en novembre, le rail était le dernier lien direct de la Crimée occupée avec la Russie, à quatre jours de la trêve.",
+      "non_confirme": "L'état-major ukrainien parle de plus de 20 impacts sur la partie ferroviaire, dont des missiles de croisière Flamingo ; ces dégâts ne sont pas confirmés de façon indépendante. Des images satellites analysées par des sources ouvertes (NV) suggèrent qu'une arche est gravement endommagée.",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Rappelle que Poutine promet des frappes « bien plus douloureuses » en réponse."
+        },
+        {
+          "media": "NV (Ukraine)",
+          "angle": "S'appuie sur des images satellites pour évaluer les dégâts."
+        }
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Les attaques russes sur Zaporijjia font 4 morts ; l'Ukraine frappe de nouveau le pont de Crimée",
+          "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
+        },
+        {
+          "nom": "AAP (avec AP et DPA)",
+          "pays": "Australie",
+          "titre": "L'Ukraine affirme que ses nouvelles frappes sur le pont interrompent les transports",
+          "url": "https://aapnews.aap.com.au/news/ukraine-says-its-new-strikes-on-bridge-halt-transport"
+        },
+        {
+          "nom": "NV",
+          "pays": "Ukraine",
+          "titre": "Le pont de Kertch endommagé par l'attaque de missiles du 20 décembre, selon des images satellites",
+          "url": "https://english.nv.ua/nation/kerch-bridge-damaged-in-dec-20-missile-attack-satellite-images-show-50669651.html"
+        }
+      ],
+      "carte": {
+        "titre": "Le pont de Kertch, cordon de la Crimée",
+        "bbox": [
+          30,
+          43.5,
+          40,
+          48.5
+        ],
+        "groupes": [
+          {
+            "nom": "Ukraine (la Crimée est occupée par la Russie depuis 2014)",
+            "pays": [
+              "UA"
+            ]
+          },
+          {
+            "nom": "Russie",
+            "pays": [
+              "RU"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Pont de Kertch",
+            "lat": 45.31,
+            "lon": 36.51,
+            "cote": "droite"
+          },
+          {
+            "nom": "Sébastopol",
+            "lat": 44.62,
+            "lon": 33.53,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Zaporijjia",
+            "lat": 47.84,
+            "lon": 35.14
+          }
+        ],
+        "legende": "Le pont de 19 km franchit le détroit de Kertch ; sans lui, la Crimée n'est reliée à la Russie que par les territoires occupés du sud de l'Ukraine."
+      }
+    },
+    {
+      "id": "roumanie-f16-drone",
+      "titre": "Roumanie : des F-16 abattent un drone au-dessus de la mer Noire",
+      "faits": "Samedi, des F-16 roumains ont abattu un drone entré dans l'espace aérien du pays au-dessus de la mer Noire, au lendemain des frappes contre trois cargos. Le président Nicușor Dan dit n'avoir « aucun doute » que les drones visant les navires sont russes.",
+      "pourquoi": "Chaque tir de l'OTAN sur un drone russe rapproche l'Alliance d'un contact direct avec Moscou.",
+      "non_confirme": "Le ministère roumain de la Défense n'a pas dit d'où venait le drone abattu samedi.",
+      "regards": [
+        {
+          "media": "Kyiv Independent (Ukraine)",
+          "angle": "Liste les précédents : deux drones abattus en octobre, trois en trois jours en juillet."
+        },
+        {
+          "media": "Sofia Globe (Bulgarie)",
+          "angle": "Souligne que des F-16 turcs, en mission de police du ciel en Roumanie, ont aussi décollé."
+        }
+      ],
+      "sources": [
+        {
+          "nom": "Kyiv Independent",
+          "pays": "Ukraine",
+          "titre": "Des pilotes de F-16 roumains abattent un drone au-dessus de la mer Noire",
+          "url": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/"
+        },
+        {
+          "nom": "Sofia Globe",
+          "pays": "Bulgarie",
+          "titre": "Des pilotes de F-16 de l'armée de l'air roumaine abattent un drone au-dessus de la mer Noire",
+          "url": "https://sofiaglobe.com/2026/12/19/romanian-air-force-f-16-pilots-shoot-down-drone-over-black-sea-in-countrys-airspace/"
+        }
+      ]
+    }
+  ],
+  "signaux_faibles": [
+    {
+      "id": "sahel-iran-sanctions",
+      "titre": "Washington menace le Sahel de sanctions pour son pacte avec l'Iran",
+      "faits": "Les États-Unis ont averti le Mali, le Burkina Faso et le Niger qu'un partenariat stratégique avec l'Iran pourrait les exposer à des sanctions, notamment sur le pétrole et les transactions financières.",
+      "pourquoi": "Après la Russie, l'Iran avance au Sahel, ce que Washington veut empêcher.",
+      "non_confirme": "Information lue dans Iran International (média d'opposition iranien basé à Londres) et Madar (Mauritanie) ; le contenu exact de l'accord avec Téhéran n'est pas connu.",
+      "sources": [
+        {
+          "nom": "Iran International",
+          "pays": "Royaume-Uni",
+          "titre": "Les États-Unis menacent trois pays africains de sanctions pour leur partenariat stratégique avec l'Iran",
+          "url": "https://www.iranintl.com/en/202612184316"
+        },
+        {
+          "nom": "Madar",
+          "pays": "Mauritanie",
+          "titre": "Le département d'État avertit le Mali, le Niger et le Burkina de sanctions pour leur partenariat avec l'Iran",
+          "url": "https://fr.madar.mr/actualites/sahel/us-state-department-warns-mali-niger-burkina-iran-partnership-sanctions-isolation-20261218"
+        }
+      ]
+    }
+  ],
+  "a_surveiller": [
+    {
+      "quand": "Du jeu. 24 au sam. 26 déc.",
+      "evenement": "Première trêve de trois jours en Ukraine, négociée par Washington (une autre est prévue du 6 au 8 janvier).",
+      "enjeu": "Les frappes sur le pont de Crimée la fragilisent avant même son début."
+    },
+    {
+      "quand": "Fin janvier",
+      "evenement": "Réunion de la Réserve fédérale américaine.",
+      "enjeu": "Une hausse des taux renforcerait encore le dollar, et la facture pétrolière du monde."
+    }
+  ]
+}
