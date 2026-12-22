@@ -1,0 +1,469 @@
+{
+  "id": "etats-unis",
+  "titre": "Les États-Unis : la superpuissance",
+  "temps_lecture": 5,
+  "accroche": "Un pays qui réunit environ 4 % des habitants de la planète pèse un quart de sa richesse et un tiers de ses dépenses militaires. Comment y est-il arrivé, et est-ce que ça peut durer ?",
+  "carte_mentale": {
+    "centre": "Les États-Unis",
+    "sous_titre": "les piliers d'une superpuissance",
+    "branches": [
+      {
+        "titre": "Le dollar",
+        "ico": "💵",
+        "points": [
+          "≈ **57 %** des réserves de change du monde (2026)",
+          "Permet de punir : couper un pays du dollar"
+        ]
+      },
+      {
+        "titre": "L'armée",
+        "ico": "🪖",
+        "points": [
+          "**954 milliards** de dollars en 2025",
+          "≈ un tiers des dépenses mondiales",
+          "Bases dans au moins 51 pays"
+        ]
+      },
+      {
+        "titre": "La technologie",
+        "ico": "💻",
+        "points": [
+          "Puces, IA, logiciels, satellites",
+          "Refuser une puce = une arme"
+        ]
+      },
+      {
+        "titre": "L'attraction",
+        "ico": "🎬",
+        "points": [
+          "Cinéma, universités, marques, langue anglaise"
+        ]
+      },
+      {
+        "titre": "Les fragilités",
+        "ico": "⚠️",
+        "points": [
+          "La Chine rattrape son retard",
+          "Un pays politiquement divisé",
+          "Des alliés qui doutent"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "L'Oncle Sam a un DATA : Dollar, Armée, Technologie, Attraction",
+      "liste": "Les quatre piliers de la puissance américaine",
+      "image": "🎩💵🦅",
+      "explication": "Enlève une lettre et la superpuissance boite : c'est ce que cherchent ses rivaux."
+    }
+  },
+  "sections": [
+    {
+      "titre": "🦅 Une superpuissance, ça veut dire quoi ?",
+      "texte": "Tu as vu que la puissance mélange la contrainte (hard power) et la séduction (soft power). Beaucoup de pays excellent dans un domaine : la Russie par les armes, l'Allemagne par l'industrie. Une superpuissance, elle, est forte dans tous les domaines à la fois et peut agir partout dans le monde.\n\nDepuis la chute de l'URSS en 1991, les États-Unis sont le seul pays dans ce cas. Leur géographie les a aidés : deux océans les protègent, leurs voisins ne les menacent pas, et leur sol regorge de terres agricoles, de pétrole et de gaz. Aucune des deux guerres mondiales n'a ravagé leurs villes ni leurs usines."
+    },
+    {
+      "titre": "💵 Le dollar, une arme discrète",
+      "texte": "Le produit intérieur brut (PIB, la richesse produite en un an) des États-Unis représente environ un quart du total mondial en 2026, selon les chiffres du FMI. Mais leur vrai privilège, c'est leur monnaie.\n\nLe pétrole, les avions, une grande partie des prêts internationaux se paient en dollars. Les banques centrales en gardent en réserve, comme une épargne de sécurité : le dollar pesait 56,7 % de ces réserves au deuxième trimestre 2026, contre 20,6 % pour l'euro et 2,1 % pour le yuan chinois.\n\nDeux conséquences. D'abord, l'État américain emprunte facilement, car le monde entier veut des dollars. Ensuite, il peut punir : une banque étrangère qui commerce avec un pays sanctionné, comme l'Iran, risque d'être coupée du dollar. Peu de banques prennent ce risque."
+    },
+    {
+      "titre": "🪖 Une armée présente partout",
+      "texte": "En 2025, les États-Unis ont dépensé 954 milliards de dollars pour leur défense, selon l'institut suédois SIPRI. C'est près de trois fois plus que la Chine (336 milliards) et cinq fois plus que la Russie (190 milliards).\n\nCette armée est surtout capable d'agir loin de chez elle. Un rapport du service de recherche du Congrès américain comptait en 2024 au moins 128 bases dans au moins 51 pays. Les plus gros contingents sont au Japon, en Allemagne et en Corée du Sud : l'héritage direct de la Seconde Guerre mondiale et de la guerre de Corée.\n\nCes bases protègent des alliés et surveillent les routes maritimes que tu connais, comme Ormuz. Elles font aussi des pays hôtes des cibles : le Koweït en fait l'expérience aujourd'hui.",
+      "carte": {
+        "titre": "Les pays qui accueillent le plus de soldats américains",
+        "centre": 0,
+        "groupes": [
+          {
+            "nom": "États-Unis",
+            "pays": [
+              "US"
+            ]
+          },
+          {
+            "nom": "Plus gros contingents (2024)",
+            "pays": [
+              "JP",
+              "DE",
+              "KR",
+              "IT",
+              "GB"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Okinawa (Japon)",
+            "lat": 26.35,
+            "lon": 127.77
+          },
+          {
+            "nom": "Ramstein (Allemagne)",
+            "lat": 49.44,
+            "lon": 7.6
+          },
+          {
+            "nom": "Camp Humphreys (Corée du Sud)",
+            "lat": 36.96,
+            "lon": 127.03
+          },
+          {
+            "nom": "Diego Garcia (océan Indien)",
+            "lat": -7.31,
+            "lon": 72.41
+          }
+        ],
+        "legende": "Les grandes garnisons datent de 1945 et de la guerre de Corée. Repère Diego Garcia, dans l'archipel des Chagos : c'est la grande base américaine de l'océan Indien.",
+        "source": "Congressional Research Service, 2024"
+      }
+    },
+    {
+      "titre": "💻 La technologie et l'attraction",
+      "texte": "Les systèmes de nos téléphones, les grands moteurs de recherche, une bonne part des logiciels et les puces d'intelligence artificielle les plus demandées viennent d'entreprises américaines. Cela donne de l'argent, des données et un moyen de pression : interdire la vente d'une technologie peut freiner un rival.\n\nL'autre force est la séduction. Le cinéma, la musique, les séries, les universités et l'anglais diffusent un mode de vie. Des chercheurs et des entrepreneurs du monde entier ont fait leur carrière aux États-Unis, ce qui nourrit à son tour la technologie. Les piliers se renforcent les uns les autres."
+    },
+    {
+      "titre": "⚠️ Une puissance contestée",
+      "texte": "La Chine est devenue la deuxième économie mondiale et la première puissance industrielle. Certains pays émergents cherchent à commercer sans dollar : sa part dans les réserves mondiales dépassait 70 % vers 2000, elle est passée sous les 57 %.\n\nLes limites sont aussi internes : une dette publique énorme, une société très divisée, et la fatigue de guerres longues, au Vietnam, en Irak ou en Afghanistan. Une armée écrasante ne garantit pas la victoire politique.\n\nEnfin, les alliés s'interrogent. Quand Washington menace de retirer ses soldats ou parle de s'emparer du Groenland, territoire d'un pays allié, la confiance s'use. Or les alliances sont une force que ni la Chine ni la Russie ne possèdent au même degré. Le déclin américain a souvent été annoncé à tort : le mot juste est plutôt « une domination moins nette »."
+    },
+    {
+      "titre": "📍 Et pour Mayotte ?",
+      "texte": "Les États-Unis paraissent loin, mais ils sont dans l'océan Indien. Leur base de Diego Garcia, dans l'archipel des Chagos, sert de point d'appui pour leurs avions et leurs navires vers le Moyen-Orient et l'Asie. Le Royaume-Uni administre l'archipel, que Maurice revendique : c'est pourquoi Washington pèse sur la négociation.\n\nEt chaque hausse du dollar se ressent à Mayotte : le pétrole se paie en dollars, donc un euro plus faible renchérit le carburant importé, même si une partie du choc est amortie par des prix réglementés.",
+      "carte": {
+        "titre": "Diego Garcia, les États-Unis dans notre océan",
+        "bbox": [
+          38,
+          -28,
+          82,
+          8
+        ],
+        "groupes": [
+          {
+            "nom": "Maurice, qui revendique les Chagos",
+            "pays": [
+              "MU"
+            ]
+          },
+          {
+            "nom": "Voisins de Mayotte",
+            "pays": [
+              "KM",
+              "MG"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Mayotte",
+            "lat": -12.8,
+            "lon": 45.15,
+            "cote": "droite"
+          },
+          {
+            "nom": "Diego Garcia (base américaine)",
+            "lat": -7.31,
+            "lon": 72.41,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Port-Louis (Maurice)",
+            "lat": -20.16,
+            "lon": 57.5,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Diego Garcia se trouve à environ 3 000 km à l'est de Mayotte, au milieu de l'océan : une position idéale pour surveiller à la fois l'Afrique, le Golfe et l'Asie."
+      }
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "≈ 25 %",
+      "legende": "Part des États-Unis dans le PIB mondial en 2026 (chiffres du FMI)",
+      "sens": "Quand l'économie américaine ralentit, les exportateurs du monde entier perdent des clients."
+    },
+    {
+      "valeur": "56,7 %",
+      "legende": "Part du dollar dans les réserves de change au 2e trimestre 2026 (FMI)",
+      "sens": "Le monde a besoin de dollars : Washington emprunte facilement et peut sanctionner à distance."
+    },
+    {
+      "valeur": "954 Md$",
+      "legende": "Dépenses militaires américaines en 2025 (SIPRI)",
+      "sens": "Environ un tiers du total mondial : aucun autre pays ne peut intervenir aussi loin et aussi longtemps."
+    },
+    {
+      "valeur": "≥ 128 bases",
+      "legende": "Bases à l'étranger, dans au moins 51 pays (service de recherche du Congrès, 2024)",
+      "sens": "L'armée peut intervenir en quelques heures, mais ses hôtes deviennent des cibles."
+    }
+  ],
+  "racines": {
+    "origines": "Treize colonies britanniques proclament leur indépendance en 1776, puis s'étendent jusqu'au Pacifique, aux dépens des peuples amérindiens et du Mexique. L'esclavage enrichit le Sud jusqu'à la guerre de Sécession. À la fin du XIXe siècle, l'industrie et l'immigration font du pays la première économie du monde. Les deux guerres mondiales, qui ruinent l'Europe, en font la première puissance.",
+    "en_une_phrase": "D'une colonie révoltée en 1776 à l'arbitre du monde en 1945, puis à une superpuissance sans rival en 1991, aujourd'hui défiée par la Chine.",
+    "dates_cles": [
+      {
+        "date": "1776",
+        "fait": "Déclaration d'indépendance des treize colonies britanniques."
+      },
+      {
+        "date": "1865",
+        "fait": "Fin de la guerre de Sécession et abolition de l'esclavage."
+      },
+      {
+        "date": "1944",
+        "fait": "Accords de Bretton Woods : le dollar devient la monnaie centrale du monde."
+      },
+      {
+        "date": "1949",
+        "fait": "Création de l'OTAN, l'alliance militaire avec l'Europe de l'Ouest."
+      },
+      {
+        "date": "1991",
+        "fait": "Disparition de l'URSS : les États-Unis restent la seule superpuissance."
+      },
+      {
+        "date": "2001",
+        "fait": "Attentats du 11 septembre, puis guerres en Afghanistan et en Irak."
+      }
+    ],
+    "precedent": "Au XIXe siècle, le Royaume-Uni dominait les mers, et la livre sterling jouait le rôle du dollar. Deux guerres mondiales et la montée des États-Unis lui ont fait perdre cette place en quelques décennies. La différence : le passage de relais s'est fait entre alliés, alors que la Chine est une rivale."
+  },
+  "a_retenir": [
+    "La force des États-Unis vient de quatre piliers qui se renforcent : dollar, armée, technologie, attraction.",
+    "Le dollar est une arme : être coupé de cette monnaie peut étouffer une économie.",
+    "La domination américaine est moins nette qu'en 1991, surtout face à la Chine, mais aucun pays ne réunit encore les quatre piliers."
+  ],
+  "dans_l_actu": "Le briefing du 22 décembre montre trois piliers à l'œuvre : le Congrès refuse des puces à la Chine (technologie), la loi de défense échoue au Sénat (armée) et l'Iran dit viser une base américaine au Koweït. Celui du 21 décembre racontait le dollar au plus haut depuis 21 mois.",
+  "quiz": [
+    {
+      "question": "Quelle monnaie domine les réserves des banques centrales en 2026 ?",
+      "choix": [
+        "L'euro",
+        "Le dollar",
+        "Le yuan"
+      ],
+      "reponse": 1,
+      "explication": "Le dollar : 56,7 % des réserves au 2e trimestre 2026, loin devant l'euro (20,6 %)."
+    },
+    {
+      "question": "Quelle part des dépenses militaires mondiales les États-Unis représentent-ils en 2025 ?",
+      "choix": [
+        "Environ un dixième",
+        "Environ un tiers",
+        "Environ les trois quarts"
+      ],
+      "reponse": 1,
+      "explication": "954 milliards sur 2 887 milliards de dollars, soit environ un tiers (SIPRI)."
+    },
+    {
+      "question": "Où se trouve la base américaine de Diego Garcia ?",
+      "choix": [
+        "Dans l'océan Indien",
+        "Dans les Caraïbes",
+        "En Méditerranée"
+      ],
+      "reponse": 0,
+      "explication": "Dans l'archipel des Chagos, au milieu de l'océan Indien, revendiqué par Maurice."
+    },
+    {
+      "question": "Quel événement laisse les États-Unis seule superpuissance ?",
+      "choix": [
+        "Les accords de Bretton Woods en 1944",
+        "La disparition de l'URSS en 1991",
+        "Les attentats de 2001"
+      ],
+      "reponse": 1,
+      "explication": "Avec la fin de l'URSS, leur seul rival global disparaît."
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "association",
+        "consigne": "Associe chaque chiffre à ce qu'il mesure.",
+        "paires": [
+          [
+            "56,7 %",
+            "Part du dollar dans les réserves de change (2026)"
+          ],
+          [
+            "954 milliards de dollars",
+            "Dépenses militaires américaines (2025)"
+          ],
+          [
+            "Environ un quart",
+            "Part des États-Unis dans le PIB mondial (2026)"
+          ],
+          [
+            "Au moins 51 pays",
+            "Pays qui abritent des bases américaines (2024)"
+          ]
+        ],
+        "explication": "Un quart de la richesse, un tiers des dépenses militaires, plus de la moitié des réserves : la part grandit à chaque pilier."
+      },
+      {
+        "type": "classement",
+        "consigne": "Quel pilier de la puissance américaine ? Pense à DATA.",
+        "categories": [
+          "Dollar",
+          "Armée",
+          "Technologie",
+          "Attraction"
+        ],
+        "elements": [
+          {
+            "t": "Couper une banque du système financier américain",
+            "c": 0
+          },
+          {
+            "t": "Une garnison au Japon",
+            "c": 1
+          },
+          {
+            "t": "Interdire la vente de puces d'IA",
+            "c": 2
+          },
+          {
+            "t": "Le succès mondial de Hollywood",
+            "c": 3
+          },
+          {
+            "t": "Un porte-avions dans le Golfe",
+            "c": 1
+          },
+          {
+            "t": "Des universités qui attirent les étudiants étrangers",
+            "c": 3
+          }
+        ],
+        "explication": "Dollar, Armée, Technologie, Attraction : les trois premiers servent surtout à contraindre, le dernier à séduire."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Une banque asiatique finance des achats de pétrole iranien. Washington la menace de sanctions, sans envoyer un seul soldat.",
+        "question": "Pourquoi la banque risque-t-elle de céder ?",
+        "choix": [
+          "Parce que l'armée américaine peut l'envahir",
+          "Parce qu'elle a besoin d'accéder au dollar pour ses autres clients",
+          "Parce que l'ONU l'y oblige"
+        ],
+        "reponse": 1,
+        "retours": [
+          "Non : la menace est financière, pas militaire.",
+          "Oui : perdre l'accès au dollar la couperait d'une grande partie du commerce mondial.",
+          "Non : ces sanctions sont décidées par Washington seul, pas par l'ONU."
+        ],
+        "explication": "C'est le privilège du dollar : il permet de contraindre à distance, sans tirer."
+      },
+      {
+        "type": "ordre",
+        "consigne": "Remets ces dates clés dans l'ordre.",
+        "elements": [
+          "Déclaration d'indépendance (1776)",
+          "Fin de la guerre de Sécession (1865)",
+          "Accords de Bretton Woods (1944)",
+          "Création de l'OTAN (1949)",
+          "Disparition de l'URSS (1991)",
+          "Attentats du 11 septembre (2001)"
+        ],
+        "explication": "Naissance, unité, monnaie, alliance, domination, puis premières limites."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "qcm",
+        "question": "Qu'est-ce qui distingue une superpuissance d'une simple puissance ?",
+        "choix": [
+          "Elle a l'arme nucléaire",
+          "Elle est forte dans tous les domaines et peut agir partout",
+          "Elle a la plus grande population"
+        ],
+        "reponse": 1,
+        "explication": "La Russie a l'arme nucléaire et l'Inde la plus grande population, sans être des superpuissances."
+      },
+      {
+        "type": "vrai_faux",
+        "affirmation": "En 2025, la Chine a dépensé plus que les États-Unis pour son armée.",
+        "reponse": false,
+        "explication": "Faux : 336 milliards de dollars pour la Chine contre 954 milliards pour les États-Unis (SIPRI)."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "Dans quelle localité américaine, en 1944, des accords ont-ils placé le dollar au centre du système monétaire ?",
+        "reponses": [
+          "Bretton Woods",
+          "à Bretton Woods"
+        ],
+        "explication": "Bretton Woods, dans le New Hampshire : le dollar devient la monnaie de référence."
+      },
+      {
+        "type": "tri",
+        "consigne": "Sélectionne les fragilités de la puissance américaine citées dans la leçon.",
+        "elements": [
+          {
+            "t": "La montée de la Chine",
+            "ok": true,
+            "pourquoi": "Deuxième économie et première puissance industrielle."
+          },
+          {
+            "t": "Une société très divisée",
+            "ok": true,
+            "pourquoi": "Les blocages internes freinent l'action extérieure."
+          },
+          {
+            "t": "Des voisins qui menacent de l'envahir",
+            "ok": false
+          },
+          {
+            "t": "Des alliés qui doutent",
+            "ok": true,
+            "pourquoi": "Les menaces de retrait usent la confiance."
+          },
+          {
+            "t": "Le manque de terres agricoles",
+            "ok": false
+          }
+        ],
+        "explication": "La géographie est un atout ; les fragilités sont surtout politiques et liées aux rivaux."
+      },
+      {
+        "type": "vrai_faux",
+        "affirmation": "La part du dollar dans les réserves mondiales a baissé depuis 2000.",
+        "reponse": true,
+        "explication": "Vrai : de plus de 70 % vers 2000 à moins de 57 % en 2026. Il reste pourtant largement premier."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "nom": "SIPRI",
+      "titre": "Tendances des dépenses militaires mondiales, 2025",
+      "url": "https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-world-military-expenditure-2025"
+    },
+    {
+      "nom": "FMI",
+      "titre": "Composition des réserves de change : données du 2e trimestre 2026",
+      "url": "https://data.imf.org/en/news/imf-data-brief-september-30"
+    },
+    {
+      "nom": "FMI (blog)",
+      "titre": "La part du dollar dans les réserves de change mondiales au plus bas depuis 25 ans (2021)",
+      "url": "https://www.imf.org/en/Blogs/Articles/2021/05/05/blog-US-Dollar-Share-of-Global-Foreign-Exchange-Reserves-Drops-to-25-year-Low"
+    },
+    {
+      "nom": "Congressional Research Service",
+      "titre": "Les bases américaines à l'étranger : contexte et enjeux (2024)",
+      "url": "https://www.everycrsreport.com/files/2024-07-10_R48123_44023b7587a1d5980af3e288bb50f6be16480a0d.html"
+    },
+    {
+      "nom": "CEOWORLD (chiffres du FMI)",
+      "titre": "PIB mondial 2026 : les grandes économies classées par le FMI",
+      "url": "https://ceoworld.biz/2026/11/05/global-gdp-2026-every-major-economy-ranked-by-the-imf/"
+    },
+    {
+      "nom": "Al Jazeera",
+      "titre": "La Chambre vote un durcissement des exportations de puces d'IA vers la Chine",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
+    }
+  ]
+}
