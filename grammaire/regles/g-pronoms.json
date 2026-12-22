@@ -1,0 +1,829 @@
+{
+  "id": "g-pronoms",
+  "titre": "Les pronoms : qui remplace qui ?",
+  "debut": "2026-12-22",
+  "accroche": "« Trump a appelé Xi : IL est furieux. » Qui est furieux ? Impossible à dire. Un pronom n'est clair que si l'on retrouve sans hésiter le mot qu'il remplace.",
+  "carte_mentale": {
+    "centre": "Les pronoms",
+    "sous_titre": "qui remplace qui ?",
+    "branches": [
+      {
+        "titre": "L'antécédent",
+        "ico": "🎯",
+        "points": [
+          "Le mot que le pronom remplace",
+          "La **loi** passe, Pékin [la] critique."
+        ]
+      },
+      {
+        "titre": "Personnels",
+        "ico": "🧍",
+        "points": [
+          "il, elle, le, la, les, lui, leur, en, y"
+        ]
+      },
+      {
+        "titre": "Démonstratifs, possessifs",
+        "ico": "👉",
+        "points": [
+          "celui-ci, celle-là, ceux, cela",
+          "le mien, la sienne, **le leur, les leurs**"
+        ]
+      },
+      {
+        "titre": "Relatifs",
+        "ico": "🔗",
+        "points": [
+          "qui, que, dont, où",
+          "Juste après leur antécédent, le plus souvent"
+        ]
+      },
+      {
+        "titre": "Le piège",
+        "ico": "⚠️",
+        "points": [
+          "Deux antécédents possibles : phrase floue",
+          "Remède : répéter le nom ou écrire **ce dernier**"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "Pas de pronom sans son nom : si j'hésite, je répète",
+      "liste": "Chaque pronom doit renvoyer à un seul nom possible ; sinon, on répète le nom",
+      "image": "🔎👤✅",
+      "explication": "Remets le nom à la place du pronom : un seul doit convenir."
+    }
+  },
+  "rappel": {
+    "regle": "Le pronom remplace un mot ou un groupe déjà cité : son ANTÉCÉDENT. Il en prend le genre et le nombre (la loi → elle, les accords → ils).",
+    "astuce": "Pose la question « qui ? » ou « quoi ? » devant le verbe, puis remets la réponse à la place du pronom. Une seule réponse possible : c'est l'antécédent. Deux réponses possibles : répète le nom."
+  },
+  "regle": [
+    {
+      "titre": "📌 C'est quoi ?",
+      "texte": "Tu as vu que le pronom remplace un nom, et qu'il se place souvent devant un verbe. Allons plus loin : le mot remplacé s'appelle l'ANTÉCÉDENT (« ce qui vient avant »).\n\n« La LOI est votée. Pékin LA critique. » → la = la loi.\n\nLe pronom prend le genre et le nombre de son antécédent : la loi → elle ; les accords → ils ; les frappes → elles.",
+      "schema": {
+        "type": "phrase",
+        "titre": "Chaque pronom remonte vers son antécédent",
+        "phrases": [
+          [
+            {
+              "t": "La loi",
+              "nature": "nom",
+              "id": "a",
+              "etiquette": "antécédent"
+            },
+            "passe.",
+            "Pékin",
+            {
+              "t": "la",
+              "nature": "pronom",
+              "id": "b"
+            },
+            "critique."
+          ],
+          [
+            {
+              "t": "Les frappes",
+              "nature": "nom",
+              "id": "c",
+              "etiquette": "antécédent"
+            },
+            "cessent.",
+            {
+              "t": "Elles",
+              "nature": "pronom",
+              "id": "d"
+            },
+            "reprendront."
+          ]
+        ],
+        "liens": [
+          {
+            "de": "b",
+            "vers": "a",
+            "nom": "remplace"
+          },
+          {
+            "de": "d",
+            "vers": "c",
+            "nom": "remplace"
+          }
+        ],
+        "legende": "Suis la flèche du pronom vers le nom. Le genre et le nombre sont les mêmes : la loi → la, les frappes → elles."
+      }
+    },
+    {
+      "titre": "🔍 Comment le reconnaître ?",
+      "texte": "Remets l'antécédent à la place du pronom : la phrase doit garder son sens.\n\nIl existe plusieurs familles.\n\nPERSONNELS : il, elle, le, la, les, lui, leur, en, y.\n\nDÉMONSTRATIFS (on montre) : celui-ci, celle-là, ceux, cela.\n\nPOSSESSIFS (à qui ?) : le mien, la sienne, les leurs.\n\nRELATIFS (ils relient deux phrases) : qui, que, dont, où.",
+      "schema": {
+        "type": "tableau",
+        "titre": "Les quatre familles à connaître",
+        "colonnes": [
+          "Famille",
+          "Exemple",
+          "Remplace"
+        ],
+        "lignes": [
+          [
+            "Personnel",
+            "Je {pronom:lui} parle",
+            "à la ministre"
+          ],
+          [
+            "Démonstratif",
+            "{pronom:Celle-ci} passe",
+            "cette loi-ci"
+          ],
+          [
+            "Possessif",
+            "{pronom:Le leur} coule",
+            "leur bateau"
+          ],
+          [
+            "Relatif",
+            "la loi {pronom:que} je lis",
+            "la loi"
+          ]
+        ],
+        "legende": "Quatre familles, un seul rôle : tenir la place d'un nom. Lis la dernière colonne pour voir le nom caché."
+      }
+    },
+    {
+      "titre": "💡 L'astuce",
+      "texte": "Demande « qui ? » ou « quoi ? » devant le verbe, puis remplace.\n\n« Le Koweït active ses défenses, IL craint une attaque. » Qui craint ? Le Koweït.\n\nSi deux noms conviennent, la phrase est floue. « Trump a appelé Xi : il est furieux. » Trump ou Xi ? Répète le nom, ou écris « ce dernier », qui désigne le dernier nom cité.",
+      "schema": {
+        "type": "etapes",
+        "titre": "La phrase est-elle claire ?",
+        "etapes": [
+          {
+            "question": "Je demande « qui ? » ou « quoi ? » : je trouve un nom ?",
+            "oui": "C'est un antécédent possible",
+            "non": "Pronom sans antécédent : j'écris le nom"
+          },
+          {
+            "question": "Un autre nom conviendrait-il aussi ?",
+            "oui": "Phrase floue : je répète le nom",
+            "non": "Phrase claire : je garde le pronom"
+          }
+        ],
+        "legende": "Deux questions suffisent. La seconde évite les malentendus dans un mail ou un compte rendu."
+      }
+    },
+    {
+      "titre": "⚠️ Les pièges et à quoi ça sert",
+      "texte": "« Le leur, la leur, les leurs » : ici, « leurs » prend un s au pluriel, car c'est un pronom POSSESSIF. « Nos bateaux sont prêts, LES LEURS aussi. » Mais devant un verbe, « leur » reste sans s : « je LEUR parle ».\n\nNe confonds pas « LE NÔTRE » (pronom, avec un accent circonflexe) et « NOTRE île » (déterminant, sans accent).\n\nTrouver l'antécédent sert aussi à accorder : « les lois QUE le Sénat a VOTÉES » (que = les lois, féminin pluriel).",
+      "schema": {
+        "type": "arbre",
+        "titre": "Leur ou leurs ? Regarde autour du mot",
+        "question": "Où se trouve « leur » ?",
+        "branches": [
+          {
+            "si": "Devant un verbe",
+            "alors": "Pronom personnel",
+            "nature": "pronom",
+            "exemples": [
+              "je {pronom:leur} parle"
+            ],
+            "note": "Jamais de s."
+          },
+          {
+            "si": "Après le, la ou les, sans nom derrière",
+            "alors": "Pronom possessif",
+            "nature": "pronom",
+            "exemples": [
+              "{pronom:le leur}, {pronom:les leurs}"
+            ],
+            "note": "s après « les »."
+          },
+          {
+            "si": "Devant un nom",
+            "alors": "Déterminant",
+            "nature": "determinant",
+            "exemples": [
+              "{determinant:leurs} navires"
+            ],
+            "note": "s si le nom est pluriel."
+          }
+        ],
+        "legende": "Un même mot, trois rôles. C'est ce qui l'entoure qui décide du s."
+      }
+    }
+  ],
+  "exemples": [
+    {
+      "bon": "Le Congrès a voté la loi et l'a envoyée au président.",
+      "pourquoi": "l' = la loi, féminin singulier : c'est pour cela qu'on écrit « envoyée »."
+    },
+    {
+      "bon": "Nos pêcheurs sont rentrés, les leurs sont encore en mer.",
+      "pourquoi": "les leurs = leurs pêcheurs : pronom possessif, avec un s."
+    },
+    {
+      "bon": "Le Premier ministre a reçu l'ambassadeur ; ce dernier est reparti rassuré.",
+      "pourquoi": "« ce dernier » désigne sans doute possible l'ambassadeur ; « il » aurait été ambigu."
+    }
+  ],
+  "type": "grammaire",
+  "exercices": [
+    {
+      "jour": 1,
+      "titre": "Retrouver l'antécédent",
+      "items": [
+        {
+          "consigne": "Que remplace le mot en majuscules ?",
+          "phrase": "La tempête approche : ELLE touchera Mayotte ce soir.",
+          "choix": [
+            "la tempête",
+            "Mayotte"
+          ],
+          "reponse": 0,
+          "explication": "Qui touchera Mayotte ? La tempête."
+        },
+        {
+          "consigne": "Que remplace le mot en majuscules ?",
+          "phrase": "Le Parlement a reçu le texte et L'a rejeté.",
+          "choix": [
+            "le Parlement",
+            "le texte"
+          ],
+          "reponse": 1,
+          "explication": "Il a rejeté quoi ? Le texte."
+        },
+        {
+          "consigne": "Que remplace le mot en majuscules ?",
+          "phrase": "Les pêcheurs réparent la barge, puis ILS repartent.",
+          "choix": [
+            "les pêcheurs",
+            "la barge"
+          ],
+          "reponse": 0,
+          "explication": "Qui repart ? Les pêcheurs : « ils » est masculin pluriel."
+        },
+        {
+          "consigne": "Que remplace le mot en majuscules ?",
+          "phrase": "La ministre a lu les rapports et LES a commentés.",
+          "choix": [
+            "la ministre",
+            "les rapports"
+          ],
+          "reponse": 1,
+          "explication": "Elle a commenté quoi ? Les rapports."
+        },
+        {
+          "consigne": "Que remplace le mot en majuscules ?",
+          "phrase": "Les Comores ont signé l'accord ; ELLES demandent des garanties.",
+          "choix": [
+            "les Comores",
+            "les garanties"
+          ],
+          "reponse": 0,
+          "explication": "Qui demande des garanties ? Les Comores, féminin pluriel."
+        }
+      ]
+    },
+    {
+      "jour": 2,
+      "titre": "Personnels : le, lui, en, y",
+      "items": [
+        {
+          "consigne": "Que remplace le mot en majuscules ?",
+          "phrase": "Le président a vu la ministre et LUI a parlé.",
+          "choix": [
+            "à la ministre",
+            "le président"
+          ],
+          "reponse": 0,
+          "explication": "Il a parlé à qui ? À la ministre : « lui » vaut pour le masculin et le féminin."
+        },
+        {
+          "consigne": "Que remplace le mot en majuscules ?",
+          "phrase": "Le Liban ? Emmanuel Macron Y est allé lundi.",
+          "choix": [
+            "au Liban",
+            "lundi"
+          ],
+          "reponse": 0,
+          "explication": "Il est allé où ? Au Liban : « y » remplace un lieu."
+        },
+        {
+          "consigne": "Que remplace le mot en majuscules ?",
+          "phrase": "L'Irak a du pétrole et EN exporte beaucoup.",
+          "choix": [
+            "l'Irak",
+            "du pétrole"
+          ],
+          "reponse": 1,
+          "explication": "Il exporte quoi ? Du pétrole : « en » remplace un groupe avec de, du, des."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les élus attendent une réponse : le préfet ___ écrira demain.",
+          "choix": [
+            "leur",
+            "leurs"
+          ],
+          "reponse": 0,
+          "explication": "Il écrira aux élus : pronom devant un verbe, jamais de s."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Cette île, je ___ connais bien.",
+          "choix": [
+            "la",
+            "lui"
+          ],
+          "reponse": 0,
+          "explication": "Je connais quoi ? L'île, féminin singulier : la."
+        }
+      ]
+    },
+    {
+      "jour": 3,
+      "titre": "Démonstratifs : celui-ci, celle-là",
+      "items": [
+        {
+          "consigne": "Complète.",
+          "phrase": "Deux lois arrivent au vote : ___ porte sur les puces, celle-là sur l'armée.",
+          "choix": [
+            "celle-ci",
+            "celui-ci"
+          ],
+          "reponse": 0,
+          "explication": "L'antécédent est « loi », féminin singulier : celle-ci."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Ces navires sont grecs, ___ sont panaméens.",
+          "choix": [
+            "ceux-là",
+            "celles-là"
+          ],
+          "reponse": 0,
+          "explication": "Navires est masculin pluriel : ceux-là."
+        },
+        {
+          "consigne": "Quelle est la nature du mot en majuscules ?",
+          "phrase": "CETTE frappe inquiète Bagdad.",
+          "choix": [
+            "Pronom démonstratif",
+            "Déterminant démonstratif"
+          ],
+          "reponse": 1,
+          "explication": "« Cette » accompagne le nom frappe : déterminant."
+        },
+        {
+          "consigne": "Quelle est la nature du mot en majuscules ?",
+          "phrase": "De toutes les frappes, CELLE de lundi inquiète le plus.",
+          "choix": [
+            "Pronom démonstratif",
+            "Déterminant démonstratif"
+          ],
+          "reponse": 0,
+          "explication": "« Celle » remplace « la frappe » : pronom."
+        },
+        {
+          "consigne": "Qui est désigné par les mots en majuscules ?",
+          "phrase": "Le maire a rencontré le préfet ; CE DERNIER a promis des renforts.",
+          "choix": [
+            "le maire",
+            "le préfet"
+          ],
+          "reponse": 1,
+          "explication": "« Ce dernier » renvoie au dernier nom cité : le préfet."
+        }
+      ]
+    },
+    {
+      "jour": 4,
+      "titre": "Possessifs : le mien, les leurs",
+      "items": [
+        {
+          "consigne": "Complète.",
+          "phrase": "Nos bateaux sont rentrés, ___ sont encore en mer.",
+          "choix": [
+            "les leurs",
+            "les leur"
+          ],
+          "reponse": 0,
+          "explication": "Les leurs = leurs bateaux : après « les », le possessif prend un s."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Votre drapeau flotte, ___ est en berne.",
+          "choix": [
+            "le nôtre",
+            "le notre"
+          ],
+          "reponse": 0,
+          "explication": "Pronom possessif : « le nôtre » prend un accent circonflexe."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "___ île attend la saison des pluies.",
+          "choix": [
+            "Notre",
+            "Nôtre"
+          ],
+          "reponse": 0,
+          "explication": "Devant le nom île, c'est le déterminant : pas d'accent."
+        },
+        {
+          "consigne": "Que remplace le mot en majuscules ?",
+          "phrase": "Ma maison a tenu pendant le cyclone, LA SIENNE a perdu son toit.",
+          "choix": [
+            "sa maison",
+            "le cyclone"
+          ],
+          "reponse": 0,
+          "explication": "La sienne = sa maison."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les voisins ont vendu leur bateau : c'était ___.",
+          "choix": [
+            "le leur",
+            "le leurs"
+          ],
+          "reponse": 0,
+          "explication": "Un seul bateau : le leur, au singulier, sans s."
+        }
+      ]
+    },
+    {
+      "jour": 5,
+      "titre": "Relatifs : qui, que, dont, où",
+      "items": [
+        {
+          "consigne": "Que remplace le mot en majuscules ?",
+          "phrase": "La loi QUE le Sénat a votée vise la Chine.",
+          "choix": [
+            "la loi",
+            "le Sénat"
+          ],
+          "reponse": 0,
+          "explication": "Le Sénat a voté quoi ? La loi : « que » remplace « la loi »."
+        },
+        {
+          "consigne": "Que remplace le mot en majuscules ?",
+          "phrase": "Le juge QUI dirige l'enquête a ordonné des arrestations.",
+          "choix": [
+            "le juge",
+            "l'enquête"
+          ],
+          "reponse": 0,
+          "explication": "Qui dirige l'enquête ? Le juge."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "C'est l'accord ___ tout le monde parle.",
+          "choix": [
+            "dont",
+            "que"
+          ],
+          "reponse": 0,
+          "explication": "On parle DE l'accord : le « de » appelle dont."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Le port ___ l'explosion a eu lieu est en ruine.",
+          "choix": [
+            "où",
+            "dont"
+          ],
+          "reponse": 0,
+          "explication": "L'explosion a eu lieu DANS le port : lieu, donc où."
+        },
+        {
+          "consigne": "Quelle sorte de pronom est en majuscules ?",
+          "phrase": "Le pays QUI accueille la base devient une cible.",
+          "choix": [
+            "Relatif",
+            "Démonstratif"
+          ],
+          "reponse": 0,
+          "explication": "« Qui » relie deux idées et remplace « le pays » : pronom relatif."
+        }
+      ]
+    },
+    {
+      "jour": 6,
+      "titre": "Clair ou ambigu ?",
+      "items": [
+        {
+          "consigne": "La phrase est-elle claire ?",
+          "phrase": "Le maire a appelé le préfet : il est en colère.",
+          "choix": [
+            "Claire",
+            "Ambiguë"
+          ],
+          "reponse": 1,
+          "explication": "« Il » peut être le maire ou le préfet : deux antécédents possibles."
+        },
+        {
+          "consigne": "La phrase est-elle claire ?",
+          "phrase": "Le maire a appelé la préfète : elle est en colère.",
+          "choix": [
+            "Claire",
+            "Ambiguë"
+          ],
+          "reponse": 0,
+          "explication": "« Elle » ne peut remplacer que la préfète."
+        },
+        {
+          "consigne": "Quelle phrase dit clairement que le soldat est blessé ?",
+          "phrase": "Le soldat a aidé le journaliste…",
+          "choix": [
+            "… alors qu'il était blessé.",
+            "… alors que ce soldat était blessé."
+          ],
+          "reponse": 1,
+          "explication": "Avec « il », on hésite entre le soldat et le journaliste : on répète le nom."
+        },
+        {
+          "consigne": "La phrase est-elle claire ?",
+          "phrase": "L'Iran menace le Koweït : il renforce son armée.",
+          "choix": [
+            "Claire",
+            "Ambiguë"
+          ],
+          "reponse": 1,
+          "explication": "Qui renforce son armée ? L'Iran ou le Koweït : on ne sait pas."
+        },
+        {
+          "consigne": "Quel mot lève l'ambiguïté en faveur de Xi ?",
+          "phrase": "Trump a reçu Xi ; ___ est reparti lundi.",
+          "choix": [
+            "ce dernier",
+            "il"
+          ],
+          "reponse": 0,
+          "explication": "« Ce dernier » désigne le dernier nom cité, Xi."
+        }
+      ]
+    },
+    {
+      "jour": 7,
+      "titre": "Bilan",
+      "items": [
+        {
+          "consigne": "Que remplace le mot en majuscules ?",
+          "phrase": "Les Casques bleus quittent le Liban ; Paris veut LES remplacer.",
+          "choix": [
+            "les Casques bleus",
+            "Paris"
+          ],
+          "reponse": 0,
+          "explication": "Remplacer qui ? Les Casques bleus."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les lois que le Sénat a ___ sont sévères.",
+          "choix": [
+            "votées",
+            "voté"
+          ],
+          "reponse": 0,
+          "explication": "« Que » = les lois, placé avant avoir : accord au féminin pluriel, votées."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Nous avons nos sources, ils ont ___.",
+          "choix": [
+            "les leurs",
+            "les leur"
+          ],
+          "reponse": 0,
+          "explication": "Les leurs = leurs sources : pronom possessif avec s."
+        },
+        {
+          "consigne": "Quelle est la nature du mot en majuscules ?",
+          "phrase": "Les habitants réclament LEURS indemnités.",
+          "choix": [
+            "Pronom",
+            "Déterminant"
+          ],
+          "reponse": 1,
+          "explication": "« Leurs » accompagne le nom indemnités : déterminant."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "La famine ___ l'ONU redoute toucherait trois comtés.",
+          "choix": [
+            "que",
+            "dont"
+          ],
+          "reponse": 0,
+          "explication": "L'ONU redoute quoi ? La famine, sans « de » : que."
+        }
+      ]
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "etiquetage",
+        "consigne": "Touche chaque mot surligné : pronom ou antécédent ?",
+        "mots": [
+          {
+            "t": "La loi",
+            "r": "Antécédent"
+          },
+          "arrive,",
+          "Pékin",
+          {
+            "t": "la",
+            "r": "Pronom"
+          },
+          "critique.",
+          {
+            "t": "Les alliés",
+            "r": "Antécédent"
+          },
+          "hésitent,",
+          "car",
+          {
+            "t": "ils",
+            "r": "Pronom"
+          },
+          "vendent",
+          "des machines."
+        ],
+        "etiquettes": [
+          "Pronom",
+          "Antécédent"
+        ],
+        "explication": "la = la loi ; ils = les alliés. Le pronom prend le genre et le nombre de son antécédent."
+      },
+      {
+        "type": "classement",
+        "consigne": "Range chaque pronom dans sa famille.",
+        "categories": [
+          "Personnel",
+          "Démonstratif",
+          "Possessif",
+          "Relatif"
+        ],
+        "elements": [
+          {
+            "t": "lui",
+            "c": 0
+          },
+          {
+            "t": "elles",
+            "c": 0
+          },
+          {
+            "t": "celui-ci",
+            "c": 1
+          },
+          {
+            "t": "celles-là",
+            "c": 1
+          },
+          {
+            "t": "le mien",
+            "c": 2
+          },
+          {
+            "t": "les leurs",
+            "c": 2
+          },
+          {
+            "t": "dont",
+            "c": 3
+          }
+        ],
+        "explication": "On montre avec celui-ci, on possède avec le mien, on relie avec dont."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Tu rédiges le compte rendu d'une réunion à Mamoudzou. Ta phrase : « Le directeur a prévenu le trésorier qu'il serait remplacé. » Un collègue te demande qui va partir.",
+        "question": "Que fais-tu, sachant que c'est le trésorier ?",
+        "choix": [
+          "Je garde « il » : le contexte suffit",
+          "J'écris « que ce dernier serait remplacé »",
+          "J'écris « qu'elle serait remplacée »"
+        ],
+        "reponse": 1,
+        "retours": [
+          "Non : ton collègue a déjà hésité, « il » peut désigner les deux hommes.",
+          "Oui : « ce dernier » renvoie au dernier nom cité, le trésorier.",
+          "Non : « elle » n'a aucun antécédent féminin dans la phrase."
+        ],
+        "explication": "Deux antécédents possibles : on répète le nom ou on écrit « ce dernier »."
+      },
+      {
+        "type": "tri",
+        "consigne": "Sélectionne les phrases où le pronom est ambigu.",
+        "elements": [
+          {
+            "t": "Paul a croisé Ali, il partait au marché.",
+            "ok": true,
+            "pourquoi": "« Il » : Paul ou Ali ?"
+          },
+          {
+            "t": "La ministre a vu le juge, elle partait.",
+            "ok": false
+          },
+          {
+            "t": "L'Inde accuse le Pakistan, qui dément.",
+            "ok": false
+          },
+          {
+            "t": "Le général a remplacé le colonel parce qu'il était malade.",
+            "ok": true,
+            "pourquoi": "« Il » peut grammaticalement être le général ou le colonel."
+          },
+          {
+            "t": "Les élus ont lu la loi et l'ont votée.",
+            "ok": false
+          }
+        ],
+        "explication": "Quand deux noms ont le même genre et le même nombre que le pronom, le lecteur peut hésiter."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "reponse_courte",
+        "question": "Dans « Le port a brûlé, l'armée LE surveille », quel groupe de mots « le » remplace-t-il ?",
+        "reponses": [
+          "le port",
+          "port"
+        ],
+        "explication": "L'armée surveille quoi ? Le port."
+      },
+      {
+        "type": "qcm",
+        "consigne": "Complète.",
+        "phrase": "Leurs navires sont neufs, les nôtres sont vieux ; ___ coûtent plus cher.",
+        "choix": [
+          "les leurs",
+          "les leur",
+          "leurs"
+        ],
+        "reponse": 0,
+        "explication": "Les leurs = leurs navires : article + leurs, avec un s."
+      },
+      {
+        "type": "vrai_faux",
+        "affirmation": "Le pronom prend le genre et le nombre du mot qu'il remplace.",
+        "reponse": true,
+        "explication": "Vrai : la loi → elle, les accords → ils."
+      },
+      {
+        "type": "association",
+        "consigne": "Associe chaque pronom en majuscules à son antécédent.",
+        "paires": [
+          [
+            "La crise dure, ELLE inquiète.",
+            "la crise"
+          ],
+          [
+            "L'accord DONT on parle.",
+            "l'accord"
+          ],
+          [
+            "Les élus ? Je LEUR écris.",
+            "les élus"
+          ],
+          [
+            "Mayotte ? J'Y habite.",
+            "Mayotte"
+          ]
+        ],
+        "explication": "Remets le nom à la place du pronom : la crise inquiète, on parle de l'accord, j'écris aux élus, j'habite à Mayotte."
+      },
+      {
+        "type": "qcm",
+        "consigne": "Complète.",
+        "phrase": "On ___ a répondu que leurs dossiers étaient prêts.",
+        "choix": [
+          "leur",
+          "leurs"
+        ],
+        "reponse": 0,
+        "explication": "Devant le verbe « a répondu », leur est un pronom personnel : jamais de s."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "nom": "Office québécois de la langue française",
+      "titre": "Vitrine linguistique : le pronom",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/la-grammaire/le-pronom"
+    },
+    {
+      "nom": "Le Robert",
+      "titre": "Guide de grammaire",
+      "url": "https://dictionnaire.lerobert.com/guide"
+    },
+    {
+      "nom": "Académie française",
+      "titre": "Dire, ne pas dire",
+      "url": "https://www.academie-francaise.fr/dire-ne-pas-dire"
+    }
+  ]
+}

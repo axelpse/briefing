@@ -1,6 +1,11 @@
 {
   "regles": [
     {
+      "id": "g-pronoms",
+      "titre": "Les pronoms : qui remplace qui ?",
+      "debut": "2026-12-22"
+    },
+    {
       "id": "g-verbe",
       "titre": "Le verbe : infinitif, conjugué, participe, auxiliaire",
       "debut": "2026-12-06"
