@@ -161,7 +161,7 @@
       "cote": "droite"
      }
     ],
-    "legende": "Zaporijjia commande un passage du Dniepr, le grand fleuve qui traverse l'Ukraine. Au sud-est, le pont de Crimée joue le même rôle pour la Russie : chacun vise les ponts de l'autre."
+    "legende": "Zaporijjia commande un passage du Dniepr, le grand fleuve qui traverse l'Ukraine. Au sud-est, le pont de Crimée joue le même rôle pour la Russie : chacun vise les ponts de l'autre. La Crimée apparaît ici avec la Russie, qui l'a annexée en 2014 ; l'ONU la reconnaît comme ukrainienne."
    }
   },
   {
@@ -321,7 +321,7 @@
       "nom": "Tel-Aviv",
       "lat": 32.08,
       "lon": 34.78,
-      "cote": "gauche"
+      "cote": "droite"
      },
      {
       "nom": "Téhéran",
@@ -863,16 +863,10 @@
       "cote": "gauche"
      },
      {
-      "nom": "Lima",
-      "lat": -12.05,
-      "lon": -77.04,
-      "cote": "gauche"
-     },
-     {
       "nom": "Mato Grosso do Sul",
       "lat": -20.5,
       "lon": -54.6,
-      "cote": "droite"
+      "cote": "gauche"
      }
     ],
     "legende": "L'eau chaude du Pacifique, à l'ouest, charge l'air d'humidité. Les Andes, le long de la côte, l'obligent à monter : il pleut très fort sur des pentes raides."
@@ -1175,7 +1169,7 @@
       "cote": "gauche"
      },
      {
-      "nom": "Guantánamo (base américaine)",
+      "nom": "Guantánamo",
       "lat": 19.9,
       "lon": -75.15,
       "cote": "droite"
