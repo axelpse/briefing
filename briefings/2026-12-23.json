@@ -1,0 +1,1386 @@
+{
+ "date": "2026-12-23",
+ "titre_du_jour": "L'Ukraine sous les bombes à la veille de la trêve, Trump écarte une attaque immédiate contre l'Iran, le Niger chasse une communauté entière",
+ "temps_lecture": 4,
+ "essentiel": [
+  {
+   "id": "ukraine-frappes-avant-treve",
+   "titre": "Ukraine : sept morts à la veille de la trêve de Noël",
+   "faits": "Mardi, trois heures de frappes russes ont tué six personnes à Zaporijjia ; des missiles en ont tué une à Kiev. La première de trois trêves de 48 heures doit commencer jeudi.",
+   "pourquoi": "Si la trêve tient, elle peut ouvrir la voie à une pause plus longue.",
+   "non_confirme": "Selon Zelensky, cité par le Guardian, Moscou détruit les ponts de Zaporijjia pour couper la ville en deux ; la Russie dit seulement avoir touché un pont et des cargos. Personne ne sait encore qui contrôlera le respect de la trêve.",
+   "regards": [
+    {
+     "media": "The Guardian (Royaume-Uni)",
+     "angle": "Insiste sur Zaporijjia, que Moscou chercherait à couper en deux en visant ses ponts."
+    },
+    {
+     "media": "Deutsche Welle (Allemagne)",
+     "angle": "Interroge des experts : pourquoi les deux camps ont besoin d'une pause maintenant."
+    },
+    {
+     "media": "BBC (Royaume-Uni)",
+     "angle": "Voit une bataille des ponts, menée des deux côtés avant l'arrêt des tirs."
+    }
+   ],
+   "comprendre": {
+    "cest_quoi": "Zaporijjia est une grande ville industrielle du sud-est de l'Ukraine, bâtie sur les deux rives du fleuve Dniepr. Ses ponts servent aux habitants comme à l'armée. La Russie revendique toute la région, sans contrôler la ville. Trois trêves sont prévues : du 24 au 26 décembre, du 31 décembre au 2 janvier, puis du 6 au 8 janvier, pour le Noël orthodoxe.",
+    "racines": {
+     "origines": "L'Ukraine, membre de l'URSS, devient indépendante en 1991. Elle hésite ensuite entre l'Europe et la Russie, qui la considère comme sa zone d'influence. En 2014, Moscou annexe la Crimée et soutient des séparatistes dans l'est ; en 2022, elle lance une invasion à grande échelle.",
+     "dates_cles": [
+      {
+       "date": "1991",
+       "fait": "L'Ukraine devient indépendante à la chute de l'URSS."
+      },
+      {
+       "date": "2014",
+       "fait": "La Russie annexe la Crimée ; la guerre commence dans le Donbass."
+      },
+      {
+       "date": "Février 2022",
+       "fait": "Invasion russe à grande échelle."
+      },
+      {
+       "date": "Septembre 2022",
+       "fait": "Moscou proclame l'annexion de quatre régions, dont Zaporijjia."
+      },
+      {
+       "date": "Janvier 2023",
+       "fait": "Poutine ordonne une trêve de 36 heures pour le Noël orthodoxe ; les combats continuent."
+      },
+      {
+       "date": "14 décembre 2026",
+       "fait": "Moscou annonce trois trêves pour les fêtes."
+      }
+     ],
+     "precedent": "En janvier 2023, la trêve décrétée par Vladimir Poutine était unilatérale : Kiev l'avait rejetée et les obus avaient continué de tomber. Cette fois, les deux camps ont dit leur soutien et Washington sert d'intermédiaire."
+    },
+    "pourquoi_maintenant": "Une trêve fige les positions : juste avant, chacun cherche à marquer des points. L'Ukraine a frappé deux fois en trois jours le pont de Crimée, la Russie vise ceux de Zaporijjia. Kiev manque aussi de missiles intercepteurs pour arrêter les tirs balistiques.",
+    "gagnants": [
+     "Donald Trump, qui peut présenter la pause comme un succès diplomatique.",
+     "Les civils des deux pays, si les tirs s'arrêtent vraiment."
+    ],
+    "perdants": [
+     "Les habitants de Zaporijjia et de Kiev, frappés jusqu'au dernier moment.",
+     "La défense aérienne ukrainienne, à court d'intercepteurs."
+    ],
+    "liens": [
+     {
+      "sujet": "Pont de Crimée",
+      "explication": "L'Ukraine l'a encore frappé dimanche (briefing du 21 décembre)."
+     },
+     {
+      "sujet": "Missile ukrainien",
+      "explication": "Kiev annonce avoir utilisé son premier missile balistique (voir Défense)."
+     },
+     {
+      "sujet": "Golfe",
+      "explication": "La guerre contre l'Iran consomme les mêmes intercepteurs que ceux dont Kiev a besoin."
+     }
+    ],
+    "pour_moi": "Pas d'effet immédiat à Mayotte. En France, la suite pèse sur le budget de la défense et sur le prix de l'énergie et des céréales.",
+    "a_retenir": "Avant une trêve, les combats s'intensifient souvent : chacun veut être en position de force quand tout s'arrête."
+   },
+   "sources": [
+    {
+     "nom": "The Guardian",
+     "pays": "Royaume-Uni",
+     "titre": "Au moins six morts à Zaporijjia dans des attaques russes, Kiev également touchée",
+     "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "pays": "Allemagne",
+     "titre": "La Russie frappe Kiev avant le cessez-le-feu de Noël, selon le maire",
+     "url": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545"
+    },
+    {
+     "nom": "France 24",
+     "pays": "France",
+     "titre": "Bombardements russes meurtriers à quelques heures de la trêve de Noël",
+     "url": "https://www.france24.com/fr/europe/20261222-en-direct-ukraine-russie-tirs-missiles-balistiques-russes-kiev-frappes-meurtrieres-zaporijjia"
+    },
+    {
+     "nom": "BBC",
+     "pays": "Royaume-Uni",
+     "titre": "Russie et Ukraine multiplient les attaques contre les ponts avant la première trêve de Noël",
+     "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "pays": "Allemagne",
+     "titre": "La trêve de Noël peut-elle mener à un cessez-le-feu plus long ?",
+     "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193"
+    },
+    {
+     "nom": "AP (via PBS)",
+     "pays": "International",
+     "titre": "La Russie annonce trois trêves pour les fêtes et appelle Kiev à faire de même",
+     "url": "https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate"
+    }
+   ],
+   "carte": {
+    "titre": "Zaporijjia, une ville coupée par le Dniepr",
+    "bbox": [
+     20,
+     43,
+     44,
+     55
+    ],
+    "groupes": [
+     {
+      "nom": "Ukraine",
+      "pays": [
+       "UA"
+      ]
+     },
+     {
+      "nom": "Russie",
+      "pays": [
+       "RU"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Kiev",
+      "lat": 50.45,
+      "lon": 30.52,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Zaporijjia",
+      "lat": 47.84,
+      "lon": 35.14,
+      "cote": "droite"
+     },
+     {
+      "nom": "Pont de Crimée",
+      "lat": 45.31,
+      "lon": 36.51,
+      "cote": "droite"
+     }
+    ],
+    "legende": "Zaporijjia commande un passage du Dniepr, le grand fleuve qui traverse l'Ukraine. Au sud-est, le pont de Crimée joue le même rôle pour la Russie : chacun vise les ponts de l'autre."
+   }
+  },
+  {
+   "id": "trump-eisenkot-iran",
+   "titre": "Iran : Trump et Eisenkot écartent une attaque immédiate",
+   "faits": "Donald Trump a reçu mardi le nouveau Premier ministre israélien et assure n'avoir « aucun plan immédiat » contre l'Iran. Téhéran promet une « vengeance douloureuse » après la frappe de lundi en Irak. Le pétrole a bondi à 93,90 dollars le baril.",
+   "pourquoi": "L'offensive s'éloigne, mais la guerre d'usure en mer continue, et les importateurs de pétrole la paient.",
+   "non_confirme": "Netanyahou affirme qu'Eisenkot a annulé une opération prête contre l'Iran ; Eisenkot dément et réclame une enquête parlementaire. L'Iran affirme que quatre nouveaux pétroliers ont pris feu mardi, sans vérification indépendante. Washington n'a pas revendiqué la frappe en Irak.",
+   "regards": [
+    {
+     "media": "Al Jazeera (Qatar)",
+     "angle": "Retient que Trump soutiendrait Israël s'il attaquait le Hamas, qui refuse de désarmer."
+    },
+    {
+     "media": "Le Temps (Suisse)",
+     "angle": "Décrit un « speed dating » destiné à rassurer un président américain affaibli."
+    },
+    {
+     "media": "South China Morning Post (Hong Kong)",
+     "angle": "Souligne qu'Eisenkot veut enrayer la chute du soutien américain à Israël."
+    }
+   ],
+   "comprendre": {
+    "cest_quoi": "Gadi Eisenkot, ancien chef de l'armée israélienne, gouverne depuis le 10 décembre. Il a battu Benyamin Netanyahou, que Trump soutenait. Les États-Unis et Israël sont en guerre contre l'Iran depuis le 28 février. Aujourd'hui, l'affrontement se joue surtout en mer : la marine américaine bloque les ports iraniens, et l'Iran s'en prend aux pétroliers autour du détroit d'Ormuz.",
+    "racines": {
+     "origines": "L'Iran du chah était l'allié des États-Unis et d'Israël. La révolution islamique de 1979 en fait des ennemis. Le programme nucléaire iranien, que Téhéran dit civil, devient ensuite la grande crainte d'Israël.",
+     "dates_cles": [
+      {
+       "date": "1979",
+       "fait": "Révolution islamique et prise d'otages à l'ambassade américaine de Téhéran."
+      },
+      {
+       "date": "2015",
+       "fait": "Accord international qui limite le nucléaire iranien."
+      },
+      {
+       "date": "2018",
+       "fait": "Donald Trump retire les États-Unis de cet accord."
+      },
+      {
+       "date": "Juin 2025",
+       "fait": "Guerre de douze jours : Israël puis Washington frappent des sites nucléaires."
+      },
+      {
+       "date": "28 février 2026",
+       "fait": "Début de la guerre américano-israélienne contre l'Iran."
+      },
+      {
+       "date": "10 décembre 2026",
+       "fait": "Eisenkot remplace Netanyahou."
+      }
+     ],
+     "precedent": "Dans les années 1980, l'Iran et l'Irak s'attaquaient aux pétroliers du Golfe et la marine américaine avait fini par les escorter. Cette « guerre des pétroliers » avait duré des années sans fermer Ormuz. Aujourd'hui, les États-Unis sont eux-mêmes en guerre, et le trafic s'est effondré."
+    },
+    "pourquoi_maintenant": "Trump dit l'Iran affaibli et voudrait un accord. Aux États-Unis, la guerre divise : les démocrates, qui prennent le contrôle du Sénat, veulent interroger le ministre de la Défense. Eisenkot, contesté chez lui, avait besoin d'une image d'entente avec Washington.",
+    "gagnants": [
+     "Eisenkot, reçu et complimenté malgré le soutien de Trump à son rival.",
+     "Les producteurs de pétrole hors du Golfe, comme les États-Unis ou le Brésil."
+    ],
+    "perdants": [
+     "Netanyahou, qui réclamait de nouvelles frappes.",
+     "Les pays importateurs de pétrole, surtout les plus pauvres.",
+     "Les marins qui traversent la zone d'Ormuz."
+    ],
+    "liens": [
+     {
+      "sujet": "Irak et Koweït",
+      "explication": "La frappe de lundi en Irak nourrit la menace iranienne (briefing du 22 décembre)."
+     },
+     {
+      "sujet": "Yémen",
+      "explication": "Les Houthis, proches de l'Iran, sont en guerre ouverte avec l'Arabie saoudite (voir plus bas)."
+     },
+     {
+      "sujet": "Dette française",
+      "explication": "L'énergie chère nourrit l'inflation, donc des taux d'intérêt élevés (voir Économie)."
+     }
+    ],
+    "pour_moi": "Le baril a repris environ 13 % en cinq séances. À Mayotte, où le carburant et l'électricité dépendent du pétrole importé, une hausse durable finit par peser sur les prix et le fret.",
+    "a_retenir": "« Pas de plan immédiat » n'est pas la paix : le conflit s'est déplacé vers la mer."
+   },
+   "sources": [
+    {
+     "nom": "The Guardian",
+     "pays": "Royaume-Uni",
+     "titre": "Trump dit n'avoir « aucun plan immédiat » contre l'Iran après sa première rencontre avec Eisenkot",
+     "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+    },
+    {
+     "nom": "Al Jazeera",
+     "pays": "Qatar",
+     "titre": "Trump reçoit l'Israélien Eisenkot et dit n'avoir « aucun plan immédiat » sur l'Iran",
+     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+    },
+    {
+     "nom": "AP (via The Federal)",
+     "pays": "International",
+     "titre": "Trump affirme qu'Eisenkot et lui n'ont « aucun plan immédiat » d'action militaire contre l'Iran",
+     "url": "https://thefederal.com/category/international/trump-eisenkot-meeting-no-immediate-plan-new-military-action-iran-267101"
+    },
+    {
+     "nom": "Le Temps",
+     "pays": "Suisse",
+     "titre": "Speed dating à Mar-a-Lago : comment Gadi Eisenkot tente de rassurer un Donald Trump chancelant",
+     "url": "https://www.letemps.ch/monde/moyenorient/speed-dating-a-mar-a-lago-comment-gadi-eisenkot-tente-de-rassurer-un-donald-trump-chancelant"
+    },
+    {
+     "nom": "South China Morning Post",
+     "pays": "Hong Kong",
+     "titre": "« Aucun plan immédiat » de nouvelle action contre l'Iran, dit Trump après ses entretiens avec Eisenkot",
+     "url": "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot"
+    },
+    {
+     "nom": "The Guardian",
+     "pays": "Royaume-Uni",
+     "titre": "Téhéran promet une « vengeance douloureuse » après la mort de trois Iraniens en Irak",
+     "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq"
+    },
+    {
+     "nom": "Bloomberg (via Rigzone)",
+     "pays": "États-Unis",
+     "titre": "Le pétrole bondit, les attaques de pétroliers s'intensifient",
+     "url": "https://www.rigzone.com/news/wire/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article/"
+    }
+   ],
+   "carte": {
+    "titre": "L'Iran, Israël et le passage d'Ormuz",
+    "bbox": [
+     30,
+     12,
+     66,
+     40
+    ],
+    "groupes": [
+     {
+      "nom": "En guerre contre l'Iran (avec les États-Unis)",
+      "pays": [
+       "IL"
+      ]
+     },
+     {
+      "nom": "Iran",
+      "pays": [
+       "IR"
+      ]
+     },
+     {
+      "nom": "Voisins touchés par la guerre",
+      "pays": [
+       "IQ",
+       "KW"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Tel-Aviv",
+      "lat": 32.08,
+      "lon": 34.78,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Téhéran",
+      "lat": 35.69,
+      "lon": 51.39
+     },
+     {
+      "nom": "Détroit d'Ormuz",
+      "lat": 26.57,
+      "lon": 56.25,
+      "cote": "droite"
+     }
+    ],
+    "legende": "Israël et l'Iran n'ont pas de frontière commune : entre eux, l'Irak et le Koweït subissent les tirs. À l'est, le détroit d'Ormuz est la seule sortie du Golfe par la mer."
+   }
+  },
+  {
+   "id": "yemen-camp-sanaa",
+   "titre": "Yémen : un camp de familles pauvres touché, chacun accuse l'autre",
+   "faits": "Mardi, une frappe a tué au moins 17 personnes, dont des enfants, dans un camp de familles démunies près de Sanaa, la capitale tenue par les Houthis. Ceux-ci disent avoir riposté contre des sites énergétiques saoudiens.",
+   "pourquoi": "Cette guerre menace à la fois un peuple épuisé et la route pétrolière de la mer Rouge.",
+   "non_confirme": "Les Houthis portent le bilan à 19 morts et accusent l'aviation saoudienne. Le gouvernement yéménite, soutenu par Riyad, parle d'un missile houthi retombé sur le camp. Reuters a localisé les images mais n'a pas pu établir l'origine du tir. Riyad n'a pas répondu dans l'immédiat.",
+   "regards": [
+    {
+     "media": "France Info (France)",
+     "angle": "Attribue la frappe à l'Arabie saoudite dès le titre."
+    },
+    {
+     "media": "BBC (Royaume-Uni)",
+     "angle": "Met les deux versions face à face, sans trancher."
+    },
+    {
+     "media": "Al Jazeera (Qatar)",
+     "angle": "Regarde l'autre côté : les missiles houthis qui visent presque chaque jour le royaume."
+    }
+   ],
+   "comprendre": {
+    "cest_quoi": "Les Houthis sont un mouvement armé issu du nord du Yémen, de confession zaïdite, une branche du chiisme, et soutenu par l'Iran. Ils tiennent Sanaa et l'essentiel du nord-ouest, la partie la plus peuplée. Le gouvernement reconnu par l'ONU, soutenu par l'Arabie saoudite, est replié à Aden, au sud. Au large passe la route de la mer Rouge, qui mène au canal de Suez par le détroit de Bab el-Mandeb.",
+    "racines": {
+     "origines": "Le nord du Yémen a été gouverné pendant des siècles par des imams zaïdites, renversés en 1962. Le mouvement houthi naît dans les années 1990 contre la marginalisation de cette région et l'influence religieuse saoudienne. Après la révolte de 2011, l'État s'effondre.",
+     "dates_cles": [
+      {
+       "date": "1990",
+       "fait": "Le Yémen du Nord et le Yémen du Sud s'unifient."
+      },
+      {
+       "date": "2014",
+       "fait": "Les Houthis prennent Sanaa."
+      },
+      {
+       "date": "2015",
+       "fait": "Une coalition menée par l'Arabie saoudite intervient."
+      },
+      {
+       "date": "2022",
+       "fait": "Une trêve négociée par l'ONU arrête presque les combats."
+      },
+      {
+       "date": "Été 2026",
+       "fait": "La trêve s'effondre."
+      },
+      {
+       "date": "Septembre 2026",
+       "fait": "Les Houthis avancent sur la côte de la mer Rouge, vers Bab el-Mandeb."
+      }
+     ],
+     "precedent": "En octobre 2016, un bombardement de la coalition sur des funérailles à Sanaa avait tué environ 140 personnes. L'indignation n'avait pas arrêté la guerre. La différence aujourd'hui : les Houthis peuvent frapper Riyad et les installations pétrolières en retour."
+    },
+    "pourquoi_maintenant": "La guerre contre l'Iran a rallumé ce front. Les Houthis et les Saoudiens échangent des tirs presque quotidiens. Washington vient d'approuver la vente possible à Riyad de satellites d'alerte antimissile, pour 12 milliards de dollars.",
+    "gagnants": [
+     "Les fabricants américains de défense antimissile.",
+     "L'Iran, dont le rival saoudien est occupé et affaibli."
+    ],
+    "perdants": [
+     "Les civils yéménites, dont des millions dépendent de l'aide.",
+     "L'Arabie saoudite, dont l'image de pays sûr et l'énergie sont visées.",
+     "Les compagnies maritimes de la mer Rouge."
+    ],
+    "liens": [
+     {
+      "sujet": "Iran",
+      "explication": "Le conflit yéménite est devenu un second front de la guerre du Golfe."
+     },
+     {
+      "sujet": "Prison de Saada",
+      "explication": "55 morts selon les Houthis dans une frappe similaire (briefing du 13 décembre)."
+     },
+     {
+      "sujet": "France",
+      "explication": "Paris a envoyé des moyens pour protéger le port saoudien de Yanbu."
+     }
+    ],
+    "pour_moi": "La France est impliquée, puisqu'elle aide à défendre Yanbu. Si Bab el-Mandeb devient trop dangereux, les navires contournent l'Afrique par le cap de Bonne-Espérance : plus de trafic près du canal du Mozambique, et un fret plus cher.",
+    "a_retenir": "Quand deux camps s'accusent d'un même massacre, les images prouvent l'horreur, pas l'auteur."
+   },
+   "sources": [
+    {
+     "nom": "Reuters (via Yahoo)",
+     "pays": "International",
+     "titre": "Une attaque à Sanaa fait 17 morts, les Houthis et le gouvernement yéménite s'accusent",
+     "url": "https://www.yahoo.com/news/world/articles/attack-sanaa-kills-17-houthis-152114822.html"
+    },
+    {
+     "nom": "BBC",
+     "pays": "Royaume-Uni",
+     "titre": "Houthis et gouvernement yéménite s'accusent après une frappe qui a fait 17 morts",
+     "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o"
+    },
+    {
+     "nom": "France Info",
+     "pays": "France",
+     "titre": "Au Yémen, une frappe saoudienne près de Sanaa fait au moins 19 morts et 35 blessés",
+     "url": "https://www.franceinfo.fr/monde/proche-orient/yemen/au-yemen-une-frappe-saoudienne-pres-de-sanaa-fait-au-moins-17-morts-et-30-blesses_8340122.html"
+    },
+    {
+     "nom": "AFP (via TV5 Monde)",
+     "pays": "International",
+     "titre": "Yémen : 19 morts dans une frappe saoudienne, selon les Houthis qui annoncent une riposte",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTDZIVW9ERTVqSmdKNFFDRmhiaHZFMW5YMFBhS0llX2xha0V1S2pqNHprYV8wTmNuRlhlQm9QV2toLXV0d0R6WEFBd21oM2QyNUN3WmZUN0NtM0Ntd2sxM2dCOTYtTHNXSXFjVVBjaGktSDltcTByRTAxaHZuQkZ6TVpjVnp4cmJydVBoWkIwN2hlNDM4UlZHazFkM3RPUGVDM0hWLVRTdmJmbkZKb2dKck1wa3pmVUZLRHMtNWlFYXpDT01JNWgteUhYaFhUN3dfSlA1bUdUaw?oc=5"
+    },
+    {
+     "nom": "Al Jazeera",
+     "pays": "Qatar",
+     "titre": "Washington approuve un système d'alerte antimissile à 12 milliards de dollars pour l'Arabie saoudite",
+     "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know"
+    },
+    {
+     "nom": "Opex360",
+     "pays": "France",
+     "titre": "L'Arabie saoudite veut acquérir des satellites d'alerte avancée américains pour 12 milliards de dollars",
+     "url": "https://www.opex360.com/2026/12/22/larabie-saoudite-a-lintention-dacquerir-des-satellites-dalerte-avancee-americains-pour-12-milliards-de-dollars/"
+    }
+   ],
+   "carte": {
+    "titre": "Yémen et Arabie saoudite, face à la mer Rouge",
+    "bbox": [
+     32,
+     9,
+     60,
+     30
+    ],
+    "groupes": [
+     {
+      "nom": "Yémen, coupé en deux par la guerre",
+      "pays": [
+       "YE"
+      ]
+     },
+     {
+      "nom": "Arabie saoudite, soutien du gouvernement yéménite",
+      "pays": [
+       "SA"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Sanaa",
+      "lat": 15.37,
+      "lon": 44.19,
+      "cote": "droite"
+     },
+     {
+      "nom": "Riyad",
+      "lat": 24.71,
+      "lon": 46.68,
+      "cote": "droite"
+     },
+     {
+      "nom": "Jazan",
+      "lat": 16.89,
+      "lon": 42.55,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Yanbu",
+      "lat": 24.09,
+      "lon": 38.06,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Bab el-Mandeb",
+      "lat": 12.58,
+      "lon": 43.33,
+      "cote": "gauche"
+     }
+    ],
+    "legende": "Sanaa est à environ 1 000 km de Riyad, à portée des missiles houthis. Au sud, Bab el-Mandeb contrôle l'accès à la mer Rouge et au canal de Suez."
+   }
+  },
+  {
+   "id": "niger-mahamid-expulsion",
+   "titre": "Niger : une communauté entière chassée, le Nigeria ferme des postes-frontières",
+   "faits": "La junte du Niger a ordonné aux Arabes Mahamid, des éleveurs nomades, de quitter le pays avant le 31 décembre. Elle les accuse de liens avec les jihadistes. Des milliers ont fui vers le Nigeria, qui a fermé lundi une partie de ses postes-frontières.",
+   "pourquoi": "Priver tout un groupe de papiers crée des apatrides dans une région déjà minée par la violence.",
+   "non_confirme": "Les chiffres varient : jusqu'à 14 000 personnes parties selon Human Rights Watch, environ 15 000 selon l'AFP, plus de 20 000 arrivées au Nigeria selon Reuters et la BBC. Des représentants de la communauté nient tout lien avec les jihadistes ; l'un d'eux évoque une vengeance pour un soutien supposé à l'ex-président Bazoum.",
+   "regards": [
+    {
+     "media": "Libération (France)",
+     "angle": "Donne la parole aux expulsés, privés de leurs papiers d'identité."
+    },
+    {
+     "media": "BBC (Royaume-Uni)",
+     "angle": "Suit le casse-tête du Nigeria, qui négocie avec le Tchad pour y installer les réfugiés."
+    },
+    {
+     "media": "Africanews (Afrique, avec l'AFP)",
+     "angle": "Rappelle que l'insécurité domine la campagne présidentielle nigériane."
+    }
+   ],
+   "comprendre": {
+    "cest_quoi": "Les Mahamid sont une communauté arabe d'éleveurs de chameaux, présente dans l'est du Niger, autour de Diffa et de Zinder. Beaucoup ont la nationalité nigérienne, selon Human Rights Watch. Le Niger, au cœur du Sahel, est dirigé par des militaires depuis le coup d'État de juillet 2023. À l'est, près du lac Tchad, sévissent Boko Haram et une branche de l'État islamique.",
+    "racines": {
+     "origines": "Des Mahamid quittent la région d'Abéché, dans l'est du Tchad, au début des années 1970, puis d'autres vagues fuient les guerres du Tchad et du Soudan. Les frontières tracées par les colonisateurs coupent les routes des éleveurs. La concurrence pour l'eau et les pâturages nourrit depuis longtemps les tensions avec d'autres habitants.",
+     "dates_cles": [
+      {
+       "date": "Années 1970",
+       "fait": "Les premiers groupes s'installent au Niger."
+      },
+      {
+       "date": "Octobre 2006",
+       "fait": "Le Niger annonce leur expulsion, puis y renonce en quelques jours."
+      },
+      {
+       "date": "Juillet 2023",
+       "fait": "Un coup d'État renverse le président Mohamed Bazoum."
+      },
+      {
+       "date": "Avril 2026",
+       "fait": "Les autorités ordonnent de recenser les Mahamid pour les « rapatrier »."
+      },
+      {
+       "date": "Novembre 2026",
+       "fait": "Ordre de départ avant le 31 décembre."
+      },
+      {
+       "date": "21 décembre 2026",
+       "fait": "Le Nigeria ferme certains passages."
+      }
+     ],
+     "precedent": "En 2006 déjà, le Niger avait voulu expulser les Arabes de Diffa, avant de reculer face aux protestations. Cette fois, une junte sans Parlement élu applique la mesure, confisque des papiers et ferme des écoles et des puits."
+    },
+    "pourquoi_maintenant": "La junte peine face aux jihadistes : un raid a tué 35 personnes à l'aéroport de Niamey en juin. L'ONG Kisal estime qu'elle punit toute une communauté pour quelques personnes. Au Nigeria, l'élection présidentielle a lieu le mois prochain, et l'arrivée de réfugiés est un sujet explosif.",
+    "gagnants": [
+     "La junte, qui se montre ferme à court terme.",
+     "Les groupes jihadistes, qui recrutent parmi les gens humiliés et sans ressources."
+    ],
+    "perdants": [
+     "Les Mahamid, privés de papiers, d'écoles et de puits.",
+     "Les États nigérians de Yobe et de Borno, déjà fragiles.",
+     "Le Tchad, pressé d'accueillir des gens qu'il ne veut pas recevoir d'office."
+    ],
+    "liens": [
+     {
+      "sujet": "Sommet du Sahel",
+      "explication": "Le chef de la junte nigérienne doit prendre la tête de l'alliance avec le Mali et le Burkina Faso (voir À surveiller)."
+     },
+     {
+      "sujet": "Uranium et pétrole",
+      "explication": "La même junte est en conflit avec le pétrolier chinois CNPC (briefing du 14 décembre)."
+     },
+     {
+      "sujet": "Soudan",
+      "explication": "La télévision nigérienne accuse des Mahamid de soutenir les paramilitaires soudanais des FSR, ce qui n'est pas vérifié."
+     }
+    ],
+    "pour_moi": "Aucun effet direct à Mayotte. Mais la question résonne : que devient une personne à qui un État retire ses papiers et que son voisin refuse ?",
+    "a_retenir": "Une expulsion collective ne supprime pas un problème de sécurité, elle le déplace chez le voisin."
+   },
+   "sources": [
+    {
+     "nom": "Africanews (avec l'AFP)",
+     "pays": "Congo",
+     "titre": "Le Nigeria ferme partiellement sa frontière avec le Niger face à l'afflux de nomades expulsés",
+     "url": "https://www.africanews.com/2026/12/22/nigeria-partially-shuts-border-with-niger-as-expelled-nomads-stream-in/"
+    },
+    {
+     "nom": "Libération",
+     "pays": "France",
+     "titre": "« Les policiers ont confisqué nos cartes d'identité » : les Arabes Mahamid chassés du Niger",
+     "url": "https://www.liberation.fr/international/afrique/les-policiers-ont-confisque-nos-cartes-didentite-et-nous-ont-ordonne-de-partir-les-arabes-mahamid-chasses-du-niger-20261222_OTB6YCAGWBAXHGLDUL6ZLOOEFM/"
+    },
+    {
+     "nom": "BBC",
+     "pays": "Royaume-Uni",
+     "titre": "Le Nigeria ferme des postes-frontières après l'afflux d'Arabes expulsés du Niger",
+     "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o"
+    },
+    {
+     "nom": "Reuters",
+     "pays": "International",
+     "titre": "Le Nigeria ferme certains passages avec le Niger face à l'afflux de réfugiés",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXZ2Qjk5eWxaSlFUN2VnakZERGpNelM1aVYyRGdFaVU4ekQ0MzBBRW5yRFBwOHEtbE9ObjJ0VW5DYlBNVzV2SnFYTWhlaE1XVjBBZ0dQaVBWckEyTW9lM0xPNEUzYUVPeVFmZExhZEIwcDhIc19HUlU0MkdSa3NvSG9HWHU5QTBTZFJkbGpsSlVSUzVTNWo1dUhFLXNUV3VTbVhsNzhMTnNETmNjdDBR?oc=5"
+    },
+    {
+     "nom": "3News (rapport de Human Rights Watch)",
+     "pays": "Ghana",
+     "titre": "Le Niger expulse ses Arabes Mahamid, selon HRW, et le Nigeria ferme des passages",
+     "url": "https://3news.com/news/world/niger-mahamid-expulsion-nigeria-border-closure"
+    },
+    {
+     "nom": "Al Jazeera",
+     "pays": "Qatar",
+     "titre": "Le Niger suspend son projet d'expulser les Arabes (archive de 2006)",
+     "url": "https://www.aljazeera.com/news/2006/10/28/niger-halts-plans-to-deport-arabs"
+    }
+   ],
+   "carte": {
+    "titre": "De l'est du Niger vers le Nigeria et le Tchad",
+    "bbox": [
+     0,
+     6,
+     26,
+     19
+    ],
+    "groupes": [
+     {
+      "nom": "Niger, qui expulse",
+      "pays": [
+       "NE"
+      ]
+     },
+     {
+      "nom": "Pays d'arrivée",
+      "pays": [
+       "NG",
+       "TD"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Niamey",
+      "lat": 13.51,
+      "lon": 2.11,
+      "cote": "droite"
+     },
+     {
+      "nom": "Zinder",
+      "lat": 13.81,
+      "lon": 8.99,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Diffa",
+      "lat": 13.32,
+      "lon": 12.61,
+      "cote": "droite"
+     },
+     {
+      "nom": "Damaturu (Yobe)",
+      "lat": 11.75,
+      "lon": 11.96,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Abéché",
+      "lat": 13.83,
+      "lon": 20.83,
+      "cote": "droite"
+     }
+    ],
+    "fleches": [
+     {
+      "nom": "Départs vers le Nigeria (schématique)",
+      "de": [
+       12.61,
+       13.32
+      ],
+      "vers": [
+       11.96,
+       11.75
+      ]
+     }
+    ],
+    "legende": "Diffa et Zinder touchent la frontière nigériane. Abéché, au Tchad, est la région d'où venaient les premiers groupes il y a cinquante ans : Niamey veut les y renvoyer."
+   }
+  },
+  {
+   "id": "perou-el-nino",
+   "titre": "Pérou : un nouveau glissement de terrain, El Niño approche de son pic",
+   "faits": "Lundi soir, une coulée de boue a emporté des véhicules à San Gabán, dans le sud du Pérou : au moins 23 morts, après 25 dans un drame similaire quelques jours plus tôt. L'ONU prévoit le pic d'El Niño, le plus fort depuis 1950, autour de janvier.",
+   "pourquoi": "Un même phénomène dans le Pacifique provoque des inondations ici, des sécheresses et de mauvaises récoltes ailleurs.",
+   "non_confirme": "Les autorités péruviennes attribuent les pluies à El Niño ; la part exacte du phénomène dans un drame précis demande des études. L'écart entre les deux coulées varie : quelques jours selon Euronews, moins de deux semaines selon Al Jazeera. Le moment du pic reste une estimation.",
+   "regards": [
+    {
+     "media": "Le Monde (France)",
+     "angle": "Raconte le drame local et l'explication donnée par les autorités."
+    },
+    {
+     "media": "RFI (France)",
+     "angle": "Suit le Brésil, où les pluies abîment les récoltes et isolent des peuples autochtones."
+    },
+    {
+     "media": "The Hindu (Inde)",
+     "angle": "S'intéresse au calendrier mondial, crucial pour la mousson et l'agriculture."
+    }
+   ],
+   "comprendre": {
+    "cest_quoi": "El Niño est un réchauffement naturel des eaux de surface du Pacifique, le long de l'équateur. Il revient tous les deux à sept ans et dure neuf à douze mois. Cette chaleur déplace les pluies et les vents sur toute la planète. Au Pérou et en Équateur, l'air chaud et humide se heurte aux Andes : les pentes saturées d'eau s'effondrent.",
+    "racines": {
+     "origines": "Des pêcheurs péruviens ont donné son nom au phénomène : « El Niño », l'enfant Jésus, car le courant chaud arrivait vers Noël et faisait fuir le poisson. Au Pérou, beaucoup de familles pauvres se sont installées sur des pentes ou dans des lits de rivières, faute d'autre terrain.",
+     "dates_cles": [
+      {
+       "date": "1982-1983",
+       "fait": "Un El Niño très puissant frappe l'Amérique du Sud et l'Australie."
+      },
+      {
+       "date": "1997-1998",
+       "fait": "Autre épisode extrême : des milliers de morts dans le monde."
+      },
+      {
+       "date": "2015-2016",
+       "fait": "Sécheresse sévère en Éthiopie et en Afrique australe."
+      },
+      {
+       "date": "2023-2024",
+       "fait": "El Niño aide à faire de 2024 l'année la plus chaude mesurée."
+      },
+      {
+       "date": "Décembre 2026",
+       "fait": "L'ONU juge l'épisode en cours le plus fort depuis 1950."
+      }
+     ],
+     "precedent": "En 1997-1998, El Niño avait détruit routes, ponts et récoltes au Pérou et en Équateur. Les prévisions sont bien meilleures aujourd'hui, mais la planète est plus chaude, ce qui rend les pluies extrêmes plus intenses."
+    },
+    "pourquoi_maintenant": "C'est la saison des pluies dans les Andes, et le phénomène approche de son maximum. L'Équateur a aussi perdu 19 personnes dans un glissement de terrain, et la Bolivie signale 35 mineurs bloqués après des inondations.",
+    "gagnants": [
+     "Peu de vrais gagnants : quelques régions sèches reçoivent des pluies utiles.",
+     "Les exportateurs agricoles épargnés, si les prix montent."
+    ],
+    "perdants": [
+     "Les habitants des pentes et des vallées andines.",
+     "Les agriculteurs du Brésil et d'Afrique australe.",
+     "Les pays pauvres qui importent leur nourriture."
+    ],
+    "liens": [
+     {
+      "sujet": "Soudan du Sud",
+      "explication": "La famine annoncée dépend aussi des pluies, en plus de la guerre (briefing du 22 décembre)."
+     },
+     {
+      "sujet": "Mozambique et Madagascar",
+      "explication": "Des pluies faibles y sont prévues d'ici mars, surtout au sud."
+     },
+     {
+      "sujet": "Inflation",
+      "explication": "De mauvaises récoltes s'ajoutent au pétrole cher."
+     }
+    ],
+    "pour_moi": "Autour de nous, le réseau d'alerte FEWS NET prévoit plus de pluies en Afrique de l'Est et moins dans le sud de Madagascar et du Mozambique. Pour Mayotte, l'effet sur les pluies est incertain. L'océan plus chaud menace en revanche les coraux : le Parc marin alerte déjà sur un risque de blanchissement.",
+    "a_retenir": "El Niño ne crée pas la pauvreté, mais il révèle qui vit au mauvais endroit."
+   },
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "pays": "Qatar",
+     "titre": "Au moins 23 morts au Pérou après un glissement de terrain qui a précipité des véhicules dans une rivière",
+     "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river"
+    },
+    {
+     "nom": "Le Monde",
+     "pays": "France",
+     "titre": "Au Pérou, au moins 23 morts dans une nouvelle coulée de boue liée à El Niño",
+     "url": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-au-moins-23-morts-dans-une-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824569_3210.html"
+    },
+    {
+     "nom": "Euronews",
+     "pays": "Europe",
+     "titre": "Pérou : une nouvelle coulée de boue liée à El Niño fait au moins 23 morts",
+     "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead"
+    },
+    {
+     "nom": "The Hindu",
+     "pays": "Inde",
+     "titre": "El Niño atteindra son pic en janvier puis restera fort, selon l'ONU",
+     "url": "https://www.thehindu.com/news/international/el-nino-to-peak-in-january-then-stay-strong-un/article71846380.ece"
+    },
+    {
+     "nom": "AFP (via Free Malaysia Today)",
+     "pays": "International",
+     "titre": "El Niño culminera en janvier et restera fort, selon l'ONU",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/22/el-nino-to-peak-in-january-remain-strong-says-un"
+    },
+    {
+     "nom": "RFI",
+     "pays": "France",
+     "titre": "Brésil : les pluies diluviennes provoquent de lourds dégâts agricoles",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-br%C3%A9sil-les-pluies-diluviennes-d%C3%BBes-%C3%A0-el-ni%C3%B1o-provoquent-de-lourds-d%C3%A9g%C3%A2ts-agricoles"
+    },
+    {
+     "nom": "FEWS NET",
+     "pays": "États-Unis",
+     "titre": "El Niño 2026-2027 : effets attendus sur la sécurité alimentaire",
+     "url": "https://fews.net/global/special-report/october-2026/print"
+    },
+    {
+     "nom": "Le Journal de Mayotte",
+     "pays": "Mayotte",
+     "titre": "Mayotte face à un risque de blanchissement corallien",
+     "url": "https://lejournaldemayotte.yt/articles/mayotte-face-a-un-risque-de-blanchissement-corallien-le-parc-naturel-marin-mobilise-les-usagers-du-lagon"
+    }
+   ],
+   "carte": {
+    "titre": "Andes : les pays frappés par les pluies",
+    "bbox": [
+     -90,
+     -26,
+     -40,
+     6
+    ],
+    "groupes": [
+     {
+      "nom": "Coulées et inondations meurtrières ce mois-ci",
+      "pays": [
+       "PE",
+       "EC",
+       "BO"
+      ]
+     },
+     {
+      "nom": "Récoltes endommagées",
+      "pays": [
+       "BR"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "San Gabán",
+      "lat": -13.44,
+      "lon": -70.4,
+      "cote": "droite"
+     },
+     {
+      "nom": "Huancavelica",
+      "lat": -12.79,
+      "lon": -74.97,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Lima",
+      "lat": -12.05,
+      "lon": -77.04,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Mato Grosso do Sul",
+      "lat": -20.5,
+      "lon": -54.6,
+      "cote": "droite"
+     }
+    ],
+    "legende": "L'eau chaude du Pacifique, à l'ouest, charge l'air d'humidité. Les Andes, le long de la côte, l'obligent à monter : il pleut très fort sur des pentes raides."
+   }
+  }
+ ],
+ "economie": [
+  {
+   "id": "puces-europe-asml",
+   "titre": "Puces : l'Europe refuse que Washington décide à sa place",
+   "faits": "L'UE et les Pays-Bas critiquent la loi américaine votée lundi, qui veut imposer aux alliés les interdictions de vente à la Chine. Elle vise les machines du néerlandais ASML. Pékin menace de « contre-mesures ».",
+   "pourquoi": "Sans les machines d'ASML, pas de puces avancées : qui contrôle ses ventes pèse sur la course à l'IA.",
+   "non_confirme": "ASML dit que le vote ne change rien dans l'immédiat ; l'effet réel dépendra de la signature et des négociations avec La Haye.",
+   "comprendre": {
+    "cest_quoi": "Une puce se fabrique en gravant des motifs minuscules sur du silicium. ASML, près d'Eindhoven, est le seul fabricant au monde des machines de gravure les plus avancées. Les Pays-Bas limitent déjà la vente de ces modèles à la Chine. La loi américaine, appelée MATCH Act, viserait aussi les machines plus anciennes et leur entretien.",
+    "pourquoi_maintenant": "Le Congrès a réagi au scandale de puces Nvidia arrivées en Chine malgré l'embargo. Le Premier ministre néerlandais Rob Jetten juge la loi « inutile et peu judicieuse ».",
+    "gagnants": [
+     "Les fabricants chinois de machines, poussés à remplacer ASML.",
+     "Les élus américains partisans de la fermeté face à Pékin."
+    ],
+    "perdants": [
+     "ASML, qui risque de perdre des clients chinois.",
+     "L'Europe, prise entre son allié et un grand client."
+    ],
+    "liens": [
+     {
+      "sujet": "Vote du Congrès",
+      "explication": "La loi a été adoptée sans voix contre à la Chambre (briefing du 22 décembre)."
+     },
+     {
+      "sujet": "Leçon du jour",
+      "explication": "La Chine cherche à fabriquer elle-même ce qu'on lui refuse."
+     }
+    ],
+    "pour_moi": "Pas d'effet immédiat. Si Pékin riposte, par exemple sur les métaux rares, l'électronique et les voitures pourraient coûter plus cher en France.",
+    "a_retenir": "Une loi américaine peut s'imposer à une entreprise néerlandaise : c'est ce qu'on appelle l'extraterritorialité."
+   },
+   "sources": [
+    {
+     "nom": "AP (via ABC News)",
+     "pays": "International",
+     "titre": "L'Union européenne et les Pays-Bas contestent les nouvelles restrictions américaines sur les puces",
+     "url": "https://abcnews.com/International/wireStory/european-union-netherlands-push-back-new-us-chip-139114632"
+    },
+    {
+     "nom": "El País",
+     "pays": "Espagne",
+     "titre": "L'UE voit sa souveraineté économique menacée par la loi américaine",
+     "url": "https://elpais.com/internacional/2026-12-22/la-ue-ve-amenazada-su-soberania-economica-con-la-ley-estadounidense-que-restringe-las-exportaciones-a-china.html"
+    },
+    {
+     "nom": "Le Monde",
+     "pays": "France",
+     "titre": "Les États-Unis veulent restreindre les exportations de puces, l'Europe dénonce une « atteinte massive » à sa souveraineté",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "pays": "Allemagne",
+     "titre": "L'UE conteste les nouveaux contrôles américains sur les puces d'IA",
+     "url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508"
+    },
+    {
+     "nom": "BBC",
+     "pays": "Royaume-Uni",
+     "titre": "La Chine et l'UE critiquent les restrictions américaines",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"
+    }
+   ],
+   "carte": {
+    "titre": "ASML, entre Washington et Pékin",
+    "centre": 60,
+    "groupes": [
+     {
+      "nom": "Pays qui veut interdire",
+      "pays": [
+       "US"
+      ]
+     },
+     {
+      "nom": "Pays d'ASML",
+      "pays": [
+       "NL"
+      ]
+     },
+     {
+      "nom": "Client visé",
+      "pays": [
+       "CN"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Veldhoven (siège d'ASML)",
+      "lat": 51.42,
+      "lon": 5.4
+     },
+     {
+      "nom": "Washington",
+      "lat": 38.9,
+      "lon": -77.04
+     },
+     {
+      "nom": "Pékin",
+      "lat": 39.9,
+      "lon": 116.41
+     }
+    ],
+    "legende": "Une petite ville des Pays-Bas se retrouve au centre de la rivalité entre les deux premières économies du monde."
+   }
+  },
+  {
+   "id": "senegal-fmi",
+   "titre": "Sénégal : 2 milliards du FMI pour sortir de la dette cachée",
+   "faits": "Le Fonds monétaire international a approuvé lundi un prêt sur trois ans. Le Sénégal devra renégocier sa dette, égale à 112 % de sa richesse annuelle fin 2025.",
+   "pourquoi": "Le prêt évite l'asphyxie, mais les créanciers devront accepter des pertes et les Sénégalais des efforts.",
+   "comprendre": {
+    "cest_quoi": "Le FMI prête aux États en crise, en échange de réformes. En 2024, le nouveau pouvoir sénégalais a révélé que ses prédécesseurs avaient caché une partie de la dette : 105 % de la richesse nationale fin 2023, au lieu des 71,5 % annoncés. Le FMI avait alors suspendu son aide.",
+    "pourquoi_maintenant": "Le pays a besoin d'environ 6,55 milliards de dollars d'allègement d'ici 2029. L'accord divise : le président Faye le salue, son ancien allié Ousmane Sonko dénonce la mise à l'écart du Parlement, car le budget 2027 est passé par décret.",
+    "gagnants": [
+     "L'État sénégalais, qui peut payer ses dépenses urgentes.",
+     "Les banques locales : la dette intérieure doit être épargnée."
+    ],
+    "perdants": [
+     "Les détenteurs étrangers d'obligations sénégalaises.",
+     "Les ménages, si subventions et dépenses baissent."
+    ],
+    "liens": [
+     {
+      "sujet": "Éthiopie",
+      "explication": "Elle négocie aussi avec le FMI (briefing du 22 décembre)."
+     },
+     {
+      "sujet": "France",
+      "explication": "La dette record française pose la même question : à quel taux emprunter ? (voir ci-dessous)"
+     }
+    ],
+    "pour_moi": "Pas d'effet direct. La France est l'un des partenaires historiques du Sénégal, et une crise y toucherait des entreprises françaises.",
+    "a_retenir": "Une dette cachée coûte deux fois : l'argent, puis la confiance."
+   },
+   "sources": [
+    {
+     "nom": "Reuters (via AOL)",
+     "pays": "International",
+     "titre": "Le Sénégal obtient 2 milliards de dollars du FMI et ouvre la voie à une restructuration",
+     "url": "https://www.aol.com/articles/imf-approves-2-billion-senegal-235933000.html"
+    },
+    {
+     "nom": "Jeune Afrique",
+     "pays": "Afrique",
+     "titre": "Le FMI approuve le prêt de 2 milliards de dollars au Sénégal : le plus dur reste à faire",
+     "url": "https://www.jeuneafrique.com/1873455/economie-entreprises/le-fmi-approuve-le-pret-de-2-milliards-de-dollars-au-senegal-une-etape-importante-mais-le-plus-dur-reste-a-faire/"
+    },
+    {
+     "nom": "France 24",
+     "pays": "France",
+     "titre": "Un accord avec le FMI salué par le président Faye et critiqué par l'opposant Sonko",
+     "url": "https://www.france24.com/fr/afrique/20261222-au-s%C3%A9n%C3%A9gal-l-accord-avec-le-fmi-salu%C3%A9-par-le-pr%C3%A9sident-faye-et-critiqu%C3%A9-par-l-opposant-sonko"
+    },
+    {
+     "nom": "Al Jazeera",
+     "pays": "Qatar",
+     "titre": "Le FMI approuve un prêt au Sénégal, des employés des Jeux attendent leur paie",
+     "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay"
+    }
+   ]
+  },
+  {
+   "id": "france-dette-record",
+   "titre": "France : un emprunt record de 340 milliards d'euros en 2027",
+   "faits": "L'État prévoit d'emprunter 30 milliards de plus qu'en 2026, déjà une année record.",
+   "pourquoi": "Avec des taux élevés, une part croissante de l'impôt paie les intérêts plutôt que l'école ou l'hôpital.",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "pays": "France",
+     "titre": "Dette : la France devrait emprunter un montant record de 340 milliards d'euros en 2027",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/22/dette-la-france-devrait-emprunter-un-montant-record-de-340-milliards-d-euros-en-2027-selon-l-agence-france-tresor_6824542_823448.html"
+    },
+    {
+     "nom": "Libération",
+     "pays": "France",
+     "titre": "Dette : la France empruntera 340 milliards d'euros en 2027, un record",
+     "url": "https://www.liberation.fr/economie/dette-la-france-empruntera-340-milliards-deuros-en-2027-un-record-20261222_C33TRDYHM5EZVOSVLDSEPMEG6M/"
+    },
+    {
+     "nom": "Le Temps",
+     "pays": "Suisse",
+     "titre": "Nouveau record : la France devrait emprunter 340 milliards d'euros en 2027",
+     "url": "https://www.letemps.ch/monde/france/nouveau-record-la-france-devrait-emprunter-340-milliards-d-euros-en-2027"
+    }
+   ]
+  }
+ ],
+ "defense": [
+  {
+   "id": "cuba-exercices-guantanamo",
+   "titre": "Cuba : Washington s'entraîne près de Guantánamo",
+   "faits": "L'armée américaine confirme des exercices sur terre et en mer près de sa base à Cuba. De nouvelles sanctions ont été annoncées.",
+   "pourquoi": "Près d'un an après la capture de Maduro au Venezuela, La Havane craint d'être la prochaine cible.",
+   "non_confirme": "Selon CNN, cité par RFI, une opération contre l'île est à l'étude. Des responsables américains disent qu'une action militaire n'est pas imminente. Un expert de l'université internationale de Floride estime que les forces présentes ne suffiraient pas à envahir l'île.",
+   "comprendre": {
+    "cest_quoi": "Guantánamo est une base américaine installée sur le sol cubain depuis 1903. Cuba conteste sa présence et refuse le loyer. Environ 3 000 Américains y travaillent. L'île, à 150 km de la Floride, vit sous embargo américain depuis les années 1960.",
+    "racines": {
+     "origines": "Après la guerre de 1898 contre l'Espagne, les États-Unis obtiennent la base. En 1959, la révolution de Fidel Castro renverse un régime proche de Washington, puis Cuba s'allie à l'URSS.",
+     "dates_cles": [
+      {
+       "date": "1903",
+       "fait": "Accord sur la base de Guantánamo."
+      },
+      {
+       "date": "1959",
+       "fait": "Révolution de Fidel Castro."
+      },
+      {
+       "date": "1961",
+       "fait": "Échec du débarquement de la baie des Cochons, organisé par la CIA."
+      },
+      {
+       "date": "1962",
+       "fait": "Crise des missiles entre Washington et Moscou."
+      },
+      {
+       "date": "Janvier 2026",
+       "fait": "Les États-Unis capturent le président vénézuélien Maduro, allié de Cuba."
+      }
+     ],
+     "precedent": "En 1961, Washington pensait que la population se soulèverait : ce fut un échec. Cuba n'a plus aujourd'hui de protecteur comme l'URSS, mais son appareil d'État reste solide."
+    },
+    "pourquoi_maintenant": "Cuba subit des coupures de courant et des prix élevés. Trump juge le moment favorable ; même des élus républicains appellent à la prudence.",
+    "gagnants": [
+     "Les partisans d'un changement de régime, en Floride."
+    ],
+    "perdants": [
+     "Les Cubains, pris entre pénuries et peur d'une guerre."
+    ],
+    "liens": [
+     {
+      "sujet": "Menace cubaine",
+      "explication": "Le président Díaz-Canel promettait « l'enfer » à tout envahisseur (briefing du 20 décembre)."
+     }
+    ],
+    "pour_moi": "Pas d'effet direct à Mayotte. Les Antilles françaises, elles, sont voisines : une guerre toucherait le trafic aérien et maritime de la région.",
+    "a_retenir": "Un exercice militaire sert aussi à parler : il dit « nous pouvons », sans dire « nous allons »."
+   },
+   "sources": [
+    {
+     "nom": "Miami Herald (via The Spokesman-Review)",
+     "pays": "États-Unis",
+     "titre": "L'armée américaine s'entraîne près de Guantánamo, les réticences grandissent",
+     "url": "https://www.spokesman.com/stories/2026/dec/22/us-military-holds-drills-near-guantanamo-pushback-/"
+    },
+    {
+     "nom": "Le Monde",
+     "pays": "France",
+     "titre": "Washington dit mener des exercices militaires près de Cuba et annonce de nouvelles sanctions",
+     "url": "https://www.lemonde.fr/international/article/2026/12/22/washington-annonce-mener-des-exercices-militaires-pres-de-cuba-sur-fond-de-tensions-accrues-entre-les-deux-etats_6824554_3210.html"
+    },
+    {
+     "nom": "RFI",
+     "pays": "France",
+     "titre": "Face à la menace américaine, « Cuba est très isolée sur le plan militaire »",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-face-%C3%A0-la-menace-am%C3%A9ricaine-cuba-est-tr%C3%A8s-isol%C3%A9e-sur-le-plan-militaire"
+    },
+    {
+     "nom": "Euronews",
+     "pays": "Europe",
+     "titre": "Les États-Unis s'entraînent près de Cuba, Trump maintient la pression",
+     "url": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana"
+    }
+   ],
+   "carte": {
+    "titre": "Guantánamo, une base américaine à Cuba",
+    "bbox": [
+     -88,
+     16,
+     -66,
+     28
+    ],
+    "groupes": [
+     {
+      "nom": "Cuba",
+      "pays": [
+       "CU"
+      ]
+     },
+     {
+      "nom": "États-Unis",
+      "pays": [
+       "US"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "La Havane",
+      "lat": 23.11,
+      "lon": -82.37,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Guantánamo (base américaine)",
+      "lat": 19.9,
+      "lon": -75.15,
+      "cote": "droite"
+     },
+     {
+      "nom": "Miami",
+      "lat": 25.76,
+      "lon": -80.19,
+      "cote": "droite"
+     }
+    ],
+    "legende": "La base se trouve à l'extrémité sud-est de l'île, loin de La Havane. La Floride n'est qu'à environ 150 km de Cuba."
+   }
+  },
+  {
+   "id": "coree-nord-japon",
+   "titre": "La Corée du Nord menace le Japon qui se réarme",
+   "faits": "Pyongyang avertit que « tout l'archipel » japonais pourrait devenir une cible si le pays continue de se réarmer. Tokyo a adopté vendredi une forte hausse de son budget militaire.",
+   "pourquoi": "Chacun dit se défendre et inquiète l'autre : c'est ainsi que démarre une course aux armements.",
+   "sources": [
+    {
+     "nom": "AFP (via Malay Mail)",
+     "pays": "International",
+     "titre": "La Corée du Nord avertit que tout le Japon pourrait devenir une cible",
+     "url": "https://www.malaymail.com/news/world/2026/12/23/north-korea-warns-whole-of-japan-could-become-target-over-reckless-military-build-up/248157"
+    },
+    {
+     "nom": "Le Monde",
+     "pays": "France",
+     "titre": "La Corée du Nord menace le Japon en raison du renforcement « imprudent » de ses capacités militaires",
+     "url": "https://www.lemonde.fr/international/article/2026/12/23/la-coree-du-nord-menace-le-japon-en-raison-du-renforcement-imprudent-de-ses-capacites-militaires_6824737_3210.html"
+    },
+    {
+     "nom": "South China Morning Post",
+     "pays": "Hong Kong",
+     "titre": "Le renforcement militaire « imprudent » du Japon lui vaut un avertissement nord-coréen",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3379048/japans-reckless-military-build-draws-attack-warning-north-korea"
+    }
+   ],
+   "carte": {
+    "titre": "Japon et Corée du Nord, voisins de mer",
+    "bbox": [
+     118,
+     28,
+     150,
+     46
+    ],
+    "groupes": [
+     {
+      "nom": "Corée du Nord",
+      "pays": [
+       "KP"
+      ]
+     },
+     {
+      "nom": "Japon, visé par la menace",
+      "pays": [
+       "JP"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Pyongyang",
+      "lat": 39.02,
+      "lon": 125.75,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Tokyo",
+      "lat": 35.68,
+      "lon": 139.69,
+      "cote": "droite"
+     },
+     {
+      "nom": "Île de Kyushu",
+      "lat": 32.8,
+      "lon": 130.71,
+      "cote": "gauche"
+     }
+    ],
+    "legende": "Moins de 1 300 km séparent Pyongyang de Tokyo : un missile balistique les franchit en une dizaine de minutes."
+   }
+  },
+  {
+   "id": "ukraine-missile-fp7",
+   "titre": "L'Ukraine annonce son premier missile balistique maison",
+   "faits": "Volodymyr Zelensky affirme que le FP-7, un missile balistique conçu en Ukraine, a touché pour la première fois une cible militaire russe.",
+   "pourquoi": "Avec ses propres missiles, Kiev n'a plus à demander l'accord de ses alliés pour frapper loin.",
+   "non_confirme": "L'annonce vient de Kiev seul ; la BBC et Deutsche Welle la présentent comme une affirmation ukrainienne.",
+   "sources": [
+    {
+     "nom": "Deutsche Welle",
+     "pays": "Allemagne",
+     "titre": "L'Ukraine revendique le premier usage réussi de son propre missile balistique",
+     "url": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489"
+    },
+    {
+     "nom": "BBC",
+     "pays": "Royaume-Uni",
+     "titre": "Ce que l'on sait du nouveau missile balistique ukrainien",
+     "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo"
+    },
+    {
+     "nom": "Euronews",
+     "pays": "Europe",
+     "titre": "Zelensky revendique une première frappe avec un missile fabriqué en Ukraine",
+     "url": "https://www.euronews.com/2026/12/22/zelenskyy-claims-first-strike-on-russian-target-using-domestically-produced-missile"
+    }
+   ]
+  }
+ ],
+ "signaux_faibles": [
+  {
+   "id": "ethiopie-egypte-nil",
+   "titre": "Nil : l'Éthiopie réclame 22,5 milliards de dollars à l'Égypte",
+   "faits": "L'Éthiopie accuse Le Caire d'avoir bloqué plus de 23 barrages et projets d'eau. L'Égypte rejette l'accusation.",
+   "pourquoi": "Le Nil fait vivre l'Égypte, mais l'essentiel de son eau vient d'Éthiopie.",
+   "non_confirme": "Le chiffre vient d'une étude présentée par le ministère éthiopien de l'Eau, sans vérification indépendante. Aucune procédure judiciaire n'est annoncée.",
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "pays": "Qatar",
+     "titre": "L'Éthiopie réclame 22,5 milliards de dollars à l'Égypte pour ses projets sur le Nil",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects"
+    },
+    {
+     "nom": "Garowe Online",
+     "pays": "Somalie",
+     "titre": "L'Éthiopie demande 22,5 milliards de dollars à l'Égypte",
+     "url": "https://www.garoweonline.com/en/world/africa/ethiopia-demands-225b-from-egypt-over-nile-projects"
+    }
+   ],
+   "carte": {
+    "titre": "Le Nil, de l'Éthiopie à l'Égypte",
+    "bbox": [
+     18,
+     2,
+     52,
+     33
+    ],
+    "groupes": [
+     {
+      "nom": "En amont : Éthiopie",
+      "pays": [
+       "ET"
+      ]
+     },
+     {
+      "nom": "En aval : Soudan et Égypte",
+      "pays": [
+       "SD",
+       "EG"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Le Caire",
+      "lat": 30.04,
+      "lon": 31.24,
+      "cote": "droite"
+     },
+     {
+      "nom": "Grand barrage (GERD)",
+      "lat": 11.21,
+      "lon": 35.09,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Addis-Abeba",
+      "lat": 9.03,
+      "lon": 38.74,
+      "cote": "droite"
+     }
+    ],
+    "legende": "L'eau du Nil Bleu descend des plateaux éthiopiens vers le Soudan puis l'Égypte : celui qui est en amont tient le robinet."
+   }
+  },
+  {
+   "id": "russie-base-baltique",
+   "titre": "La Russie rouvre une base soviétique en Baltique",
+   "faits": "Des images satellites montrent de nouvelles installations militaires russes sur l'île de Mochtchny, dans le golfe de Finlande.",
+   "pourquoi": "L'île borde la route des pétroliers russes, entre deux pays de l'OTAN, la Finlande et l'Estonie.",
+   "non_confirme": "Information vue dans Libération seulement parmi les médias suivis ; l'usage exact du site n'est pas établi.",
+   "sources": [
+    {
+     "nom": "Libération",
+     "pays": "France",
+     "titre": "En mer Baltique, la Russie réinvestit une ancienne base navale soviétique",
+     "url": "https://www.liberation.fr/international/europe/en-mer-baltique-la-russie-reinvestit-une-ancienne-base-navale-sovietique-20261222_CXQJL7IQYBENPITSYW5MYBLTOI/"
+    }
+   ]
+  }
+ ],
+ "a_surveiller": [
+  {
+   "quand": "Mercredi 23 déc., Ouagadougou",
+   "evenement": "Sommet de l'Alliance des États du Sahel : le Nigérien Tiani doit en prendre la présidence.",
+   "enjeu": "Quelle réponse aux menaces de sanctions américaines ?"
+  },
+  {
+   "quand": "Du 25 au 27 déc., Bangladesh",
+   "evenement": "Sheikh Hasina, ex-Première ministre exilée en Inde, annonce son retour possible.",
+   "enjeu": "Il pourrait relancer les violences entre ses partisans et l'État."
+  }
+ ]
+}
