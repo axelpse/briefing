@@ -1,0 +1,483 @@
+{
+  "id": "ia-neurones",
+  "titre": "Les réseaux de neurones, expliqués simplement",
+  "bloc": "Comprendre la techno",
+  "debut": "2026-12-23",
+  "accroche": "On parle de « neurones » artificiels, et on imagine un cerveau électronique. En réalité, un neurone artificiel fait une simple addition. Alors comment des milliards d'additions arrivent-elles à reconnaître un visage ou à écrire un texte ?",
+  "rappel": {
+    "regle": "Un neurone artificiel est un petit calcul : il donne un poids à chaque information reçue, additionne, puis transmet un résultat. Un réseau en relie un très grand nombre, rangés en couches.",
+    "astuce": "Pense à un vote où toutes les voix ne comptent pas autant : les poids sont l'importance de chaque voix, et l'entraînement sert à les régler."
+  },
+  "carte_mentale": {
+    "centre": "Le réseau de neurones",
+    "sous_titre": "des petits calculs reliés entre eux",
+    "branches": [
+      {
+        "titre": "Un neurone",
+        "ico": "➕",
+        "points": [
+          "Il pèse chaque information, additionne, transmet",
+          "C'est un calcul, pas une cellule"
+        ]
+      },
+      {
+        "titre": "Les poids",
+        "ico": "⚖️",
+        "points": [
+          "L'importance donnée à chaque information",
+          "Réglés pendant l'**entraînement**"
+        ]
+      },
+      {
+        "titre": "Les couches",
+        "ico": "🥞",
+        "points": [
+          "La sortie d'une couche nourrit la suivante",
+          "Beaucoup de couches = apprentissage **profond**"
+        ]
+      },
+      {
+        "titre": "La taille",
+        "ico": "📏",
+        "points": [
+          "Quelques milliers de réglages pour un petit réseau",
+          "**175 milliards** pour GPT-3 (2020)"
+        ]
+      },
+      {
+        "titre": "Idées reçues",
+        "ico": "⚠️",
+        "points": [
+          "Ce n'est pas un cerveau",
+          "Même ses créateurs lisent mal ses réglages"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "Je pèse, j'additionne, je passe",
+      "liste": "les trois gestes d'un neurone : appliquer les poids, faire la somme, transmettre à la couche suivante",
+      "image": "⚖️➕➡️",
+      "explication": "Trois gestes très simples, répétés des milliards de fois."
+    }
+  },
+  "regle": [
+    {
+      "titre": "📌 C'est quoi ?",
+      "texte": "Tu as vu qu'une machine apprend en ajustant ses « réglages internes ». Voici où ils se trouvent.\n\nUn neurone artificiel est un petit calcul. Il reçoit des nombres, multiplie chacun par un poids (son importance), additionne le tout, puis transmet un résultat plus ou moins fort.\n\nUn réseau de neurones en relie un grand nombre, rangés en couches : la sortie d'une couche devient l'entrée de la suivante. La CNIL parle d'un « ensemble organisé de neurones interconnectés ».\n\nL'entraînement sert à trouver les bons poids. Quand il y a beaucoup de couches, on parle d'apprentissage profond (deep learning)."
+    },
+    {
+      "titre": "⛵ Sortir en mer, ou pas ?",
+      "texte": "Imagine un pêcheur de Mayotte qui décide chaque matin s'il sort. Il regarde trois choses et leur donne un poids : la mer est calme (5), le ciel est dégagé (2), un ami l'accompagne (1). Sa règle : il sort si le total atteint 5.\n\nMer calme seule : 5, il sort. Ciel dégagé et ami, mais mer agitée : 2 + 1 = 3, il reste. La mer pèse plus que tout le reste réuni.\n\nUn neurone fait exactement cela. S'il se trompe souvent, on corrige les poids : c'est l'entraînement.\n\nMaintenant, enchaîne les décisions. Pour reconnaître un visage, les premières couches repèrent des choses simples, comme des bords et des contrastes. Les suivantes les combinent en formes, puis en yeux ou en bouche. Personne n'a programmé ces étapes : elles apparaissent à l'entraînement."
+    },
+    {
+      "titre": "💡 À retenir",
+      "texte": "La force vient du nombre, pas du neurone. Un seul ne sait presque rien faire ; des couches entières repèrent des formes complexes.\n\nLes réglages s'appellent des paramètres. Une petite couche de 50 neurones recevant 150 informations en compte déjà 7 550. GPT-3, sorti en 2020, en avait 175 milliards. Les entreprises publient rarement le chiffre de leurs modèles les plus récents.\n\nRégler autant de paramètres demande d'énormes calculs. C'est pour cela que les puces sont devenues un enjeu entre les États-Unis et la Chine.\n\nEn 2024, le prix Nobel de physique a récompensé John Hopfield et Geoffrey Hinton pour leurs découvertes sur ces réseaux."
+    },
+    {
+      "titre": "⚠️ Les idées reçues",
+      "texte": "« Un réseau de neurones est un cerveau artificiel. » Non. L'idée s'inspire du cerveau, mais un neurone artificiel est une opération mathématique. Il ne ressent rien.\n\n« Chaque neurone a un rôle clair, comme reconnaître un nez. » Rarement. L'information est répartie sur beaucoup de neurones à la fois.\n\n« Ses créateurs savent expliquer chaque réponse. » Non plus. Ils connaissent tous les nombres, mais des milliards de poids ne forment pas une explication lisible. On parle de « boîte noire », et des chercheurs travaillent à l'ouvrir. C'est un vrai problème quand une IA aide à accorder un prêt ou à poser un diagnostic."
+    }
+  ],
+  "exemples": [
+    {
+      "bon": "Ton téléphone reconnaît ton visage",
+      "pourquoi": "Un réseau transforme l'image, couche après couche, en une sorte de signature chiffrée qu'il compare à la tienne."
+    },
+    {
+      "bon": "Une application traduit une pancarte prise en photo",
+      "pourquoi": "Un réseau repère les lettres, un autre produit la traduction."
+    },
+    {
+      "bon": "Un assistant comme ChatGPT ou Claude te répond",
+      "pourquoi": "C'est un très grand réseau de neurones, entraîné sur du texte : ce sera la prochaine leçon."
+    }
+  ],
+  "exercices": [
+    {
+      "jour": 1,
+      "titre": "Un neurone, trois gestes",
+      "items": [
+        {
+          "phrase": "Que fait un neurone artificiel ?",
+          "choix": [
+            "Il pense à une réponse",
+            "Il pèse des nombres, les additionne et transmet un résultat",
+            "Il stocke une photo"
+          ],
+          "reponse": 1,
+          "explication": "Je pèse, j'additionne, je passe : c'est un petit calcul."
+        },
+        {
+          "phrase": "Dans un neurone, le « poids » d'une information, c'est…",
+          "choix": [
+            "Son importance dans le calcul",
+            "Sa taille en mémoire",
+            "Sa date"
+          ],
+          "reponse": 0,
+          "explication": "Plus le poids est grand, plus l'information compte dans le résultat."
+        },
+        {
+          "phrase": "Le pêcheur donne 5 à la mer calme, 2 au ciel dégagé, 1 à la présence d'un ami, et sort à partir de 5. Ciel dégagé et ami présent, mais mer agitée : que fait-il ?",
+          "choix": [
+            "Il sort",
+            "Il reste à terre",
+            "Il tire au sort"
+          ],
+          "reponse": 1,
+          "explication": "2 + 1 = 3, c'est moins que 5 : il reste."
+        },
+        {
+          "phrase": "Avec les mêmes poids, la mer est calme, mais le ciel est couvert et il est seul. Que fait-il ?",
+          "choix": [
+            "Il sort",
+            "Il reste à terre",
+            "On ne peut pas savoir"
+          ],
+          "reponse": 0,
+          "explication": "La mer calme vaut 5 à elle seule : le seuil est atteint."
+        },
+        {
+          "consigne": "Vrai ou faux ?",
+          "phrase": "Un neurone artificiel est une cellule vivante placée dans un ordinateur.",
+          "choix": [
+            "Vrai",
+            "Faux"
+          ],
+          "reponse": 1,
+          "explication": "C'est une opération mathématique, inspirée de loin par le cerveau."
+        }
+      ]
+    },
+    {
+      "jour": 2,
+      "titre": "Des neurones rangés en couches",
+      "items": [
+        {
+          "phrase": "Dans un réseau classique, que devient la sortie d'une couche ?",
+          "choix": [
+            "Elle est effacée",
+            "Elle est envoyée à un humain",
+            "Elle sert d'entrée à la couche suivante"
+          ],
+          "reponse": 2,
+          "explication": "Les couches s'enchaînent : chacune travaille sur le résultat de la précédente."
+        },
+        {
+          "phrase": "Pourquoi parle-t-on d'apprentissage « profond » ?",
+          "choix": [
+            "Parce que le réseau a beaucoup de couches",
+            "Parce qu'il réfléchit à des sujets graves",
+            "Parce que les serveurs sont sous terre"
+          ],
+          "reponse": 0,
+          "explication": "« Profond » décrit l'empilement des couches."
+        },
+        {
+          "phrase": "Dans la reconnaissance d'un visage, que repèrent en général les premières couches ?",
+          "choix": [
+            "Le nom de la personne",
+            "Des bords et des contrastes",
+            "Son humeur"
+          ],
+          "reponse": 1,
+          "explication": "Du simple au complexe : d'abord des bords, ensuite des formes, enfin des parties du visage."
+        },
+        {
+          "phrase": "Qui décide que telle couche repérera des bords ?",
+          "choix": [
+            "Un programmeur, à la main",
+            "L'utilisateur",
+            "Personne : cela apparaît pendant l'entraînement"
+          ],
+          "reponse": 2,
+          "explication": "Le réseau trouve lui-même ces étapes en réduisant ses erreurs."
+        },
+        {
+          "consigne": "Vrai ou faux ?",
+          "phrase": "Un seul neurone suffit pour reconnaître n'importe quel visage.",
+          "choix": [
+            "Vrai",
+            "Faux"
+          ],
+          "reponse": 1,
+          "explication": "La force vient du nombre et de l'organisation en couches."
+        }
+      ]
+    },
+    {
+      "jour": 3,
+      "titre": "Taille, puces et boîte noire",
+      "items": [
+        {
+          "phrase": "Combien de paramètres avait GPT-3, sorti en 2020 ?",
+          "choix": [
+            "7 550",
+            "175 millions",
+            "175 milliards"
+          ],
+          "reponse": 2,
+          "explication": "175 milliards de réglages. 7 550, c'est l'exemple d'une toute petite couche."
+        },
+        {
+          "phrase": "Pourquoi les grands réseaux demandent-ils des puces puissantes ?",
+          "choix": [
+            "Il faut régler des milliards de paramètres",
+            "Il faut afficher de belles images",
+            "Il faut les refroidir"
+          ],
+          "reponse": 0,
+          "explication": "Chaque ajustement touche des milliards de nombres, un très grand nombre de fois."
+        },
+        {
+          "phrase": "On dit qu'un réseau est une « boîte noire » parce que…",
+          "choix": [
+            "Son code est toujours secret",
+            "Ses milliards de poids ne donnent pas une explication lisible",
+            "Il fonctionne sans électricité"
+          ],
+          "reponse": 1,
+          "explication": "Même quand on connaît tous les nombres, il est difficile de dire pourquoi il a répondu cela."
+        },
+        {
+          "phrase": "Dans quel cas la « boîte noire » pose-t-elle le plus problème ?",
+          "choix": [
+            "Le refus d'un prêt bancaire",
+            "Le choix d'un fond d'écran",
+            "Une partie de jeu vidéo"
+          ],
+          "reponse": 0,
+          "explication": "La personne refusée a besoin de comprendre et de pouvoir contester la décision."
+        },
+        {
+          "consigne": "Vrai ou faux ?",
+          "phrase": "John Hopfield et Geoffrey Hinton ont reçu le prix Nobel de physique 2024 pour des travaux liés aux réseaux de neurones.",
+          "choix": [
+            "Vrai",
+            "Faux"
+          ],
+          "reponse": 0,
+          "explication": "L'Académie a salué des découvertes qui ont permis l'apprentissage automatique avec ces réseaux."
+        }
+      ]
+    },
+    {
+      "jour": 4,
+      "titre": "Bilan : de l'exemple au réseau",
+      "items": [
+        {
+          "phrase": "Pendant l'entraînement (leçon 3), qu'est-ce qui est ajusté dans le réseau ?",
+          "choix": [
+            "Les poids",
+            "Les photos d'exemple",
+            "La taille de l'écran"
+          ],
+          "reponse": 0,
+          "explication": "Les « réglages internes » de la leçon précédente, ce sont surtout les poids."
+        },
+        {
+          "phrase": "Le perceptron de 1958 (leçon 2) était…",
+          "choix": [
+            "Un robot",
+            "Un tout premier neurone artificiel",
+            "Un moteur de recherche"
+          ],
+          "reponse": 1,
+          "explication": "Frank Rosenblatt avait déjà l'idée ; il manquait les données et la puissance de calcul."
+        },
+        {
+          "phrase": "Dans les poupées russes de la leçon 1, l'apprentissage profond est…",
+          "choix": [
+            "Plus large que toute l'IA",
+            "Sans rapport avec l'IA",
+            "Une forme d'apprentissage automatique"
+          ],
+          "reponse": 2,
+          "explication": "IA, puis apprentissage automatique, puis apprentissage profond, qui utilise des réseaux à nombreuses couches."
+        },
+        {
+          "phrase": "Un réseau n'a vu que des mangues d'une seule variété. Que se passe-t-il si on ajoute des couches sans ajouter d'exemples ?",
+          "choix": [
+            "Il reconnaîtra toutes les variétés",
+            "Il se trompera encore sur les autres variétés",
+            "Il refusera de répondre"
+          ],
+          "reponse": 1,
+          "explication": "Un plus grand réseau ne remplace pas des données variées : c'est le biais vu en leçon 3."
+        },
+        {
+          "consigne": "Vrai ou faux ?",
+          "phrase": "Une fois l'entraînement terminé, les poids sont en général figés.",
+          "choix": [
+            "Vrai",
+            "Faux"
+          ],
+          "reponse": 0,
+          "explication": "Le modèle est justement cet ensemble de poids figés."
+        }
+      ]
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "association",
+        "consigne": "Relie chaque mot à sa définition.",
+        "paires": [
+          [
+            "Neurone",
+            "Un petit calcul qui pèse et additionne"
+          ],
+          [
+            "Poids",
+            "L'importance donnée à une information"
+          ],
+          [
+            "Couche",
+            "Un groupe de neurones qui passe son résultat au suivant"
+          ],
+          [
+            "Paramètres",
+            "L'ensemble des réglages du réseau"
+          ]
+        ],
+        "explication": "Des neurones, rangés en couches, reliés par des poids : c'est tout le réseau."
+      },
+      {
+        "type": "trous",
+        "texte": "Un neurone donne un ___ à chaque information, fait la ___, puis transmet le résultat à la ___ suivante.",
+        "reponses": [
+          "poids",
+          "somme",
+          "couche"
+        ],
+        "intrus": [
+          "photo",
+          "cellule"
+        ],
+        "explication": "Je pèse, j'additionne, je passe."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Une banque utilise un réseau de neurones pour trier les demandes de prêt. Une cliente de Mamoudzou est refusée et demande pourquoi. Le conseiller répond : « C'est l'ordinateur qui a décidé. »",
+        "question": "Quel est le vrai problème ?",
+        "choix": [
+          "Le réseau a trop peu de couches",
+          "Le réseau ne donne pas de raison lisible, or la cliente a besoin d'une explication",
+          "Un réseau de neurones ne sait pas traiter des nombres"
+        ],
+        "reponse": 1,
+        "retours": [
+          "Non : ajouter des couches rendrait la décision encore plus difficile à expliquer.",
+          "Oui : c'est la « boîte noire ». Un humain doit pouvoir vérifier et expliquer la décision.",
+          "Non : un réseau ne traite justement que des nombres."
+        ],
+        "explication": "Une décision importante doit pouvoir être expliquée et contestée, même quand une machine aide à la prendre."
+      },
+      {
+        "type": "ordre",
+        "consigne": "Remets dans l'ordre le trajet d'une photo dans un réseau qui reconnaît les visages.",
+        "elements": [
+          "La photo est transformée en nombres",
+          "Les premières couches repèrent des bords",
+          "Les couches suivantes combinent les bords en formes",
+          "Les dernières couches réunissent les parties du visage",
+          "Le réseau donne sa réponse"
+        ],
+        "explication": "Du plus simple au plus complexe, couche après couche."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "qcm",
+        "question": "Que cherche-t-on à trouver pendant l'entraînement d'un réseau ?",
+        "choix": [
+          "Les bons poids",
+          "Le bon écran",
+          "Le bon mot de passe"
+        ],
+        "reponse": 0,
+        "explication": "Entraîner, c'est ajuster les poids pour réduire l'erreur."
+      },
+      {
+        "type": "vrai_faux",
+        "affirmation": "Un réseau de neurones fonctionne exactement comme un cerveau humain.",
+        "reponse": false,
+        "explication": "Faux : il s'en inspire, mais ce sont des opérations mathématiques."
+      },
+      {
+        "type": "classement",
+        "consigne": "Vrai neurone (cerveau) ou neurone artificiel ?",
+        "categories": [
+          "Neurone du cerveau",
+          "Neurone artificiel"
+        ],
+        "elements": [
+          {
+            "t": "Une cellule vivante",
+            "c": 0
+          },
+          {
+            "t": "Une addition pondérée",
+            "c": 1
+          },
+          {
+            "t": "Réglé par un entraînement sur des puces",
+            "c": 1
+          },
+          {
+            "t": "A besoin d'oxygène",
+            "c": 0
+          }
+        ],
+        "explication": "Le nom est le même, la nature est différente."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "Comment appelle-t-on l'importance donnée à chaque information dans un neurone ?",
+        "reponses": [
+          "le poids",
+          "poids",
+          "les poids",
+          "un poids"
+        ],
+        "explication": "Le poids : plus il est grand, plus l'information compte."
+      },
+      {
+        "type": "qcm",
+        "question": "Que signifie « profond » dans « apprentissage profond » ?",
+        "choix": [
+          "Le réseau comprend le sens caché des choses",
+          "Le réseau a de nombreuses couches",
+          "Le réseau est difficile à éteindre"
+        ],
+        "reponse": 1,
+        "explication": "Profond veut dire : beaucoup de couches empilées."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "nom": "CNIL",
+      "titre": "Définition : réseau de neurones artificiels",
+      "url": "https://cnil.fr/fr/definition/reseau-de-neurones-artificiels-artificial-neural-network"
+    },
+    {
+      "nom": "Next",
+      "titre": "IA : c'est quoi exactement un neurone informatique, comment ça marche ?",
+      "url": "https://next.ink/140866/ia-cest-quoi-exactement-un-neurone-informatique-comment-ca-marche/"
+    },
+    {
+      "nom": "Prix Nobel",
+      "titre": "Prix Nobel de physique 2024 : communiqué de presse",
+      "url": "https://www.nobelprize.org/prizes/physics/2024/press-release/"
+    },
+    {
+      "nom": "MIT Technology Review",
+      "titre": "Qu'est-ce qu'un paramètre, au juste ? (janvier 2026)",
+      "url": "https://www.technologyreview.com/2026/01/07/1130795/what-even-is-a-parameter/amp/"
+    }
+  ]
+}

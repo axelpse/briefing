@@ -1,6 +1,11 @@
 {
   "regles": [
     {
+      "id": "ia-neurones",
+      "titre": "Les réseaux de neurones, expliqués simplement",
+      "debut": "2026-12-23"
+    },
+    {
       "id": "ia-apprendre",
       "titre": "Comment une machine « apprend » : données, entraînement, modèle",
       "debut": "2026-12-06"
