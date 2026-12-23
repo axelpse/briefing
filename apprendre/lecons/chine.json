@@ -1,0 +1,504 @@
+{
+  "id": "chine",
+  "titre": "La Chine : l'atelier devenu rival",
+  "temps_lecture": 5,
+  "accroche": "En 2000, la Chine produisait 6 % des biens industriels du monde. En 2023, c'était 29 %. Comment un pays pauvre est-il devenu en une génération le seul rival des États-Unis ?",
+  "carte_mentale": {
+    "centre": "La Chine",
+    "sous_titre": "l'atelier devenu rival",
+    "branches": [
+      {
+        "titre": "L'atelier",
+        "ico": "🏭",
+        "points": [
+          "≈ **30 %** de l'industrie mondiale",
+          "Excédent commercial record : ≈ 1 190 milliards de dollars (2025)"
+        ]
+      },
+      {
+        "titre": "Les routes de la soie",
+        "ico": "🚢",
+        "points": [
+          "Lancées en **2013**",
+          "Ports, rails, prêts : de l'influence contre des dettes"
+        ]
+      },
+      {
+        "titre": "Taïwan",
+        "ico": "🏝️",
+        "points": [
+          "Séparée depuis **1949**, revendiquée par Pékin",
+          "Produit la majorité des puces avancées"
+        ]
+      },
+      {
+        "titre": "Mer de Chine",
+        "ico": "⚓",
+        "points": [
+          "Pékin en revendique presque tout",
+          "Jugement contraire en **2016**, rejeté"
+        ]
+      },
+      {
+        "titre": "Les fragilités",
+        "ico": "⚠️",
+        "points": [
+          "Population en baisse depuis quatre ans",
+          "Les ménages consomment peu"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "La Chine a ses ARTS : Atelier, Routes, Taïwan, Sud (mer de Chine)",
+      "liste": "Les quatre dossiers pour comprendre la Chine",
+      "image": "🐉🏭🚢",
+      "explication": "L'Atelier paie les Routes ; Taïwan et la mer du Sud sont les points de friction."
+    }
+  },
+  "sections": [
+    {
+      "titre": "🏭 De l'atelier à la première usine du monde",
+      "texte": "Tu as vu que les États-Unis réunissent quatre piliers : dollar, armée, technologie, attraction. La Chine, elle, a commencé par un seul : l'usine.\n\nEn 1978, le dirigeant Deng Xiaoping ouvre un pays très pauvre aux entreprises étrangères. Des millions de paysans partent travailler dans les usines de la côte. En 2001, l'entrée dans l'Organisation mondiale du commerce ouvre les marchés du monde entier. Selon la Banque mondiale, environ 800 millions de personnes sont sorties de l'extrême pauvreté en quarante ans.\n\nAu début, la Chine assemblait des jouets et des vêtements. Elle fabrique aujourd'hui des voitures électriques, des batteries et des panneaux solaires, et raffine l'essentiel des terres rares, comme tu l'as vu avec les métaux critiques. L'atelier est devenu concurrent."
+    },
+    {
+      "titre": "🏛️ Un parti aux commandes",
+      "texte": "Le Parti communiste dirige seul le pays depuis 1949. Il n'y a ni élection nationale libre ni presse indépendante. Xi Jinping, au pouvoir depuis 2012, a fait supprimer en 2018 la limite de deux mandats présidentiels.\n\nCe système permet de planifier sur le long terme : l'État fixe des secteurs prioritaires et les finance. Il a un coût : les critiques remontent mal, et la répression est forte, notamment contre les Ouïghours, une minorité musulmane du Xinjiang. En 2022, l'ONU y a évoqué de possibles crimes contre l'humanité ; Pékin rejette ces accusations et parle de lutte contre le terrorisme."
+    },
+    {
+      "titre": "🚢 Les nouvelles routes de la soie",
+      "texte": "En 2013, Xi Jinping lance un immense programme de ports, de voies ferrées et de centrales à l'étranger, financé surtout par des prêts chinois. Le nom rappelle les anciennes routes commerciales entre l'Asie et l'Europe.\n\nPour Pékin, l'intérêt est triple : donner du travail à ses entreprises, sécuriser ses importations, gagner des alliés. Pour les pays pauvres, c'est un moyen d'avoir vite des infrastructures.\n\nLe revers, c'est la dette. En 2017, le Sri Lanka a cédé pour 99 ans l'exploitation du port de Hambantota à une société chinoise. Certains y voient un « piège de la dette » ; d'autres chercheurs répondent que le Sri Lanka devait surtout de l'argent à d'autres prêteurs. La même année, la Chine a ouvert à Djibouti sa première base militaire à l'étranger.",
+      "carte": {
+        "titre": "La Chine dans l'océan Indien",
+        "bbox": [
+          30,
+          -28,
+          128,
+          42
+        ],
+        "groupes": [
+          {
+            "nom": "Chine",
+            "pays": [
+              "CN"
+            ]
+          },
+          {
+            "nom": "Pays cités : port ou base",
+            "pays": [
+              "LK",
+              "DJ"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Djibouti (base militaire)",
+            "lat": 11.59,
+            "lon": 43.09,
+            "cote": "droite"
+          },
+          {
+            "nom": "Hambantota (port)",
+            "lat": 6.12,
+            "lon": 81.11,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Détroit de Malacca",
+            "lat": 2.5,
+            "lon": 101.5,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Mayotte",
+            "lat": -12.8,
+            "lon": 45.15,
+            "cote": "droite"
+          }
+        ],
+        "fleches": [
+          {
+            "nom": "Route maritime vers l'Europe (schématique)",
+            "de": [
+              2.5,
+              101.5
+            ],
+            "vers": [
+              12.5,
+              43.3
+            ]
+          }
+        ],
+        "legende": "Les navires chinois passent par Malacca puis traversent l'océan Indien. Hambantota et Djibouti sont posés le long de cette route."
+      }
+    },
+    {
+      "titre": "🏝️ Taïwan et la mer de Chine",
+      "texte": "En 1949, les communistes gagnent la guerre civile. Les vaincus se réfugient sur l'île de Taïwan. Depuis, Pékin considère l'île comme une province à réunir, par la force si nécessaire. Taïwan est devenue une démocratie de 23 millions d'habitants, qui se gouverne seule. Peu de pays la reconnaissent ; les États-Unis lui vendent des armes sans la reconnaître officiellement.\n\nL'enjeu est aussi technique : Taïwan produit la majorité des puces les plus avancées du monde. Une guerre y paralyserait l'industrie mondiale.\n\nPlus au sud, la Chine revendique presque toute la mer de Chine méridionale et a construit des bases sur des récifs. En 2016, un tribunal arbitral international a donné raison aux Philippines ; Pékin refuse ce jugement.",
+      "carte": {
+        "titre": "Taïwan et la mer de Chine méridionale",
+        "bbox": [
+          98,
+          0,
+          136,
+          34
+        ],
+        "groupes": [
+          {
+            "nom": "Chine",
+            "pays": [
+              "CN"
+            ]
+          },
+          {
+            "nom": "Taïwan, revendiquée par Pékin",
+            "pays": [
+              "TW"
+            ]
+          },
+          {
+            "nom": "Pays riverains en désaccord avec Pékin",
+            "pays": [
+              "PH",
+              "VN",
+              "MY"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Taipei",
+            "lat": 25.03,
+            "lon": 121.57,
+            "cote": "droite"
+          },
+          {
+            "nom": "Récif de Scarborough",
+            "lat": 15.13,
+            "lon": 117.76,
+            "cote": "droite"
+          },
+          {
+            "nom": "Îles Spratleys",
+            "lat": 9.5,
+            "lon": 113.5,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Manille",
+            "lat": 14.6,
+            "lon": 120.98,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Taïwan est à environ 130 km de la côte chinoise au plus étroit. Les Spratleys sont bien plus proches des Philippines que de la Chine."
+      }
+    },
+    {
+      "titre": "⚠️ Un géant avec des failles",
+      "texte": "En 2025, la Chine a perdu 3,4 millions d'habitants, quatrième baisse annuelle de suite. La politique de l'enfant unique, appliquée d'environ 1980 à 2015, a laissé un pays qui vieillit avant d'être devenu riche.\n\nLes ménages épargnent beaucoup et consomment peu. Les usines produisent donc plus que le pays n'achète et exportent le reste : l'excédent commercial a atteint environ 1 190 milliards de dollars en 2025. Les partenaires se plaignent et dressent des taxes.\n\nEnfin, l'armée grandit vite : 336 milliards de dollars en 2025, au deuxième rang mondial, et environ 620 têtes nucléaires début 2026. C'est encore loin des États-Unis, et la Chine a peu d'alliés solides."
+    },
+    {
+      "titre": "📍 Et pour Mayotte ?",
+      "texte": "La Chine a été le premier pays à reconnaître les Comores indépendantes, en 1975. Elle y a construit des bâtiments publics et un hôpital à Anjouan, et elle est présente à Madagascar, dans les ports et les télécoms. Les Comores revendiquent Mayotte, qui est française : l'influence chinoise chez nos voisins compte donc pour Paris.\n\nAu quotidien, une bonne partie des téléphones, des panneaux solaires et des objets vendus à Mayotte vient des usines chinoises."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "≈ 30 %",
+      "legende": "Part de la Chine dans la production industrielle mondiale (29 % en 2023, ONU)",
+      "sens": "Quand une usine chinoise s'arrête, des rayons se vident partout dans le monde."
+    },
+    {
+      "valeur": "1 190 Md$",
+      "legende": "Excédent commercial chinois en 2025",
+      "sens": "La Chine vend bien plus qu'elle n'achète : c'est la source de nombreuses guerres commerciales."
+    },
+    {
+      "valeur": "336 Md$",
+      "legende": "Dépenses militaires chinoises en 2025 (SIPRI)",
+      "sens": "Deuxième budget du monde, mais près de trois fois moins que les États-Unis."
+    },
+    {
+      "valeur": "- 3,4 M",
+      "legende": "Baisse de la population chinoise en 2025",
+      "sens": "Moins de travailleurs demain : la croissance devra venir des machines et de l'innovation."
+    }
+  ],
+  "racines": {
+    "origines": "Pendant des siècles, la Chine a été l'une des premières économies du monde et se voyait comme « l'empire du Milieu ». Au XIXe siècle, les guerres de l'opium l'obligent à s'ouvrir et à céder Hong Kong aux Britanniques. Le Japon l'envahit ensuite dans les années 1930. Pékin parle d'un « siècle d'humiliation » : effacer cette période est au cœur du discours officiel.",
+    "en_une_phrase": "D'un empire humilié au XIXe siècle à une révolution communiste en 1949, puis à l'usine du monde après 1978 et au grand rival des États-Unis aujourd'hui.",
+    "dates_cles": [
+      {
+        "date": "1842",
+        "fait": "Fin de la première guerre de l'opium : la Chine cède Hong Kong au Royaume-Uni."
+      },
+      {
+        "date": "1949",
+        "fait": "Mao proclame la République populaire ; les vaincus se replient à Taïwan."
+      },
+      {
+        "date": "1978",
+        "fait": "Deng Xiaoping lance les réformes et l'ouverture économique."
+      },
+      {
+        "date": "1989",
+        "fait": "Répression sanglante des manifestations de la place Tiananmen."
+      },
+      {
+        "date": "2001",
+        "fait": "Entrée dans l'Organisation mondiale du commerce."
+      },
+      {
+        "date": "2013",
+        "fait": "Lancement des nouvelles routes de la soie."
+      }
+    ],
+    "precedent": "Dans les années 1980, le Japon inquiétait déjà Washington par ses exportations, avant de stagner et de vieillir. La Chine a des points communs avec lui, mais elle est dix fois plus peuplée et n'est pas l'alliée des États-Unis."
+  },
+  "a_retenir": [
+    "La puissance chinoise repose d'abord sur l'industrie : environ 30 % de la production mondiale.",
+    "Taïwan réunit trois enjeux : l'histoire, la stratégie et les puces.",
+    "La Chine est puissante mais fragile : elle vieillit, consomme peu et a peu d'alliés solides."
+  ],
+  "dans_l_actu": "Dans le briefing du 23 décembre, l'Europe refuse que Washington lui interdise de vendre des machines à puces à la Chine. Pékin menace de « contre-mesures ». C'est la bataille pour la technologie, le pilier que la Chine veut encore construire.",
+  "quiz": [
+    {
+      "question": "Quelle décision de 1978 lance le décollage chinois ?",
+      "choix": [
+        "L'ouverture économique de Deng Xiaoping",
+        "La création des routes de la soie",
+        "L'entrée à l'OMC"
+      ],
+      "reponse": 0,
+      "explication": "Les réformes de 1978 ouvrent le pays aux entreprises étrangères. L'OMC vient en 2001, les routes de la soie en 2013."
+    },
+    {
+      "question": "Quelle part de l'industrie mondiale la Chine représentait-elle en 2023 ?",
+      "choix": [
+        "Environ 6 %",
+        "Environ 15 %",
+        "Environ 29 %"
+      ],
+      "reponse": 2,
+      "explication": "29 % selon l'ONU, contre 6 % en 2000."
+    },
+    {
+      "question": "Pourquoi Taïwan compte-t-elle pour l'économie mondiale ?",
+      "choix": [
+        "Elle a du pétrole",
+        "Elle fabrique la majorité des puces avancées",
+        "Elle contrôle le canal de Suez"
+      ],
+      "reponse": 1,
+      "explication": "Ses usines fournissent la majorité des puces les plus avancées."
+    },
+    {
+      "question": "Où la Chine a-t-elle ouvert sa première base militaire à l'étranger ?",
+      "choix": [
+        "À Djibouti",
+        "À Mayotte",
+        "Au Sri Lanka"
+      ],
+      "reponse": 0,
+      "explication": "À Djibouti en 2017, près de l'entrée de la mer Rouge. Hambantota, au Sri Lanka, est un port commercial."
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "association",
+        "consigne": "Associe chaque chiffre à ce qu'il mesure.",
+        "paires": [
+          [
+            "Environ 30 %",
+            "Part de l'industrie mondiale"
+          ],
+          [
+            "1 190 milliards de dollars",
+            "Excédent commercial (2025)"
+          ],
+          [
+            "336 milliards de dollars",
+            "Dépenses militaires (2025)"
+          ],
+          [
+            "800 millions",
+            "Personnes sorties de l'extrême pauvreté"
+          ]
+        ],
+        "explication": "Un poids industriel énorme, des ventes record, une armée au deuxième rang."
+      },
+      {
+        "type": "classement",
+        "consigne": "Force ou fragilité de la Chine ?",
+        "categories": [
+          "Force",
+          "Fragilité"
+        ],
+        "elements": [
+          {
+            "t": "Une industrie qui pèse 30 % du monde",
+            "c": 0
+          },
+          {
+            "t": "Une population qui diminue",
+            "c": 1
+          },
+          {
+            "t": "Le raffinage des terres rares",
+            "c": 0
+          },
+          {
+            "t": "Des ménages qui consomment peu",
+            "c": 1
+          },
+          {
+            "t": "Peu d'alliés solides",
+            "c": 1
+          },
+          {
+            "t": "Le deuxième budget militaire du monde",
+            "c": 0
+          }
+        ],
+        "explication": "La production est une force ; la démographie, la consommation et les alliances sont des faiblesses."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Un pays pauvre d'Afrique de l'Est veut un nouveau port. Une banque chinoise propose un prêt rapide, avec une entreprise chinoise pour le construire.",
+        "question": "Quel est le principal point à vérifier avant de signer ?",
+        "choix": [
+          "La couleur des grues",
+          "Si les recettes du port permettront de rembourser le prêt",
+          "Si la Chine reconnaît Taïwan"
+        ],
+        "reponse": 1,
+        "retours": [
+          "Non : ce détail ne change rien au risque.",
+          "Oui : si le port rapporte trop peu, le pays peut devoir céder son exploitation, comme à Hambantota.",
+          "Non : la Chine revendique Taïwan, et cela ne dit rien du remboursement."
+        ],
+        "explication": "Un port utile et rentable aide le pays ; un port vide laisse une dette."
+      },
+      {
+        "type": "ordre",
+        "consigne": "Remets ces dates clés dans l'ordre.",
+        "elements": [
+          "La Chine cède Hong Kong (1842)",
+          "Proclamation de la République populaire (1949)",
+          "Réformes de Deng Xiaoping (1978)",
+          "Répression de Tiananmen (1989)",
+          "Entrée à l'OMC (2001)",
+          "Nouvelles routes de la soie (2013)"
+        ],
+        "explication": "Humiliation, révolution, ouverture, répression, mondialisation, puis expansion."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "vrai_faux",
+        "affirmation": "En 2016, un tribunal arbitral a validé les revendications chinoises en mer de Chine méridionale.",
+        "reponse": false,
+        "explication": "Faux : il a donné raison aux Philippines. Pékin rejette ce jugement."
+      },
+      {
+        "type": "qcm",
+        "question": "Pourquoi l'excédent commercial chinois est-il si élevé ?",
+        "choix": [
+          "Les ménages chinois achètent peu et les usines exportent le surplus",
+          "La Chine n'a pas le droit d'importer",
+          "Les autres pays ne produisent plus rien"
+        ],
+        "reponse": 0,
+        "explication": "Le pays produit plus qu'il ne consomme : le reste part à l'étranger."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "En quelle année la Chine a-t-elle lancé les nouvelles routes de la soie ?",
+        "reponses": [
+          "2013",
+          "en 2013"
+        ],
+        "explication": "En 2013, sous Xi Jinping."
+      },
+      {
+        "type": "tri",
+        "consigne": "Sélectionne les raisons pour lesquelles Taïwan est un enjeu mondial.",
+        "elements": [
+          {
+            "t": "Elle produit la majorité des puces avancées",
+            "ok": true,
+            "pourquoi": "Sans elles, plus de téléphones ni d'IA de pointe."
+          },
+          {
+            "t": "Pékin la revendique depuis 1949",
+            "ok": true,
+            "pourquoi": "C'est l'héritage de la guerre civile."
+          },
+          {
+            "t": "Les États-Unis lui vendent des armes",
+            "ok": true,
+            "pourquoi": "Un conflit pourrait opposer deux puissances nucléaires."
+          },
+          {
+            "t": "Elle possède l'essentiel du pétrole d'Asie",
+            "ok": false,
+            "pourquoi": "Taïwan importe son énergie."
+          }
+        ],
+        "explication": "Histoire, technologie et rivalité entre grandes puissances se croisent sur cette île."
+      },
+      {
+        "type": "vrai_faux",
+        "affirmation": "La Chine dépense aujourd'hui plus que les États-Unis pour son armée.",
+        "reponse": false,
+        "explication": "Faux : 336 milliards de dollars contre 954 milliards en 2025, selon le SIPRI."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "nom": "Banque mondiale",
+      "titre": "La Chine : vue d'ensemble",
+      "url": "https://www.worldbank.org/ext/en/country/china"
+    },
+    {
+      "nom": "SIPRI",
+      "titre": "Annuaire 2026 : résumé (dépenses militaires et armes nucléaires)",
+      "url": "https://www.sipri.org/sites/default/files/2026-06/yb26_summary_en_0.pdf"
+    },
+    {
+      "nom": "Chatham House",
+      "titre": "Le choc chinois 2.0 et l'avenir industriel de l'Europe (2026)",
+      "url": "https://www.chathamhouse.org/2026/09/china-shock-20-and-europes-industrial-future/02-principal-technology-threats-china"
+    },
+    {
+      "nom": "EconoFact",
+      "titre": "La domination chinoise à l'export, signe de force et de faiblesse",
+      "url": "https://econofact.org/chinas-export-dominance-a-sign-of-both-economic-strength-and-weakness"
+    },
+    {
+      "nom": "Congressional Research Service",
+      "titre": "L'initiative chinoise « une ceinture, une route » (2026)",
+      "url": "https://www.everycrsreport.com/files/2026-08-12_IF11735_0e9a64a31f853474279b355a2f8f1be2e8262a3e.html"
+    },
+    {
+      "nom": "CP24",
+      "titre": "Pourquoi Taïwan et la mer de Chine méridionale comptent pour le monde (2026)",
+      "url": "https://www.cp24.com/news/world/2026/08/20/why-taiwan-and-the-south-china-sea-matter-to-the-us-and-the-world/"
+    },
+    {
+      "nom": "RTÉ",
+      "titre": "La natalité chinoise au plus bas (janvier 2026)",
+      "url": "https://www.rte.ie/news/2026/0119/1553829-china-birth-rate"
+    },
+    {
+      "nom": "IDSA (Inde)",
+      "titre": "Les liens croissants de la Chine avec les Comores (2018)",
+      "url": "https://www.idsa.in/?p=58369"
+    }
+  ]
+}
