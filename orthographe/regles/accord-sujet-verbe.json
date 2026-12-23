@@ -1,0 +1,765 @@
+{
+ "id": "accord-sujet-verbe",
+ "titre": "L'accord du verbe avec un sujet piégeux",
+ "debut": "2026-12-23",
+ "accroche": "« La hausse des prix inquiète » ou « inquiètent » les familles ? « Il les surveille » ou « surveillent » ? Quand un pluriel se glisse juste devant le verbe, la main écrit -ent toute seule. Voici comment retrouver le vrai sujet.",
+ "rappel": {
+  "regle": "Le verbe s'accorde avec son sujet, c'est-à-dire celui qui fait l'action (ou dont on parle), pas avec le mot placé juste devant lui.",
+  "astuce": "Encadre le sujet avec « C'est… qui » ou « Ce sont… qui » : « C'est la hausse des prix qui inquiète ». Puis remplace-le par il, elle, ils ou elles."
+ },
+ "carte_mentale": {
+  "centre": "Trouver le vrai sujet",
+  "sous_titre": "pour bien accorder le verbe",
+  "branches": [
+   {
+    "titre": "La règle",
+    "ico": "📌",
+    "points": [
+     "Le verbe suit son **sujet**, pas son voisin",
+     "La hausse des prix [inquiète]"
+    ]
+   },
+   {
+    "titre": "Le test",
+    "ico": "🔍",
+    "points": [
+     "« C'est… qui » encadre le sujet",
+     "Puis remplace par il, elle, ils, elles"
+    ]
+   },
+   {
+    "titre": "Les écrans",
+    "ico": "🙈",
+    "points": [
+     "Un complément : le chef des rebelles [parle]",
+     "Un pronom : il les [surveille]"
+    ]
+   },
+   {
+    "titre": "Le sujet caché",
+    "ico": "🔄",
+    "points": [
+     "Après le verbe : que [disent] les experts ?",
+     "Avec « qui » : moi qui [suis], toi qui [es]"
+    ]
+   },
+   {
+    "titre": "Les quantités",
+    "ico": "🔢",
+    "points": [
+     "Pluriel : la plupart, beaucoup de gens [pensent]",
+     "Singulier : tout le monde, chacun, aucun [pense]"
+    ]
+   }
+  ],
+  "mnemo": {
+   "phrase": "Le voisin parle fort, mais c'est le patron qui commande",
+   "liste": "le voisin = le mot collé au verbe ; le patron = le sujet, trouvé avec « C'est… qui »",
+   "image": "🏠📢👔",
+   "explication": "Dans « la hausse des prix inquiète », « prix » est le voisin, « hausse » est le patron."
+  }
+ },
+ "regle": [
+  {
+   "titre": "📌 La règle",
+   "texte": "Le verbe s'accorde en personne et en nombre avec son sujet. Le sujet, c'est celui qui fait l'action ou dont on parle : « Les pêcheurs rentrent », « La mer monte ».\n\nQuand le sujet est un groupe de mots, un seul mot commande : le nom principal. Dans « la hausse des prix inquiète les familles », on parle de la hausse. « Des prix » complète seulement ce nom. Le verbe reste donc au singulier : inquiète.\n\nQuand il y a plusieurs sujets reliés par « et », le verbe est au pluriel : « Le maire et le préfet arrivent. »",
+   "schema": {
+    "type": "phrase",
+    "titre": "Le nom principal commande",
+    "phrases": [
+     [
+      {
+       "t": "La hausse",
+       "nature": "nom",
+       "etiquette": "sujet",
+       "id": "s"
+      },
+      {
+       "t": "des prix",
+       "nature": "nom",
+       "etiquette": "complément"
+      },
+      {
+       "t": "inquiète",
+       "nature": "verbe",
+       "etiquette": "singulier",
+       "id": "v"
+      },
+      "les familles."
+     ]
+    ],
+    "liens": [
+     {
+      "de": "v",
+      "vers": "s",
+      "nom": "s'accorde avec"
+     }
+    ],
+    "legende": "« Prix » est collé au verbe, mais c'est « la hausse » qui inquiète : le verbe saute par-dessus le complément."
+   }
+  },
+  {
+   "titre": "🔍 « Le verbe s'accorde avec le mot juste devant » : faux !",
+   "texte": "Beaucoup de fautes viennent d'un réflexe : on regarde le mot qui précède le verbe. Souvent, ça marche. Mais deux sortes de mots font écran.\n\nLe complément du nom : « Le chef des rebelles parle. » Qui parle ? Le chef, pas les rebelles.\n\nLe pronom complément : « Il les surveille. » Décomposons : il (sujet) + les (les bateaux, complément) + surveille (verbe). Qui surveille ? Il. Le mot « les » ne met jamais le verbe au pluriel. Même chose avec nous et vous : « Le ministre nous répond », pas « répondons ».",
+   "schema": {
+    "type": "manip",
+    "titre": "Le test « C'est… qui »",
+    "lignes": [
+     {
+      "avant": "Il les *surveill…*",
+      "geste": "C'est… qui",
+      "apres": "C'est *lui* qui les surveille.",
+      "verdict": "Sujet singulier : surveille."
+     },
+     {
+      "avant": "Le chef des rebelles *parl…*",
+      "geste": "C'est… qui",
+      "apres": "C'est *le chef des rebelles* qui parle.",
+      "verdict": "Un seul chef : parle."
+     },
+     {
+      "avant": "Le chef des rebelles *parl…*",
+      "geste": "pluriel",
+      "apres": "Le chef des rebelles *parlent*.",
+      "ok": false,
+      "verdict": "Faux : « rebelles » n'est pas le sujet."
+     },
+     {
+      "avant": "Ils le *surveill…*",
+      "geste": "Ce sont… qui",
+      "apres": "Ce sont *eux* qui le surveillent.",
+      "verdict": "Sujet pluriel : surveillent."
+     }
+    ],
+    "legende": "Le groupe encadré par « C'est… qui » est le sujet. Tout le reste ne compte pas pour l'accord."
+   }
+  },
+  {
+   "titre": "💡 L'astuce pour ne plus se tromper",
+   "texte": "Trois gestes, dans l'ordre.\n\n1. Trouve le verbe conjugué.\n2. Encadre son sujet avec « C'est… qui » ou « Ce sont… qui ».\n3. Remplace ce sujet par il, elle, ils ou elles, et écris l'accord.\n\nExemple : « Les annonces du gouvernement (rassurer) les marchés. » Ce sont les annonces du gouvernement qui rassurent. Elles rassurent : -ent.\n\nÇa marche aussi quand le sujet est après le verbe : « Que (vouloir) les électeurs ? » Ce sont les électeurs qui veulent.",
+   "schema": {
+    "type": "etapes",
+    "titre": "La méthode en 3 questions",
+    "etapes": [
+     {
+      "question": "Quel est le verbe conjugué ?",
+      "oui": "Repère-le d'abord, avant de penser à l'accord.",
+      "nature": "verbe"
+     },
+     {
+      "question": "« C'est… qui » : quel groupe peux-tu encadrer ?",
+      "oui": "C'est le sujet, même s'il est loin ou placé après le verbe.",
+      "nature": "nom"
+     },
+     {
+      "question": "Par quoi le remplacer : il, elle, ils ou elles ?",
+      "oui": "Accorde le verbe avec ce pronom.",
+      "nature": "pronom"
+     }
+    ],
+    "legende": "Ne regarde jamais le mot d'à côté avant d'avoir trouvé le sujet."
+   }
+  },
+  {
+   "titre": "⚠️ Les pièges",
+   "texte": "Avec « qui », le verbe prend la personne du mot que « qui » remplace : moi qui suis, toi qui es, vous qui êtes, c'est nous qui avons.\n\nLes quantités : « la plupart », « beaucoup de », « peu de » et « trop de » suivis d'un pluriel donnent un verbe au pluriel : « La plupart des votants hésitent. » Au contraire, « tout le monde », « chacun », « aucun », « personne » veulent le singulier : « Tout le monde attend. »\n\nDeux bizarreries : « plus d'un » veut le singulier (« plus d'un pays hésite »), « moins de deux » veut le pluriel (« moins de deux heures suffisent »).\n\nAvec « une foule de » ou « une dizaine de », les deux accords sont admis, selon que tu penses au groupe ou à ses membres : « une foule de manifestants attend » ou « attendent ».",
+   "schema": {
+    "type": "tableau",
+    "titre": "Singulier ou pluriel ?",
+    "colonnes": [
+     "Le sujet",
+     "Le verbe",
+     "Exemple"
+    ],
+    "lignes": [
+     [
+      "tout le monde, chacun, aucun, personne",
+      "*singulier*",
+      "Tout le monde *attend*"
+     ],
+     [
+      "la plupart des, beaucoup de + pluriel",
+      "*pluriel*",
+      "Beaucoup de pays *votent*"
+     ],
+     [
+      "plus d'un",
+      "*singulier*",
+      "Plus d'un pays *hésite*"
+     ],
+     [
+      "une foule de, une dizaine de",
+      "*les deux*",
+      "Une foule de gens *attend* / *attendent*"
+     ]
+    ],
+    "legende": "« Tout le monde » désigne beaucoup de gens, mais le mot est au singulier : c'est le mot qui compte, pas l'idée."
+   }
+  }
+ ],
+ "exemples": [
+  {
+   "bon": "Le prix des bouteilles d'eau augmente à Mamoudzou.",
+   "pourquoi": "C'est le prix qui augmente, pas les bouteilles : singulier."
+  },
+  {
+   "bon": "Les cargos sont repérés, puis l'armée les escorte.",
+   "pourquoi": "C'est l'armée qui escorte. « Les » est un complément, il n'agit pas."
+  },
+  {
+   "bon": "La plupart des électeurs attendent les résultats.",
+   "pourquoi": "Après « la plupart des », le verbe s'accorde avec le nom pluriel : les électeurs."
+  }
+ ],
+ "exercices": [
+  {
+   "jour": 1,
+   "titre": "Découverte : le nom principal",
+   "items": [
+    {
+     "phrase": "La hausse des prix ___ les familles mahoraises.",
+     "choix": [
+      "inquiètent",
+      "inquiète"
+     ],
+     "reponse": 1,
+     "explication": "C'est la hausse qui inquiète : elle inquiète."
+    },
+    {
+     "phrase": "Les décisions du président ___ débat.",
+     "choix": [
+      "font",
+      "fait"
+     ],
+     "reponse": 0,
+     "explication": "Ce sont les décisions qui font débat : elles font."
+    },
+    {
+     "phrase": "Le chef des rebelles ___ la trêve.",
+     "choix": [
+      "refusent",
+      "refuse"
+     ],
+     "reponse": 1,
+     "explication": "C'est le chef qui refuse : il refuse."
+    },
+    {
+     "phrase": "Les habitants du quartier ___ de l'eau potable.",
+     "choix": [
+      "réclament",
+      "réclame"
+     ],
+     "reponse": 0,
+     "explication": "Ce sont les habitants qui réclament : ils réclament."
+    },
+    {
+     "phrase": "Le maire et le préfet ___ sur place.",
+     "choix": [
+      "arrive",
+      "arrivent"
+     ],
+     "reponse": 1,
+     "explication": "Deux sujets reliés par « et » : ils arrivent."
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "titre": "L'écran du complément",
+   "items": [
+    {
+     "phrase": "Le bilan des inondations ___ encore.",
+     "choix": [
+      "s'alourdit",
+      "s'alourdissent"
+     ],
+     "reponse": 0,
+     "explication": "C'est le bilan qui s'alourdit, pas les inondations."
+    },
+    {
+     "phrase": "Les habitants de l'île ___ une réponse rapide.",
+     "choix": [
+      "attend",
+      "attendent"
+     ],
+     "reponse": 1,
+     "explication": "Ce sont les habitants qui attendent : ils attendent."
+    },
+    {
+     "phrase": "La liste des pays sanctionnés ___ chaque mois.",
+     "choix": [
+      "s'allonge",
+      "s'allongent"
+     ],
+     "reponse": 0,
+     "explication": "C'est la liste qui s'allonge : elle s'allonge."
+    },
+    {
+     "phrase": "L'arrivée des conteneurs d'eau ___ la population.",
+     "choix": [
+      "soulagent",
+      "soulage"
+     ],
+     "reponse": 1,
+     "explication": "C'est l'arrivée qui soulage : elle soulage."
+    },
+    {
+     "phrase": "Les négociations sur le budget ___ depuis trois jours.",
+     "choix": [
+      "durent",
+      "dure"
+     ],
+     "reponse": 0,
+     "explication": "Ce sont les négociations qui durent : elles durent."
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "titre": "L'écran du pronom : les, nous, vous, leur",
+   "items": [
+    {
+     "phrase": "Les pétroliers avancent et la marine les ___.",
+     "choix": [
+      "escortent",
+      "escorte"
+     ],
+     "reponse": 1,
+     "explication": "C'est la marine qui escorte. « Les » est un complément."
+    },
+    {
+     "phrase": "Le ministre nous ___ demain.",
+     "choix": [
+      "répondra",
+      "répondrons"
+     ],
+     "reponse": 0,
+     "explication": "C'est le ministre qui répondra : il répondra. « Nous » est un complément."
+    },
+    {
+     "phrase": "Ces mesures, je les ___ depuis longtemps.",
+     "choix": [
+      "demandent",
+      "demande"
+     ],
+     "reponse": 1,
+     "explication": "C'est moi qui demande : je demande. « Les » reprend les mesures."
+    },
+    {
+     "phrase": "Les juges ont le dossier ; ils le ___ avec soin.",
+     "choix": [
+      "examinent",
+      "examine"
+     ],
+     "reponse": 0,
+     "explication": "Ce sont eux qui examinent : le sujet est « ils », pas « le »."
+    },
+    {
+     "phrase": "La mairie leur ___ une aide d'urgence.",
+     "choix": [
+      "promettent",
+      "promet"
+     ],
+     "reponse": 1,
+     "explication": "C'est la mairie qui promet. « Leur » veut dire « à eux »."
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "titre": "Le sujet après le verbe",
+   "items": [
+    {
+     "phrase": "Que ___ les électeurs ?",
+     "choix": [
+      "veulent",
+      "veut"
+     ],
+     "reponse": 0,
+     "explication": "Ce sont les électeurs qui veulent : ils veulent."
+    },
+    {
+     "phrase": "Au large de l'île ___ deux navires militaires.",
+     "choix": [
+      "patrouille",
+      "patrouillent"
+     ],
+     "reponse": 1,
+     "explication": "Ce sont deux navires qui patrouillent : ils patrouillent."
+    },
+    {
+     "phrase": "Voici les mesures que ___ le gouvernement.",
+     "choix": [
+      "prépare",
+      "préparent"
+     ],
+     "reponse": 0,
+     "explication": "C'est le gouvernement qui prépare. « Les mesures » est le complément."
+    },
+    {
+     "phrase": "Où ___ les réfugiés expulsés du Niger ?",
+     "choix": [
+      "ira",
+      "iront"
+     ],
+     "reponse": 1,
+     "explication": "Ce sont les réfugiés qui iront : ils iront."
+    },
+    {
+     "phrase": "Derrière cette crise se ___ un conflit ancien.",
+     "choix": [
+      "cache",
+      "cachent"
+     ],
+     "reponse": 0,
+     "explication": "C'est un conflit qui se cache : il se cache."
+    }
+   ]
+  },
+  {
+   "jour": 5,
+   "titre": "Avec « qui » : quelle personne ?",
+   "items": [
+    {
+     "phrase": "C'est moi qui ___ responsable du dossier.",
+     "choix": [
+      "est",
+      "suis"
+     ],
+     "reponse": 1,
+     "explication": "« Qui » remplace « moi » : je suis, donc moi qui suis."
+    },
+    {
+     "phrase": "C'est toi qui ___ raison.",
+     "choix": [
+      "as",
+      "a"
+     ],
+     "reponse": 0,
+     "explication": "« Qui » remplace « toi » : tu as, donc toi qui as."
+    },
+    {
+     "phrase": "C'est nous qui ___ les frais de cette guerre.",
+     "choix": [
+      "paient",
+      "payons"
+     ],
+     "reponse": 1,
+     "explication": "« Qui » remplace « nous » : nous payons."
+    },
+    {
+     "phrase": "Les soldats qui ___ le pont ont reçu un ordre.",
+     "choix": [
+      "gardent",
+      "garde"
+     ],
+     "reponse": 0,
+     "explication": "« Qui » remplace « les soldats » : ils gardent."
+    },
+    {
+     "phrase": "Vous qui ___ à Mayotte, que pensez-vous du projet ?",
+     "choix": [
+      "habitent",
+      "habitez"
+     ],
+     "reponse": 1,
+     "explication": "« Qui » remplace « vous » : vous habitez."
+    }
+   ]
+  },
+  {
+   "jour": 6,
+   "titre": "Les quantités : singulier ou pluriel ?",
+   "items": [
+    {
+     "phrase": "La plupart des pays ___ la résolution.",
+     "choix": [
+      "soutiennent",
+      "soutient"
+     ],
+     "reponse": 0,
+     "explication": "Après « la plupart des », accord avec le nom pluriel : les pays soutiennent."
+    },
+    {
+     "phrase": "Tout le monde ___ la fin des combats.",
+     "choix": [
+      "espèrent",
+      "espère"
+     ],
+     "reponse": 1,
+     "explication": "« Tout le monde » est au singulier : il espère."
+    },
+    {
+     "phrase": "Beaucoup de familles ___ l'eau en bouteille.",
+     "choix": [
+      "achètent",
+      "achète"
+     ],
+     "reponse": 0,
+     "explication": "« Beaucoup de » + pluriel : les familles achètent."
+    },
+    {
+     "phrase": "Aucun des deux camps ne ___ céder.",
+     "choix": [
+      "veulent",
+      "veut"
+     ],
+     "reponse": 1,
+     "explication": "« Aucun » veut le singulier : aucun ne veut."
+    },
+    {
+     "phrase": "Plus d'un pays ___ à signer l'accord.",
+     "choix": [
+      "hésite",
+      "hésitent"
+     ],
+     "reponse": 0,
+     "explication": "« Plus d'un » veut le singulier, même si l'idée est plurielle."
+    }
+   ]
+  },
+  {
+   "jour": 7,
+   "titre": "Bilan : deux trous et rappels",
+   "items": [
+    {
+     "phrase": "Les images du camp ___ le monde, et chacun ___ l'autre.",
+     "choix": [
+      "choquent / accusent",
+      "choque / accuse",
+      "choquent / accuse"
+     ],
+     "reponse": 2,
+     "explication": "Ce sont les images qui choquent ; « chacun » veut le singulier : accuse."
+    },
+    {
+     "phrase": "Le prix des carburants ___, et les ménages le ___.",
+     "choix": [
+      "augmente / sentent",
+      "augmentent / sentent",
+      "augmente / sent"
+     ],
+     "reponse": 0,
+     "explication": "C'est le prix qui augmente ; ce sont les ménages qui le sentent."
+    },
+    {
+     "phrase": "La plupart des ponts ___ fermés, mais l'armée les ___.",
+     "choix": [
+      "reste / répare",
+      "restent / répare",
+      "restent / réparent"
+     ],
+     "reponse": 1,
+     "explication": "La plupart des ponts restent ; c'est l'armée qui répare, « les » est un complément."
+    },
+    {
+     "phrase": "La délégation des pays voisins est ___ hier.",
+     "choix": [
+      "arrivés",
+      "arrivées",
+      "arrivée"
+     ],
+     "reponse": 2,
+     "explication": "Rappel : avec être, le participe s'accorde avec le sujet. Le nom principal est « la délégation » : arrivée."
+    },
+    {
+     "phrase": "Les ___ du port ___ la circulation.",
+     "choix": [
+      "travaux / bloquent",
+      "travaux / bloque",
+      "travails / bloquent"
+     ],
+     "reponse": 0,
+     "explication": "Rappel : travail → travaux. Ce sont les travaux qui bloquent."
+    }
+   ]
+  }
+ ],
+ "etapes": {
+  "memoriser": [
+   {
+    "type": "etiquetage",
+    "consigne": "Repère le sujet, l'écran et le verbe.",
+    "mots": [
+     {
+      "t": "La hausse",
+      "r": "Sujet"
+     },
+     {
+      "t": "des prix",
+      "r": "Écran"
+     },
+     {
+      "t": "inquiète",
+      "r": "Verbe"
+     },
+     "les familles ;",
+     "l'État",
+     {
+      "t": "les",
+      "r": "Écran"
+     },
+     "aide."
+    ],
+    "etiquettes": [
+     "Sujet",
+     "Écran",
+     "Verbe"
+    ],
+    "explication": "« Des prix » (complément du nom) et « les » (pronom complément) se placent devant le verbe sans le commander."
+   },
+   {
+    "type": "classement",
+    "consigne": "Avec ce sujet, le verbe est-il au singulier ou au pluriel ?",
+    "categories": [
+     "Singulier",
+     "Pluriel"
+    ],
+    "elements": [
+     {
+      "t": "tout le monde",
+      "c": 0
+     },
+     {
+      "t": "la plupart des gens",
+      "c": 1
+     },
+     {
+      "t": "chacun",
+      "c": 0
+     },
+     {
+      "t": "beaucoup de pays",
+      "c": 1
+     },
+     {
+      "t": "le chef des rebelles",
+      "c": 0
+     },
+     {
+      "t": "le maire et le préfet",
+      "c": 1
+     },
+     {
+      "t": "plus d'un pays",
+      "c": 0
+     }
+    ],
+    "explication": "C'est le mot qui compte, pas l'idée : « tout le monde » et « plus d'un » restent au singulier."
+   }
+  ],
+  "comprendre": [
+   {
+    "type": "scenario",
+    "situation": "Tu écris à la mairie au sujet des coupures d'eau. Ta phrase commence par « Les coupures d'eau dans notre rue… ».",
+    "question": "Quelle suite est correcte ?",
+    "choix": [
+     "… dure depuis lundi et nous oblige à acheter des bouteilles.",
+     "… durent depuis lundi et nous obligent à acheter des bouteilles.",
+     "… durent depuis lundi et nous obligeons à acheter des bouteilles."
+    ],
+    "reponse": 1,
+    "retours": [
+     "« Rue » et « eau » sont des voisins : ce sont les coupures qui durent.",
+     "Oui : ce sont les coupures qui durent et qui nous obligent.",
+     "« Nous » est un complément : ce sont les coupures qui obligent."
+    ],
+    "explication": "Un seul sujet pour deux verbes : « les coupures ». Elles durent, elles obligent."
+   },
+   {
+    "type": "tri",
+    "consigne": "Sélectionne les phrases correctement accordées.",
+    "elements": [
+     {
+      "t": "Le nombre des victimes augmente.",
+      "ok": true,
+      "pourquoi": "C'est le nombre qui augmente."
+     },
+     {
+      "t": "Je les remercient de leur aide.",
+      "ok": false,
+      "pourquoi": "C'est moi qui remercie : je les remercie."
+     },
+     {
+      "t": "C'est moi qui est arrivé le premier.",
+      "ok": false,
+      "pourquoi": "« Qui » remplace « moi » : c'est moi qui suis arrivé."
+     },
+     {
+      "t": "Que proposent les deux candidats ?",
+      "ok": true,
+      "pourquoi": "Ce sont les candidats qui proposent."
+     },
+     {
+      "t": "Tout le monde connaissent la réponse.",
+      "ok": false,
+      "pourquoi": "« Tout le monde » est singulier : connaît."
+     }
+    ],
+    "explication": "À chaque fois, encadre le sujet avec « C'est… qui » avant de juger."
+   }
+  ],
+  "verifier": [
+   {
+    "type": "qcm",
+    "phrase": "La colère des agriculteurs ___ de jour en jour.",
+    "choix": [
+     "grandissent",
+     "grandit"
+    ],
+    "reponse": 1,
+    "explication": "C'est la colère qui grandit : elle grandit."
+   },
+   {
+    "type": "vrai_faux",
+    "affirmation": "Dans « il les écoute », le mot « les » oblige à écrire « écoutent ».",
+    "reponse": false,
+    "explication": "Faux : « les » est un complément. C'est lui qui écoute."
+   },
+   {
+    "type": "reponse_courte",
+    "question": "Complète avec le verbe être au présent : « C'est toi qui ___ le plus proche. »",
+    "reponses": [
+     "es"
+    ],
+    "explication": "« Qui » remplace « toi » : tu es."
+   },
+   {
+    "type": "trous",
+    "texte": "La plupart des pays ___ la trêve, mais personne n'y ___ vraiment.",
+    "reponses": [
+     "saluent",
+     "croit"
+    ],
+    "intrus": [
+     "salue",
+     "croient"
+    ],
+    "explication": "« La plupart des pays » : pluriel. « Personne » : singulier."
+   },
+   {
+    "type": "vrai_faux",
+    "affirmation": "« Une foule de manifestants attend » et « une foule de manifestants attendent » sont tous les deux admis.",
+    "reponse": true,
+    "explication": "Vrai : tu choisis selon que tu penses à la foule ou aux manifestants."
+   }
+  ]
+ },
+ "sources": [
+  {
+   "nom": "Académie française",
+   "titre": "Questions de langue : l'accord du verbe avec un nom collectif",
+   "url": "https://dictionnaire-academie.fr/article/QDL054"
+  },
+  {
+   "nom": "Office québécois de la langue française",
+   "titre": "Accord du verbe avec peu, peu de, le peu de",
+   "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/21685/la-grammaire/le-verbe/accord-du-verbe-avec-le-sujet/sujet-qui-est-une-expression-de-quantite/accord-du-verbe-avec-peu-peu-de-le-peu-de"
+  },
+  {
+   "nom": "Office québécois de la langue française",
+   "titre": "Accord du verbe avec le sujet",
+   "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/la-grammaire/le-verbe/accord-du-verbe-avec-le-sujet"
+  }
+ ]
+}

@@ -1,29 +1,34 @@
 {
-  "regles": [
-    {
-      "id": "pluriel-noms",
-      "titre": "Le pluriel des noms (-al, -ail, -eu, -ou)",
-      "debut": "2026-12-07"
-    },
-    {
-      "id": "accord-adjectif",
-      "titre": "L'accord de l'adjectif",
-      "debut": "2026-12-04"
-    },
-    {
-      "id": "pp-pronominaux",
-      "titre": "Participe passé des verbes pronominaux",
-      "debut": "2026-12-02"
-    },
-    {
-      "id": "pp-avoir",
-      "titre": "Accord du participe passé avec avoir",
-      "debut": "2026-11-30"
-    },
-    {
-      "id": "pp-etre",
-      "titre": "Accord du participe passé avec être",
-      "debut": "2026-11-29"
-    }
-  ]
+ "regles": [
+  {
+   "id": "accord-sujet-verbe",
+   "titre": "L'accord du verbe avec un sujet piégeux",
+   "debut": "2026-12-23"
+  },
+  {
+   "id": "pluriel-noms",
+   "titre": "Le pluriel des noms (-al, -ail, -eu, -ou)",
+   "debut": "2026-12-07"
+  },
+  {
+   "id": "accord-adjectif",
+   "titre": "L'accord de l'adjectif",
+   "debut": "2026-12-04"
+  },
+  {
+   "id": "pp-pronominaux",
+   "titre": "Participe passé des verbes pronominaux",
+   "debut": "2026-12-02"
+  },
+  {
+   "id": "pp-avoir",
+   "titre": "Accord du participe passé avec avoir",
+   "debut": "2026-11-30"
+  },
+  {
+   "id": "pp-etre",
+   "titre": "Accord du participe passé avec être",
+   "debut": "2026-11-29"
+  }
+ ]
 }
