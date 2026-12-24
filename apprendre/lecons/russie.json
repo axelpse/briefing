@@ -1,0 +1,550 @@
+{
+  "id": "russie",
+  "titre": "La Russie : puissance et nostalgie d'empire",
+  "temps_lecture": 5,
+  "accroche": "La Russie est le plus grand pays du monde, mais son économie pèse moins que celle de la France. Comment fait-elle pour peser autant ?",
+  "carte_mentale": {
+    "centre": "La Russie",
+    "sous_titre": "puissance et nostalgie d'empire",
+    "branches": [
+      {
+        "titre": "Le territoire",
+        "ico": "🗺️",
+        "points": [
+          "**17 millions** de km², 11 fuseaux horaires",
+          "Peu de barrières naturelles à l'ouest"
+        ]
+      },
+      {
+        "titre": "L'énergie",
+        "ico": "🛢️",
+        "points": [
+          "Pétrole et gaz : **23 %** des recettes fédérales (2025)",
+          "L'Europe se détourne du gaz russe"
+        ]
+      },
+      {
+        "titre": "L'armée",
+        "ico": "🚀",
+        "points": [
+          "190 milliards de dollars en 2025, **7,5 %** du PIB",
+          "Environ 5 420 têtes nucléaires"
+        ]
+      },
+      {
+        "titre": "L'empire perdu",
+        "ico": "🏰",
+        "points": [
+          "1991 : l'URSS éclate en **15 États**",
+          "Géorgie 2008, Crimée 2014, Ukraine 2022"
+        ]
+      },
+      {
+        "titre": "Les fragilités",
+        "ico": "⚠️",
+        "points": [
+          "Population en baisse, croissance faible",
+          "Dépendance envers la Chine"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "La Russie joue avec ses GANTS : Gaz, Armée, Nucléaire, Territoire, Souvenir d'empire",
+      "liste": "Les cinq clés de la puissance russe",
+      "image": "🐻🧤❄️",
+      "explication": "Quatre moyens d'agir (gaz, armée, nucléaire, territoire) et une motivation : le souvenir de l'empire."
+    }
+  },
+  "sections": [
+    {
+      "titre": "🗺️ Un géant sans remparts",
+      "texte": "Tu as vu que les frontières naissent souvent de rapports de force. La Russie en est l'exemple extrême : 17 millions de km², deux continents, onze fuseaux horaires, mais environ 143 millions d'habitants, surtout à l'ouest.\n\nÀ l'ouest, justement, la plaine s'étend sans montagne ni mer jusqu'en Pologne. Les armées de Napoléon en 1812, puis d'Hitler en 1941, sont passées par là. Moscou en a tiré une idée fixe : garder des pays tampons entre elle et ses rivaux. Ses voisins y voient autre chose : une domination dont ils veulent sortir.",
+      "carte": {
+        "titre": "Les 15 États nés de l'Union soviétique",
+        "bbox": [
+          18,
+          34,
+          180,
+          80
+        ],
+        "groupes": [
+          {
+            "nom": "Russie",
+            "pays": [
+              "RU"
+            ]
+          },
+          {
+            "nom": "Entrés dans l'UE et l'OTAN",
+            "pays": [
+              "EE",
+              "LV",
+              "LT"
+            ]
+          },
+          {
+            "nom": "Attaqués ou en partie occupés",
+            "pays": [
+              "UA",
+              "GE",
+              "MD"
+            ]
+          },
+          {
+            "nom": "Autres ex-républiques soviétiques",
+            "pays": [
+              "BY",
+              "AM",
+              "AZ",
+              "KZ",
+              "UZ",
+              "TM",
+              "KG",
+              "TJ"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Moscou",
+            "lat": 55.75,
+            "lon": 37.62,
+            "cote": "droite"
+          },
+          {
+            "nom": "Vladivostok",
+            "lat": 43.12,
+            "lon": 131.89,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Un seul État jusqu'en 1991, quinze aujourd'hui. En Moldavie, des soldats russes sont présents en Transnistrie, une région séparatiste, sans guerre ouverte depuis 1992."
+      }
+    },
+    {
+      "titre": "🛢️ L'énergie, portefeuille et levier",
+      "texte": "Dans la leçon sur le gaz, tu as vu le piège du gazoduc : il lie le vendeur et l'acheteur pour des décennies. Moscou s'en est servi. En 2022, elle a réduit ses livraisons pour faire plier l'Europe.\n\nLe levier s'est usé. Le gaz russe ne représentait plus qu'environ 13 % des importations européennes en 2025, contre plus de 40 % en 2021. L'Union européenne a voté son interdiction complète d'ici à l'automne 2027.\n\nLa Russie vend donc davantage à la Chine et à l'Inde, souvent avec un rabais. En 2025, pétrole et gaz fournissaient 23 % des recettes de l'État fédéral, contre 27 % un an plus tôt, selon le SIPRI. La hausse des prix liée à la guerre en Iran lui a redonné un peu d'air en 2026."
+    },
+    {
+      "titre": "🚀 Une armée géante, une économie moyenne",
+      "texte": "En 2025, la Russie a consacré environ 190 milliards de dollars à son armée. C'est cinq fois moins que les États-Unis, mais cela représente 7,5 % de sa richesse annuelle. Peu de pays font un tel effort.\n\nSon assurance-vie est nucléaire : environ 5 420 têtes début 2026, le plus gros stock du monde. C'est pourquoi l'OTAN aide l'Ukraine sans envoyer officiellement ses soldats se battre.\n\nElle dispose aussi d'un veto au Conseil de sécurité de l'ONU, hérité de l'URSS. Aucune sanction de l'ONU ne peut donc la viser. À cela s'ajoutent des moyens plus discrets : cyberattaques, désinformation, sabotages dont l'accusent plusieurs pays européens. Moscou dément."
+    },
+    {
+      "titre": "🏰 La nostalgie de l'empire",
+      "texte": "En 1991, l'Union soviétique disparaît et quinze États la remplacent. Des millions de Russes se retrouvent à l'étranger sans avoir bougé. Les années 1990 sont celles de la misère et de l'humiliation. En 2005, Vladimir Poutine parle de la « plus grande catastrophe géopolitique du siècle ».\n\nAu pouvoir depuis 2000, il affirme que l'élargissement de l'OTAN menace la Russie et que Russes et Ukrainiens forment un seul peuple. Les Ukrainiens, eux, ont voté leur indépendance à plus de 90 % en 1991. Le droit international leur donne raison : un État ne peut pas changer une frontière par la force.\n\nLa Russie attaque la Géorgie en 2008, annexe la Crimée en 2014, puis envahit l'Ukraine en 2022. Elle occupe environ un cinquième du pays. Elle a pourtant obtenu l'inverse de son but : la Finlande et la Suède ont rejoint l'OTAN.",
+      "carte": {
+        "titre": "La Russie face à l'OTAN en Europe",
+        "bbox": [
+          8,
+          40,
+          60,
+          70
+        ],
+        "groupes": [
+          {
+            "nom": "Russie",
+            "pays": [
+              "RU"
+            ]
+          },
+          {
+            "nom": "Ukraine, envahie en 2022",
+            "pays": [
+              "UA"
+            ]
+          },
+          {
+            "nom": "Biélorussie, alliée de Moscou",
+            "pays": [
+              "BY"
+            ]
+          },
+          {
+            "nom": "Entrées dans l'OTAN depuis 2023",
+            "pays": [
+              "FI",
+              "SE"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Kaliningrad",
+            "lat": 54.71,
+            "lon": 20.51,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Moscou",
+            "lat": 55.75,
+            "lon": 37.62,
+            "cote": "droite"
+          },
+          {
+            "nom": "Sébastopol, en Crimée",
+            "lat": 44.62,
+            "lon": 33.52,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Kiev",
+            "lat": 50.45,
+            "lon": 30.52,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Kaliningrad est un morceau de Russie coupé du reste du pays. Avec la Finlande et la Suède, presque toute la mer Baltique est désormais bordée par l'OTAN. Attention : ce fond de carte colore la Crimée comme la Russie, qui l'occupe depuis 2014, mais l'ONU la reconnaît comme ukrainienne."
+      }
+    },
+    {
+      "titre": "⚠️ Les pieds d'argile",
+      "texte": "La croissance est tombée à 1 % en 2025 et la Banque mondiale prévoit 0,8 % en 2026. Les usines d'armement tournent, mais elles prennent les bras et l'argent du reste de l'économie.\n\nLa population baisse : en 2025, il y a eu environ 764 000 décès de plus que de naissances, selon le démographe Alexeï Rakcha. Les autorités ne publient plus ces chiffres. La guerre a tué et fait partir beaucoup de jeunes.\n\nEnfin, isolée de l'Ouest, la Russie dépend de la Chine pour ses ventes et ses composants. L'ancien grand frère est devenu le partenaire le plus faible."
+    },
+    {
+      "titre": "📍 Et pour Mayotte ?",
+      "texte": "La Russie s'est rapprochée de nous. À Madagascar, le colonel Michael Randrianirina a pris le pouvoir en octobre 2025. Deux mois plus tard, une quarantaine d'hommes de l'Africa Corps, la force russe en Afrique, arrivaient pour former des soldats. Des armes ont suivi, et une délégation russe a visité le port de Diego-Suarez en 2026.\n\nCe port donne sur le nord du canal du Mozambique, à quelques centaines de kilomètres de Mayotte. La présence russe y reste modeste. Mais elle concurrence l'influence française, comme au Sahel, et la France surveille ce voisin de près.",
+      "carte": {
+        "titre": "La Russie dans le voisinage de Mayotte",
+        "bbox": [
+          30,
+          -27,
+          64,
+          -8
+        ],
+        "groupes": [
+          {
+            "nom": "Madagascar, nouveau partenaire de Moscou",
+            "pays": [
+              "MG"
+            ]
+          },
+          {
+            "nom": "Mozambique",
+            "pays": [
+              "MZ"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Diego-Suarez (port)",
+            "lat": -12.28,
+            "lon": 49.29,
+            "cote": "droite"
+          },
+          {
+            "nom": "Mayotte",
+            "lat": -12.8,
+            "lon": 45.15,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Antananarivo",
+            "lat": -18.88,
+            "lon": 47.51,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Environ 450 km séparent Mayotte de Diego-Suarez. Entre l'Afrique et Madagascar passe le canal du Mozambique, une route maritime importante."
+      }
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "17 M km²",
+      "legende": "Superficie de la Russie",
+      "sens": "Plus de trente fois la France métropolitaine : un territoire riche, mais coûteux à tenir."
+    },
+    {
+      "valeur": "7,5 %",
+      "legende": "Part du PIB consacrée à l'armée (2025, SIPRI)",
+      "sens": "L'argent qui va aux chars ne va pas aux hôpitaux ni aux usines civiles."
+    },
+    {
+      "valeur": "≈ 5 420",
+      "legende": "Têtes nucléaires russes (janvier 2026, SIPRI)",
+      "sens": "Le premier stock mondial : personne ne veut l'affronter directement."
+    },
+    {
+      "valeur": "23 %",
+      "legende": "Part du pétrole et du gaz dans les recettes fédérales (2025, SIPRI)",
+      "sens": "Quand le baril monte, la guerre devient plus facile à payer."
+    }
+  ],
+  "racines": {
+    "origines": "L'État russe grandit autour de Moscou à partir du XVe siècle, puis s'étend jusqu'au Pacifique. Les tsars conquièrent aussi la Baltique, l'Ukraine, le Caucase et l'Asie centrale. En 1917, la révolution renverse l'empire, mais l'Union soviétique en garde presque tout le territoire. Après 1945, elle domine l'Europe de l'Est.",
+    "en_une_phrase": "D'un empire de tsars à une superpuissance communiste, puis à un pays amputé en 1991 qui cherche à retrouver son rang par la force.",
+    "dates_cles": [
+      {
+        "date": "1721",
+        "fait": "Pierre le Grand proclame l'Empire russe."
+      },
+      {
+        "date": "1917",
+        "fait": "La révolution renverse le tsar ; les bolcheviks prennent le pouvoir."
+      },
+      {
+        "date": "1945",
+        "fait": "L'URSS, victorieuse du nazisme, domine l'Europe de l'Est."
+      },
+      {
+        "date": "1991",
+        "fait": "L'URSS éclate en quinze États."
+      },
+      {
+        "date": "2014",
+        "fait": "La Russie annexe la Crimée."
+      },
+      {
+        "date": "2022",
+        "fait": "Elle envahit l'Ukraine à grande échelle."
+      }
+    ],
+    "precedent": "Après la perte de leurs empires, la France et le Royaume-Uni ont aussi mené des guerres pour garder leur rang, comme en Algérie ou à Suez en 1956. Ils ont ensuite trouvé une place dans des alliances. La Russie a choisi de contester les frontières."
+  },
+  "a_retenir": [
+    "La Russie pèse par son armée, son arsenal nucléaire et son énergie bien plus que par la taille de son économie.",
+    "La fin de l'URSS en 1991 est la clé pour comprendre ses guerres en Géorgie et en Ukraine.",
+    "Sa force cache des faiblesses : population en baisse, croissance faible, dépendance envers la Chine."
+  ],
+  "dans_l_actu": "Dans le briefing du 24 décembre, une trêve de 48 heures commence en Ukraine après une journée de frappes russes. Le même jour, la Finlande, entrée dans l'OTAN à cause de cette guerre, abat un engin venu de Russie.",
+  "quiz": [
+    {
+      "question": "Combien d'États sont nés de la fin de l'URSS ?",
+      "choix": [
+        "Cinq",
+        "Quinze",
+        "Vingt-sept"
+      ],
+      "reponse": 1,
+      "explication": "Quinze, dont la Russie, l'Ukraine, les pays baltes et ceux d'Asie centrale."
+    },
+    {
+      "question": "Quelle part de sa richesse la Russie a-t-elle consacrée à son armée en 2025 ?",
+      "choix": [
+        "Environ 2 %",
+        "Environ 4 %",
+        "Environ 7,5 %"
+      ],
+      "reponse": 2,
+      "explication": "7,5 % du PIB selon le SIPRI, soit environ 190 milliards de dollars."
+    },
+    {
+      "question": "Pourquoi l'ONU ne peut-elle pas sanctionner la Russie ?",
+      "choix": [
+        "Elle a un droit de veto au Conseil de sécurité",
+        "Elle n'est pas membre de l'ONU",
+        "Elle paie la plus grosse part du budget"
+      ],
+      "reponse": 0,
+      "explication": "Elle est l'un des cinq membres permanents, avec un droit de veto."
+    },
+    {
+      "question": "Quel pays proche de Mayotte s'est rapproché de Moscou depuis 2025 ?",
+      "choix": [
+        "Maurice",
+        "Madagascar",
+        "Les Seychelles"
+      ],
+      "reponse": 1,
+      "explication": "Des instructeurs russes y sont arrivés en décembre 2025, après la prise de pouvoir du colonel Randrianirina."
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "association",
+        "consigne": "Associe chaque chiffre à ce qu'il mesure.",
+        "paires": [
+          [
+            "17 millions",
+            "Superficie en km²"
+          ],
+          [
+            "7,5 %",
+            "Effort militaire en part du PIB (2025)"
+          ],
+          [
+            "5 420",
+            "Têtes nucléaires"
+          ],
+          [
+            "15",
+            "États nés de l'URSS"
+          ]
+        ],
+        "explication": "Un territoire immense, un effort militaire énorme, un arsenal record, et un empire éclaté en quinze."
+      },
+      {
+        "type": "classement",
+        "consigne": "Force ou fragilité de la Russie ?",
+        "categories": [
+          "Force",
+          "Fragilité"
+        ],
+        "elements": [
+          {
+            "t": "Le premier stock d'armes nucléaires",
+            "c": 0
+          },
+          {
+            "t": "Plus de décès que de naissances",
+            "c": 1
+          },
+          {
+            "t": "Un droit de veto à l'ONU",
+            "c": 0
+          },
+          {
+            "t": "La perte du marché européen du gaz",
+            "c": 1
+          },
+          {
+            "t": "D'immenses réserves d'énergie",
+            "c": 0
+          },
+          {
+            "t": "La dépendance envers la Chine",
+            "c": 1
+          }
+        ],
+        "explication": "L'armée, l'énergie et la diplomatie sont ses forces ; la population, les débouchés et l'isolement sont ses faiblesses."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Un pays européen achète presque tout son gaz à la Russie, par un seul gazoduc. Une crise éclate et Moscou réduit les livraisons en plein hiver.",
+        "question": "Quelle décision, prise des années plus tôt, l'aurait le mieux protégé ?",
+        "choix": [
+          "Signer un contrat plus long avec Moscou",
+          "Avoir plusieurs fournisseurs et un terminal pour le gaz liquéfié",
+          "Construire un second gazoduc vers la Russie"
+        ],
+        "reponse": 1,
+        "retours": [
+          "Non : un contrat plus long renforce la dépendance.",
+          "Oui : le gaz liquéfié arrive par bateau de plusieurs pays. C'est ce que l'Europe a fait dans l'urgence en 2022.",
+          "Non : deux tuyaux vers le même vendeur, c'est toujours un seul vendeur."
+        ],
+        "explication": "L'énergie devient une arme quand l'acheteur n'a pas d'autre choix."
+      },
+      {
+        "type": "ordre",
+        "consigne": "Remets ces dates clés dans l'ordre.",
+        "elements": [
+          "Proclamation de l'Empire russe (1721)",
+          "Révolution russe (1917)",
+          "Victoire contre le nazisme (1945)",
+          "Éclatement de l'URSS (1991)",
+          "Annexion de la Crimée (2014)",
+          "Invasion de l'Ukraine (2022)"
+        ],
+        "explication": "Empire, révolution, superpuissance, effondrement, puis reconquête par la force."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "vrai_faux",
+        "affirmation": "L'économie russe est plus grosse que celle des États-Unis.",
+        "reponse": false,
+        "explication": "Faux : elle pèse environ 2 560 milliards de dollars en 2025, moins que celle de la France."
+      },
+      {
+        "type": "qcm",
+        "question": "Quel effet l'invasion de l'Ukraine a-t-elle eu sur l'OTAN ?",
+        "choix": [
+          "Elle s'est dissoute",
+          "La Finlande et la Suède l'ont rejointe",
+          "L'Ukraine en est devenue membre"
+        ],
+        "reponse": 1,
+        "explication": "La Finlande est entrée en 2023 et la Suède en 2024 : l'inverse du but affiché par Moscou."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "En quelle année l'Union soviétique a-t-elle disparu ?",
+        "reponses": [
+          "1991",
+          "en 1991"
+        ],
+        "explication": "En décembre 1991, elle laisse place à quinze États."
+      },
+      {
+        "type": "tri",
+        "consigne": "Sélectionne les moyens d'influence de la Russie.",
+        "elements": [
+          {
+            "t": "Ses livraisons de gaz et de pétrole",
+            "ok": true,
+            "pourquoi": "Elle les a réduites en 2022 pour faire pression."
+          },
+          {
+            "t": "Son veto au Conseil de sécurité",
+            "ok": true,
+            "pourquoi": "Il bloque toute sanction de l'ONU contre elle."
+          },
+          {
+            "t": "Des instructeurs militaires en Afrique",
+            "ok": true,
+            "pourquoi": "L'Africa Corps est présent au Sahel et à Madagascar."
+          },
+          {
+            "t": "La monnaie la plus utilisée du monde",
+            "ok": false,
+            "pourquoi": "C'est le dollar américain, pas le rouble."
+          }
+        ],
+        "explication": "Énergie, diplomatie et armée : la Russie n'a pas l'arme de la monnaie."
+      },
+      {
+        "type": "vrai_faux",
+        "affirmation": "Le gaz russe fournissait encore plus de 40 % des importations de l'Union européenne en 2025.",
+        "reponse": false,
+        "explication": "Faux : environ 13 % en 2025, contre plus de 40 % en 2021."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "nom": "SIPRI",
+      "titre": "Un budget pour une cinquième année de guerre : les dépenses militaires russes en 2026",
+      "url": "https://www.sipri.org/publications/2026/sipri-insights-peace-and-security/budget-fifth-year-war-military-spending-russias-budget-2026"
+    },
+    {
+      "nom": "SIPRI",
+      "titre": "Annuaire 2026 : résumé (forces nucléaires mondiales)",
+      "url": "https://www.sipri.org/sites/default/files/2026-06/yb26_summary_en_0.pdf"
+    },
+    {
+      "nom": "Banque mondiale",
+      "titre": "Fédération de Russie : perspectives économiques (octobre 2026)",
+      "url": "https://thedocs.worldbank.org/en/doc/d5f32ef28464d01f195827b7e020a3e8-0500022021/related/mpo-rus.pdf"
+    },
+    {
+      "nom": "Service européen pour l'action extérieure (Conseil de l'UE)",
+      "titre": "Gaz russe : feu vert final à une interdiction progressive (2026)",
+      "url": "https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en"
+    },
+    {
+      "nom": "Al Jazeera",
+      "titre": "Cartographie des attaques et des gains territoriaux russes en Ukraine (février 2026)",
+      "url": "https://www.aljazeera.com/news/2026/2/24/mapping-russian-attacks-and-territorial-gains-across-ukraine"
+    },
+    {
+      "nom": "Novaïa Gazeta Europe",
+      "titre": "Plus de 700 000 décès de plus que de naissances en Russie en 2025",
+      "url": "https://novayagazeta.eu/amp/articles/2026/11/24/estestvennaia-ubyl-naseleniia-rf-v-2025-godu-sostavila-bolshe-700-tysiach-chelovek-eto-rekord-za-chetyre-goda-news"
+    },
+    {
+      "nom": "RFI (via allAfrica)",
+      "titre": "Madagascar : un an après le soulèvement, l'influence russe grandit (octobre 2026)",
+      "url": "https://allafrica.com/stories/202610190004.html"
+    },
+    {
+      "nom": "National Geographic",
+      "titre": "La Russie : géographie et histoire",
+      "url": "https://kids.nationalgeographic.com/geography/countries/article/russia"
+    }
+  ]
+}
