@@ -1,0 +1,842 @@
+{
+  "id": "g-groupe-nominal",
+  "titre": "Le groupe nominal et ses expansions",
+  "debut": "2026-12-24",
+  "accroche": "« La liste des pays sanctionnés ___ longue » : est ou sont ? Tout se joue sur un seul mot du groupe : son noyau.",
+  "carte_mentale": {
+    "centre": "Le groupe nominal",
+    "sous_titre": "un nom et ce qui le précise",
+    "branches": [
+      {
+        "titre": "Le noyau",
+        "ico": "🎯",
+        "points": [
+          "Le nom principal : il commande les accords",
+          "la [liste] des pays"
+        ]
+      },
+      {
+        "titre": "Adjectif épithète",
+        "ico": "🎨",
+        "points": [
+          "Collé au nom : une trêve **fragile**"
+        ]
+      },
+      {
+        "titre": "Complément du nom",
+        "ico": "🔗",
+        "points": [
+          "Commence par une préposition : la trêve **de Noël**",
+          "de, à, en, pour, sans…"
+        ]
+      },
+      {
+        "titre": "Proposition relative",
+        "ico": "🧩",
+        "points": [
+          "Commence par qui, que, dont, où",
+          "la trêve **qui commence**"
+        ]
+      },
+      {
+        "titre": "Le piège",
+        "ico": "⚠️",
+        "points": [
+          "Le verbe suit le noyau, pas le nom d'à côté",
+          "La liste des pays **est** longue."
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "Enlève la garniture, garde le noyau : c'est lui qui fait l'accord",
+      "liste": "Les trois garnitures du nom : adjectif, complément du nom, relative",
+      "image": "🍒✂️✅",
+      "explication": "Comme une cerise : tu retires la chair (les expansions), il reste le noyau."
+    }
+  },
+  "rappel": {
+    "regle": "Le groupe nominal s'organise autour d'un nom, le NOYAU. Les expansions le précisent : adjectif épithète, complément du nom (de, à, en…), proposition relative (qui, que, dont, où). Le verbe s'accorde avec le noyau.",
+    "astuce": "Barre tout ce qu'on peut enlever : « La liste des pays sanctionnés est longue » → « La liste est longue ». Le nom qui reste est le noyau, et c'est lui qui commande le verbe."
+  },
+  "regle": [
+    {
+      "titre": "📌 C'est quoi ?",
+      "texte": "Tu as vu que le nom est annoncé par un déterminant et que l'adjectif épithète est collé au nom. Assemblons le tout : c'est le GROUPE NOMINAL.\n\nSon nom principal s'appelle le NOYAU. Ce qui le précise s'appelle une EXPANSION. Il y en a trois à connaître.\n\nADJECTIF ÉPITHÈTE : une trêve FRAGILE.\n\nCOMPLÉMENT DU NOM : une trêve DE NOËL.\n\nPROPOSITION RELATIVE : une trêve QUI COMMENCE.",
+      "schema": {
+        "type": "phrase",
+        "titre": "Un noyau, plusieurs expansions",
+        "phrases": [
+          [
+            {
+              "t": "La",
+              "nature": "determinant"
+            },
+            {
+              "t": "trêve",
+              "nature": "nom",
+              "id": "a",
+              "etiquette": "noyau"
+            },
+            {
+              "t": "fragile",
+              "nature": "adjectif",
+              "id": "b",
+              "etiquette": "épithète"
+            },
+            "commence."
+          ],
+          [
+            {
+              "t": "La",
+              "nature": "determinant"
+            },
+            {
+              "t": "trêve",
+              "nature": "nom",
+              "id": "c",
+              "etiquette": "noyau"
+            },
+            {
+              "t": "de",
+              "nature": "preposition"
+            },
+            {
+              "t": "Noël",
+              "nature": "nom",
+              "id": "d",
+              "etiquette": "compl. du nom"
+            },
+            "commence."
+          ]
+        ],
+        "liens": [
+          {
+            "de": "b",
+            "vers": "a",
+            "nom": "précise"
+          },
+          {
+            "de": "d",
+            "vers": "c",
+            "nom": "précise"
+          }
+        ],
+        "legende": "Dans les deux phrases, « trêve » est le noyau. L'expansion ajoute une précision : fragile, ou de Noël."
+      }
+    },
+    {
+      "titre": "🔍 Comment le reconnaître ?",
+      "texte": "Regarde le PREMIER MOT de l'expansion.\n\nUne préposition (de, à, en, pour, sans…) : c'est un complément du nom. « Un navire SANS équipage ».\n\nUn pronom relatif (qui, que, dont, où) : c'est une relative. Elle contient toujours un verbe conjugué. « Un navire QUI coule ».\n\nNi l'un ni l'autre, juste un adjectif : c'est une épithète. « Un navire GREC ».",
+      "schema": {
+        "type": "arbre",
+        "titre": "Quelle expansion ? Regarde le premier mot",
+        "question": "Par quoi commence l'expansion ?",
+        "branches": [
+          {
+            "si": "Une préposition : de, à, en, sans…",
+            "alors": "Complément du nom",
+            "nature": "preposition",
+            "exemples": [
+              "le port {preposition:de} Bassora"
+            ]
+          },
+          {
+            "si": "qui, que, dont, où",
+            "alors": "Proposition relative",
+            "nature": "pronom",
+            "exemples": [
+              "le port {pronom:qui} brûle"
+            ],
+            "note": "Elle contient un verbe conjugué."
+          },
+          {
+            "si": "Directement un adjectif",
+            "alors": "Épithète",
+            "nature": "adjectif",
+            "exemples": [
+              "le port {adjectif:irakien}"
+            ]
+          }
+        ],
+        "legende": "Un seul mot suffit pour décider : le premier de l'expansion."
+      }
+    },
+    {
+      "titre": "💡 L'astuce",
+      "texte": "Barre les expansions. Ce qui reste est le squelette de la phrase.\n\n« La liste des pays sanctionnés est longue. » → « La liste est longue. »\n\n« Les drones que la Russie a lancés visaient Kiev. » → « Les drones visaient Kiev. »\n\nLe nom qui reste est le noyau. C'est avec lui que le verbe s'accorde.",
+      "schema": {
+        "type": "manip",
+        "titre": "On barre les expansions",
+        "lignes": [
+          {
+            "avant": "La liste *des pays sanctionnés* est longue.",
+            "geste": "barrer le complément du nom",
+            "apres": "La liste est longue.",
+            "ok": true,
+            "verdict": "Noyau : liste, singulier."
+          },
+          {
+            "avant": "Les drones *que la Russie a lancés* visaient Kiev.",
+            "geste": "barrer la relative",
+            "apres": "Les drones visaient Kiev.",
+            "ok": true,
+            "verdict": "Noyau : drones, pluriel."
+          },
+          {
+            "avant": "*La liste* des pays sanctionnés est longue.",
+            "geste": "barrer le noyau",
+            "apres": "Des pays sanctionnés est longue.",
+            "ok": false,
+            "verdict": "Impossible : on a retiré le noyau."
+          }
+        ],
+        "legende": "Les expansions s'enlèvent, le noyau jamais. S'il disparaît, la phrase s'écroule."
+      }
+    },
+    {
+      "titre": "⚠️ Les pièges et à quoi ça sert",
+      "texte": "Le nom collé au verbe n'est pas toujours le bon. « Le chef des rebelles REFUSE » : c'est le chef qui refuse, pas les rebelles.\n\nL'adjectif, lui, s'accorde avec le nom qu'il décrit, noyau ou non. « Des sacs de riz BLANC » : c'est le riz qui est blanc. « Des sacs de riz LOURDS » : ce sont les sacs qui sont lourds.\n\nDernier piège : trop d'expansions alourdissent la phrase. Dans un mail, deux suffisent ; au-delà, fais deux phrases.",
+      "schema": {
+        "type": "tableau",
+        "titre": "Qui commande l'accord ?",
+        "colonnes": [
+          "Phrase",
+          "Mot qui commande",
+          "Accord"
+        ],
+        "lignes": [
+          [
+            "Le chef des rebelles refuse",
+            "{nom:chef}",
+            "singulier"
+          ],
+          [
+            "Les ports du pays ferment",
+            "{nom:ports}",
+            "pluriel"
+          ],
+          [
+            "Des sacs de riz blanc",
+            "{nom:riz}",
+            "singulier"
+          ],
+          [
+            "Des sacs de riz lourds",
+            "{nom:sacs}",
+            "pluriel"
+          ]
+        ],
+        "legende": "Pour le verbe, cherche le noyau. Pour l'adjectif, demande-toi quel nom il décrit."
+      }
+    }
+  ],
+  "exemples": [
+    {
+      "bon": "Le prix des carburants augmente.",
+      "pourquoi": "Noyau : prix, singulier. « Des carburants » est un complément du nom : on peut le barrer."
+    },
+    {
+      "bon": "Les pêcheurs qui vivent à Mayotte connaissent bien le lagon.",
+      "pourquoi": "« Qui vivent à Mayotte » est une relative. Le noyau pêcheurs commande « connaissent »."
+    },
+    {
+      "bon": "Une série de frappes nocturnes a touché la ville.",
+      "pourquoi": "Noyau : série, au singulier. « Nocturnes » décrit les frappes, d'où le pluriel."
+    }
+  ],
+  "type": "grammaire",
+  "exercices": [
+    {
+      "jour": 1,
+      "titre": "Trouver le noyau",
+      "items": [
+        {
+          "consigne": "Quel est le nom noyau du groupe en majuscules ?",
+          "phrase": "LE PORT DE BASSORA ferme.",
+          "choix": [
+            "port",
+            "Bassora"
+          ],
+          "reponse": 0,
+          "explication": "On barre « de Bassora » : le port ferme."
+        },
+        {
+          "consigne": "Quel est le nom noyau du groupe en majuscules ?",
+          "phrase": "LES HABITANTS DE L'ÎLE manquent d'eau.",
+          "choix": [
+            "île",
+            "habitants"
+          ],
+          "reponse": 1,
+          "explication": "On barre « de l'île » : les habitants manquent d'eau."
+        },
+        {
+          "consigne": "Quel est le nom noyau du groupe en majuscules ?",
+          "phrase": "UNE LONGUE CRISE commence.",
+          "choix": [
+            "longue",
+            "crise"
+          ],
+          "reponse": 1,
+          "explication": "« Longue » est un adjectif ; le nom est crise."
+        },
+        {
+          "consigne": "Quel est le nom noyau du groupe en majuscules ?",
+          "phrase": "LE JUGE QUI MÈNE L'ENQUÊTE hésite.",
+          "choix": [
+            "juge",
+            "enquête"
+          ],
+          "reponse": 0,
+          "explication": "On barre « qui mène l'enquête » : le juge hésite."
+        },
+        {
+          "consigne": "Quel est le nom noyau du groupe en majuscules ?",
+          "phrase": "LA HAUSSE DES PRIX inquiète.",
+          "choix": [
+            "prix",
+            "hausse"
+          ],
+          "reponse": 1,
+          "explication": "On barre « des prix » : la hausse inquiète."
+        }
+      ]
+    },
+    {
+      "jour": 2,
+      "titre": "L'adjectif épithète",
+      "items": [
+        {
+          "consigne": "Quelle est l'expansion en majuscules ?",
+          "phrase": "Une trêve FRAGILE commence.",
+          "choix": [
+            "Adjectif épithète",
+            "Complément du nom"
+          ],
+          "reponse": 0,
+          "explication": "« Fragile » est un adjectif collé au nom trêve."
+        },
+        {
+          "consigne": "Quelle est l'expansion en majuscules ?",
+          "phrase": "Un navire DE GUERRE approche.",
+          "choix": [
+            "Adjectif épithète",
+            "Complément du nom"
+          ],
+          "reponse": 1,
+          "explication": "« De » est une préposition : complément du nom."
+        },
+        {
+          "consigne": "Quelle est l'expansion en majuscules ?",
+          "phrase": "Le GRAND port est fermé.",
+          "choix": [
+            "Adjectif épithète",
+            "Proposition relative"
+          ],
+          "reponse": 0,
+          "explication": "« Grand » est un adjectif placé avant le nom."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Des mesures ___ sont annoncées.",
+          "choix": [
+            "urgentes",
+            "urgente"
+          ],
+          "reponse": 0,
+          "explication": "L'épithète s'accorde avec mesures, féminin pluriel."
+        },
+        {
+          "consigne": "Choisis la bonne réponse.",
+          "phrase": "Dans « la crise est GRAVE », que peut-on dire de GRAVE ?",
+          "choix": [
+            "C'est une épithète",
+            "C'est un attribut du sujet"
+          ],
+          "reponse": 1,
+          "explication": "Le verbe « est » sépare l'adjectif du nom : attribut, pas expansion du nom."
+        }
+      ]
+    },
+    {
+      "jour": 3,
+      "titre": "Le complément du nom",
+      "items": [
+        {
+          "consigne": "Quelle est l'expansion en majuscules ?",
+          "phrase": "Le président DU KENYA voyage.",
+          "choix": [
+            "Complément du nom",
+            "Adjectif épithète"
+          ],
+          "reponse": 0,
+          "explication": "« Du » = de + le : une préposition ouvre le complément du nom."
+        },
+        {
+          "consigne": "Quelle est l'expansion en majuscules ?",
+          "phrase": "Une barge EN PANNE bloque le quai.",
+          "choix": [
+            "Proposition relative",
+            "Complément du nom"
+          ],
+          "reponse": 1,
+          "explication": "« En » est une préposition : complément du nom barge."
+        },
+        {
+          "consigne": "Quelle est l'expansion en majuscules ?",
+          "phrase": "Un village SANS EAU attend les secours.",
+          "choix": [
+            "Complément du nom",
+            "Proposition relative"
+          ],
+          "reponse": 0,
+          "explication": "« Sans » est une préposition : complément du nom village."
+        },
+        {
+          "consigne": "Quelle est l'expansion en majuscules ?",
+          "phrase": "Une décision SAGE rassure.",
+          "choix": [
+            "Complément du nom",
+            "Adjectif épithète"
+          ],
+          "reponse": 1,
+          "explication": "Aucune préposition : « sage » est un adjectif épithète."
+        },
+        {
+          "consigne": "Choisis la bonne réponse.",
+          "phrase": "Quel mot ouvre le complément du nom dans « un accord pour la paix » ?",
+          "choix": [
+            "un",
+            "pour"
+          ],
+          "reponse": 1,
+          "explication": "« Pour » est la préposition qui relie accord et paix."
+        }
+      ]
+    },
+    {
+      "jour": 4,
+      "titre": "La proposition relative",
+      "items": [
+        {
+          "consigne": "Quelle est l'expansion en majuscules ?",
+          "phrase": "La loi QUE LE SÉNAT A VOTÉE divise.",
+          "choix": [
+            "Proposition relative",
+            "Complément du nom"
+          ],
+          "reponse": 0,
+          "explication": "« Que » est un pronom relatif et « a votée » un verbe conjugué."
+        },
+        {
+          "consigne": "Quelle est l'expansion en majuscules ?",
+          "phrase": "Le pays OÙ IL VIT est en paix.",
+          "choix": [
+            "Complément du nom",
+            "Proposition relative"
+          ],
+          "reponse": 1,
+          "explication": "« Où » est un pronom relatif : relative."
+        },
+        {
+          "consigne": "Quelle est l'expansion en majuscules ?",
+          "phrase": "Un traité DE PAIX est signé.",
+          "choix": [
+            "Complément du nom",
+            "Proposition relative"
+          ],
+          "reponse": 0,
+          "explication": "« De » est une préposition, et il n'y a pas de verbe."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "La ville ___ on parle est loin du front.",
+          "choix": [
+            "dont",
+            "que"
+          ],
+          "reponse": 0,
+          "explication": "On parle DE la ville : dont."
+        },
+        {
+          "consigne": "Choisis la bonne réponse.",
+          "phrase": "Que contient toujours la relative étudiée ici ?",
+          "choix": [
+            "Un verbe conjugué",
+            "Un adjectif"
+          ],
+          "reponse": 0,
+          "explication": "Qui commence, que je lis, où il vit : il y a un verbe conjugué."
+        }
+      ]
+    },
+    {
+      "jour": 5,
+      "titre": "Accorder le verbe avec le noyau",
+      "items": [
+        {
+          "consigne": "Complète.",
+          "phrase": "La liste des pays sanctionnés ___ longue.",
+          "choix": [
+            "est",
+            "sont"
+          ],
+          "reponse": 0,
+          "explication": "La liste est longue : noyau au singulier."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les habitants du village ___ de l'eau.",
+          "choix": [
+            "réclame",
+            "réclament"
+          ],
+          "reponse": 1,
+          "explication": "Les habitants réclament : noyau au pluriel."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Le chef des rebelles ___ la trêve.",
+          "choix": [
+            "refuse",
+            "refusent"
+          ],
+          "reponse": 0,
+          "explication": "Le chef refuse : « des rebelles » est une expansion."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les drones qui visent la ville ___ de loin.",
+          "choix": [
+            "vient",
+            "viennent"
+          ],
+          "reponse": 1,
+          "explication": "Les drones viennent : on barre la relative."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Le prix des billets d'avion ___ en décembre.",
+          "choix": [
+            "augmentent",
+            "augmente"
+          ],
+          "reponse": 1,
+          "explication": "Le prix augmente : noyau au singulier."
+        }
+      ]
+    },
+    {
+      "jour": 6,
+      "titre": "Accorder l'adjectif avec le bon nom",
+      "items": [
+        {
+          "consigne": "Complète.",
+          "phrase": "Des bouteilles d'eau ___ : l'eau contient du sel.",
+          "choix": [
+            "salée",
+            "salées"
+          ],
+          "reponse": 0,
+          "explication": "C'est l'eau qui est salée : féminin singulier."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Des sacs de riz ___ : les sacs ont un trou.",
+          "choix": [
+            "troué",
+            "troués"
+          ],
+          "reponse": 1,
+          "explication": "Ce sont les sacs qui sont troués : masculin pluriel."
+        },
+        {
+          "consigne": "Choisis la bonne réponse.",
+          "phrase": "Dans « une ministre de la Défense prudente », quel nom PRUDENTE décrit-il ?",
+          "choix": [
+            "ministre",
+            "Défense"
+          ],
+          "reponse": 0,
+          "explication": "C'est la ministre qui est prudente."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les voisins du port, ___, ont porté plainte.",
+          "choix": [
+            "inquiet",
+            "inquiets"
+          ],
+          "reponse": 1,
+          "explication": "Ce sont les voisins qui sont inquiets : masculin pluriel."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Une série de frappes ___ a duré deux heures : chaque frappe venait de Russie.",
+          "choix": [
+            "russes",
+            "russe"
+          ],
+          "reponse": 0,
+          "explication": "Ce sont les frappes qui sont russes : féminin pluriel."
+        }
+      ]
+    },
+    {
+      "jour": 7,
+      "titre": "Bilan",
+      "items": [
+        {
+          "consigne": "Quel est le nom noyau du groupe en majuscules ?",
+          "phrase": "LE DÉPART DES CASQUES BLEUS inquiète le Liban.",
+          "choix": [
+            "Casques",
+            "départ"
+          ],
+          "reponse": 1,
+          "explication": "Le départ inquiète : on barre « des Casques bleus »."
+        },
+        {
+          "consigne": "Quelle est l'expansion en majuscules ?",
+          "phrase": "La trêve QUI COMMENCE est courte.",
+          "choix": [
+            "Adjectif épithète",
+            "Complément du nom",
+            "Proposition relative"
+          ],
+          "reponse": 2,
+          "explication": "« Qui » + verbe conjugué : relative."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les lois que le Congrès a ___ visent la Chine.",
+          "choix": [
+            "votées",
+            "voté"
+          ],
+          "reponse": 0,
+          "explication": "« Que » = les lois, placé avant avoir : votées."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Le leader des étudiants serbes ___ confiant.",
+          "choix": [
+            "semblent",
+            "semble"
+          ],
+          "reponse": 1,
+          "explication": "Le leader semble : noyau au singulier."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les élus ? Le préfet ___ a écrit.",
+          "choix": [
+            "leurs",
+            "leur"
+          ],
+          "reponse": 1,
+          "explication": "Devant un verbe, « leur » est un pronom : jamais de s."
+        }
+      ]
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "etiquetage",
+        "consigne": "Touche chaque mot surligné : noyau ou expansion ?",
+        "mots": [
+          "Le",
+          {
+            "t": "port",
+            "r": "Noyau"
+          },
+          {
+            "t": "irakien",
+            "r": "Expansion"
+          },
+          "ferme",
+          "et",
+          "les",
+          {
+            "t": "navires",
+            "r": "Noyau"
+          },
+          {
+            "t": "de commerce",
+            "r": "Expansion"
+          },
+          "attendent."
+        ],
+        "etiquettes": [
+          "Noyau",
+          "Expansion"
+        ],
+        "explication": "Barre les expansions : le port ferme et les navires attendent."
+      },
+      {
+        "type": "classement",
+        "consigne": "Range chaque expansion du nom « trêve ».",
+        "categories": [
+          "Épithète",
+          "Complément du nom",
+          "Relative"
+        ],
+        "elements": [
+          {
+            "t": "une trêve courte",
+            "c": 0
+          },
+          {
+            "t": "une trêve de Noël",
+            "c": 1
+          },
+          {
+            "t": "une trêve qui dure",
+            "c": 2
+          },
+          {
+            "t": "une trêve inattendue",
+            "c": 0
+          },
+          {
+            "t": "une trêve sans garantie",
+            "c": 1
+          },
+          {
+            "t": "une trêve dont on doute",
+            "c": 2
+          }
+        ],
+        "explication": "Adjectif seul : épithète. Préposition (de, sans) : complément du nom. Qui, dont : relative."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Tu écris à la mairie de Mamoudzou : « Les coupures d'eau dans notre quartier dur… depuis lundi. » Tu hésites sur la fin du verbe durer.",
+        "question": "Que fais-tu ?",
+        "choix": [
+          "J'écris « dure », car quartier est au singulier",
+          "J'écris « durent », car le noyau est coupures",
+          "J'écris « dure », car eau est au singulier"
+        ],
+        "reponse": 1,
+        "retours": [
+          "Non : « dans notre quartier » se barre, ce n'est pas le noyau.",
+          "Oui : « Les coupures durent depuis lundi. » Le noyau est au pluriel.",
+          "Non : « d'eau » est un complément du nom, il se barre aussi."
+        ],
+        "explication": "Barre les expansions : il reste « les coupures », qui commande le verbe."
+      },
+      {
+        "type": "tri",
+        "consigne": "Sélectionne les phrases où le verbe est mal accordé.",
+        "elements": [
+          {
+            "t": "Le bilan des frappes augmentent.",
+            "ok": true,
+            "pourquoi": "Le bilan augmente : noyau au singulier."
+          },
+          {
+            "t": "Les routes de la capitale sont bloquées.",
+            "ok": false
+          },
+          {
+            "t": "Les soldats qui gardent le pont dorment peu.",
+            "ok": false
+          },
+          {
+            "t": "La colère des lycéens montent.",
+            "ok": true,
+            "pourquoi": "La colère monte : noyau au singulier."
+          },
+          {
+            "t": "Le toit des maisons a tenu.",
+            "ok": false
+          }
+        ],
+        "explication": "Le nom collé au verbe trompe l'oreille. Barre l'expansion et relis."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "qcm",
+        "consigne": "Quelle est l'expansion en majuscules ?",
+        "phrase": "Le détroit D'ORMUZ est surveillé.",
+        "choix": [
+          "Adjectif épithète",
+          "Complément du nom",
+          "Proposition relative"
+        ],
+        "reponse": 1,
+        "explication": "« D' » = de, une préposition : complément du nom."
+      },
+      {
+        "type": "vrai_faux",
+        "affirmation": "Dans « la hausse des prix », le noyau est « prix ».",
+        "reponse": false,
+        "explication": "Faux : c'est « hausse ». « Des prix » est un complément du nom."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "Quel est le noyau du groupe « les anciens ministres du gouvernement » ?",
+        "reponses": [
+          "ministres",
+          "les ministres"
+        ],
+        "explication": "« Anciens » est une épithète, « du gouvernement » un complément du nom : reste ministres."
+      },
+      {
+        "type": "trous",
+        "consigne": "Place chaque verbe.",
+        "texte": "Le maire des deux villages ___ tôt. Les élus de la région ___ tard.",
+        "reponses": [
+          "arrive",
+          "repartent"
+        ],
+        "intrus": [
+          "arrivent",
+          "repart"
+        ],
+        "explication": "Le maire arrive, les élus repartent : le verbe suit le noyau."
+      },
+      {
+        "type": "association",
+        "consigne": "Associe chaque groupe à son expansion.",
+        "paires": [
+          [
+            "un navire grec",
+            "Épithète"
+          ],
+          [
+            "un navire de pêche",
+            "Complément du nom"
+          ],
+          [
+            "un navire que l'on répare",
+            "Proposition relative"
+          ]
+        ],
+        "explication": "Grec : adjectif. De pêche : préposition. Que l'on répare : pronom relatif et verbe."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "nom": "Office québécois de la langue française",
+      "titre": "Le nom et le groupe nominal",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/24321/la-grammaire/la-grammaire-actuelle/les-classes-de-mots-et-les-groupes/le-nom-et-le-groupe-nominal"
+    },
+    {
+      "nom": "Office québécois de la langue française",
+      "titre": "Le complément du nom",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/24289/la-grammaire/la-grammaire-actuelle/les-fonctions-et-roles-syntaxiques/le-complement-du-nom"
+    },
+    {
+      "nom": "Académie de Strasbourg",
+      "titre": "Fiche professeur : le groupe nominal",
+      "url": "https://pedagogie.ac-strasbourg.fr/fileadmin/pedagogie/lettres/Choc_des_savoirs/Fiche_prof_6_Le_GN_14.02.2025.pdf"
+    }
+  ]
+}
