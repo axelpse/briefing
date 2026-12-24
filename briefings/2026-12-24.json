@@ -164,7 +164,7 @@
             "cote": "gauche"
           }
         ],
-        "legende": "Kiev est loin du front, mais à portée des missiles. Zaporijjia, sur le fleuve Dniepr, est beaucoup plus proche des combats : ses ponts servent à ravitailler l'est."
+        "legende": "Kiev est loin du front, mais à portée des missiles. Zaporijjia, sur le fleuve Dniepr, est beaucoup plus proche des combats : ses ponts servent à ravitailler l'est. Attention : ce fond de carte colore la Crimée comme la Russie, qui l'occupe depuis 2014, mais l'ONU la reconnaît comme ukrainienne."
       }
     },
     {
@@ -438,9 +438,9 @@
       "carte": {
         "titre": "Beyrouth, le sud occupé et le nouvel aéroport",
         "bbox": [
-          33.6,
-          32.8,
-          38,
+          32.5,
+          31.8,
+          38.5,
           35
         ],
         "groupes": [
@@ -477,13 +477,13 @@
             "cote": "droite"
           },
           {
-            "nom": "Naqoura, siège de la Finul",
+            "nom": "Naqoura (Finul)",
             "lat": 33.12,
             "lon": 35.14,
             "cote": "gauche"
           }
         ],
-        "legende": "Le Liban est minuscule : environ 90 km séparent Beyrouth de Naqoura, à la frontière israélienne. L'aéroport de Qlayaat se trouve tout au nord, près de la Syrie."
+        "legende": "Le Liban est minuscule : environ 90 km séparent Beyrouth de Naqoura, siège de la Finul, à la frontière israélienne. L'aéroport de Qlayaat se trouve tout au nord, près de la Syrie."
       }
     },
     {
@@ -910,7 +910,7 @@
             "nom": "Détroit d'Ormuz",
             "lat": 26.57,
             "lon": 56.25,
-            "cote": "droite"
+            "cote": "gauche"
           },
           {
             "nom": "Bagdad",
