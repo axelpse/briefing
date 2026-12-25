@@ -1,0 +1,545 @@
+{
+  "id": "union-europeenne",
+  "titre": "L'Union européenne : géant économique, nain politique ?",
+  "temps_lecture": 5,
+  "accroche": "Un seul pays sur 27 peut empêcher l'Europe de parler. Comment un marché aussi riche peut-il peser si peu dans les crises du monde ?",
+  "carte_mentale": {
+    "centre": "L'Union européenne",
+    "sous_titre": "géant économique, nain politique ?",
+    "branches": [
+      {
+        "titre": "Le géant",
+        "ico": "💶",
+        "points": [
+          "**452 millions** d'habitants (2026)",
+          "Environ **14 %** du commerce mondial de biens"
+        ]
+      },
+      {
+        "titre": "Son arme",
+        "ico": "📏",
+        "points": [
+          "Qui veut vendre en Europe suit ses **règles**",
+          "Exemple : la protection des données"
+        ]
+      },
+      {
+        "titre": "Son frein",
+        "ico": "✋",
+        "points": [
+          "Politique étrangère : **unanimité** des 27",
+          "Un seul veto bloque tout"
+        ]
+      },
+      {
+        "titre": "Son armée ?",
+        "ico": "🛡️",
+        "points": [
+          "Pas d'armée commune : **27 armées**",
+          "418 milliards d'euros de dépenses en 2025"
+        ]
+      },
+      {
+        "titre": "Son réveil",
+        "ico": "⏰",
+        "points": [
+          "Ukraine 2022 : aide massive et sanctions",
+          "Débat sur la fin du veto"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "À 27 pour commercer, à 1 pour bloquer",
+      "liste": "Le marché commun fait la force de l'Union ; le veto d'un seul pays fait sa faiblesse",
+      "image": "💶🤝✋",
+      "explication": "Le commerce se décide à la majorité, la politique étrangère presque toujours à l'unanimité."
+    }
+  },
+  "sections": [
+    {
+      "titre": "🇪🇺 Un objet politique unique",
+      "texte": "Tu as vu que les acteurs du monde ne sont pas seulement des États. L'Union européenne est le cas le plus étrange : ni un pays, ni une simple organisation. Ses 27 membres restent souverains, mais ils ont mis en commun certains pouvoirs.\n\nLa Commission propose les lois et veille à leur application. Le Parlement, élu par les citoyens, et le Conseil, où siègent les gouvernements, les votent. Les chefs d'État fixent les grandes orientations. Vingt et un pays partagent aussi une monnaie, l'euro.",
+      "carte": {
+        "titre": "Les 27, avec ou sans l'euro",
+        "bbox": [
+          -12,
+          34,
+          42,
+          71
+        ],
+        "groupes": [
+          {
+            "nom": "Membres qui utilisent l'euro (21)",
+            "pays": [
+              "AT",
+              "BE",
+              "BG",
+              "HR",
+              "CY",
+              "EE",
+              "FI",
+              "FR",
+              "DE",
+              "GR",
+              "IE",
+              "IT",
+              "LV",
+              "LT",
+              "LU",
+              "MT",
+              "NL",
+              "PT",
+              "SK",
+              "SI",
+              "ES"
+            ]
+          },
+          {
+            "nom": "Membres avec leur propre monnaie (6)",
+            "pays": [
+              "CZ",
+              "DK",
+              "HU",
+              "PL",
+              "RO",
+              "SE"
+            ]
+          },
+          {
+            "nom": "Pays candidats",
+            "pays": [
+              "UA",
+              "MD",
+              "ME",
+              "AL",
+              "RS",
+              "MK",
+              "BA",
+              "TR",
+              "GE"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Bruxelles",
+            "lat": 50.85,
+            "lon": 4.35,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Strasbourg",
+            "lat": 48.58,
+            "lon": 7.75,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Bruxelles accueille la Commission, Strasbourg le Parlement. Le Royaume-Uni est parti en 2020 ; la Suisse et la Norvège n'ont jamais adhéré."
+      }
+    },
+    {
+      "titre": "💶 Le géant : un marché qui fixe les règles",
+      "texte": "L'Union compte 452 millions d'habitants et produit 18 800 milliards d'euros de richesse par an (2025). Elle assure environ 14 % du commerce mondial de biens. Pour une entreprise étrangère, se passer de ce marché coûte très cher.\n\nC'est là sa vraie force. Pour vendre en Europe, il faut respecter ses normes : sécurité des produits, protection des données, chargeur unique pour les téléphones. Beaucoup d'entreprises finissent par les appliquer partout, car fabriquer deux versions coûte plus cher. On appelle cela « l'effet Bruxelles ».\n\nEn commerce, l'Union parle d'une seule voix : c'est la Commission qui négocie pour les 27. Face à Washington ou à Pékin, chaque pays seul pèserait bien moins."
+    },
+    {
+      "titre": "✋ Le nain : 27 voix, 27 vetos",
+      "texte": "En politique étrangère, tout change. Les grandes décisions, comme les sanctions, exigent l'unanimité. Un seul gouvernement peut tout arrêter.\n\nExemple récent : début 2026, la Hongrie de Viktor Orbán bloque un prêt de 90 milliards d'euros à l'Ukraine, à cause d'une dispute sur un oléoduc. Le blocage n'est levé qu'en avril, après sa défaite électorale et la reprise du pétrole.\n\nPourquoi garder cette règle ? Parce que les petits pays craignent d'être entraînés par les grands dans des choix vitaux. Les histoires diffèrent aussi : la Pologne regarde d'abord la Russie, l'Espagne la Méditerranée. La présidente de la Commission, Ursula von der Leyen, veut passer à la majorité qualifiée : 55 % des pays représentant 65 % de la population. Mais pour abolir l'unanimité, il faut… l'unanimité."
+    },
+    {
+      "titre": "🛡️ La défense : beaucoup d'argent, pas d'armée",
+      "texte": "En 2025, les 27 ont dépensé 418 milliards d'euros pour leur défense, soit 2,2 % de leur richesse. C'est plus de deux fois le budget militaire russe que tu as vu dans la leçon précédente.\n\nMais cet argent finance 27 armées, avec des chars, des avions et des chaînes de commandement différents. Pour leur protection, la plupart des membres comptent sur l'OTAN, donc sur les États-Unis. La France est le seul pays de l'Union à posséder l'arme nucléaire depuis le départ du Royaume-Uni.\n\nLa guerre en Ukraine a servi de réveil. Entre 2022 et fin 2025, l'Union et ses membres ont fourni 193 milliards d'euros d'aide à Kiev, dont 69 milliards d'aide militaire."
+    },
+    {
+      "titre": "📍 Et pour Mayotte ?",
+      "texte": "Mayotte fait partie de l'Union. Depuis 2014, elle est une « région ultrapériphérique », comme La Réunion, les Canaries ou les Açores : le droit européen s'y applique, avec des adaptations possibles.\n\nElle a droit aux fonds destinés aux régions les moins riches : environ 470 millions d'euros prévus pour 2021-2027, notamment pour l'eau, la santé et l'emploi. L'Europe est donc présente dans l'océan Indien, à 8 000 km de Bruxelles.\n\nLa nuance : les Comores, qui revendiquent l'île, contestent cette appartenance. Et recevoir des fonds ne suffit pas : il faut monter les dossiers et les dépenser à temps.",
+      "carte": {
+        "titre": "L'Union européenne loin de l'Europe",
+        "bbox": [
+          -70,
+          -30,
+          65,
+          60
+        ],
+        "groupes": [
+          {
+            "nom": "États membres de l'Union",
+            "pays": [
+              "AT",
+              "BE",
+              "BG",
+              "HR",
+              "CY",
+              "CZ",
+              "DK",
+              "EE",
+              "FI",
+              "FR",
+              "DE",
+              "GR",
+              "HU",
+              "IE",
+              "IT",
+              "LV",
+              "LT",
+              "LU",
+              "MT",
+              "NL",
+              "PL",
+              "PT",
+              "RO",
+              "SK",
+              "SI",
+              "ES",
+              "SE"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Mayotte",
+            "lat": -12.8,
+            "lon": 45.15,
+            "cote": "gauche"
+          },
+          {
+            "nom": "La Réunion",
+            "lat": -21.1,
+            "lon": 55.5,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Guyane",
+            "lat": 4.0,
+            "lon": -53.0,
+            "cote": "droite"
+          },
+          {
+            "nom": "Martinique",
+            "lat": 14.6,
+            "lon": -61.0,
+            "cote": "droite"
+          },
+          {
+            "nom": "Canaries",
+            "lat": 28.3,
+            "lon": -16.5,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Açores",
+            "lat": 37.8,
+            "lon": -25.5,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Neuf régions ultrapériphériques prolongent l'Union dans l'Atlantique, aux Caraïbes, en Amérique du Sud et dans l'océan Indien. Six sont indiquées ici."
+      }
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "452 M",
+      "legende": "Habitants de l'Union (1er janvier 2026, Eurostat)",
+      "sens": "Plus que les États-Unis : un marché que peu d'entreprises peuvent ignorer."
+    },
+    {
+      "valeur": "≈ 14 %",
+      "legende": "Part du commerce mondial de biens (Union européenne)",
+      "sens": "Fermer ou ouvrir ce marché est un moyen de pression."
+    },
+    {
+      "valeur": "418 Md€",
+      "legende": "Dépenses de défense des 27 (2025, Agence européenne de défense)",
+      "sens": "L'argent existe, mais il est partagé entre 27 armées."
+    },
+    {
+      "valeur": "1 sur 27",
+      "legende": "Nombre de pays suffisant pour bloquer une sanction",
+      "sens": "Un adversaire n'a besoin de convaincre qu'un seul gouvernement."
+    }
+  ],
+  "racines": {
+    "origines": "En 1945, l'Europe sort de deux guerres mondiales nées sur son sol. L'idée de Jean Monnet et Robert Schuman est simple : mettre en commun le charbon et l'acier, qui servent à faire les armes, pour rendre une guerre entre la France et l'Allemagne impossible. En 1954, le Parlement français rejette un projet d'armée européenne. L'Europe se construit donc par l'économie.",
+    "en_une_phrase": "Six pays unis par le charbon et l'acier pour ne plus se battre sont devenus un marché de 27, qui cherche encore sa voix politique.",
+    "dates_cles": [
+      {
+        "date": "1951",
+        "fait": "Six pays créent la Communauté du charbon et de l'acier."
+      },
+      {
+        "date": "1957",
+        "fait": "Le traité de Rome fonde le marché commun."
+      },
+      {
+        "date": "1992",
+        "fait": "Le traité de Maastricht crée l'Union européenne et prépare l'euro."
+      },
+      {
+        "date": "2004",
+        "fait": "Dix pays entrent, surtout d'Europe de l'Est."
+      },
+      {
+        "date": "2020",
+        "fait": "Le Royaume-Uni quitte l'Union."
+      },
+      {
+        "date": "2022",
+        "fait": "L'invasion de l'Ukraine pousse l'Union à financer des armes pour un pays en guerre."
+      }
+    ],
+    "precedent": "Dans les années 1780, les treize États américains formaient une union faible, où changer les règles demandait l'accord de tous. Incapables de payer leur armée, ils ont adopté une Constitution fédérale. Les Européens, eux, ont des langues et des histoires bien plus anciennes et n'ont pas choisi de devenir un seul pays."
+  },
+  "a_retenir": [
+    "La force de l'Union est son marché : elle impose ses règles à ceux qui veulent y vendre.",
+    "Sa faiblesse est l'unanimité : en politique étrangère, un seul pays peut tout bloquer.",
+    "Elle dépense beaucoup pour sa défense, mais divisée en 27 armées et appuyée sur l'OTAN."
+  ],
+  "dans_l_actu": "Dans le briefing du 25 décembre, un tribunal néerlandais s'appuie sur le droit européen des données face aux lunettes de Meta : le géant des règles. Le même jour, les Européens demandent de prolonger la trêve en Ukraine, mais ce sont les États-Unis qui l'ont négociée : le nain politique.",
+  "quiz": [
+    {
+      "question": "Combien de pays sont membres de l'Union européenne ?",
+      "choix": [
+        "21",
+        "27",
+        "32"
+      ],
+      "reponse": 1,
+      "explication": "Ils sont 27 depuis le départ du Royaume-Uni en 2020. Vingt et un d'entre eux utilisent l'euro."
+    },
+    {
+      "question": "Que faut-il pour adopter des sanctions européennes contre un pays ?",
+      "choix": [
+        "L'accord des 27",
+        "La majorité du Parlement",
+        "L'accord de la France et de l'Allemagne"
+      ],
+      "reponse": 0,
+      "explication": "La politique étrangère exige l'unanimité : un seul veto suffit à bloquer."
+    },
+    {
+      "question": "Qu'appelle-t-on « l'effet Bruxelles » ?",
+      "choix": [
+        "Le coût des institutions européennes",
+        "L'adoption hors d'Europe de normes européennes",
+        "Le vote des petits pays contre les grands"
+      ],
+      "reponse": 1,
+      "explication": "Des entreprises du monde entier suivent les règles européennes pour garder l'accès au marché."
+    },
+    {
+      "question": "Quel est le statut européen de Mayotte depuis 2014 ?",
+      "choix": [
+        "Pays candidat",
+        "Territoire hors de l'Union",
+        "Région ultrapériphérique"
+      ],
+      "reponse": 2,
+      "explication": "Le droit européen s'y applique et l'île peut recevoir des fonds européens."
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "association",
+        "consigne": "Associe chaque chiffre à ce qu'il mesure.",
+        "paires": [
+          [
+            "452 millions",
+            "Habitants de l'Union"
+          ],
+          [
+            "21",
+            "Pays qui utilisent l'euro"
+          ],
+          [
+            "418 milliards d'euros",
+            "Dépenses de défense en 2025"
+          ],
+          [
+            "2014",
+            "Mayotte entre dans l'Union comme région ultrapériphérique"
+          ]
+        ],
+        "explication": "Beaucoup d'habitants, une monnaie partagée par la plupart, un gros budget militaire dispersé, et une présence jusqu'à Mayotte."
+      },
+      {
+        "type": "classement",
+        "consigne": "Ce qui fait la force ou la faiblesse de l'Union dans le monde ?",
+        "categories": [
+          "Force",
+          "Faiblesse"
+        ],
+        "elements": [
+          {
+            "t": "Un marché de 452 millions d'habitants",
+            "c": 0
+          },
+          {
+            "t": "Le veto d'un seul pays en politique étrangère",
+            "c": 1
+          },
+          {
+            "t": "Une seule voix dans les négociations commerciales",
+            "c": 0
+          },
+          {
+            "t": "Vingt-sept armées séparées",
+            "c": 1
+          },
+          {
+            "t": "Des normes suivies hors d'Europe",
+            "c": 0
+          },
+          {
+            "t": "La dépendance militaire envers les États-Unis",
+            "c": 1
+          }
+        ],
+        "explication": "Unie, elle pèse. Dès que chacun garde la main, elle pèse moins."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Une puissance étrangère veut éviter des sanctions européennes. Vingt-six gouvernements y sont favorables. Le vingt-septième dépend beaucoup d'elle pour son énergie.",
+        "question": "Quelle est sa stratégie la plus efficace ?",
+        "choix": [
+          "Convaincre la majorité des 27",
+          "Faire pression sur le seul pays dépendant",
+          "S'adresser au Parlement européen"
+        ],
+        "reponse": 1,
+        "retours": [
+          "Inutile : elle n'a pas besoin d'une majorité, un seul veto suffit.",
+          "Oui : avec l'unanimité, le maillon le plus fragile décide pour tous.",
+          "Non : ce sont les gouvernements qui décident des sanctions, à l'unanimité."
+        ],
+        "explication": "C'est l'argument de ceux qui veulent remplacer l'unanimité par un vote à la majorité."
+      },
+      {
+        "type": "ordre",
+        "consigne": "Remets ces étapes dans l'ordre.",
+        "elements": [
+          "Communauté du charbon et de l'acier (1951)",
+          "Traité de Rome (1957)",
+          "Traité de Maastricht (1992)",
+          "Grand élargissement à l'Est (2004)",
+          "Départ du Royaume-Uni (2020)"
+        ],
+        "explication": "D'abord l'économie à six, puis l'union politique, l'élargissement et un premier départ."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "vrai_faux",
+        "affirmation": "L'Union européenne possède sa propre armée.",
+        "reponse": false,
+        "explication": "Faux : chaque pays garde la sienne. Un projet d'armée commune a été rejeté en 1954."
+      },
+      {
+        "type": "qcm",
+        "question": "Qui négocie les accords commerciaux au nom des 27 ?",
+        "choix": [
+          "Chaque gouvernement",
+          "La Commission européenne",
+          "L'OTAN"
+        ],
+        "reponse": 1,
+        "explication": "La Commission négocie pour tous : c'est ce qui donne du poids à l'Union."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "Quel pays a quitté l'Union européenne en 2020 ?",
+        "reponses": [
+          "Royaume-Uni",
+          "le Royaume-Uni",
+          "Grande-Bretagne",
+          "la Grande-Bretagne",
+          "Angleterre",
+          "l'Angleterre"
+        ],
+        "explication": "Le Royaume-Uni, après le référendum du Brexit de 2016."
+      },
+      {
+        "type": "tri",
+        "consigne": "Sélectionne ce qui explique le faible poids politique de l'Union.",
+        "elements": [
+          {
+            "t": "La règle de l'unanimité",
+            "ok": true,
+            "pourquoi": "Un seul pays peut bloquer."
+          },
+          {
+            "t": "Des priorités différentes selon les pays",
+            "ok": true,
+            "pourquoi": "La Pologne pense à la Russie, l'Espagne à la Méditerranée."
+          },
+          {
+            "t": "L'absence d'armée commune",
+            "ok": true,
+            "pourquoi": "La défense repose sur 27 armées et sur l'OTAN."
+          },
+          {
+            "t": "Une économie trop petite",
+            "ok": false,
+            "pourquoi": "C'est au contraire l'une des plus grandes du monde."
+          }
+        ],
+        "explication": "L'obstacle est politique, pas économique."
+      },
+      {
+        "type": "vrai_faux",
+        "affirmation": "Pour supprimer la règle de l'unanimité, il faut l'accord de tous les pays membres.",
+        "reponse": true,
+        "explication": "Vrai : c'est ce qui rend la réforme si difficile."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "nom": "Union européenne",
+      "titre": "Faits et chiffres : l'Union européenne et ses États membres",
+      "url": "https://european-union.europa.eu/principles-countries-history/facts-and-figures-european-union_fr"
+    },
+    {
+      "nom": "The Brussels Times (Eurostat)",
+      "titre": "La population de l'UE a augmenté de plus de 700 000 personnes en 2025",
+      "url": "https://www.brusselstimes.com/2223770/eus-population-grew-by-more-than-700000-people-in-2025"
+    },
+    {
+      "nom": "EU Reporter (Eurostat)",
+      "titre": "Le PIB de l'UE atteint 18 800 milliards d'euros en 2025",
+      "url": "https://www.eureporter.co/economy/gdp/2026/08/14/eus-gdp-valued-at-e18-8-trillion-in-2025/"
+    },
+    {
+      "nom": "Agence européenne de défense",
+      "titre": "Défense : 418 milliards d'euros en 2025, 454 milliards prévus en 2026",
+      "url": "https://eda.europa.eu/news-and-events/news/2026/07/16/eu-defence-spending---418-billion-in-2025--projected-to--454-billion-in-2026"
+    },
+    {
+      "nom": "Al Jazeera",
+      "titre": "L'UE approuve le prêt de 90 milliards à l'Ukraine et de nouvelles sanctions (avril 2026)",
+      "url": "https://www.aljazeera.com/news/2026/4/23/eu-formally-approves-90bn-euro-ukraine-loan-and-new-sanctions-on-russia"
+    },
+    {
+      "nom": "The Brussels Times",
+      "titre": "Von der Leyen veut supprimer le veto en politique étrangère (avril 2026)",
+      "url": "https://www.brusselstimes.com/2076015/von-der-leyen-wants-to-seize-momentum-to-remove-veto-on-eu-foreign-policy"
+    },
+    {
+      "nom": "Eunews",
+      "titre": "L'aide de l'UE à l'Ukraine atteint 193 milliards d'euros fin 2025",
+      "url": "https://www.eunews.it/en/2026/02/10/eu-aid-to-ukraine-reaches-193-billion-euros-from-start-of-war-to-end%e2%80%912025/"
+    },
+    {
+      "nom": "Toute l'Europe",
+      "titre": "L'Europe en région : Mayotte",
+      "url": "https://www.touteleurope.eu/l-europe-en-region/l-europe-en-region-mayotte/"
+    },
+    {
+      "nom": "Mayotte Hebdo",
+      "titre": "Fonds européens : près de 470 millions d'euros pour 2021-2027",
+      "url": "https://www.mayottehebdo.com/?p=36239"
+    }
+  ]
+}
