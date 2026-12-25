@@ -1,0 +1,778 @@
+{
+ "id": "futur-conditionnel",
+ "titre": "Futur ou conditionnel : -rai ou -rais ?",
+ "debut": "2026-12-25",
+ "accroche": "« Je viendrai » ou « je viendrais » ? À l'oral, beaucoup de gens prononcent les deux de la même façon. À l'écrit, un seul s change tout : dans un cas tu promets, dans l'autre tu imagines.",
+ "rappel": {
+  "regle": "Le futur (je viendrai) annonce ce qui arrivera. Le conditionnel (je viendrais) exprime ce qui dépend d'une condition, une demande polie ou une information pas confirmée.",
+  "astuce": "Remplace « je » par « nous ». Tu entends « nous viendrons » : écris -rai. Tu entends « nous viendrions » : écris -rais."
+ },
+ "carte_mentale": {
+  "centre": "Futur ou conditionnel ?",
+  "sous_titre": "-rai ou -rais",
+  "branches": [
+   {
+    "titre": "Le futur : -rai",
+    "ico": "📅",
+    "points": [
+     "Ce qui **arrivera**, une promesse",
+     "Demain, je [viendrai]"
+    ]
+   },
+   {
+    "titre": "Le conditionnel : -rais",
+    "ico": "💭",
+    "points": [
+     "Ce qui dépend d'une **condition**",
+     "Si je pouvais, je [viendrais]"
+    ]
+   },
+   {
+    "titre": "Le test",
+    "ico": "🔍",
+    "points": [
+     "Remplace « je » par **nous**",
+     "nous viendrons → -rai ; nous viendrions → -rais"
+    ]
+   },
+   {
+    "titre": "Avec « si »",
+    "ico": "⚖️",
+    "points": [
+     "Si + présent → **futur**",
+     "Si + imparfait → **conditionnel**"
+    ]
+   },
+   {
+    "titre": "Autres emplois du -rais",
+    "ico": "🎭",
+    "points": [
+     "Politesse : je [voudrais] un café",
+     "Info pas sûre : il y [aurait] dix blessés"
+    ]
+   },
+   {
+    "titre": "Les pièges",
+    "ico": "⚠️",
+    "points": [
+     "Pas de « si j'aurais » : si j'[avais]",
+     "Il a dit qu'il [viendrait]"
+    ]
+   }
+  ],
+  "mnemo": {
+   "phrase": "Les « si » n'aiment pas les « -rais »",
+   "liste": "Après un « si » de condition, jamais de conditionnel : si j'avais, si je pouvais. Le -rais va dans l'autre moitié de la phrase.",
+   "image": "🪚🚫🌳",
+   "explication": "La formule vient de l'école : on imagine une scie (« si ») qui coupe la raie (« -rais »)."
+  }
+ },
+ "regle": [
+  {
+   "titre": "📌 La règle",
+   "texte": "Le futur annonce un fait que l'on présente comme certain : « Demain, je voterai. » À la première personne, il se termine par -rai, sans s.\n\nLe conditionnel présent exprime ce qui dépend d'une condition : « Si j'avais ma carte, je voterais. » Il se termine par -rais, avec un s.\n\nLes deux temps ont le même radical : voter-, viendr-, pourr-. Seule la fin change. Le futur prend -ai, -as, -a, -ons, -ez, -ont. Le conditionnel prend les terminaisons de l'imparfait : -ais, -ais, -ait, -ions, -iez, -aient.",
+   "schema": {
+    "type": "tableau",
+    "titre": "Même radical, deux terminaisons",
+    "colonnes": [
+     "",
+     "Futur",
+     "Conditionnel"
+    ],
+    "lignes": [
+     [
+      "je",
+      "viend*rai*",
+      "viend*rais*"
+     ],
+     [
+      "tu",
+      "viend*ras*",
+      "viend*rais*"
+     ],
+     [
+      "il, elle",
+      "viend*ra*",
+      "viend*rait*"
+     ],
+     [
+      "nous",
+      "viend*rons*",
+      "viend*rions*"
+     ],
+     [
+      "vous",
+      "viend*rez*",
+      "viend*riez*"
+     ],
+     [
+      "ils, elles",
+      "viend*ront*",
+      "viend*raient*"
+     ]
+    ],
+    "legende": "Seule la ligne « je » pose un vrai problème d'oreille : partout ailleurs, la différence s'entend bien."
+   }
+  },
+  {
+   "titre": "🔍 « Après si, on met le conditionnel » : faux !",
+   "texte": "Beaucoup de gens retiennent que « si » appelle le conditionnel. C'est vrai pour la phrase, mais pas pour le verbe placé juste après « si ».\n\nDécomposons : « Si j'avais le temps, je viendrais. » La première moitié pose la condition : si + avais, à l'imparfait. La seconde donne le résultat : viendrais, au conditionnel. On ne dit donc jamais « si j'aurais le temps ».\n\nEt si la condition est au présent, le résultat passe au futur : « Si j'ai le temps, je viendrai. »",
+   "schema": {
+    "type": "manip",
+    "titre": "Change le temps après « si »",
+    "lignes": [
+     {
+      "avant": "Si la mer *est* calme, je *partirai*.",
+      "geste": "présent → imparfait",
+      "apres": "Si la mer *était* calme, je *partirais*.",
+      "verdict": "Présent + futur, imparfait + conditionnel."
+     },
+     {
+      "avant": "Si j'*ai* le choix, je *resterai*.",
+      "geste": "présent → imparfait",
+      "apres": "Si j'*avais* le choix, je *resterais*.",
+      "verdict": "Les deux moitiés changent ensemble."
+     },
+     {
+      "avant": "Si j'*avais* su…",
+      "geste": "conditionnel après si",
+      "apres": "Si j'*aurais* su…",
+      "ok": false,
+      "verdict": "Impossible : pas de -rais après un « si » de condition."
+     }
+    ],
+    "legende": "Le verbe après « si » commande l'autre : présent → futur, imparfait → conditionnel."
+   }
+  },
+  {
+   "titre": "💡 L'astuce pour ne plus se tromper",
+   "texte": "Remplace « je » par « nous » et écoute la fin du verbe.\n\n« Demain, je (prendre) la barge. » Nous prendrons la barge : futur, donc je prendrai.\n\n« À ta place, je (prendre) la barge. » Nous prendrions la barge : conditionnel, donc je prendrais.\n\nLe test marche avec tous les verbes, parce que « -rons » et « -rions » ne se confondent pas à l'oreille.",
+   "schema": {
+    "type": "arbre",
+    "titre": "Le test du « nous »",
+    "question": "Remplace « je » par « nous » : qu'entends-tu ?",
+    "branches": [
+     {
+      "si": "-rons (nous viendrons)",
+      "alors": "Futur : -rai",
+      "nature": "verbe",
+      "exemples": [
+       "Demain, je *viendrai*."
+      ],
+      "note": "C'est prévu."
+     },
+     {
+      "si": "-rions (nous viendrions)",
+      "alors": "Conditionnel : -rais",
+      "nature": "verbe",
+      "exemples": [
+       "Si je pouvais, je *viendrais*."
+      ],
+      "note": "C'est imaginé, poli ou incertain."
+     }
+    ],
+    "legende": "Un « i » entendu dans -rions annonce le s de -rais."
+   }
+  },
+  {
+   "titre": "⚠️ Les pièges",
+   "texte": "La politesse : « Je voudrais un renseignement », « j'aimerais vous parler ». On adoucit la demande, donc conditionnel.\n\nL'information pas confirmée : « Selon des témoins, il y aurait dix blessés. » Les journalistes s'en servent pour dire « on n'est pas sûr ».\n\nLe futur vu du passé : « Il dit qu'il viendra », mais « il a dit qu'il viendrait ».\n\nLes radicaux : certains verbes doublent le r (je pourrai, je verrai, j'enverrai, je courrai, je mourrai, j'acquerrai). D'autres n'ont pas de e : je conclurai, et non « concluerai ».\n\nEnfin, « si » peut introduire une question : « Je me demande si elle viendrait. » Ce n'est plus une condition, et le conditionnel est alors permis.",
+   "schema": {
+    "type": "tableau",
+    "titre": "Quand écrire -rais, -rait ?",
+    "colonnes": [
+     "Emploi",
+     "Exemple"
+    ],
+    "lignes": [
+     [
+      "Condition",
+      "Si j'avais un bateau, je *partirais*."
+     ],
+     [
+      "Politesse",
+      "Je *voudrais* un rendez-vous."
+     ],
+     [
+      "Pas confirmé",
+      "Le chef *serait* blessé."
+     ],
+     [
+      "Futur vu du passé",
+      "Il a promis qu'il *viendrait*."
+     ]
+    ],
+    "legende": "Quatre emplois, une même idée : le fait n'est pas présenté comme acquis au moment où l'on parle."
+   }
+  }
+ ],
+ "exemples": [
+  {
+   "bon": "Lundi, j'irai à la préfecture.",
+   "pourquoi": "Nous irons à la préfecture : c'est prévu, donc futur, sans s."
+  },
+  {
+   "bon": "Si l'eau revenait, je remplirais les bidons.",
+   "pourquoi": "« Si » + imparfait (revenait) entraîne le conditionnel : nous remplirions."
+  },
+  {
+   "bon": "Selon une source anonyme, un accord serait proche.",
+   "pourquoi": "L'information n'est pas confirmée : le conditionnel le signale au lecteur."
+  }
+ ],
+ "exercices": [
+  {
+   "jour": 1,
+   "titre": "Découverte : le test du « nous »",
+   "items": [
+    {
+     "phrase": "C'est promis, je ___ demain matin.",
+     "choix": [
+      "viendrais",
+      "viendrai"
+     ],
+     "reponse": 1,
+     "explication": "Nous viendrons : c'est une promesse, donc futur, -rai."
+    },
+    {
+     "phrase": "À ta place, je ___ de travail.",
+     "choix": [
+      "changerais",
+      "changerai"
+     ],
+     "reponse": 0,
+     "explication": "Nous changerions : on imagine, donc conditionnel, -rais."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "croire",
+     "temps": "futur simple",
+     "sujet": "je",
+     "reponses": [
+      "je croirai"
+     ],
+     "explication": "Radical croir- + ai. Avec nous : nous croirons."
+    },
+    {
+     "phrase": "Dimanche prochain, je ___ pour la première fois.",
+     "choix": [
+      "voterais",
+      "voterai"
+     ],
+     "reponse": 1,
+     "explication": "Nous voterons : la date est fixée, donc futur."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "résoudre",
+     "temps": "conditionnel présent",
+     "sujet": "je",
+     "reponses": [
+      "je résoudrais"
+     ],
+     "explication": "Radical résoudr- + ais. Avec nous : nous résoudrions."
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "titre": "Si + présent → futur",
+   "items": [
+    {
+     "phrase": "Si le vent tombe, je ___ en mer.",
+     "choix": [
+      "sortirai",
+      "sortirais"
+     ],
+     "reponse": 0,
+     "explication": "« Si » + présent (tombe) : le résultat est au futur. Nous sortirons."
+    },
+    {
+     "phrase": "Si tu m'aides, je ___ le dossier ce soir.",
+     "choix": [
+      "finirais",
+      "finirai"
+     ],
+     "reponse": 1,
+     "explication": "« Si » + présent (aides) : futur. Nous finirons."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "conclure",
+     "temps": "futur simple",
+     "sujet": "nous",
+     "reponses": [
+      "conclurons"
+     ],
+     "phrase": "Si la trêve tient, nous ___ un accord.",
+     "explication": "Radical conclur- + ons, sans e : conclurons. « Si » + présent donne le futur."
+    },
+    {
+     "phrase": "Si les prix montent encore, je ___ moins.",
+     "choix": [
+      "achèterais",
+      "achèterai"
+     ],
+     "reponse": 1,
+     "explication": "« Si » + présent (montent) : futur. Nous achèterons."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "envoyer",
+     "temps": "futur simple",
+     "sujet": "je",
+     "reponses": [
+      "j'enverrai"
+     ],
+     "explication": "Le radical du futur est enverr-, avec deux r : j'enverrai."
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "titre": "Si + imparfait → conditionnel",
+   "items": [
+    {
+     "phrase": "Si j'étais ministre, je ___ les écoles en premier.",
+     "choix": [
+      "réparerais",
+      "réparerai"
+     ],
+     "reponse": 0,
+     "explication": "« Si » + imparfait (étais) : conditionnel. Nous réparerions."
+    },
+    {
+     "phrase": "Si j'___ un bateau, je partirais demain.",
+     "choix": [
+      "aurais",
+      "avais"
+     ],
+     "reponse": 1,
+     "explication": "Jamais de conditionnel après un « si » de condition : si j'avais."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "valoir",
+     "temps": "conditionnel présent",
+     "sujet": "elle",
+     "reponses": [
+      "vaudrait"
+     ],
+     "phrase": "Si l'eau manquait, chaque bouteille ___ une fortune.",
+     "explication": "Radical vaudr- + ait. « Si » + imparfait (manquait) entraîne le conditionnel."
+    },
+    {
+     "phrase": "Si le port fermait, je ___ mon emploi.",
+     "choix": [
+      "perdrai",
+      "perdrais"
+     ],
+     "reponse": 1,
+     "explication": "« Si » + imparfait (fermait) : conditionnel. Nous perdrions."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "acquérir",
+     "temps": "conditionnel présent",
+     "sujet": "je",
+     "reponses": [
+      "j'acquerrais"
+     ],
+     "explication": "Le radical est acquerr-, avec deux r et sans accent : j'acquerrais."
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "titre": "La politesse et le souhait",
+   "items": [
+    {
+     "phrase": "Bonjour, je ___ parler au directeur, s'il vous plaît.",
+     "choix": [
+      "voudrai",
+      "voudrais"
+     ],
+     "reponse": 1,
+     "explication": "Demande polie : conditionnel. Nous voudrions parler."
+    },
+    {
+     "phrase": "J'___ tellement visiter le Japon un jour !",
+     "choix": [
+      "aimerais",
+      "aimerai"
+     ],
+     "reponse": 0,
+     "explication": "C'est un souhait : nous aimerions visiter."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "pouvoir",
+     "temps": "conditionnel présent",
+     "sujet": "vous",
+     "reponses": [
+      "pourriez"
+     ],
+     "phrase": "Bonjour, ___-vous m'indiquer la mairie ?",
+     "explication": "Radical pourr-, avec deux r, + iez. La demande est polie, donc au conditionnel."
+    },
+    {
+     "phrase": "Rendez-vous confirmé : je ___ là à huit heures.",
+     "choix": [
+      "serais",
+      "serai"
+     ],
+     "reponse": 1,
+     "explication": "C'est certain, pas un souhait : nous serons là. Futur."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "savoir",
+     "temps": "conditionnel présent",
+     "sujet": "je",
+     "reponses": [
+      "je saurais"
+     ],
+     "explication": "Radical saur- + ais. On le trouve dans « je vous saurais gré », formule polie."
+    }
+   ]
+  },
+  {
+   "jour": 5,
+   "titre": "L'information pas confirmée",
+   "items": [
+    {
+     "phrase": "Selon une rumeur, le général ___ en fuite.",
+     "choix": [
+      "sera",
+      "serait"
+     ],
+     "reponse": 1,
+     "explication": "Une rumeur n'est pas sûre : conditionnel, serait."
+    },
+    {
+     "phrase": "D'après des témoins, il y ___ dix blessés ; la police ne confirme pas.",
+     "choix": [
+      "aurait",
+      "aura"
+     ],
+     "reponse": 0,
+     "explication": "L'information n'est pas confirmée : aurait."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "détenir",
+     "temps": "conditionnel présent",
+     "sujet": "ils",
+     "reponses": [
+      "détiendraient"
+     ],
+     "phrase": "Selon une rumeur, les rebelles ___ dix otages.",
+     "explication": "Radical détiendr- + aient. Une rumeur se dit au conditionnel."
+    },
+    {
+     "phrase": "C'est officiel : l'aéroport ___ lundi.",
+     "choix": [
+      "rouvrirait",
+      "rouvrira"
+     ],
+     "reponse": 1,
+     "explication": "L'annonce est officielle : futur, rouvrira."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "être",
+     "temps": "conditionnel présent",
+     "sujet": "ils",
+     "reponses": [
+      "ils seraient"
+     ],
+     "explication": "Radical ser- + aient. « Ils seraient » laisse un doute, « ils seront » affirme."
+    }
+   ]
+  },
+  {
+   "jour": 6,
+   "titre": "Le futur vu du passé",
+   "items": [
+    {
+     "phrase": "Hier, le préfet a annoncé que l'eau ___ dans la soirée.",
+     "choix": [
+      "reviendrait",
+      "reviendra",
+      "reviendrais"
+     ],
+     "reponse": 0,
+     "explication": "L'annonce est au passé et la soirée d'hier aussi : futur vu du passé, reviendrait."
+    },
+    {
+     "phrase": "Quand je ___ grand, je serai pilote, disait-il.",
+     "choix": [
+      "serais",
+      "serai"
+     ],
+     "reponse": 1,
+     "explication": "L'enfant parle de son avenir : quand nous serons grands. Futur."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "venir",
+     "temps": "conditionnel présent",
+     "sujet": "il",
+     "reponses": [
+      "viendrait"
+     ],
+     "phrase": "Le ministre avait promis qu'il ___ l'année suivante.",
+     "explication": "Radical viendr- + ait. « Avait promis » est au passé : le futur devient conditionnel."
+    },
+    {
+     "phrase": "Je savais que je ___ un jour cette île.",
+     "choix": [
+      "quitterai",
+      "quitterais"
+     ],
+     "reponse": 1,
+     "explication": "« Je savais » est au passé : nous savions que nous quitterions. Conditionnel."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "mourir",
+     "temps": "conditionnel présent",
+     "sujet": "il",
+     "reponses": [
+      "il mourrait"
+     ],
+     "explication": "Radical mourr-, avec deux r, + ait. À l'imparfait, « il mourait » n'en a qu'un."
+    }
+   ]
+  },
+  {
+   "jour": 7,
+   "titre": "Bilan : deux trous et rappels",
+   "items": [
+    {
+     "phrase": "Si j'___ le temps, je ___ avec vous.",
+     "choix": [
+      "avais / viendrais",
+      "aurais / viendrais",
+      "avais / viendrai"
+     ],
+     "reponse": 0,
+     "explication": "« Si » + imparfait (avais), puis conditionnel (viendrais)."
+    },
+    {
+     "phrase": "Si le vol est annulé, je ___ ici et je vous ___ ce soir.",
+     "choix": [
+      "resterais / appellerais",
+      "resterai / appellerai",
+      "resterai / appellerais"
+     ],
+     "reponse": 1,
+     "explication": "« Si » + présent (est) : les deux résultats sont au futur."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "conclure",
+     "temps": "futur simple",
+     "sujet": "je",
+     "reponses": [
+      "je conclurai"
+     ],
+     "explication": "Radical conclur- + ai. Pas de e : on n'écrit pas « concluerai »."
+    },
+    {
+     "phrase": "La hausse des prix ___ durer, selon des experts prudents.",
+     "choix": [
+      "pourraient",
+      "pourrait"
+     ],
+     "reponse": 1,
+     "explication": "Rappel : c'est la hausse qui pourrait durer, donc singulier. Le conditionnel marque la prudence."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "céder",
+     "temps": "conditionnel présent",
+     "sujet": "je",
+     "reponses": [
+      "je cèderais",
+      "je céderais"
+     ],
+     "explication": "Radical + ais. Les deux orthographes sont admises : céderais (traditionnelle) et cèderais (rectifiée en 1990)."
+    }
+   ]
+  }
+ ],
+ "etapes": {
+  "memoriser": [
+   {
+    "type": "classement",
+    "consigne": "Futur ou conditionnel ?",
+    "categories": [
+     "Futur",
+     "Conditionnel"
+    ],
+    "elements": [
+     {
+      "t": "je partirai",
+      "c": 0
+     },
+     {
+      "t": "je partirais",
+      "c": 1
+     },
+     {
+      "t": "nous verrons",
+      "c": 0
+     },
+     {
+      "t": "nous verrions",
+      "c": 1
+     },
+     {
+      "t": "ils sauront",
+      "c": 0
+     },
+     {
+      "t": "ils sauraient",
+      "c": 1
+     },
+     {
+      "t": "tu pourras",
+      "c": 0
+     }
+    ],
+    "explication": "Terminaisons du futur : -ai, -as, -a, -ons, -ez, -ont. Le conditionnel prend celles de l'imparfait."
+   },
+   {
+    "type": "conjugaison",
+    "verbe": "voir",
+    "temps": "conditionnel présent",
+    "sujet": "nous",
+    "reponses": [
+     "nous verrions"
+    ],
+    "explication": "Radical verr- + ions. Au futur, ce serait « nous verrons » : c'est ce « i » que tu cherches dans le test."
+   }
+  ],
+  "comprendre": [
+   {
+    "type": "scenario",
+    "situation": "Ton employeur te propose un poste à Mamoudzou. Tu es décidé et tu veux l'accepter fermement par écrit.",
+    "question": "Quelle phrase envoies-tu ?",
+    "choix": [
+     "Je commencerais lundi, comme convenu.",
+     "Je commencerai lundi, comme convenu.",
+     "Si je commencerai lundi, ce sera avec plaisir."
+    ],
+    "reponse": 1,
+    "retours": [
+     "Avec -rais, ton employeur peut croire que tu hésites ou que tu poses une condition.",
+     "Oui : le futur engage. Nous commencerons lundi, comme convenu.",
+     "Après un « si » de condition, ni futur ni conditionnel : si je commence."
+    ],
+    "explication": "Un s de trop transforme une promesse en hypothèse."
+   },
+   {
+    "type": "tri",
+    "consigne": "Sélectionne les phrases correctes.",
+    "elements": [
+     {
+      "t": "Si j'avais su, je serais resté.",
+      "ok": true,
+      "pourquoi": "« Si » + avais su, puis le conditionnel passé."
+     },
+     {
+      "t": "Si j'aurais de l'argent, j'achèterais une voiture.",
+      "ok": false,
+      "pourquoi": "Si j'avais de l'argent."
+     },
+     {
+      "t": "Demain, je prendrai la barge de sept heures.",
+      "ok": true,
+      "pourquoi": "Nous prendrons : futur."
+     },
+     {
+      "t": "Je voudrai un café, s'il vous plaît.",
+      "ok": false,
+      "pourquoi": "Demande polie : je voudrais."
+     },
+     {
+      "t": "Il a dit qu'il viendrait.",
+      "ok": true,
+      "pourquoi": "Futur vu du passé : conditionnel."
+     }
+    ],
+    "explication": "Repère « si », la politesse et le passé, puis fais le test du « nous »."
+   }
+  ],
+  "verifier": [
+   {
+    "type": "qcm",
+    "phrase": "Si la route est ouverte, je ___ avant midi.",
+    "choix": [
+     "arriverais",
+     "arriverai"
+    ],
+    "reponse": 1,
+    "explication": "« Si » + présent (est) : futur. Nous arriverons."
+   },
+   {
+    "type": "conjugaison",
+    "verbe": "courir",
+    "temps": "futur simple",
+    "sujet": "je",
+    "reponses": [
+     "je courrai"
+    ],
+    "explication": "Radical courr-, avec deux r, + ai : je courrai."
+   },
+   {
+    "type": "vrai_faux",
+    "affirmation": "« Si j'aurais le temps » est correct.",
+    "reponse": false,
+    "explication": "Faux : après un « si » de condition, on met l'imparfait. Si j'avais le temps."
+   },
+   {
+    "type": "trous",
+    "texte": "Si j'étais riche, je ___ une école. Demain, je ___ travailler comme d'habitude.",
+    "reponses": [
+     "construirais",
+     "irai"
+    ],
+    "intrus": [
+     "construirai",
+     "irais"
+    ],
+    "explication": "Nous construirions (imaginé), nous irons (prévu)."
+   },
+   {
+    "type": "vrai_faux",
+    "affirmation": "Dans « le président serait malade », le journaliste indique que l'information n'est pas confirmée.",
+    "reponse": true,
+    "explication": "Vrai : c'est le conditionnel de prudence, très fréquent dans la presse."
+   }
+  ]
+ },
+ "sources": [
+  {
+   "nom": "Office québécois de la langue française",
+   "titre": "Mode verbal après si",
+   "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/21324/la-grammaire/le-verbe/modes/concordance-des-temps/mode-verbal-apres-si"
+  },
+  {
+   "nom": "Office québécois de la langue française",
+   "titre": "Formes du conditionnel",
+   "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/24137/la-grammaire/le-verbe/conjugaison/formes-du-conditionnel"
+  },
+  {
+   "nom": "Office québécois de la langue française",
+   "titre": "Formes du futur simple",
+   "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/24655/la-grammaire/le-verbe/conjugaison/formes-du-futur-simple"
+  },
+  {
+   "nom": "digiSchool",
+   "titre": "Je serai ou je serais : la règle et le test qui tranche",
+   "url": "https://www.digischool.fr/articles/orthographe/je-serai-ou-je-serais/"
+  }
+ ]
+}

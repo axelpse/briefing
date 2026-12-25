@@ -1,6 +1,11 @@
 {
  "regles": [
   {
+   "id": "futur-conditionnel",
+   "titre": "Futur ou conditionnel : -rai ou -rais ?",
+   "debut": "2026-12-25"
+  },
+  {
    "id": "accord-sujet-verbe",
    "titre": "L'accord du verbe avec un sujet piégeux",
    "debut": "2026-12-23"
