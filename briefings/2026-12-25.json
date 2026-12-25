@@ -1,0 +1,1155 @@
+{
+  "date": "2026-12-25",
+  "titre_du_jour": "L'Ukraine passe Noël sans missiles, Trump laisse planer une attaque contre Cuba, les Houthis dominent Taëz",
+  "temps_lecture": 3,
+  "essentiel": [
+    {
+      "id": "ukraine-treve-tient",
+      "titre": "Ukraine : la trêve tient, Moscou ne parle pas de la prolonger",
+      "faits": "Jeudi, premier jour de la trêve de Noël, aucune grande attaque n'a été signalée. Volodymyr Zelensky et Vladimir Poutine la disent globalement respectée, malgré des violations. Kiev et ses alliés européens demandent de la prolonger jusqu'au 8 janvier. Le Kremlin répond que ce n'est pas discuté.",
+      "pourquoi": "Si ces pauses de 48 heures tiennent, un vrai cessez-le-feu devient plus crédible.",
+      "non_confirme": "Chaque camp accuse l'autre. Moscou parle de 346 violations ukrainiennes, selon El País. Zelensky évoque des tirs d'artillerie, des drones et des morts. Aucun décompte indépendant n'est disponible.",
+      "regards": [
+        {
+          "media": "BBC (Royaume-Uni)",
+          "angle": "Raconte la méfiance des habitants de Soumy, près du front : « le silence nous fait peur »."
+        },
+        {
+          "media": "RTBF (Belgique)",
+          "angle": "Insiste sur l'absence de prolongation prévue."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Les États-Unis ont négocié trois trêves de 48 heures : à Noël, au Nouvel An (31 décembre au 2 janvier) et au Noël orthodoxe (6 au 8 janvier). La première a commencé mercredi soir et doit s'achever ce vendredi soir. Une trêve suspend les tirs. Elle ne règle ni les territoires occupés, ni la sécurité future de l'Ukraine.",
+        "racines": {
+          "origines": "L'Ukraine est indépendante depuis la fin de l'URSS, en 1991. Moscou n'a jamais accepté qu'elle se tourne vers l'Europe. La guerre commence en 2014 avec la Crimée et le Donbass, puis devient totale en 2022.",
+          "dates_cles": [
+            {
+              "date": "1991",
+              "fait": "Indépendance de l'Ukraine."
+            },
+            {
+              "date": "2014",
+              "fait": "Annexion de la Crimée et guerre dans le Donbass."
+            },
+            {
+              "date": "24 février 2022",
+              "fait": "Invasion russe à grande échelle."
+            },
+            {
+              "date": "Avril 2026",
+              "fait": "Trêve de 32 heures pour la Pâque orthodoxe ; les combats reprennent aussitôt."
+            },
+            {
+              "date": "23 décembre 2026",
+              "fait": "Début de la première des trois trêves de fin d'année."
+            }
+          ],
+          "precedent": "À Noël 1914, des soldats allemands et britanniques avaient cessé le feu et fraternisé dans certaines tranchées. La guerre avait duré quatre ans de plus. Cette fois, la pause vient des dirigeants et non des soldats."
+        },
+        "pourquoi_maintenant": "Washington veut un résultat visible. L'Ukraine manque d'électricité après des mois de frappes. La Russie, elle, avance encore dans la région de Donetsk et n'a pas envie de figer le front.",
+        "gagnants": [
+          "Les civils ukrainiens, qui ont eu un Noël sans missiles.",
+          "Les familles de soldats : 251 corps ont été rendus à Kiev, 22 à Moscou.",
+          "Donald Trump, qui peut montrer un début de résultat."
+        ],
+        "perdants": [
+          "Les partisans d'un cessez-le-feu long, pour l'instant sans réponse de Moscou.",
+          "Les habitants proches du front, où des tirs continuent."
+        ],
+        "liens": [
+          {
+            "sujet": "Briefing du 24 décembre",
+            "explication": "La trêve commençait après une journée qui a fait une vingtaine de morts."
+          },
+          {
+            "sujet": "Turquie et S-400",
+            "explication": "Moscou garde aussi un droit de regard sur les armes qu'elle a vendues (voir Défense)."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. En France, une paix durable pèserait sur le budget militaire et le prix de l'énergie. Une pause de 48 heures ne change rien à ces deux points.",
+        "a_retenir": "Une trêve se juge moins à son début qu'à ce qui se passe le lendemain de sa fin."
+      },
+      "sources": [
+        {
+          "nom": "BBC",
+          "pays": "Royaume-Uni",
+          "titre": "Zelensky et Poutine disent que la trêve tient ; l'Ukraine et ses alliés veulent la prolonger",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "nom": "France 24",
+          "pays": "France",
+          "titre": "Le cessez-le-feu de Noël globalement respecté, malgré des violations",
+          "url": "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve"
+        },
+        {
+          "nom": "Euronews",
+          "pays": "Europe",
+          "titre": "L'Ukraine et ses alliés appellent la Russie à prolonger la trêve en janvier",
+          "url": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january"
+        },
+        {
+          "nom": "El País",
+          "pays": "Espagne",
+          "titre": "La trêve avance en Ukraine malgré les violations dénoncées par Kiev et Moscou",
+          "url": "https://elpais.com/internacional/2026-12-24/la-tregua-avanza-en-ucrania-pese-a-las-violaciones-denunciadas-por-kiev-y-moscu.html"
+        },
+        {
+          "nom": "Süddeutsche Zeitung",
+          "pays": "Allemagne",
+          "titre": "La trêve de Noël en Ukraine est largement respectée",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-weihnachten-kiew-russland-li.3597521"
+        }
+      ],
+      "carte": {
+        "titre": "Une pause sur un front immense",
+        "bbox": [
+          20,
+          43,
+          44,
+          56
+        ],
+        "groupes": [
+          {
+            "nom": "Ukraine",
+            "pays": [
+              "UA"
+            ]
+          },
+          {
+            "nom": "Russie et Biélorussie, son alliée",
+            "pays": [
+              "RU",
+              "BY"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Kiev",
+            "lat": 50.45,
+            "lon": 30.52,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Soumy, près du front",
+            "lat": 50.91,
+            "lon": 34.8,
+            "cote": "droite"
+          },
+          {
+            "nom": "Donetsk",
+            "lat": 48.0,
+            "lon": 37.8,
+            "cote": "droite"
+          },
+          {
+            "nom": "Zaporijjia",
+            "lat": 47.84,
+            "lon": 35.14,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Soumy est à quelques dizaines de kilomètres de la Russie. C'est dans la région de Donetsk que l'armée russe pousse le plus. Le fond de carte colore la Crimée comme la Russie, qui l'occupe ; l'ONU la reconnaît comme ukrainienne."
+      }
+    },
+    {
+      "id": "cuba-trump-decision",
+      "titre": "Cuba : Trump dit qu'il décidera d'une attaque dans les prochaines semaines",
+      "faits": "Jeudi, Donald Trump a déclaré à NBC News qu'il déciderait « au cours des prochaines semaines » d'une éventuelle intervention militaire contre Cuba. L'armée américaine s'entraîne près de Guantánamo. Le président cubain Miguel Díaz-Canel promet « l'enfer sur terre » à tout agresseur.",
+      "pourquoi": "Après la capture du Vénézuélien Maduro en janvier, un deuxième allié de Moscou pourrait tomber.",
+      "non_confirme": "Le New York Times affirme que Washington prépare d'éventuelles frappes, notamment contre les drones cubains, mais qu'aucune décision finale n'est prise. Il a aussi rapporté une offre d'exil en Turquie faite aux dirigeants cubains ; La Havane dément.",
+      "regards": [
+        {
+          "media": "AFP",
+          "angle": "En déduit qu'une attaque avant la fin de l'année est peu probable."
+        },
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Rappelle les occupations américaines de l'île au début du XXe siècle."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Cuba est une île d'environ 10 millions d'habitants, à 145 km de la Floride. Un parti unique, communiste, la dirige depuis plus de soixante ans. Les États-Unis y louent la base de Guantánamo, contre l'avis de La Havane. Depuis janvier, ils bloquent presque tout le pétrole destiné à l'île : coupures de courant, hôpitaux en crise, et une économie qui recule de 12 % cette année selon le gouvernement cubain.",
+        "racines": {
+          "origines": "Colonie espagnole jusqu'en 1898, Cuba passe ensuite sous l'influence de Washington. En 1959, Fidel Castro renverse le dictateur Batista, saisit des entreprises américaines et se rapproche de l'URSS. L'embargo américain dure depuis les années 1960.",
+          "dates_cles": [
+            {
+              "date": "1898",
+              "fait": "Guerre entre l'Espagne et les États-Unis, qui occupent l'île."
+            },
+            {
+              "date": "1959",
+              "fait": "Révolution de Fidel Castro."
+            },
+            {
+              "date": "1961",
+              "fait": "Échec du débarquement de la baie des Cochons, organisé par la CIA."
+            },
+            {
+              "date": "1962",
+              "fait": "Crise des missiles : le monde frôle la guerre nucléaire."
+            },
+            {
+              "date": "2015",
+              "fait": "Barack Obama rétablit les relations diplomatiques."
+            },
+            {
+              "date": "Janvier 2026",
+              "fait": "Capture de Maduro et début du blocus pétrolier de Cuba."
+            }
+          ],
+          "precedent": "En 1961, la CIA pensait que les Cubains se soulèveraient à l'arrivée de 1 400 exilés armés. Ils ne l'ont pas fait. Aujourd'hui, l'île n'a plus l'URSS derrière elle et la population est épuisée, mais l'armée cubaine se prépare."
+        },
+        "pourquoi_maintenant": "Le blocus n'a pas fait céder le pouvoir. Marco Rubio, chef de la diplomatie américaine et fils d'immigrés cubains, pousse à la fermeté. Menacer sert aussi à négocier : la décision reste floue exprès, ou parce qu'elle n'est pas prise.",
+        "gagnants": [
+          "Les partisans américains d'un changement de régime, surtout en Floride.",
+          "Les dirigeants cubains, qui peuvent appeler à l'union face à l'ennemi extérieur."
+        ],
+        "perdants": [
+          "Les 10 millions de Cubains, privés de carburant et de médicaments.",
+          "L'ONU, dont le chef s'inquiète d'une rhétorique « de plus en plus violente ».",
+          "La Russie, qui peine à ravitailler son allié."
+        ],
+        "liens": [
+          {
+            "sujet": "Guantánamo",
+            "explication": "Les exercices ont été annoncés mardi (briefing du 23 décembre)."
+          },
+          {
+            "sujet": "Ormuz",
+            "explication": "Washington bloque aussi les ports iraniens : deux blocus en même temps, avec une seule marine."
+          },
+          {
+            "sujet": "Venezuela",
+            "explication": "L'île a perdu son principal fournisseur de pétrole avec la chute de Maduro."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. La Guadeloupe et la Martinique sont dans la même région : une guerre perturberait les vols et pourrait provoquer des départs de réfugiés par la mer.",
+        "a_retenir": "Un blocus fait souffrir un peuple bien avant de faire tomber un gouvernement."
+      },
+      "sources": [
+        {
+          "nom": "France 24",
+          "pays": "France",
+          "titre": "Trump décidera dans les « prochaines semaines » d'une éventuelle intervention contre Cuba",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba"
+        },
+        {
+          "nom": "La Libre (avec AFP)",
+          "pays": "Belgique",
+          "titre": "Trump dit qu'il décidera dans les « prochaines semaines » d'une intervention contre Cuba",
+          "url": "https://www.lalibre.be/international/amerique/2026/12/24/trump-dit-quil-decidera-dans-les-prochaines-semaines-dune-eventuelle-intervention-militaire-contre-cuba-FQ7KEOXFDZF7LBDIIOYGNJ6O3Y/"
+        },
+        {
+          "nom": "Radio-Canada",
+          "pays": "Canada",
+          "titre": "Trump décidera dans les « prochaines semaines » d'une éventuelle action militaire",
+          "url": "https://ici.radio-canada.ca/article/info/2309511/trump-decidera-eventuelle-action-militaire-contre-cuba"
+        },
+        {
+          "nom": "The New York Times (via GV Wire)",
+          "pays": "États-Unis",
+          "titre": "Les États-Unis accélèrent la préparation de possibles frappes sur Cuba",
+          "url": "https://gvwire.com/2026/12/22/us-ramps-up-planning-for-possible-strikes-on-cuba/"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Cuba met en garde contre une invasion américaine",
+          "url": "https://aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government"
+        }
+      ],
+      "carte": {
+        "titre": "Cuba, à 145 km de la Floride",
+        "bbox": [
+          -90,
+          8,
+          -58,
+          30
+        ],
+        "groupes": [
+          {
+            "nom": "Cuba",
+            "pays": [
+              "CU"
+            ]
+          },
+          {
+            "nom": "États-Unis (avec Porto Rico)",
+            "pays": [
+              "US",
+              "PR"
+            ]
+          },
+          {
+            "nom": "Venezuela, ancien fournisseur de pétrole",
+            "pays": [
+              "VE"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "La Havane",
+            "lat": 23.13,
+            "lon": -82.38,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Base de Guantánamo",
+            "lat": 19.9,
+            "lon": -75.15,
+            "cote": "droite"
+          },
+          {
+            "nom": "Miami",
+            "lat": 25.76,
+            "lon": -80.19,
+            "cote": "droite"
+          },
+          {
+            "nom": "Caracas",
+            "lat": 10.48,
+            "lon": -66.9,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Guantánamo est une base américaine sur le sol cubain. L'île est entourée de zones où les États-Unis ont déjà des troupes : la Floride au nord, Porto Rico à l'est."
+      }
+    },
+    {
+      "id": "ormuz-petroliers-mines",
+      "titre": "Ormuz : l'Iran parle de mines, Washington l'accuse de mentir",
+      "faits": "L'Iran affirme que 14 pétroliers ont heurté des mines en deux jours près du détroit d'Ormuz. Les États-Unis jugent ces annonces fausses. Au large d'Oman, un projectile a touché jeudi un pétrolier à l'ancre : trois marins indiens sont blessés et deux portés disparus.",
+      "pourquoi": "Même un faux danger fait grimper les assurances et fuir les navires.",
+      "non_confirme": "Aucune source indépendante ne confirme les 14 cas. Selon une analyse de l'AFP et des experts, il s'agit plutôt de frappes de drones et de missiles. L'origine du projectile qui a touché le pétrolier n'est pas établie.",
+      "regards": [
+        {
+          "media": "The Sun (Malaisie, avec AFP)",
+          "angle": "Suit le sort des marins indiens et compte une attaque par jour en moyenne depuis octobre."
+        },
+        {
+          "media": "RFI (France)",
+          "angle": "Se concentre sur l'appel d'Emmanuel Macron, qui demande à l'Iran de cesser ses « actions hostiles » contre la France."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Le détroit d'Ormuz relie le golfe Persique à l'océan Indien, entre l'Iran et Oman. Avant la guerre, environ un cinquième du pétrole mondial y passait. L'Iran veut obliger les navires à suivre ses règles. Les Américains protègent une route qui longe Oman et bloquent les ports iraniens.",
+        "racines": {
+          "origines": "Depuis la révolution islamique de 1979, l'Iran et les États-Unis sont ennemis. Plus faible sur mer, l'Iran mise sur les mines, les drones et les vedettes rapides. Sa géographie l'aide : il borde toute la rive nord du détroit.",
+          "dates_cles": [
+            {
+              "date": "1979",
+              "fait": "Révolution islamique en Iran."
+            },
+            {
+              "date": "1984-1988",
+              "fait": "« Guerre des pétroliers » entre l'Iran et l'Irak."
+            },
+            {
+              "date": "28 février 2026",
+              "fait": "Les États-Unis et Israël attaquent l'Iran ; le trafic s'effondre."
+            },
+            {
+              "date": "17 juin 2026",
+              "fait": "Mémorandum d'Islamabad entre Washington et Téhéran."
+            },
+            {
+              "date": "Juillet 2026",
+              "fait": "L'accord s'effondre, l'Iran déclare de nouveau le détroit fermé."
+            },
+            {
+              "date": "Août 2026",
+              "fait": "Washington annonce avoir déminé la route de navigation."
+            }
+          ],
+          "precedent": "En avril 1988, une mine iranienne a gravement endommagé une frégate américaine, le Samuel B. Roberts. Les États-Unis avaient répondu en coulant des navires iraniens. Aujourd'hui, Téhéran revendique le danger des mines, mais pas les attaques."
+        },
+        "pourquoi_maintenant": "Parler de mines permet à l'Iran de dissuader les navires sans s'accuser d'une attaque. Il dit que les bateaux touchés étaient dans une « zone interdite ». L'Irak, son voisin, a aussi vu trois pétroliers visés mercredi.",
+        "gagnants": [
+          "Les exportateurs de pétrole hors du Golfe, comme les États-Unis et le Brésil.",
+          "Les Gardiens de la révolution, qui gardent un moyen de pression."
+        ],
+        "perdants": [
+          "Les marins, souvent indiens, philippins ou bangladais.",
+          "Les pays d'Asie qui achètent le pétrole du Golfe.",
+          "L'Irak, dont presque tout le pétrole sort par cette mer."
+        ],
+        "liens": [
+          {
+            "sujet": "Irak",
+            "explication": "Des drones ont touché trois pétroliers près de Bassora (briefing du 24 décembre)."
+          },
+          {
+            "sujet": "Yémen",
+            "explication": "Bab el-Mandeb, l'autre détroit de la région, est aussi menacé (voir Taëz)."
+          },
+          {
+            "sujet": "France",
+            "explication": "Paris attribue une cyberattaque d'octobre aux Gardiens de la révolution ; Téhéran rejette l'accusation."
+          }
+        ],
+        "pour_moi": "Le Brent, prix de référence du pétrole, a fini jeudi à 90,80 dollars, environ moitié plus qu'au début de l'année. À Mayotte, où tout arrive par bateau, l'énergie a augmenté de 14,2 % au troisième trimestre selon l'IEDOM.",
+        "a_retenir": "En mer, la peur coûte presque autant que les mines."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Washington accuse l'Iran de « mentir » sur les pétroliers touchés par des mines",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
+        },
+        {
+          "nom": "Euronews",
+          "pays": "Europe",
+          "titre": "L'Iran dit que quatre pétroliers ont heurté des mines et pris feu",
+          "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
+        },
+        {
+          "nom": "The Sun (avec AFP)",
+          "pays": "Malaisie",
+          "titre": "Deux marins indiens disparus après l'attaque d'un pétrolier au large d'Oman",
+          "url": "https://thesun.my/news/world-news/two-indian-sailors-missing-after-tanker-struck-off-oman-minister/"
+        },
+        {
+          "nom": "France Info",
+          "pays": "France",
+          "titre": "Un pétrolier frappé par un « projectile d'origine inconnue » près du détroit d'Ormuz",
+          "url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/un-petrolier-frappe-par-un-projectile-d-origine-inconnue-pres-d-oman-deux-marins-indiens-portes-disparus_8343050.html#xtor=RSS-3-%5Bmonde%5D"
+        },
+        {
+          "nom": "RFI",
+          "pays": "France",
+          "titre": "Emmanuel Macron demande au président iranien de cesser les « actions hostiles »",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261224-emmanuel-macron-demande-au-pr%C3%A9sident-iranien-de-cesser-les-actions-hostiles-contre-la-france"
+        }
+      ],
+      "carte": {
+        "titre": "Le goulot d'Ormuz",
+        "bbox": [
+          46,
+          21,
+          62,
+          31
+        ],
+        "groupes": [
+          {
+            "nom": "Iran",
+            "pays": [
+              "IR"
+            ]
+          },
+          {
+            "nom": "Oman, le long de la route protégée",
+            "pays": [
+              "OM"
+            ]
+          },
+          {
+            "nom": "Pays qui exportent par le détroit",
+            "pays": [
+              "IQ",
+              "KW",
+              "SA",
+              "QA",
+              "AE",
+              "BH"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Détroit d'Ormuz",
+            "lat": 26.57,
+            "lon": 56.25,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Shinas (pétrolier touché)",
+            "lat": 24.74,
+            "lon": 56.47,
+            "cote": "droite"
+          },
+          {
+            "nom": "Bassora",
+            "lat": 30.5,
+            "lon": 47.8,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Tout ce qui sort du golfe Persique passe par un couloir large d'une quarantaine de kilomètres. Le pétrolier touché jeudi était à l'ancre près de Shinas, juste à la sortie."
+      }
+    },
+    {
+      "id": "yemen-taez-mont-arous",
+      "titre": "Yémen : les Houthis prennent le sommet qui domine Taëz",
+      "faits": "Mercredi soir, les Houthis, soutenus par l'Iran, se sont emparés du mont Al-Arous, au-dessus de Taëz, troisième ville du pays. Le camp adverse le confirme. L'ONU estime qu'un million d'habitants y sont piégés.",
+      "pourquoi": "Qui tient la hauteur peut tirer sur la ville. Si Taëz tombe, la route d'Aden, siège du gouvernement, s'ouvre.",
+      "non_confirme": "Le bilan varie. Des sources des deux camps donnent plus de 100 combattants tués depuis mercredi soir : au moins 25 côté gouvernemental, 92 côté houthi. Les Houthis nient bloquer la nourriture et les médicaments.",
+      "regards": [
+        {
+          "media": "Times of Israel (Israël, avec AFP)",
+          "angle": "Souligne l'avantage militaire et la vue sur la mer Rouge."
+        },
+        {
+          "media": "The New Arab (Royaume-Uni)",
+          "angle": "Met en avant le risque de catastrophe humanitaire."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Taëz est une grande ville du sud-ouest du Yémen, au pied de montagnes de 3 000 mètres. Les Houthis, un mouvement armé venu du nord, tiennent la capitale, Sanaa. Le gouvernement reconnu par l'ONU, appuyé par l'Arabie saoudite, siège à Aden. Taëz est le verrou entre les deux. La route qui la relie à Aden est coupée depuis octobre.",
+        "racines": {
+          "origines": "Le Yémen moderne naît en 1990 de l'union du Nord et du Sud. Les Houthis se soulèvent dans les années 2000 contre un État qu'ils jugent corrompu et soumis à Riyad. Après la révolte de 2011, l'État s'effondre et ils avancent.",
+          "dates_cles": [
+            {
+              "date": "1990",
+              "fait": "Unification du Yémen."
+            },
+            {
+              "date": "2014",
+              "fait": "Les Houthis prennent Sanaa."
+            },
+            {
+              "date": "2015",
+              "fait": "L'Arabie saoudite intervient ; le siège de Taëz commence."
+            },
+            {
+              "date": "2022",
+              "fait": "Une trêve calme presque tous les fronts."
+            },
+            {
+              "date": "Été 2026",
+              "fait": "La trêve s'effondre."
+            },
+            {
+              "date": "Octobre 2026",
+              "fait": "Les Houthis coupent la route entre Taëz et Aden."
+            }
+          ],
+          "precedent": "Entre 1992 et 1996, les forces serbes de Bosnie ont assiégé Sarajevo depuis les collines. La ville a tenu, au prix de plus de 11 000 morts, jusqu'à l'intervention de l'OTAN. À Taëz, les avions saoudiens frappent déjà, sans avoir arrêté l'avancée."
+        },
+        "pourquoi_maintenant": "Les Houthis ont conquis la côte de la mer Rouge en septembre et poussent vers Aden. Les combats ont repris il y a une dizaine de jours autour de la ville. L'attention du monde est tournée vers l'Iran, leur allié.",
+        "gagnants": [
+          "Les Houthis, en position de force pour négocier ou avancer.",
+          "L'Iran, qui voit son rival saoudien s'épuiser."
+        ],
+        "perdants": [
+          "Le million d'habitants de Taëz, face aux pénuries et à la hausse des prix.",
+          "L'Arabie saoudite et le gouvernement d'Aden.",
+          "Le commerce mondial, si Bab el-Mandeb se ferme."
+        ],
+        "liens": [
+          {
+            "sujet": "Camp près de Sanaa",
+            "explication": "Une frappe y a tué au moins 17 personnes mardi (briefing du 23 décembre)."
+          },
+          {
+            "sujet": "Ormuz",
+            "explication": "Deux détroits du pétrole menacés en même temps par l'Iran et son allié."
+          }
+        ],
+        "pour_moi": "Le Yémen est au bord du même océan que Mayotte. Quand la mer Rouge est dangereuse, les cargos venus d'Europe contournent l'Afrique : les délais et les prix montent. Des Yéménites fuient aussi vers la Corne de l'Afrique.",
+        "a_retenir": "Taëz est la serrure entre le Yémen des Houthis et le port d'Aden."
+      },
+      "sources": [
+        {
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "Au Yémen, les houthistes s'emparent du mont Al-Arous, surplombant la ville clé de Taëz",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/au-yemen-les-houthistes-s-emparent-du-mont-al-arous-surplombant-la-ville-cle-de-taez_6825118_3210.html"
+        },
+        {
+          "nom": "Times of Israel (avec AFP)",
+          "pays": "Israël",
+          "titre": "Les Houthis prennent un sommet clé au-dessus d'une ville assiégée du Yémen",
+          "url": "https://www.timesofisrael.com/iran-backed-houthis-seize-key-peak-overlooking-besieged-yemen-city/"
+        },
+        {
+          "nom": "The New Arab",
+          "pays": "Royaume-Uni",
+          "titre": "Les Houthis du Yémen s'emparent d'un sommet clé dominant Taëz",
+          "url": "https://www.newarab.com/news/yemens-houthis-seize-key-peak-overlooking-taiz"
+        }
+      ],
+      "carte": {
+        "titre": "Taëz, entre Sanaa, Aden et la mer Rouge",
+        "bbox": [
+          38,
+          10.5,
+          54,
+          19
+        ],
+        "groupes": [
+          {
+            "nom": "Yémen",
+            "pays": [
+              "YE"
+            ]
+          },
+          {
+            "nom": "Arabie saoudite, qui soutient le gouvernement",
+            "pays": [
+              "SA"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Sanaa (Houthis)",
+            "lat": 15.35,
+            "lon": 44.21,
+            "cote": "droite"
+          },
+          {
+            "nom": "Taëz",
+            "lat": 13.58,
+            "lon": 44.02,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Aden (gouvernement)",
+            "lat": 12.79,
+            "lon": 45.02,
+            "cote": "droite"
+          },
+          {
+            "nom": "Bab el-Mandeb",
+            "lat": 12.58,
+            "lon": 43.33,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Taëz est à moins de 100 km de la mer Rouge et à environ 140 km d'Aden. Le détroit de Bab el-Mandeb, juste au sud-ouest, mène au canal de Suez."
+      }
+    },
+    {
+      "id": "kinshasa-inondations",
+      "titre": "RDC : au moins 115 morts dans les inondations de Kinshasa",
+      "faits": "Quatre jours de pluies ont tué au moins 115 personnes à Kinshasa, capitale de la République démocratique du Congo. Douze sont portées disparues et plus de 5 600 familles sont touchées. La nuit de mercredi à jeudi a été la plus meurtrière, avec 81 morts.",
+      "pourquoi": "Des quartiers construits sans drainage sur des pentes et des berges transforment chaque grosse pluie en catastrophe.",
+      "non_confirme": "Le bilan est provisoire et peut encore monter. Les autorités sanitaires évoquent le climat et El Niño ; aucune étude n'a encore mesuré leur part exacte.",
+      "regards": [
+        {
+          "media": "Actualité.cd (RDC)",
+          "angle": "Détaille les quartiers touchés et le risque de choléra."
+        },
+        {
+          "media": "AP (États-Unis)",
+          "angle": "Met l'accent sur l'urbanisation rapide et le mauvais drainage."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Kinshasa s'étend au bord du fleuve Congo, face à Brazzaville. C'est l'une des plus grandes villes d'Afrique, avec sans doute plus de 15 millions d'habitants ; personne ne connaît le chiffre exact. Des collines de sable l'entourent. Faute de logements, on y construit sans plan ni égouts. L'eau creuse alors des ravins qui emportent les maisons.",
+        "racines": {
+          "origines": "Fondée par les Belges sous le nom de Léopoldville, la ville était prévue pour quelques centaines de milliers d'habitants. Après l'indépendance, elle a grandi sans que les routes, les égouts et le logement suivent. Les guerres et la corruption ont vidé les caisses.",
+          "dates_cles": [
+            {
+              "date": "1881",
+              "fait": "Fondation de Léopoldville."
+            },
+            {
+              "date": "1960",
+              "fait": "Indépendance du Congo."
+            },
+            {
+              "date": "1966",
+              "fait": "La ville devient Kinshasa."
+            },
+            {
+              "date": "Décembre 2022",
+              "fait": "Au moins 120 morts dans des inondations."
+            },
+            {
+              "date": "Avril 2025",
+              "fait": "Une trentaine de morts après une crue de la rivière N'djili."
+            },
+            {
+              "date": "Décembre 2026",
+              "fait": "Au moins 115 morts en quatre jours."
+            }
+          ],
+          "precedent": "En décembre 2022, une inondation presque identique avait fait au moins 120 morts. Le quartier de Ndjili donne un espoir : il ne compte aucun mort cette fois, ce que les autorités attribuent à la prévention."
+        },
+        "pourquoi_maintenant": "C'est la saison des pluies. Trois rivières, la N'djili, la Funa et la Lukunga, ont débordé en même temps. Des murs et des pentes se sont effondrés, surtout la nuit, quand les familles dormaient.",
+        "gagnants": [
+          "Personne ne gagne à un tel drame, mais les quartiers préparés montrent que la prévention fonctionne."
+        ],
+        "perdants": [
+          "Les familles pauvres des ravins et des berges.",
+          "Les malades : huit centres de santé sont inondés à Matete.",
+          "L'État, déjà pris par la guerre dans l'est du pays."
+        ],
+        "liens": [
+          {
+            "sujet": "Pérou",
+            "explication": "Une coulée de boue liée à El Niño a fait 61 morts et 60 disparus, selon un nouveau bilan (briefing du 23 décembre)."
+          },
+          {
+            "sujet": "Est du Congo",
+            "explication": "Médecins sans frontières alerte sur les combats au Sud-Kivu, qui font fuir soignants et patients."
+          }
+        ],
+        "pour_moi": "Mayotte connaît le même danger : des maisons fragiles sur des pentes, et la saison des pluies qui commence. De nombreux Congolais y demandent aussi l'asile, surtout à cause de la guerre dans l'est.",
+        "a_retenir": "La pluie est naturelle ; le nombre de morts dépend surtout de l'endroit où l'on a dû construire."
+      },
+      "sources": [
+        {
+          "nom": "AP (via ClickOnDetroit)",
+          "pays": "États-Unis",
+          "titre": "Au moins 115 morts après plusieurs jours d'inondations à Kinshasa",
+          "url": "https://www.clickondetroit.com/news/world/2026/12/24/authorities-in-congo-say-at-least-115-people-have-been-killed-after-days-of-flooding-in-the-capital-kinshasa/"
+        },
+        {
+          "nom": "Actualité.cd",
+          "pays": "RD Congo",
+          "titre": "Kinshasa : 115 morts et 12 disparus après quatre jours de pluies diluviennes",
+          "url": "https://actualite.cd/2026/12/24/kinshasa-115-morts-et-12-disparus-apres-quatre-jours-de-pluies-diluviennes"
+        },
+        {
+          "nom": "RTBF",
+          "pays": "Belgique",
+          "titre": "RDC : au moins 115 morts à Kinshasa en raison des pluies diluviennes",
+          "url": "https://www.rtbf.be/article/rdc-au-moins-115-morts-a-kinshasa-en-raison-des-pluies-diluviennes-11834672"
+        },
+        {
+          "nom": "The Hindu",
+          "pays": "Inde",
+          "titre": "Au moins 115 morts au Congo après des jours d'inondations à Kinshasa",
+          "url": "https://www.thehindu.com/news/international/congo-deaths-during-days-of-flooding-in-kinshasa/article71854619.ece"
+        }
+      ],
+      "carte": {
+        "titre": "Kinshasa, à l'autre bout du pays en guerre",
+        "bbox": [
+          6,
+          -15,
+          48,
+          8
+        ],
+        "groupes": [
+          {
+            "nom": "RD Congo",
+            "pays": [
+              "CD"
+            ]
+          },
+          {
+            "nom": "Congo-Brazzaville, sur l'autre rive",
+            "pays": [
+              "CG"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Kinshasa",
+            "lat": -4.32,
+            "lon": 15.31,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Bukavu (Sud-Kivu)",
+            "lat": -2.51,
+            "lon": 28.86,
+            "cote": "droite"
+          },
+          {
+            "nom": "Mayotte",
+            "lat": -12.8,
+            "lon": 45.15,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Plus de 1 500 km séparent Kinshasa, inondée, du Sud-Kivu, en guerre. L'État doit répondre aux deux crises en même temps."
+      }
+    }
+  ],
+  "economie": [
+    {
+      "id": "puces-trump-signera",
+      "titre": "Puces : Trump signera la loi, la Chine prépare sa riposte",
+      "faits": "Donald Trump annonce qu'il ne bloquera pas la loi qui durcit les ventes de puces à la Chine, tout en prévenant qu'elle « peut causer beaucoup de problèmes ». Pékin promet des « contre-mesures résolues ».",
+      "pourquoi": "La trêve commerciale prolongée mercredi pourrait se briser sur les terres rares, ces métaux que l'industrie mondiale achète surtout à la Chine.",
+      "non_confirme": "Selon Reuters, qui cite des sources anonymes, Pékin envisage de limiter plus largement ses exportations de terres rares. Rien n'est annoncé.",
+      "comprendre": {
+        "cest_quoi": "Les puces avancées font tourner l'intelligence artificielle et les armes modernes. Les États-Unis les conçoivent, et le néerlandais ASML fabrique des machines indispensables pour les graver. La Chine domine le raffinage des terres rares, utiles aux aimants des voitures électriques, des éoliennes et des missiles. Chacun tient donc l'autre par un maillon.",
+        "pourquoi_maintenant": "Des puces interdites de Nvidia ont été retrouvées en Chine. Le Congrès a voté la loi à l'unanimité lundi. Un veto aurait donc sans doute été renversé.",
+        "gagnants": [
+          "Les fabricants chinois de puces, protégés de la concurrence américaine.",
+          "Les mines de terres rares hors de Chine."
+        ],
+        "perdants": [
+          "Nvidia et ASML, qui perdent des clients chinois.",
+          "Les constructeurs automobiles européens, si les aimants manquent."
+        ],
+        "liens": [
+          {
+            "sujet": "Trêve commerciale",
+            "explication": "Elle court jusqu'au 10 juillet 2027 (briefing du 24 décembre)."
+          },
+          {
+            "sujet": "Europe",
+            "explication": "L'UE refuse que Washington décide pour ses entreprises (briefing du 23 décembre)."
+          }
+        ],
+        "pour_moi": "En France, une pénurie de terres rares toucherait l'automobile et l'électronique. À Mayotte, l'effet serait indirect : des appareils plus chers.",
+        "a_retenir": "Washington tient les puces, Pékin tient les métaux : chacun peut faire mal à l'autre, pas sans se blesser."
+      },
+      "sources": [
+        {
+          "nom": "Reuters",
+          "pays": "International",
+          "titre": "Exclusif : la Chine envisage de limiter plus largement ses exportations de terres rares",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5"
+        },
+        {
+          "nom": "AP (via ClickOnDetroit)",
+          "pays": "États-Unis",
+          "titre": "Trump dit qu'il signera la loi limitant l'accès de la Chine aux puces avancées",
+          "url": "https://www.clickondetroit.com/news/politics/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/"
+        },
+        {
+          "nom": "South China Morning Post",
+          "pays": "Hong Kong",
+          "titre": "Trump signera les lois sur les puces, la Chine promet des « contre-mesures résolues »",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures"
+        },
+        {
+          "nom": "Radio-Canada",
+          "pays": "Canada",
+          "titre": "Trump n'opposera pas son veto à la loi sur les puces",
+          "url": "https://ici.radio-canada.ca/article/info/2309518/trump-loi-restriction-exportations-puces"
+        }
+      ]
+    },
+    {
+      "id": "meta-lunettes-pays-bas",
+      "titre": "Pays-Bas : la justice interdit la vente des lunettes connectées de Meta",
+      "faits": "Un tribunal d'Amsterdam a ordonné jeudi à Meta d'arrêter de vendre ses lunettes à caméra dans le pays. Le voyant qui signale l'enregistrement protège trop peu les passants, estime le juge. Meta fera appel.",
+      "pourquoi": "D'autres pays européens pourraient suivre et freiner ce marché.",
+      "non_confirme": "La décision est provisoire, rendue en procédure rapide. Meta la dit fondée sur une « évaluation incorrecte » de ses produits.",
+      "sources": [
+        {
+          "nom": "BBC",
+          "pays": "Royaume-Uni",
+          "titre": "La vente des lunettes connectées de Meta interdite aux Pays-Bas",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "nom": "Deutsche Welle",
+          "pays": "Allemagne",
+          "titre": "Meta sommé d'arrêter la vente de lunettes connectées aux Pays-Bas",
+          "url": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "nom": "The Next Web",
+          "pays": "Pays-Bas",
+          "titre": "Un tribunal néerlandais interdit les lunettes de Meta, avec 100 000 euros d'astreinte par jour",
+          "url": "https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands"
+        }
+      ]
+    }
+  ],
+  "defense": [
+    {
+      "id": "turquie-s400-cession",
+      "titre": "La Turquie se sépare de ses missiles russes pour obtenir des F-35",
+      "faits": "Ankara a annoncé jeudi avoir commencé à céder ses S-400, des missiles antiaériens achetés à la Russie. Washington en fait une condition pour lui vendre des avions furtifs F-35.",
+      "pourquoi": "La deuxième armée de l'OTAN en effectifs se rapproche de Washington, aux dépens de Moscou.",
+      "non_confirme": "Le ministère turc ne nomme pas le destinataire. Reuters parle d'un transfert imminent vers l'Indonésie. Un responsable indonésien avait démenti tout projet d'achat.",
+      "comprendre": {
+        "cest_quoi": "Le S-400 est un système russe qui peut abattre avions et missiles à longue distance. Le F-35 est l'avion furtif américain vendu aux alliés. Washington craint que les radars du S-400, utilisés à côté du F-35, apprennent à le repérer et livrent ses secrets à Moscou.",
+        "racines": {
+          "origines": "Membre de l'OTAN depuis 1952, la Turquie joue souvent entre les blocs. Après le coup d'État manqué de 2016, Recep Tayyip Erdogan se méfie de Washington et achète russe.",
+          "dates_cles": [
+            {
+              "date": "1952",
+              "fait": "La Turquie entre dans l'OTAN."
+            },
+            {
+              "date": "2017",
+              "fait": "Elle commande des S-400 à la Russie."
+            },
+            {
+              "date": "2019",
+              "fait": "Livraison des missiles ; elle est exclue du programme F-35."
+            },
+            {
+              "date": "Décembre 2020",
+              "fait": "Sanctions américaines contre son industrie de défense."
+            },
+            {
+              "date": "24 décembre 2026",
+              "fait": "Début officiel de la cession des S-400."
+            }
+          ],
+          "precedent": "En 1998, Chypre avait renoncé à installer des missiles russes S-300 sous la pression turque. Ils avaient fini en Grèce, sur l'île de Crète. Cette fois, c'est la Turquie qui doit trouver une autre adresse à des missiles russes."
+        },
+        "pourquoi_maintenant": "Erdogan et Trump se sont vus au G20 en Floride. Mais la loi américaine impose encore de certifier au Congrès que les S-400 sont partis, puis d'attendre au moins 90 jours.",
+        "gagnants": [
+          "La Turquie, si elle obtient les F-35.",
+          "Lockheed Martin, qui les fabrique."
+        ],
+        "perdants": [
+          "La Russie, dont une vente symbolique est défaite.",
+          "La Grèce, rivale d'Ankara, qui perdrait son avance dans les airs.",
+          "L'Indonésie, qui risquerait des sanctions américaines si elle achetait."
+        ],
+        "liens": [
+          {
+            "sujet": "Russie",
+            "explication": "Un contrat d'armement donne un droit de regard au vendeur : Moscou doit approuver toute revente."
+          }
+        ],
+        "pour_moi": "La Grèce est une alliée proche de la France et vole sur Rafale : l'équilibre en Méditerranée intéresse Paris. Pas d'effet à Mayotte.",
+        "a_retenir": "Acheter une arme, c'est aussi choisir un camp, parfois pour vingt ans."
+      },
+      "sources": [
+        {
+          "nom": "Hürriyet Daily News",
+          "pays": "Turquie",
+          "titre": "La Turquie lance la cession de ses S-400 pour obtenir des F-35",
+          "url": "https://www.hurriyetdailynews.com/turkiye-moves-to-give-up-s-400s-in-bid-for-f-35s-230954"
+        },
+        {
+          "nom": "Al Arabiya",
+          "pays": "Arabie saoudite",
+          "titre": "La Turquie dit avoir commencé à céder ses systèmes russes S-400",
+          "url": "https://english.alarabiya.net/News/middle-east/2026/12/24/turkey-says-begun-process-of-relinquishing-ownership-of-its-russian-s400-systems"
+        },
+        {
+          "nom": "Reuters",
+          "pays": "International",
+          "titre": "Exclusif : la Turquie va commencer à transférer des S-400 à l'Indonésie",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5"
+        },
+        {
+          "nom": "South China Morning Post",
+          "pays": "Hong Kong",
+          "titre": "Les S-400 dont la Turquie ne veut plus : le piège pour l'Indonésie",
+          "url": "https://scmp.com/week-asia/politics/article/3378993/turkeys-unwanted-s-400s-come-catch-indonesia-russia-holds-keys"
+        }
+      ],
+      "carte": {
+        "titre": "De la Russie à la Turquie, puis à l'Indonésie ?",
+        "bbox": [
+          10,
+          -20,
+          145,
+          65
+        ],
+        "groupes": [
+          {
+            "nom": "Russie, fabricant",
+            "pays": [
+              "RU"
+            ]
+          },
+          {
+            "nom": "Turquie, qui les cède",
+            "pays": [
+              "TR"
+            ]
+          },
+          {
+            "nom": "Indonésie, destinataire évoqué",
+            "pays": [
+              "ID"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Ankara",
+            "lat": 39.93,
+            "lon": 32.86,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Jakarta",
+            "lat": -6.2,
+            "lon": 106.85,
+            "cote": "gauche"
+          }
+        ],
+        "fleches": [
+          {
+            "nom": "Transfert évoqué par Reuters (schématique)",
+            "de": [
+              39.93,
+              32.86
+            ],
+            "vers": [
+              -6.2,
+              106.85
+            ]
+          }
+        ],
+        "legende": "Les missiles changeraient de continent, mais l'Indonésie dépendrait toujours de Moscou pour les pièces. Le tracé est schématique."
+      }
+    },
+    {
+      "id": "pakistan-attentat-funerailles",
+      "titre": "Pakistan : un attentat-suicide tue au moins 27 personnes à des funérailles",
+      "faits": "Jeudi, un kamikaze s'est fait exploser dans le district de Khyber, près de l'Afghanistan. On enterrait un membre d'un comité local de paix, tué la veille.",
+      "pourquoi": "Le Pakistan accuse Kaboul d'abriter ces groupes : chaque attentat peut entraîner de nouvelles frappes.",
+      "non_confirme": "Personne n'a revendiqué l'attaque. Les talibans pakistanais nient. Kaboul dit avoir frappé un site des services pakistanais mercredi ; Islamabad dément.",
+      "sources": [
+        {
+          "nom": "La DH (avec AFP)",
+          "pays": "Belgique",
+          "titre": "Attentat-suicide dans le nord-ouest du Pakistan : au moins 27 morts",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/24/attentat-suicide-dans-le-nord-ouest-du-pakistan-au-moins-27-morts-BH5KWMOQXFBJ5APPNUQV7CHXVA/"
+        },
+        {
+          "nom": "Deutsche Welle",
+          "pays": "Allemagne",
+          "titre": "Pakistan : au moins 27 morts dans un attentat-suicide lors de funérailles",
+          "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "nom": "The Hindu",
+          "pays": "Inde",
+          "titre": "Le Pakistan rejette l'affirmation « fantaisiste » des talibans afghans sur des frappes",
+          "url": "https://www.thehindu.com/news/international/pakistan-rejects-afghan-talibans-frivolous-claim-of-airstrikes-in-khyber-pakhtunkhwa/article71854037.ece"
+        }
+      ]
+    },
+    {
+      "id": "bangladesh-j10ce",
+      "titre": "Le Bangladesh achète des avions de combat chinois",
+      "faits": "Dhaka a signé avec Pékin l'achat de chasseurs J-10CE, 20 selon la presse locale.",
+      "pourquoi": "La Chine arme désormais les voisins de l'Inde à l'est comme à l'ouest.",
+      "non_confirme": "Le ministère ne publie ni le nombre, ni le prix, ni le calendrier, note The Hindu. Le Deccan Herald parle d'environ 2,3 milliards de dollars.",
+      "sources": [
+        {
+          "nom": "The Daily Star",
+          "pays": "Bangladesh",
+          "titre": "Le Bangladesh signe avec la Chine l'achat de 20 chasseurs J-10CE",
+          "url": "https://www.thedailystar.net/news/news/bangladesh-signs-deal-china-buy-20-j-10ce-fighter-jets-4368501"
+        },
+        {
+          "nom": "The Hindu",
+          "pays": "Inde",
+          "titre": "Le Bangladesh signe un accord pour des chasseurs chinois J-10CE",
+          "url": "https://www.thehindu.com/news/international/bangladesh-inks-deal-for-purchase-of-chinese-j-10ce-fighter-jets/article71854133.ece"
+        },
+        {
+          "nom": "South China Morning Post",
+          "pays": "Hong Kong",
+          "titre": "Le Bangladesh commande des J-10CE, un succès pour les exportations militaires chinoises",
+          "url": "https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports"
+        },
+        {
+          "nom": "Deccan Herald",
+          "pays": "Inde",
+          "titre": "Le contrat de chasseurs du Bangladesh avec la Chine inquiète l'Inde",
+          "url": "https://www.deccanherald.com/world/asia/as-hasina-eyes-dec-27-return-bangladeshs-fighter-jet-deal-with-china-puts-india-on-edge-4267061"
+        }
+      ],
+      "carte": {
+        "titre": "L'Inde entre deux clients de la Chine",
+        "bbox": [
+          58,
+          4,
+          128,
+          46
+        ],
+        "groupes": [
+          {
+            "nom": "Chine, vendeur",
+            "pays": [
+              "CN"
+            ]
+          },
+          {
+            "nom": "Pays équipés ou acheteurs du J-10",
+            "pays": [
+              "PK",
+              "BD"
+            ]
+          },
+          {
+            "nom": "Inde",
+            "pays": [
+              "IN"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Dhaka",
+            "lat": 23.81,
+            "lon": 90.41,
+            "cote": "droite"
+          },
+          {
+            "nom": "New Delhi",
+            "lat": 28.61,
+            "lon": 77.21,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Le Pakistan à l'ouest, le Bangladesh à l'est : l'Inde est encadrée par deux armées de l'air qui achètent chinois."
+      }
+    }
+  ],
+  "signaux_faibles": [
+    {
+      "id": "ethiopie-fsr-frontiere",
+      "titre": "Soudan : l'Éthiopie demande aux paramilitaires de quitter sa frontière",
+      "faits": "Le bureau du Premier ministre Abiy Ahmed demande aux Forces de soutien rapide, en guerre contre l'armée soudanaise, de s'éloigner de la frontière.",
+      "pourquoi": "Le Soudan accuse l'Éthiopie de les aider : la guerre civile pourrait devenir régionale.",
+      "non_confirme": "Le communiqué ne dit pas si les combattants ont obéi. L'Éthiopie rejette les accusations de Khartoum sur des camps et des drones partis de son sol, que personne n'a vérifiées de façon indépendante.",
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "L'Éthiopien Abiy avertit les paramilitaires soudanais de rester loin de la frontière",
+          "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss"
+        },
+        {
+          "nom": "Radio Tamazuj",
+          "pays": "Soudan du Sud",
+          "titre": "L'Éthiopie demande aux FSR soudanaises de quitter la zone frontalière",
+          "url": "https://www.radiotamazuj.org/en/news/article/ethiopia-tells-sudans-rsf-to-leave-border-area"
+        }
+      ]
+    },
+    {
+      "id": "mayotte-climat-affaires",
+      "titre": "Mayotte : le moral des entreprises passe sous sa moyenne",
+      "faits": "L'indicateur de l'IEDOM recule à 96,4 points au troisième trimestre, une première depuis le cyclone Chido. Les demandeurs d'emploi sans activité augmentent de 16,2 % en un an.",
+      "pourquoi": "L'élan de la reconstruction s'essouffle, et les entreprises manquent de trésorerie.",
+      "non_confirme": "Tout vient d'une seule enquête, celle de l'IEDOM, reprise par la presse locale. Elle note aussi des carnets de commandes qui se redressent.",
+      "sources": [
+        {
+          "nom": "Le Journal de Mayotte",
+          "pays": "Mayotte",
+          "titre": "L'indicateur du climat des affaires passe sous sa moyenne à Mayotte",
+          "url": "https://lejournaldemayotte.yt/articles/lindicateur-du-climat-des-affaires-passe-sous-sa-moyenne-a-mayotte-au-troisieme-trimestre-2026"
+        },
+        {
+          "nom": "Mayotte Hebdo",
+          "pays": "France",
+          "titre": "Les entreprises mahoraises abordent la fin d'année 2026 avec des perspectives incertaines",
+          "url": "https://www.mayottehebdo.com/actualite/economie/les-entreprises-mahoraises-abordent-la-fin-dannee-2026-avec-des-perspectives-incertaines/"
+        }
+      ]
+    }
+  ],
+  "a_surveiller": [
+    {
+      "quand": "Lundi 28 déc., Libye",
+      "evenement": "Saddam Haftar pourrait prêter serment à la tête de l'armée de l'Est, à la place de son père.",
+      "enjeu": "La succession peut-elle se faire sans combats entre clans ?"
+    },
+    {
+      "quand": "Jeudi 31 déc., Liban",
+      "evenement": "Fin du mandat des casques bleus de l'ONU dans le sud du pays.",
+      "enjeu": "Qui s'interposera entre Israël, qui occupe une partie de la zone, et le Hezbollah ?"
+    }
+  ]
+}
