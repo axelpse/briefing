@@ -1,6 +1,11 @@
 {
   "regles": [
     {
+      "id": "g-sujet",
+      "titre": "Trouver le vrai sujet du verbe",
+      "debut": "2026-12-26"
+    },
+    {
       "id": "g-groupe-nominal",
       "titre": "Le groupe nominal et ses expansions",
       "debut": "2026-12-24"

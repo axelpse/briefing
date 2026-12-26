@@ -1,0 +1,806 @@
+{
+  "id": "g-sujet",
+  "titre": "Trouver le vrai sujet du verbe",
+  "debut": "2026-12-26",
+  "accroche": "« Les décisions que prend le maire ___ la population » : inquiète ou inquiètent ? Le mot le plus proche du verbe n'est pas toujours son sujet.",
+  "carte_mentale": {
+    "centre": "Le sujet du verbe",
+    "sous_titre": "celui qui commande l'accord",
+    "branches": [
+      {
+        "titre": "C'est quoi ?",
+        "ico": "👑",
+        "points": [
+          "Le mot ou le groupe qui commande le verbe",
+          "[Les élus] **votent**."
+        ]
+      },
+      {
+        "titre": "Le test",
+        "ico": "🔍",
+        "points": [
+          "C'est… **qui** + verbe",
+          "C'est [le maire] **qui** signe."
+        ]
+      },
+      {
+        "titre": "Quelle nature ?",
+        "ico": "🧩",
+        "points": [
+          "Un nom, un pronom, ou un infinitif",
+          "[Voter] **est** un droit."
+        ]
+      },
+      {
+        "titre": "Sujet caché",
+        "ico": "🙈",
+        "points": [
+          "Après le verbe : Que **décident** [les juges] ?",
+          "Loin du verbe : on barre ce qui sépare"
+        ]
+      },
+      {
+        "titre": "Les pièges",
+        "ico": "⚠️",
+        "points": [
+          "le, la, les, leur devant un verbe : jamais sujets",
+          "Avec **qui**, cherche l'antécédent : moi qui **suis**"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "C'est QUI le chef ? Celui qui passe entre « c'est » et « qui »",
+      "liste": "Le test du sujet : « c'est… qui » encadre le mot qui commande le verbe",
+      "image": "👑🔍✅",
+      "explication": "Le chef de la phrase donne ses ordres au verbe, même de loin."
+    }
+  },
+  "rappel": {
+    "regle": "Le verbe s'accorde avec son sujet, où qu'il soit : devant, derrière ou loin. Les petits mots « le, la, les, leur » placés devant un verbe ne sont jamais son sujet.",
+    "astuce": "Encadre avec « c'est… qui » : « Les accords que signe le ministre » → « c'est LE MINISTRE qui signe ». Ce qui passe entre les deux est le sujet."
+  },
+  "regle": [
+    {
+      "titre": "📌 C'est quoi ?",
+      "texte": "Tu as vu que le verbe conjugué change avec son sujet, et qu'un pronom peut remplacer un nom. Allons plus loin : le SUJET est une fonction, c'est-à-dire un rôle dans la phrase. C'est lui qui commande la terminaison du verbe.\n\nPlusieurs natures peuvent tenir ce rôle.\n\nUN GROUPE NOMINAL : « LES ÉLUS votent. »\n\nUN PRONOM : « ILS votent. »\n\nUN INFINITIF : « VOTER est un droit. » Le verbe se met alors au singulier.",
+      "schema": {
+        "type": "phrase",
+        "titre": "Le sujet commande le verbe",
+        "phrases": [
+          [
+            {
+              "t": "Les",
+              "nature": "determinant"
+            },
+            {
+              "t": "élus",
+              "nature": "nom",
+              "id": "a",
+              "etiquette": "sujet"
+            },
+            {
+              "t": "votent",
+              "nature": "verbe",
+              "id": "b"
+            },
+            "la loi."
+          ],
+          [
+            {
+              "t": "Ils",
+              "nature": "pronom",
+              "id": "c",
+              "etiquette": "sujet"
+            },
+            {
+              "t": "votent",
+              "nature": "verbe",
+              "id": "d"
+            },
+            "la loi."
+          ]
+        ],
+        "liens": [
+          {
+            "de": "a",
+            "vers": "b",
+            "nom": "commande"
+          },
+          {
+            "de": "c",
+            "vers": "d",
+            "nom": "commande"
+          }
+        ],
+        "legende": "Un nom ou un pronom peut être sujet : la nature change, le rôle reste le même. Le verbe prend -ent dans les deux cas."
+      }
+    },
+    {
+      "titre": "🔍 Comment le reconnaître ?",
+      "texte": "Encadre avec « C'EST… QUI ».\n\n« Le port ferme. » → « C'est LE PORT qui ferme. » Sujet : le port.\n\nAu pluriel, tu peux dire « ce sont… qui » : « Ce sont LES NAVIRES qui attendent. »\n\nAutre test : remplace par « il, elle, ils, elles ». « Les navires de commerce attendent » → « ILS attendent ». Tout ce que le pronom remplace est le sujet.",
+      "schema": {
+        "type": "etapes",
+        "titre": "La méthode en deux questions",
+        "etapes": [
+          {
+            "question": "Le mot testé passe-t-il dans « c'est… qui » + verbe ?",
+            "oui": "C'est le sujet.",
+            "nature": "nom",
+            "non": "Teste un autre mot, même derrière le verbe."
+          },
+          {
+            "question": "Le sujet se remplace-t-il par « ils » ou « elles » ?",
+            "oui": "Verbe au pluriel",
+            "non": "Il ou elle : verbe au singulier"
+          }
+        ],
+        "legende": "Pars du verbe conjugué, pas du début de la phrase. La deuxième question vaut quand on parle de quelqu'un ou de quelque chose."
+      }
+    },
+    {
+      "titre": "💡 L'astuce",
+      "texte": "Le sujet peut se cacher APRÈS le verbe. Le test marche toujours.\n\n« Que décident les juges ? » → « Ce sont LES JUGES qui décident. »\n\n« Dans le port attendent dix navires. » → « Ce sont DIX NAVIRES qui attendent. »\n\nIl peut aussi être LOIN. Barre ce qui le sépare du verbe : « Les soldats, malgré le froid, avancent. » → « Les soldats avancent. »",
+      "schema": {
+        "type": "manip",
+        "titre": "On fait sortir le sujet de sa cachette",
+        "lignes": [
+          {
+            "avant": "Que *décident* les juges ?",
+            "geste": "c'est… qui",
+            "apres": "Ce sont *les juges* qui décident.",
+            "ok": true,
+            "verdict": "Sujet après le verbe, pluriel."
+          },
+          {
+            "avant": "Les soldats, malgré le froid, *avancent*.",
+            "geste": "barrer ce qui sépare",
+            "apres": "*Les soldats* avancent.",
+            "ok": true,
+            "verdict": "Sujet loin du verbe, pluriel."
+          },
+          {
+            "avant": "Le maire les *reçoit*.",
+            "geste": "c'est… qui",
+            "apres": "C'est *les* qui reçoit.",
+            "ok": false,
+            "verdict": "Impossible : « les » n'est pas le sujet."
+          }
+        ],
+        "legende": "Si la phrase obtenue ne se dit pas, le mot testé n'est pas le sujet."
+      }
+    },
+    {
+      "titre": "⚠️ Les pièges et à quoi ça sert",
+      "texte": "LE PETIT MOT DEVANT LE VERBE. « Le maire LES reçoit » : « les » remplace les habitants, mais c'est le maire qui reçoit. Pas de -ent.\n\nLE SUJET « QUI ». Le verbe s'accorde avec l'antécédent, le mot que « qui » remplace : « C'est MOI qui SUIS responsable », « c'est VOUS qui AVEZ raison ».\n\nDEUX SUJETS reliés par « et » : le verbe est au pluriel. « Paris et Berlin PROTESTENT. »\n\nUN SUJET, DEUX VERBES : les deux s'accordent. « Les élus discutent et VOTENT. »",
+      "schema": {
+        "type": "tableau",
+        "titre": "Quatre pièges, quatre sujets",
+        "colonnes": [
+          "Phrase",
+          "Vrai sujet",
+          "Accord"
+        ],
+        "lignes": [
+          [
+            "Le maire les reçoit",
+            "{nom:le maire}",
+            "singulier"
+          ],
+          [
+            "C'est moi qui suis là",
+            "{pronom:qui} = moi",
+            "je suis"
+          ],
+          [
+            "Paris et Berlin protestent",
+            "{nom:Paris et Berlin}",
+            "pluriel"
+          ],
+          [
+            "Où vont ces navires ?",
+            "{nom:ces navires}",
+            "pluriel"
+          ]
+        ],
+        "legende": "Le mot juste devant le verbe peut tromper. Seul le test « c'est… qui » décide."
+      }
+    }
+  ],
+  "exemples": [
+    {
+      "bon": "Les décisions que prend le maire inquiètent la population.",
+      "pourquoi": "Deux verbes, deux sujets : le maire prend, les décisions inquiètent."
+    },
+    {
+      "bon": "Le préfet leur répond demain.",
+      "pourquoi": "C'est le préfet qui répond. « Leur » est un pronom, il ne commande rien."
+    },
+    {
+      "bon": "C'est moi qui ai fermé la barge.",
+      "pourquoi": "« Qui » remplace « moi » : on conjugue avec je, donc « ai » et non « a »."
+    }
+  ],
+  "type": "grammaire",
+  "exercices": [
+    {
+      "jour": 1,
+      "titre": "Le test « c'est… qui »",
+      "items": [
+        {
+          "consigne": "Quel est le sujet du verbe en majuscules ?",
+          "phrase": "Le ministre SIGNE l'accord.",
+          "choix": [
+            "le ministre",
+            "l'accord"
+          ],
+          "reponse": 0,
+          "explication": "C'est le ministre qui signe."
+        },
+        {
+          "consigne": "Quel est le sujet du verbe en majuscules ?",
+          "phrase": "Demain, les écoles FERMENT.",
+          "choix": [
+            "demain",
+            "les écoles"
+          ],
+          "reponse": 1,
+          "explication": "Ce sont les écoles qui ferment."
+        },
+        {
+          "consigne": "Quel est le sujet du verbe en majuscules ?",
+          "phrase": "La Finlande CONVOQUE l'ambassadeur.",
+          "choix": [
+            "l'ambassadeur",
+            "la Finlande"
+          ],
+          "reponse": 1,
+          "explication": "C'est la Finlande qui convoque."
+        },
+        {
+          "consigne": "Quel est le sujet du verbe en majuscules ?",
+          "phrase": "Depuis lundi, la pluie TOMBE sur l'île.",
+          "choix": [
+            "la pluie",
+            "l'île"
+          ],
+          "reponse": 0,
+          "explication": "C'est la pluie qui tombe."
+        },
+        {
+          "consigne": "Quel est le sujet du verbe en majuscules ?",
+          "phrase": "Ce matin, il NAGE dans le lagon.",
+          "choix": [
+            "ce matin",
+            "il"
+          ],
+          "reponse": 1,
+          "explication": "C'est lui qui nage : le pronom « il » est sujet."
+        }
+      ]
+    },
+    {
+      "jour": 2,
+      "titre": "Nom, pronom ou infinitif",
+      "items": [
+        {
+          "consigne": "Quelle est la nature du sujet en majuscules ?",
+          "phrase": "ILS refusent la trêve.",
+          "choix": [
+            "Un pronom",
+            "Un groupe nominal"
+          ],
+          "reponse": 0,
+          "explication": "« Ils » remplace un nom : c'est un pronom."
+        },
+        {
+          "consigne": "Quelle est la nature du sujet en majuscules ?",
+          "phrase": "LE GOUVERNEMENT hésite.",
+          "choix": [
+            "Un infinitif",
+            "Un groupe nominal"
+          ],
+          "reponse": 1,
+          "explication": "Un déterminant et un nom : groupe nominal."
+        },
+        {
+          "consigne": "Quelle est la nature du sujet en majuscules ?",
+          "phrase": "NÉGOCIER prend du temps.",
+          "choix": [
+            "Un infinitif",
+            "Un pronom"
+          ],
+          "reponse": 0,
+          "explication": "« Négocier » est un verbe à l'infinitif, ici sujet de « prend »."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Construire des digues ___ cher.",
+          "choix": [
+            "coûtent",
+            "coûte"
+          ],
+          "reponse": 1,
+          "explication": "C'est « construire » qui coûte : un infinitif sujet donne le singulier."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Celles-ci ___ demain.",
+          "choix": [
+            "partent",
+            "part"
+          ],
+          "reponse": 0,
+          "explication": "« Celles-ci » est un pronom au pluriel : elles partent."
+        }
+      ]
+    },
+    {
+      "jour": 3,
+      "titre": "Le sujet après le verbe",
+      "items": [
+        {
+          "consigne": "Quel est le sujet du verbe en majuscules ?",
+          "phrase": "Que DEMANDENT les manifestants ?",
+          "choix": [
+            "que",
+            "les manifestants"
+          ],
+          "reponse": 1,
+          "explication": "Ce sont les manifestants qui demandent."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Où ___ ces bateaux ?",
+          "choix": [
+            "va",
+            "vont"
+          ],
+          "reponse": 1,
+          "explication": "Ce sont ces bateaux qui vont : pluriel."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Au large ___ un pétrolier.",
+          "choix": [
+            "attend",
+            "attendent"
+          ],
+          "reponse": 0,
+          "explication": "C'est un pétrolier qui attend : singulier."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les drones que ___ l'armée sont petits.",
+          "choix": [
+            "utilisent",
+            "utilise"
+          ],
+          "reponse": 1,
+          "explication": "C'est l'armée qui utilise. « Que » remplace les drones, il n'est pas sujet."
+        },
+        {
+          "consigne": "Quel est le sujet du verbe en majuscules ?",
+          "phrase": "« La trêve est finie », ANNONCE le maire.",
+          "choix": [
+            "le maire",
+            "la trêve"
+          ],
+          "reponse": 0,
+          "explication": "C'est le maire qui annonce."
+        }
+      ]
+    },
+    {
+      "jour": 4,
+      "titre": "Le sujet loin du verbe",
+      "items": [
+        {
+          "consigne": "Complète.",
+          "phrase": "Les pompiers, malgré la nuit, ___ les secours.",
+          "choix": [
+            "organise",
+            "organisent"
+          ],
+          "reponse": 1,
+          "explication": "On barre « malgré la nuit » : les pompiers organisent."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Le bateau, avec ses vingt marins, ___ le port.",
+          "choix": [
+            "quitte",
+            "quittent"
+          ],
+          "reponse": 0,
+          "explication": "On barre « avec ses vingt marins » : le bateau quitte."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les élèves du lycée de Sada ___ tôt.",
+          "choix": [
+            "arrivent",
+            "arrive"
+          ],
+          "reponse": 0,
+          "explication": "Noyau : élèves. Les élèves arrivent."
+        },
+        {
+          "consigne": "Quel est le sujet du verbe en majuscules ?",
+          "phrase": "Le pays, dans ces conditions, REFUSE l'accord.",
+          "choix": [
+            "ces conditions",
+            "le pays"
+          ],
+          "reponse": 1,
+          "explication": "C'est le pays qui refuse."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Ces îles, au milieu de l'océan, ___ stratégiques.",
+          "choix": [
+            "est",
+            "sont"
+          ],
+          "reponse": 1,
+          "explication": "Ces îles sont stratégiques : on barre le groupe entre virgules."
+        }
+      ]
+    },
+    {
+      "jour": 5,
+      "titre": "Le petit mot devant le verbe",
+      "items": [
+        {
+          "consigne": "Complète.",
+          "phrase": "Les habitants arrivent. Le préfet les ___.",
+          "choix": [
+            "écoutent",
+            "écoute"
+          ],
+          "reponse": 1,
+          "explication": "C'est le préfet qui écoute. « Les » remplace les habitants."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les élus ont une question. La ministre leur ___.",
+          "choix": [
+            "répond",
+            "répondent"
+          ],
+          "reponse": 0,
+          "explication": "C'est la ministre qui répond. « Leur » n'est pas sujet."
+        },
+        {
+          "consigne": "Quel est le sujet du verbe en majuscules ?",
+          "phrase": "Nos voisins nous AIDENT.",
+          "choix": [
+            "nous",
+            "nos voisins"
+          ],
+          "reponse": 1,
+          "explication": "Ce sont nos voisins qui aident."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Le problème est grave. Les experts le ___.",
+          "choix": [
+            "disent",
+            "dit"
+          ],
+          "reponse": 0,
+          "explication": "Ce sont les experts qui disent. « Le » n'est pas sujet."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Je vous ___ demain.",
+          "choix": [
+            "appellerez",
+            "appellerai"
+          ],
+          "reponse": 1,
+          "explication": "C'est moi qui appelle : j'appellerai. « Vous » n'est pas sujet."
+        }
+      ]
+    },
+    {
+      "jour": 6,
+      "titre": "« Qui » et les sujets multiples",
+      "items": [
+        {
+          "consigne": "Complète.",
+          "phrase": "C'est moi qui ___ responsable.",
+          "choix": [
+            "suis",
+            "est"
+          ],
+          "reponse": 0,
+          "explication": "« Qui » remplace « moi » : je suis."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "C'est vous qui ___ raison.",
+          "choix": [
+            "ont",
+            "avez"
+          ],
+          "reponse": 1,
+          "explication": "« Qui » remplace « vous » : vous avez."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Paris et Berlin ___ l'attaque.",
+          "choix": [
+            "condamne",
+            "condamnent"
+          ],
+          "reponse": 1,
+          "explication": "Deux sujets reliés par « et » : pluriel."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les navires qui ___ le détroit sont surveillés.",
+          "choix": [
+            "traversent",
+            "traverse"
+          ],
+          "reponse": 0,
+          "explication": "« Qui » remplace les navires : ils traversent."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les députés discutent puis ___.",
+          "choix": [
+            "vote",
+            "votent"
+          ],
+          "reponse": 1,
+          "explication": "Un même sujet pour deux verbes : les députés votent."
+        }
+      ]
+    },
+    {
+      "jour": 7,
+      "titre": "Bilan",
+      "items": [
+        {
+          "consigne": "Complète.",
+          "phrase": "Les décisions que prend le maire ___ la population.",
+          "choix": [
+            "inquiète",
+            "inquiètent"
+          ],
+          "reponse": 1,
+          "explication": "Ce sont les décisions qui inquiètent. Le maire est le sujet de « prend »."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Le bilan des inondations ___ encore.",
+          "choix": [
+            "monte",
+            "montent"
+          ],
+          "reponse": 0,
+          "explication": "Noyau : bilan. Le bilan monte."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les missiles qu'a ___ la Russie visaient Kiev.",
+          "choix": [
+            "lancé",
+            "lancés"
+          ],
+          "reponse": 1,
+          "explication": "« Que » remplace les missiles, placé avant avoir : lancés. Le sujet de « a » est la Russie."
+        },
+        {
+          "consigne": "Quelle est la nature du mot en majuscules ?",
+          "phrase": "La directrice LES remercie.",
+          "choix": [
+            "Déterminant",
+            "Pronom"
+          ],
+          "reponse": 1,
+          "explication": "Devant un verbe, « les » est un pronom. Le sujet est la directrice."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "C'est moi qui ___ écrit ce mail.",
+          "choix": [
+            "ai",
+            "a"
+          ],
+          "reponse": 0,
+          "explication": "« Qui » remplace « moi » : j'ai écrit."
+        }
+      ]
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "etiquetage",
+        "consigne": "Touche chaque mot surligné : sujet ou verbe ?",
+        "mots": [
+          "Dans le port",
+          {
+            "t": "attendent",
+            "r": "Verbe"
+          },
+          {
+            "t": "dix navires",
+            "r": "Sujet"
+          },
+          "et",
+          {
+            "t": "le capitaine",
+            "r": "Sujet"
+          },
+          "les",
+          {
+            "t": "surveille",
+            "r": "Verbe"
+          },
+          "."
+        ],
+        "etiquettes": [
+          "Sujet",
+          "Verbe"
+        ],
+        "explication": "Ce sont dix navires qui attendent, et c'est le capitaine qui surveille."
+      },
+      {
+        "type": "association",
+        "consigne": "Associe chaque phrase au sujet du verbe.",
+        "paires": [
+          [
+            "Que veulent les élus ?",
+            "les élus"
+          ],
+          [
+            "Le juge les écoute.",
+            "le juge"
+          ],
+          [
+            "Fumer nuit à la santé.",
+            "fumer"
+          ],
+          [
+            "Demain, elles partent.",
+            "elles"
+          ]
+        ],
+        "explication": "Un groupe nominal, un infinitif ou un pronom peut être sujet, devant ou derrière le verbe."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Tu écris à tes collègues de Mamoudzou : « Les dossiers sont prêts, la secrétaire les envoi… ce soir. » Tu hésites sur la fin du verbe envoyer.",
+        "question": "Que fais-tu ?",
+        "choix": [
+          "J'écris « envoient », car « les » est au pluriel",
+          "J'écris « envoie », car la secrétaire est le sujet",
+          "J'écris « envoient », car les dossiers sont plusieurs"
+        ],
+        "reponse": 1,
+        "retours": [
+          "Non : « les » remplace les dossiers, il n'est pas le sujet.",
+          "Oui : c'est la secrétaire qui envoie, donc singulier.",
+          "Non : les dossiers n'envoient rien, ils sont envoyés."
+        ],
+        "explication": "Le test « c'est… qui » écarte le petit mot placé devant le verbe."
+      },
+      {
+        "type": "tri",
+        "consigne": "Sélectionne les phrases où le verbe est mal accordé.",
+        "elements": [
+          {
+            "t": "Le chef leur parlent.",
+            "ok": true,
+            "pourquoi": "C'est le chef qui parle : « parle »."
+          },
+          {
+            "t": "Que font les secours ?",
+            "ok": false
+          },
+          {
+            "t": "C'est moi qui a raison.",
+            "ok": true,
+            "pourquoi": "Qui = moi : « c'est moi qui ai raison »."
+          },
+          {
+            "t": "Les routes, après la pluie, est coupées.",
+            "ok": true,
+            "pourquoi": "Les routes sont coupées."
+          },
+          {
+            "t": "Attendre fatigue les familles.",
+            "ok": false
+          }
+        ],
+        "explication": "Pars du verbe, puis cherche qui passe entre « c'est » et « qui »."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "qcm",
+        "consigne": "Quel est le sujet du verbe en majuscules ?",
+        "phrase": "À la frontière PATROUILLENT des soldats.",
+        "choix": [
+          "la frontière",
+          "des soldats"
+        ],
+        "reponse": 1,
+        "explication": "Ce sont des soldats qui patrouillent : le sujet est après le verbe."
+      },
+      {
+        "type": "vrai_faux",
+        "affirmation": "Dans « le président les reçoit », le sujet du verbe est « les ».",
+        "reponse": false,
+        "explication": "Faux : c'est le président qui reçoit. « Les » est un pronom qui n'est pas sujet."
+      },
+      {
+        "type": "trous",
+        "consigne": "Place chaque verbe.",
+        "texte": "C'est moi qui ___ la réunion. Que ___ les voisins ?",
+        "reponses": [
+          "prépare",
+          "disent"
+        ],
+        "intrus": [
+          "préparent",
+          "dit"
+        ],
+        "explication": "Qui = moi : je prépare. Ce sont les voisins qui disent."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "Quel est le sujet de « lance » dans « Les missiles que lance la Russie sont rapides » ?",
+        "reponses": [
+          "la Russie",
+          "Russie"
+        ],
+        "explication": "C'est la Russie qui lance. « Que » remplace les missiles."
+      },
+      {
+        "type": "classement",
+        "consigne": "Le verbe se met-il au singulier ou au pluriel ?",
+        "categories": [
+          "Singulier",
+          "Pluriel"
+        ],
+        "elements": [
+          {
+            "t": "Paris et Rome (accepter)",
+            "c": 1
+          },
+          {
+            "t": "Négocier (prendre) du temps",
+            "c": 0
+          },
+          {
+            "t": "Le chef des pompiers (partir)",
+            "c": 0
+          },
+          {
+            "t": "Les îles de l'archipel (réagir)",
+            "c": 1
+          }
+        ],
+        "explication": "Deux sujets : pluriel. Un infinitif : singulier. Sinon, on regarde le noyau : chef, îles."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "nom": "Office québécois de la langue française",
+      "titre": "Repérage du sujet pour éviter les erreurs d'accord du verbe",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/25319/la-syntaxe/le-sujet-dans-la-phrase/reperage-du-sujet-pour-eviter-les-erreurs-daccord-du-verbe"
+    },
+    {
+      "nom": "Académie de La Réunion",
+      "titre": "L'accord sujet-verbe",
+      "url": "https://bloc-note.ac-reunion.fr/9741318p/files/2020/04/Accord-SUJET-VERBE.pdf"
+    }
+  ]
+}
