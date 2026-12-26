@@ -1,0 +1,496 @@
+{
+  "id": "inde-sud-global",
+  "titre": "L'Inde et le « Sud global »",
+  "temps_lecture": 5,
+  "accroche": "En décembre 2026, l'Inde a signé avec l'Europe, conclu un accord avec Washington et continué d'acheter du pétrole à Moscou. Comment peut-on être l'ami de tout le monde ?",
+  "carte_mentale": {
+    "centre": "L'Inde et le Sud global",
+    "sous_titre": "parler à tous, ne dépendre de personne",
+    "branches": [
+      {
+        "titre": "Le poids",
+        "ico": "⚖️",
+        "points": [
+          "Pays **le plus peuplé** du monde depuis 2023",
+          "4e économie mondiale en 2027, selon le FMI"
+        ]
+      },
+      {
+        "titre": "La méthode",
+        "ico": "🤹",
+        "points": [
+          "Le **multi-alignement** : un partenaire par besoin",
+          "Armes, pétrole, commerce : jamais un seul fournisseur"
+        ]
+      },
+      {
+        "titre": "Le Sud global",
+        "ico": "🌍",
+        "points": [
+          "Pays d'Afrique, d'Asie, d'Amérique latine",
+          "Une **étiquette politique**, pas un point cardinal"
+        ]
+      },
+      {
+        "titre": "Les BRICS",
+        "ico": "🧱",
+        "points": [
+          "11 membres, près de la moitié de l'humanité",
+          "Un club, pas une alliance militaire"
+        ]
+      },
+      {
+        "titre": "Les failles",
+        "ico": "⚠️",
+        "points": [
+          "Rivalité avec la Chine",
+          "Un pays encore pauvre par habitant"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "L'Inde a plusieurs prises, mais jamais une seule multiprise",
+      "liste": "Multi-alignement : le pétrole à la Russie, le commerce avec l'Europe et les États-Unis, les armes un peu partout",
+      "image": "🔌🇮🇳🌍",
+      "explication": "Si un partenaire coupe le courant, les autres prises marchent encore."
+    }
+  },
+  "sections": [
+    {
+      "titre": "🇮🇳 Un géant par le nombre",
+      "texte": "Tu as vu que la puissance vient d'abord des ressources, des habitants et de l'économie. L'Inde a surtout le nombre. En 2023, l'ONU a estimé qu'elle dépassait la Chine, avec environ 1,43 milliard d'habitants. C'est une estimation : le dernier recensement date de 2011.\n\nSon économie grandit vite, de 7 % en 2026 selon le Fonds monétaire international (FMI). Il la voit devenir la quatrième du monde en 2027, avec 4 520 milliards de dollars, devant le Royaume-Uni et le Japon.\n\nMais divise cette richesse par le nombre d'habitants : on obtient environ 3 000 dollars par personne et par an, contre plus de 50 000 en France. L'Inde est un grand pays, pas encore un pays riche."
+    },
+    {
+      "titre": "🤹 Le multi-alignement : un partenaire par besoin",
+      "texte": "Pendant la guerre froide, l'Inde refusait de choisir entre Washington et Moscou : c'était le non-alignement. Aujourd'hui, elle fait l'inverse en apparence. Elle s'entend avec presque tout le monde, sujet par sujet. On parle de « multi-alignement ».\n\nLe pétrole : la Russie en a fourni 32,4 % en novembre 2026. Elle reste son premier fournisseur, même si cette part baisse.\n\nLes armes : 70 % venaient de Russie en 2011-2015, 40 % en 2021-2025. La France est montée à 29 %, avec notamment le Rafale.\n\nLe commerce : le 16 décembre, New Delhi a signé un accord de libre-échange avec l'Union européenne. Deux jours plus tôt, elle annonçait un accord provisoire avec les États-Unis.\n\nL'avantage : aucun partenaire ne peut lui dicter sa conduite. Le risque : chacun peut lui reprocher ses autres amis. En 2025, Washington l'avait punie par des droits de douane pour ses achats de pétrole russe."
+    },
+    {
+      "titre": "🌍 Le Sud global, une étiquette politique",
+      "texte": "L'expression apparaît vers 1969 et se répand après la guerre froide. Elle remplace « tiers-monde », devenu péjoratif. Elle désigne en gros les pays d'Afrique, d'Asie et d'Amérique latine qui s'estiment mal représentés dans un ordre mondial dessiné par l'Occident.\n\nCe n'est pas une direction sur la boussole. L'Australie est au sud, mais on la range au « Nord ». L'Inde, elle, est entièrement dans l'hémisphère nord.\n\nCes pays partagent des demandes : plus de voix au FMI et à l'ONU, plus d'argent face au réchauffement. Mais ils n'ont ni chef, ni programme commun. L'Inde aimerait être leur porte-parole. La Chine aussi."
+    },
+    {
+      "titre": "🧱 Les BRICS : un club, pas un bloc",
+      "texte": "En 2001, un économiste de la banque Goldman Sachs invente le mot BRIC pour des marchés prometteurs : Brésil, Russie, Inde, Chine. Les pays en font un vrai club en 2009. L'Afrique du Sud ajoute le S.\n\nLe groupe s'est élargi depuis 2024. On compte 11 membres avec l'Arabie saoudite, qui n'a jamais clairement confirmé son adhésion. Ensemble, ils pèsent près de la moitié de l'humanité et environ 40 % de la richesse mondiale, en tenant compte des prix locaux.\n\nEn septembre 2026, l'Inde les a reçus à New Delhi. Xi Jinping y venait pour la première fois depuis 2019. La déclaration finale critique les droits de douane sans nommer les États-Unis, et appelle au calme au Moyen-Orient sans désigner de coupable. Ce flou est le prix de l'accord : l'Iran et les Émirats sont membres tous les deux, alors que l'Iran a tiré sur des pays du Golfe.",
+      "carte": {
+        "titre": "Les BRICS en 2026",
+        "groupes": [
+          {
+            "nom": "Membres fondateurs et Afrique du Sud",
+            "pays": [
+              "BR",
+              "RU",
+              "IN",
+              "CN",
+              "ZA"
+            ]
+          },
+          {
+            "nom": "Entrés depuis 2024",
+            "pays": [
+              "EG",
+              "ET",
+              "IR",
+              "AE",
+              "ID"
+            ]
+          },
+          {
+            "nom": "Invitée, adhésion jamais clairement confirmée",
+            "pays": [
+              "SA"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "New Delhi, sommet de 2026",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          {
+            "nom": "Kazan, sommet de 2024",
+            "lat": 55.8,
+            "lon": 49.1
+          },
+          {
+            "nom": "Johannesburg, sommet de 2023",
+            "lat": -26.2,
+            "lon": 28.05
+          }
+        ],
+        "legende": "Le club s'étend sur quatre continents, sans frontière ni défense commune. C'est une différence majeure avec l'OTAN ou l'Union européenne."
+      }
+    },
+    {
+      "titre": "⚠️ La Chine, voisine et rivale",
+      "texte": "L'Inde et la Chine partagent une longue frontière contestée dans l'Himalaya. En juin 2020, un affrontement y a tué au moins vingt soldats indiens. Depuis, les deux pays se reparlent, sans se faire confiance. La Chine est aussi le grand fournisseur d'armes du Pakistan, l'autre rival de l'Inde.\n\nIl y a aussi des tensions à l'intérieur. En 2026, un mouvement de jeunesse surnommé « les cafards » a rempli les rues et poussé un ministre à la démission. La croissance ne donne pas du travail à tout le monde.",
+      "carte": {
+        "titre": "L'Inde entre ses voisins et son océan",
+        "bbox": [
+          38,
+          -24,
+          102,
+          40
+        ],
+        "groupes": [
+          {
+            "nom": "Inde",
+            "pays": [
+              "IN"
+            ]
+          },
+          {
+            "nom": "Chine et Pakistan, rivaux de l'Inde",
+            "pays": [
+              "CN",
+              "PK"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "New Delhi",
+            "lat": 28.61,
+            "lon": 77.21,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Galwan",
+            "lat": 34.75,
+            "lon": 78.2,
+            "cote": "droite"
+          },
+          {
+            "nom": "Agaléga",
+            "lat": -10.4,
+            "lon": 56.6,
+            "cote": "droite"
+          },
+          {
+            "nom": "Mayotte",
+            "lat": -12.8,
+            "lon": 45.15,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Galwan est le lieu de l'affrontement de 2020. Au nord, l'Himalaya et deux rivaux dotés de l'arme nucléaire. Au sud, un océan que l'Inde considère comme sa zone d'influence, jusque vers Mayotte. Les frontières du Cachemire sont contestées ; le fond de carte simplifie."
+      }
+    },
+    {
+      "titre": "📍 Et pour Mayotte ?",
+      "texte": "L'Inde est une voisine lointaine, mais présente dans l'océan Indien. En 2024, l'île Maurice a inauguré à Agaléga une piste de 3 km et un quai financés par New Delhi. Le gouvernement mauricien d'alors a nié tout projet de base militaire. Agaléga se trouve à environ 1 250 km de Mayotte.\n\nLa France et l'Inde y ont des intérêts communs : surveiller les routes maritimes et ne pas laisser la Chine s'installer seule. Pour les Mahorais, l'effet direct reste faible."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "≈ 1,43 Md",
+      "legende": "Habitants de l'Inde (estimation de l'ONU, 2023)",
+      "sens": "Plus d'un humain sur six : aucun accord mondial sur le climat ne marche sans elle."
+    },
+    {
+      "valeur": "4e",
+      "legende": "Rang économique attendu en 2027 (FMI, octobre 2026)",
+      "sens": "Elle dépasserait le Japon et le Royaume-Uni, son ancien colonisateur."
+    },
+    {
+      "valeur": "≈ 3 000 $",
+      "legende": "Richesse par habitant et par an (calcul à partir des chiffres ci-dessus)",
+      "sens": "Le pays pèse lourd, mais la plupart de ses habitants restent modestes."
+    },
+    {
+      "valeur": "70 → 40 %",
+      "legende": "Part de la Russie dans ses achats d'armes, de 2011-2015 à 2021-2025 (SIPRI)",
+      "sens": "L'Inde réduit sa dépendance sans rompre avec Moscou."
+    }
+  ],
+  "racines": {
+    "origines": "L'Inde a été dominée par les Britanniques pendant près de deux siècles. À l'indépendance, en 1947, elle est séparée du Pakistan dans la violence. Son premier dirigeant, Jawaharlal Nehru, en tire une règle : ne plus jamais dépendre d'une grande puissance.",
+    "en_une_phrase": "Colonie devenue indépendante en 1947, l'Inde a refusé les blocs de la guerre froide, puis s'est ouverte au commerce pour devenir une puissance courtisée par tous.",
+    "dates_cles": [
+      {
+        "date": "1947",
+        "fait": "Indépendance et partition entre l'Inde et le Pakistan."
+      },
+      {
+        "date": "1955",
+        "fait": "Conférence de Bandung : des pays d'Asie et d'Afrique veulent peser sans choisir un bloc."
+      },
+      {
+        "date": "1962",
+        "fait": "Guerre perdue contre la Chine dans l'Himalaya."
+      },
+      {
+        "date": "1991",
+        "fait": "L'Inde ouvre son économie."
+      },
+      {
+        "date": "2009",
+        "fait": "Premier sommet des BRIC, en Russie."
+      },
+      {
+        "date": "2026",
+        "fait": "Elle accueille le sommet des BRICS et signe un accord commercial avec l'Union européenne."
+      }
+    ],
+    "precedent": "En 1955, à Bandung, des pays tout juste indépendants voulaient déjà peser ensemble. Ils étaient pauvres et leurs divisions les ont affaiblis. Aujourd'hui, l'Inde et la Chine sont de grandes économies : le Sud a des moyens, mais toujours des rivalités."
+  },
+  "a_retenir": [
+    "L'Inde pratique le multi-alignement : plusieurs partenaires, aucune dépendance totale.",
+    "Le Sud global est une étiquette politique, pas un lieu ni une alliance.",
+    "Les BRICS pèsent lourd, mais leurs rivalités les empêchent d'agir comme un bloc."
+  ],
+  "dans_l_actu": "Dans le briefing du 26 décembre, le Soudan accuse l'Éthiopie, membre des BRICS, d'aider ses ennemis. L'Égypte, autre membre, se dispute le Nil avec cette même Éthiopie. Entrer dans un club commun n'efface pas les conflits entre voisins.",
+  "quiz": [
+    {
+      "question": "Que veut dire « multi-alignement » ?",
+      "choix": [
+        "Refuser tout partenaire",
+        "S'entendre avec plusieurs puissances selon les sujets",
+        "Suivre l'allié le plus fort"
+      ],
+      "reponse": 1,
+      "explication": "L'Inde achète du pétrole russe, des avions français et commerce avec Washington."
+    },
+    {
+      "question": "Pourquoi l'Australie n'est-elle pas rangée dans le Sud global ?",
+      "choix": [
+        "Elle est dans l'hémisphère nord",
+        "Elle n'est pas membre de l'ONU",
+        "Le terme est politique et économique, pas géographique"
+      ],
+      "reponse": 2,
+      "explication": "Elle est au sud sur la carte, mais riche et proche de l'Occident."
+    },
+    {
+      "question": "Que sont les BRICS ?",
+      "choix": [
+        "Un club de pays émergents",
+        "Une alliance militaire",
+        "Une monnaie commune"
+      ],
+      "reponse": 0,
+      "explication": "Ils se réunissent et coopèrent, sans engagement de défense mutuelle."
+    },
+    {
+      "question": "Quel pays fournit le plus de pétrole à l'Inde en novembre 2026 ?",
+      "choix": [
+        "L'Arabie saoudite",
+        "La Russie",
+        "Les États-Unis"
+      ],
+      "reponse": 1,
+      "explication": "La Russie, avec 32,4 % des importations, malgré une baisse."
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "association",
+        "consigne": "Associe chaque chiffre à ce qu'il mesure.",
+        "paires": [
+          [
+            "1,43 milliard",
+            "Habitants de l'Inde (2023)"
+          ],
+          [
+            "32,4 %",
+            "Part de la Russie dans son pétrole (novembre 2026)"
+          ],
+          [
+            "40 %",
+            "Part de la Russie dans ses achats d'armes (2021-2025)"
+          ],
+          [
+            "11",
+            "Membres des BRICS, Arabie saoudite comprise"
+          ]
+        ],
+        "explication": "Un géant par le nombre, qui garde Moscou comme fournisseur et reçoit un club de onze pays."
+      },
+      {
+        "type": "classement",
+        "consigne": "Fondateur du club BRIC ou membre arrivé plus tard ?",
+        "categories": [
+          "Fondateur (2009)",
+          "Arrivé plus tard"
+        ],
+        "elements": [
+          {
+            "t": "Brésil",
+            "c": 0
+          },
+          {
+            "t": "Chine",
+            "c": 0
+          },
+          {
+            "t": "Inde",
+            "c": 0
+          },
+          {
+            "t": "Éthiopie",
+            "c": 1
+          },
+          {
+            "t": "Iran",
+            "c": 1
+          },
+          {
+            "t": "Indonésie",
+            "c": 1
+          }
+        ],
+        "explication": "B, R, I, C : Brésil, Russie, Inde, Chine. Le S de l'Afrique du Sud, puis les autres, sont venus ensuite."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Washington menace l'Inde de nouveaux droits de douane si elle continue d'acheter du pétrole russe. Les États-Unis sont un grand client de l'Inde, et le pétrole russe est son premier approvisionnement.",
+        "question": "Quelle réponse correspond le mieux au multi-alignement ?",
+        "choix": [
+          "Rompre avec Moscou pour plaire à Washington",
+          "Négocier avec Washington tout en diversifiant ses achats de pétrole",
+          "Rompre avec Washington et s'allier à Moscou"
+        ],
+        "reponse": 1,
+        "retours": [
+          "Non : l'Inde dépendrait alors davantage d'un seul camp.",
+          "Oui : elle garde les deux portes ouvertes et réduit chaque dépendance.",
+          "Non : ce serait choisir un bloc, ce qu'elle refuse depuis 1947."
+        ],
+        "explication": "C'est proche de ce qui s'est passé : un accord avec Washington, et une part russe en baisse mais toujours importante."
+      },
+      {
+        "type": "ordre",
+        "consigne": "Remets ces étapes dans l'ordre.",
+        "elements": [
+          "Indépendance de l'Inde (1947)",
+          "Conférence de Bandung (1955)",
+          "Ouverture de l'économie (1991)",
+          "Premier sommet des BRIC (2009)",
+          "Sommet des BRICS à New Delhi (2026)"
+        ],
+        "explication": "D'abord la liberté, puis le refus des blocs, l'ouverture économique et enfin le club des émergents."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "vrai_faux",
+        "affirmation": "Tous les pays du Sud global se trouvent dans l'hémisphère sud.",
+        "reponse": false,
+        "explication": "Faux : l'Inde est entièrement dans l'hémisphère nord. C'est une étiquette politique."
+      },
+      {
+        "type": "qcm",
+        "question": "Pourquoi la déclaration des BRICS de 2026 reste-t-elle vague sur le Moyen-Orient ?",
+        "choix": [
+          "Le sujet ne les intéresse pas",
+          "Des membres ont des intérêts opposés",
+          "L'ONU l'a interdit"
+        ],
+        "reponse": 1,
+        "explication": "L'Iran et les Émirats sont membres : nommer un coupable aurait bloqué l'accord."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "Avec quel voisin, membre lui aussi des BRICS, l'Inde a-t-elle connu un affrontement meurtrier en 2020 ?",
+        "reponses": [
+          "Chine",
+          "la Chine"
+        ],
+        "explication": "La Chine, dans la vallée de Galwan, dans l'Himalaya."
+      },
+      {
+        "type": "tri",
+        "consigne": "Sélectionne ce qui illustre le multi-alignement de l'Inde.",
+        "elements": [
+          {
+            "t": "Acheter du pétrole russe",
+            "ok": true,
+            "pourquoi": "Moscou reste un fournisseur."
+          },
+          {
+            "t": "Signer un accord commercial avec l'Union européenne",
+            "ok": true,
+            "pourquoi": "L'Europe est un marché."
+          },
+          {
+            "t": "Acheter des avions français",
+            "ok": true,
+            "pourquoi": "Paris réduit la dépendance envers les armes russes."
+          },
+          {
+            "t": "Entrer dans une alliance militaire avec un seul bloc",
+            "ok": false,
+            "pourquoi": "C'est l'inverse : elle garde sa liberté."
+          }
+        ],
+        "explication": "Un partenaire par besoin, sans exclusivité."
+      },
+      {
+        "type": "vrai_faux",
+        "affirmation": "L'Inde a l'une des plus grandes économies du monde, mais une faible richesse par habitant.",
+        "reponse": true,
+        "explication": "Vrai : 4 520 milliards de dollars attendus en 2027, partagés entre plus de 1,4 milliard de personnes."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "nom": "Boursorama (AFP)",
+      "titre": "L'Inde devrait supplanter le Japon comme 4e économie mondiale en 2027, selon le FMI",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/l-inde-devrait-supplanter-le-japon-comme-4e-economie-mondiale-en-2027-selon-le-fmi-444d270dad6c441d9d2eac6eb8e3fe79"
+    },
+    {
+      "nom": "IRIS",
+      "titre": "L'Inde confrontée à la fin de son dividende démographique",
+      "url": "https://www.iris-france.org/linde-confrontee-a-la-fin-de-son-dividende-demographique/"
+    },
+    {
+      "nom": "ThePrint (SIPRI)",
+      "titre": "L'Inde reste le 2e acheteur d'armes ; la part de la Russie baisse, la France progresse",
+      "url": "https://theprint.in/defence/india-remains-2nd-largest-arms-buyer-russias-share-in-imports-drops-france-israel-gain-sipri/2874000"
+    },
+    {
+      "nom": "Vajiram & Ravi",
+      "titre": "Importations de pétrole de l'Inde : le brut russe recule (novembre 2026)",
+      "url": "https://vajiramandravi.com/current-affairs/indias-oil-imports/"
+    },
+    {
+      "nom": "Outlook India",
+      "titre": "Accord commercial Inde-États-Unis de 2026",
+      "url": "https://www.outlookindia.com/international/india-us-trade-deal-2026-modi-trump-agreement-17-percent-tariff-russian-oil-500-billion-trade"
+    },
+    {
+      "nom": "Le Monde",
+      "titre": "L'Union européenne célèbre son accord avec l'Inde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/16/l-union-europeenne-celebre-son-accord-du-siecle-avec-l-inde_6822252_3210.html"
+    },
+    {
+      "nom": "Challenges Tunisie",
+      "titre": "BRICS 2026 : à New Delhi, un bloc qui pèse 40 % du PIB mondial",
+      "url": "https://www.challenges.tn/international/brics-2026-a-new-delhi-xi-jinping-et-poutine-affichent-la-force-dun-bloc-qui-pese-40-du-pib-mondial/"
+    },
+    {
+      "nom": "Wikipédia",
+      "titre": "BRICS (en anglais)",
+      "url": "https://en.wikipedia.org/wiki/BRICS"
+    },
+    {
+      "nom": "Forum économique mondial",
+      "titre": "Que veut dire « Sud global » ? Cela dépend à qui on le demande",
+      "url": "https://www.weforum.org/stories/2023/07/what-s-in-a-name-for-the-global-south-it-depends-on-who-you-ask/"
+    },
+    {
+      "nom": "RFI",
+      "titre": "Inde : comment le mouvement des « cafards » a réussi à affaiblir Narendra Modi",
+      "url": "https://www.rfi.fr/fr/podcasts/l-asie-en-mouvement/20261225-inde-comment-le-mouvement-des-cafards-a-r%C3%A9ussi-%C3%A0-affaiblir-narendra-modi"
+    },
+    {
+      "nom": "Seychelles News Agency (AFP)",
+      "titre": "Maurice inaugure à Agaléga une piste financée par l'Inde",
+      "url": "https://seychellesnewsagency.com/articles/20183/mauritius-launches-india-funded-air-strip-in-agalega"
+    }
+  ]
+}
