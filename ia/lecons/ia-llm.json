@@ -1,0 +1,479 @@
+{
+  "id": "ia-llm",
+  "titre": "Les grands modèles de langage : prédire le mot suivant",
+  "bloc": "Comprendre la techno",
+  "debut": "2026-12-27",
+  "accroche": "« Mayotte se trouve dans l'océan… » Tu as complété tout seul. ChatGPT, Claude ou Gemini font la même chose, un petit morceau de mot après l'autre. Comment ce simple jeu peut-il produire une lettre, un résumé, ou une erreur dite avec assurance ?",
+  "rappel": {
+    "regle": "Un grand modèle de langage calcule quel morceau de texte a le plus de chances de venir ensuite, l'ajoute, puis recommence. Il produit du plausible, pas forcément du vrai.",
+    "astuce": "Devant une réponse, demande-toi : « Est-ce vrai, ou est-ce que ça sonne vrai ? » Un nom, une date, un chiffre ou une source se vérifie toujours."
+  },
+  "carte_mentale": {
+    "centre": "Le modèle de langage",
+    "sous_titre": "LLM, large language model",
+    "branches": [
+      {
+        "titre": "Le principe",
+        "ico": "🎯",
+        "points": [
+          "Prédire le **morceau suivant**, l'ajouter, recommencer"
+        ]
+      },
+      {
+        "titre": "Les jetons",
+        "ico": "🧩",
+        "points": [
+          "Un mot ou un bout de mot",
+          "En anglais : *token*"
+        ]
+      },
+      {
+        "titre": "Le contexte",
+        "ico": "🔦",
+        "points": [
+          "Il tient compte des mots déjà écrits",
+          "« Avocat » : le fruit ou le métier ?"
+        ]
+      },
+      {
+        "titre": "L'erreur typique",
+        "ico": "🌀",
+        "points": [
+          "L'**hallucination** : du faux qui sonne juste",
+          "Fréquente sur les détails rares"
+        ]
+      },
+      {
+        "titre": "Bon réflexe",
+        "ico": "🔍",
+        "points": [
+          "Vérifier noms, dates, chiffres, sources",
+          "Donner du contexte dans sa question"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "Plausible n'est pas prouvé",
+      "liste": "le modèle choisit la suite la plus plausible ; la preuve, c'est à toi de la chercher",
+      "image": "🎲📝🔍",
+      "explication": "Deux mots en P à ne jamais confondre."
+    }
+  },
+  "regle": [
+    {
+      "titre": "📌 C'est quoi ?",
+      "texte": "Tu as vu qu'un réseau de neurones règle ses poids en s'entraînant sur des exemples. Donne-lui d'immenses quantités de textes et un seul exercice : deviner la suite. Tu obtiens un grand modèle de langage, ou LLM (large language model).\n\nIl ne lit pas vraiment des mots, mais des jetons (tokens) : un mot, ou un bout de mot. À chaque étape, il donne une probabilité à tous les jetons possibles, en choisit un, l'ajoute au texte, puis recommence.\n\n« Grand » parle de deux choses : la quantité de textes et le nombre de réglages, qui se compte souvent en centaines de milliards."
+    },
+    {
+      "titre": "🍲 Le jeu de la phrase à trous",
+      "texte": "Complète : « À midi, on mange du riz avec du… » Tu penses à « poulet » ou « poisson », pas à « tournevis ». Tu as lu et entendu assez de phrases pour sentir ce qui va ensemble.\n\nLe modèle fait pareil avec des nombres. Exemple inventé : poulet 40 %, poisson 35 %, bœuf 15 %, tournevis presque 0 %. Il ne prend pas toujours le premier : une part de hasard explique que la même question donne deux réponses différentes.\n\nSa force est le contexte. Dans « l'avocat est mûr » et « l'avocat plaide », les mots voisins changent le sens. Un mécanisme appelé attention mesure quels mots comptent pour comprendre chacun des autres."
+    },
+    {
+      "titre": "💡 À retenir",
+      "texte": "Pour bien deviner la suite, il faut capter la grammaire, le style et beaucoup de faits répandus. C'est pourquoi un exercice aussi simple donne des résultats étonnants : traduire, résumer, écrire du code.\n\nMais l'objectif de départ est la suite plausible, pas la vérité. Quand l'information est rare, comme la date de naissance d'un inconnu, le modèle peut inventer. On parle d'hallucination.\n\nUne étude publiée par OpenAI en 2025 ajoute une cause : beaucoup de tests récompensent une réponse au hasard plus qu'un « je ne sais pas ». Comme à un QCM sans points négatifs, le modèle apprend à deviner."
+    },
+    {
+      "titre": "⚠️ Les idées reçues",
+      "texte": "« Il cherche la réponse dans une base de données. » Non. Il fabrique le texte avec ses réglages. Certains assistants ont en plus un outil de recherche sur le web : là, ils peuvent citer une page, qu'il faut quand même ouvrir.\n\n« S'il est sûr de lui, c'est vrai. » Non. Le ton assuré est un style, pas une preuve.\n\n« Ce n'est qu'un perroquet. » Le débat reste ouvert. Certains chercheurs y voient surtout de l'imitation, d'autres une forme de raisonnement. Tous reconnaissent qu'il se trompe.\n\n« Il parle aussi bien toutes les langues. » Rarement : il est souvent plus faible dans les langues peu présentes dans les textes d'entraînement. C'est un vrai enjeu pour le shimaoré et le kibushi."
+    }
+  ],
+  "exemples": [
+    {
+      "bon": "Le clavier de ton téléphone propose le mot suivant",
+      "pourquoi": "C'est le même principe, en beaucoup plus petit : il devine la suite à partir des derniers mots."
+    },
+    {
+      "bon": "Un assistant t'aide à écrire une lettre à la mairie",
+      "pourquoi": "Les lettres officielles se ressemblent : la suite plausible est souvent la bonne. À toi de vérifier l'adresse et les dates."
+    },
+    {
+      "bon": "Un assistant invente le titre d'un livre",
+      "pourquoi": "Le titre ressemble à un vrai, mais personne ne l'a écrit : c'est une hallucination."
+    }
+  ],
+  "exercices": [
+    {
+      "jour": 1,
+      "titre": "Deviner la suite",
+      "items": [
+        {
+          "phrase": "Que fait un grand modèle de langage à chaque étape ?",
+          "choix": [
+            "Il recopie une page web",
+            "Il calcule quel morceau de texte peut venir ensuite",
+            "Il demande la réponse à un humain"
+          ],
+          "reponse": 1,
+          "explication": "Il donne une probabilité à chaque suite possible, puis en choisit une."
+        },
+        {
+          "phrase": "Qu'est-ce qu'un jeton (token) ?",
+          "choix": [
+            "Un mot ou un bout de mot",
+            "Une pièce de monnaie virtuelle",
+            "Un mot de passe"
+          ],
+          "reponse": 0,
+          "explication": "Le texte est découpé en petits morceaux avant d'être traité."
+        },
+        {
+          "phrase": "« Le bateau arrive au… » Quelle suite est la plus plausible ?",
+          "choix": [
+            "fromage",
+            "hier",
+            "port"
+          ],
+          "reponse": 2,
+          "explication": "Le modèle, comme toi, s'appuie sur les phrases déjà rencontrées."
+        },
+        {
+          "phrase": "Pourquoi la même question donne-t-elle parfois deux réponses différentes ?",
+          "choix": [
+            "Le modèle est en panne",
+            "Le choix de la suite comporte une part de hasard",
+            "Il change d'avis après réflexion"
+          ],
+          "reponse": 1,
+          "explication": "Il ne prend pas toujours le morceau le plus probable."
+        },
+        {
+          "consigne": "Vrai ou faux ?",
+          "phrase": "Un modèle écrit toute sa réponse d'un seul coup, puis l'affiche.",
+          "choix": [
+            "Vrai",
+            "Faux"
+          ],
+          "reponse": 1,
+          "explication": "Il avance morceau par morceau, et relit ce qui précède à chaque fois."
+        }
+      ]
+    },
+    {
+      "jour": 2,
+      "titre": "Le contexte change tout",
+      "items": [
+        {
+          "phrase": "« L'avocat est trop mûr. » Quel mot aide à comprendre qu'il s'agit du fruit ?",
+          "choix": [
+            "mûr",
+            "est",
+            "trop"
+          ],
+          "reponse": 0,
+          "explication": "Le mot voisin donne le sens : c'est le rôle du contexte."
+        },
+        {
+          "phrase": "Comment s'appelle le mécanisme qui mesure quels mots comptent pour en comprendre un autre ?",
+          "choix": [
+            "La mémoire vive",
+            "La tension",
+            "L'attention"
+          ],
+          "reponse": 2,
+          "explication": "L'attention relie chaque mot à ceux qui l'éclairent."
+        },
+        {
+          "phrase": "Tu veux une lettre pour demander un acte de naissance à la mairie. Quelle demande donnera le meilleur résultat ?",
+          "choix": [
+            "« Écris une lettre. »",
+            "« Écris une lettre courte et polie à la mairie de Mamoudzou pour demander un acte de naissance. »",
+            "« Lettre ? »"
+          ],
+          "reponse": 1,
+          "explication": "Plus le contexte est précis, plus la suite plausible correspond à ton besoin."
+        },
+        {
+          "phrase": "Que veut dire « grand » dans « grand modèle de langage » ?",
+          "choix": [
+            "Il occupe un grand écran",
+            "Il écrit de longs textes",
+            "Il a énormément de réglages et de textes d'entraînement"
+          ],
+          "reponse": 2,
+          "explication": "La taille se mesure en réglages et en données."
+        },
+        {
+          "consigne": "Vrai ou faux ?",
+          "phrase": "Le clavier prédictif d'un téléphone et un LLM reposent sur la même idée de départ.",
+          "choix": [
+            "Vrai",
+            "Faux"
+          ],
+          "reponse": 0,
+          "explication": "Tous deux devinent la suite. Le LLM utilise bien plus de contexte et de réglages."
+        }
+      ]
+    },
+    {
+      "jour": 3,
+      "titre": "Quand ça sonne vrai, mais que c'est faux",
+      "items": [
+        {
+          "phrase": "Dans une réponse d'IA, qu'est-ce qu'une hallucination ?",
+          "choix": [
+            "Une image floue",
+            "Une information fausse présentée comme vraie",
+            "Un refus de répondre"
+          ],
+          "reponse": 1,
+          "explication": "Le texte est plausible, le contenu est faux."
+        },
+        {
+          "phrase": "Sur quelle question le risque d'erreur est-il le plus grand ?",
+          "choix": [
+            "La date de naissance d'un artisan peu connu",
+            "La capitale de la France",
+            "La couleur du ciel par beau temps"
+          ],
+          "reponse": 0,
+          "explication": "L'information est rare dans les textes d'entraînement : le modèle risque d'inventer."
+        },
+        {
+          "phrase": "Selon l'étude publiée par OpenAI en 2025, qu'est-ce qui pousse un modèle à deviner ?",
+          "choix": [
+            "Le manque d'électricité",
+            "Les questions trop polies",
+            "Des tests qui récompensent le hasard plus que « je ne sais pas »"
+          ],
+          "reponse": 2,
+          "explication": "Comme à un QCM sans points négatifs, répondre au hasard rapporte plus que s'abstenir."
+        },
+        {
+          "phrase": "Un assistant te cite un article de loi précis. Que fais-tu ?",
+          "choix": [
+            "Je cherche cet article sur un site officiel",
+            "Je le recopie dans mon courrier",
+            "Je lui demande s'il est sûr, et je m'arrête là"
+          ],
+          "reponse": 0,
+          "explication": "Lui demander s'il est sûr ne prouve rien : sa réponse sera encore du texte plausible."
+        },
+        {
+          "consigne": "Vrai ou faux ?",
+          "phrase": "Une réponse écrite avec assurance est forcément exacte.",
+          "choix": [
+            "Vrai",
+            "Faux"
+          ],
+          "reponse": 1,
+          "explication": "Le ton est un style. Plausible n'est pas prouvé."
+        }
+      ]
+    },
+    {
+      "jour": 4,
+      "titre": "Bilan : du neurone au texte",
+      "items": [
+        {
+          "phrase": "Un LLM est un réseau de neurones. Où se trouve ce qu'il a appris (leçon 4) ?",
+          "choix": [
+            "Dans ses poids",
+            "Dans une liste de réponses",
+            "Dans ton téléphone"
+          ],
+          "reponse": 0,
+          "explication": "Les poids, ajustés pendant l'entraînement, contiennent ce qu'il a retenu."
+        },
+        {
+          "phrase": "Pendant l'entraînement (leçon 3), comment sait-on que le modèle a mal deviné la suite d'un texte ?",
+          "choix": [
+            "Un humain relit chaque phrase",
+            "On compare sa prédiction au vrai mot du texte",
+            "Le modèle le ressent"
+          ],
+          "reponse": 1,
+          "explication": "Le texte contient déjà la bonne réponse : l'erreur se calcule automatiquement, puis on corrige les poids."
+        },
+        {
+          "phrase": "Un modèle entraîné presque uniquement sur des textes en anglais répond mal en shimaoré. Quelle est la cause principale ?",
+          "choix": [
+            "Le shimaoré est trop compliqué",
+            "Il manque d'exemples dans cette langue",
+            "Il refuse les langues régionales"
+          ],
+          "reponse": 1,
+          "explication": "C'est le problème des données vu en leçon 3 : on n'apprend bien que ce que l'on rencontre souvent."
+        },
+        {
+          "phrase": "Un modèle connaît des milliards de poids, mais on ne peut pas lire pourquoi il a choisi un mot. Comment appelle-t-on ce problème (leçon 4) ?",
+          "choix": [
+            "La boîte noire",
+            "Le jeton",
+            "Le perceptron"
+          ],
+          "reponse": 0,
+          "explication": "On voit les nombres, pas une explication lisible."
+        },
+        {
+          "phrase": "Parmi ces tâches, laquelle demande le plus de vérification ?",
+          "choix": [
+            "Trouver des idées de menu",
+            "Reformuler un message amical",
+            "Donner la dose d'un médicament"
+          ],
+          "reponse": 2,
+          "explication": "Une erreur plausible peut être dangereuse : il faut demander à un professionnel de santé."
+        }
+      ]
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "association",
+        "consigne": "Relie chaque mot à sa définition.",
+        "paires": [
+          [
+            "Jeton",
+            "Un mot ou un bout de mot"
+          ],
+          [
+            "Contexte",
+            "Les mots déjà écrits, qui orientent la suite"
+          ],
+          [
+            "Attention",
+            "Le mécanisme qui repère les mots importants"
+          ],
+          [
+            "Hallucination",
+            "Une information fausse qui sonne juste"
+          ]
+        ],
+        "explication": "Des jetons, un contexte, une attention, et parfois une hallucination."
+      },
+      {
+        "type": "trous",
+        "texte": "Le modèle calcule la ___ de chaque suite possible, ajoute un ___, puis ___.",
+        "reponses": [
+          "probabilité",
+          "jeton",
+          "recommence"
+        ],
+        "intrus": [
+          "vérité",
+          "s'arrête"
+        ],
+        "explication": "Probabilité, jeton, et on recommence : la vérité n'est pas dans la boucle."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Pour un dossier, tu demandes à un assistant sans accès au web trois livres sur l'histoire de Mayotte. Il donne trois titres, avec auteurs et dates. Tout semble parfait.",
+        "question": "Que fais-tu avant de les citer ?",
+        "choix": [
+          "Je les cite : les dates sont précises, donc vraies",
+          "Je cherche chaque titre dans le catalogue d'une bibliothèque",
+          "Je demande au même assistant de confirmer"
+        ],
+        "reponse": 1,
+        "retours": [
+          "Non : une date précise peut être inventée. Le détail donne une impression de sérieux, pas une preuve.",
+          "Oui : le catalogue est une source indépendante. Un livre introuvable est peut-être une hallucination.",
+          "Non : il produira encore du texte plausible, et peut confirmer une erreur."
+        ],
+        "explication": "Plausible n'est pas prouvé : la vérification se fait ailleurs que dans le modèle."
+      },
+      {
+        "type": "ordre",
+        "consigne": "Remets dans l'ordre la fabrication d'une réponse.",
+        "elements": [
+          "Ta question est découpée en jetons",
+          "Le modèle pèse le contexte",
+          "Il donne une probabilité à chaque suite possible",
+          "Il choisit un jeton",
+          "Il l'ajoute au texte et recommence"
+        ],
+        "explication": "Cette boucle se répète jusqu'à la fin de la réponse."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "qcm",
+        "question": "Quel est l'exercice de base d'un grand modèle de langage ?",
+        "choix": [
+          "Trier des images",
+          "Prédire la suite d'un texte",
+          "Vérifier des faits"
+        ],
+        "reponse": 1,
+        "explication": "Tout part de là : deviner le morceau suivant."
+      },
+      {
+        "type": "vrai_faux",
+        "affirmation": "Un modèle de langage peut écrire une phrase parfaitement correcte et totalement fausse.",
+        "reponse": true,
+        "explication": "Vrai : bien écrire et dire vrai sont deux choses différentes."
+      },
+      {
+        "type": "tri",
+        "consigne": "Sélectionne ce qu'il faut vérifier dans une réponse d'IA.",
+        "elements": [
+          {
+            "t": "Un chiffre précis",
+            "ok": true,
+            "pourquoi": "Un chiffre peut être inventé."
+          },
+          {
+            "t": "Le nom d'un auteur",
+            "ok": true,
+            "pourquoi": "Les noms rares sont un piège fréquent."
+          },
+          {
+            "t": "Un article de loi",
+            "ok": true,
+            "pourquoi": "L'erreur peut coûter cher."
+          },
+          {
+            "t": "Une formule de politesse",
+            "ok": false,
+            "pourquoi": "Elle n'affirme aucun fait."
+          }
+        ],
+        "explication": "Tout ce qui affirme un fait précis se vérifie."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "Comment appelle-t-on un petit morceau de texte (mot ou bout de mot) traité par le modèle ?",
+        "reponses": [
+          "jeton",
+          "un jeton",
+          "token",
+          "un token",
+          "les jetons",
+          "tokens"
+        ],
+        "explication": "Un jeton, ou token en anglais."
+      },
+      {
+        "type": "qcm",
+        "phrase": "« Elle ouvre la porte avec sa ___. » Pourquoi le modèle propose-t-il « clé » ?",
+        "choix": [
+          "Il voit la porte",
+          "Il a déjà vu cette clé",
+          "Ce mot suit souvent ce genre de phrase dans les textes"
+        ],
+        "reponse": 2,
+        "explication": "Il s'appuie sur des régularités du langage, pas sur une scène réelle."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "nom": "Google for Developers",
+      "titre": "Les grands modèles de langage : jetons, attention et limites",
+      "url": "https://developers.google.com/machine-learning/crash-course/llm/transformers?hl=fr"
+    },
+    {
+      "nom": "Université Stanford (Jurafsky et Martin)",
+      "titre": "Traitement de la parole et du langage, chapitre sur les grands modèles de langage",
+      "url": "https://web.stanford.edu/%7ejurafsky/slp3/1.pdf"
+    },
+    {
+      "nom": "OpenAI",
+      "titre": "Pourquoi les modèles de langage hallucinent (septembre 2025)",
+      "url": "https://openai.com/fr-FR/index/why-language-models-hallucinate/"
+    }
+  ]
+}

@@ -1,6 +1,11 @@
 {
   "regles": [
     {
+      "id": "ia-llm",
+      "titre": "Les grands modèles de langage : prédire le mot suivant",
+      "debut": "2026-12-27"
+    },
+    {
       "id": "ia-neurones",
       "titre": "Les réseaux de neurones, expliqués simplement",
       "debut": "2026-12-23"
