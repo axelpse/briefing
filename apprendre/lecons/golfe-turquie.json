@@ -1,0 +1,520 @@
+{
+  "id": "golfe-turquie",
+  "titre": "Golfe et Turquie : les puissances moyennes",
+  "temps_lecture": 5,
+  "accroche": "Le Qatar est plus petit que l'Île-de-France. Pourtant, Washington et Téhéran passent par lui pour se parler. Comment un pays moyen, ou minuscule, peut-il peser autant ?",
+  "carte_mentale": {
+    "centre": "Les puissances moyennes",
+    "sous_titre": "peser sans dominer",
+    "branches": [
+      {
+        "titre": "C'est quoi ?",
+        "ico": "⚖️",
+        "points": [
+          "Trop fortes pour obéir, trop faibles pour commander",
+          "Elles jouent des **rivalités** entre géants"
+        ]
+      },
+      {
+        "titre": "Leurs atouts",
+        "ico": "🧰",
+        "points": [
+          "Pétrole et gaz : Arabie saoudite, Qatar",
+          "Ports et argent : Émirats",
+          "Armée et industrie : Turquie"
+        ]
+      },
+      {
+        "titre": "L'Iran, à part",
+        "ico": "🛡️",
+        "points": [
+          "Sous sanctions et en guerre en 2026",
+          "Son levier : Ormuz et des groupes alliés"
+        ]
+      },
+      {
+        "titre": "Rivales entre elles",
+        "ico": "⚔️",
+        "points": [
+          "Arabie saoudite contre Iran",
+          "Arabie saoudite contre Émirats : Yémen, pétrole"
+        ]
+      },
+      {
+        "titre": "Leur faiblesse",
+        "ico": "⚠️",
+        "points": [
+          "Tout passe par un **détroit**",
+          "Elles subissent les guerres des autres"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "Le pont, la pompe, le port, le porte-parole",
+      "liste": "Turquie (le pont entre Europe et Asie), Arabie saoudite (la pompe à pétrole), Émirats (le port), Qatar (le porte-parole, c'est-à-dire le médiateur)",
+      "image": "🌉⛽🚢🕊️",
+      "explication": "Quatre mots en P, quatre manières de peser."
+    }
+  },
+  "sections": [
+    {
+      "titre": "⚖️ Ni géant, ni petit",
+      "texte": "Tu as vu les géants : États-Unis, Chine, Russie, Inde. Entre eux et les petits États se trouvent les puissances moyennes. Il n'existe pas de définition officielle. L'idée est simple : un pays assez fort pour refuser un ordre, mais pas assez pour imposer le sien au monde.\n\nLeur méthode ressemble au multi-alignement de l'Inde, vu dans la leçon précédente : parler à tous, et se rendre utiles à chacun.\n\nPar la richesse, l'écart entre elles est grand. En 2026, selon le FMI, la Turquie est la 16e économie mondiale et l'Arabie saoudite la 19e. Les Émirats sont 29e, l'Iran 52e et le Qatar 58e. La taille ne dit donc pas tout.",
+      "carte": {
+        "titre": "Cinq pays entre trois continents",
+        "bbox": [
+          22,
+          10,
+          66,
+          44
+        ],
+        "groupes": [
+          {
+            "nom": "Turquie, membre de l'OTAN",
+            "pays": [
+              "TR"
+            ]
+          },
+          {
+            "nom": "Arabie saoudite, Émirats, Qatar",
+            "pays": [
+              "SA",
+              "AE",
+              "QA"
+            ]
+          },
+          {
+            "nom": "Iran",
+            "pays": [
+              "IR"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Bosphore",
+            "lat": 41.1,
+            "lon": 29.05,
+            "cote": "droite"
+          },
+          {
+            "nom": "Doha",
+            "lat": 25.29,
+            "lon": 51.53,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Ormuz",
+            "lat": 26.57,
+            "lon": 56.25,
+            "cote": "droite"
+          },
+          {
+            "nom": "Bab el-Mandeb",
+            "lat": 12.58,
+            "lon": 43.33,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Trois passages commandent la région : le Bosphore vers la mer Noire, Ormuz vers le Golfe, Bab el-Mandeb vers la mer Rouge. Qui les borde compte, même s'il est petit."
+      }
+    },
+    {
+      "titre": "🌉 La Turquie : le pont",
+      "texte": "La Turquie compte environ 86 millions d'habitants. Elle tient le Bosphore, seule sortie de la mer Noire, donc de la flotte russe qui s'y trouve. Elle appartient à l'OTAN depuis 1952, mais parle aussi à Moscou.\n\nElle a bâti une industrie d'armement, connue pour ses drones. Entre 2016-2020 et 2021-2025, ses exportations d'armes ont augmenté de 122 %, selon l'institut SIPRI. Elle est devenue le 11e vendeur mondial.\n\nElle s'est aussi installée en Afrique de l'Est. Sa plus grande base à l'étranger se trouve à Mogadiscio, en Somalie, où elle forme l'armée et cherche du pétrole en mer."
+    },
+    {
+      "titre": "⛽ Arabie, Émirats, Qatar : l'argent de l'énergie",
+      "texte": "L'Arabie saoudite est la pompe : elle garde le plus de production en réserve, ce qui lui permet d'agir sur les prix. Elle abrite aussi La Mecque et Médine, donc une autorité religieuse. Son plan Vision 2030 cherche à préparer l'après-pétrole.\n\nLes Émirats sont le port. Dubaï et Abou Dhabi ont misé sur le commerce, la finance et la gestion de ports, jusqu'en Afrique.\n\nLe Qatar est le porte-parole. Son gaz, vu dans la leçon sur le gaz, l'a rendu très riche. Il finance la chaîne Al Jazeera, accueille une grande base américaine et sert de médiateur entre des ennemis. Se rendre indispensable à tous est sa meilleure assurance. Cette assurance a des limites : en mars 2026, des attaques iraniennes ont mis hors service 17 % de sa capacité d'exportation de gaz."
+    },
+    {
+      "titre": "🛡️ L'Iran : peser par la gêne",
+      "texte": "L'Iran est un grand pays, à majorité chiite, sous sanctions depuis des décennies. Il ne peut pas rivaliser avec l'armée américaine. Il a donc développé deux leviers.\n\nLe premier est la géographie : il borde le détroit d'Ormuz. En 2025, environ un quart du pétrole transporté par mer y passait.\n\nLe second est un réseau de groupes armés alliés : Hezbollah au Liban, Houthis au Yémen, milices en Irak.\n\nDepuis le 28 février 2026, les États-Unis et Israël sont en guerre contre lui. Il a riposté en frappant aussi ses voisins du Golfe. Téhéran dit se défendre contre une agression ; ses voisins, qui n'avaient pas lancé la guerre, se disent agressés à leur tour."
+    },
+    {
+      "titre": "⚔️ Alliés le matin, rivaux le soir",
+      "texte": "On parle souvent du « Golfe » comme d'un bloc. C'est trompeur. De 2017 à 2021, l'Arabie saoudite et les Émirats ont imposé un blocus au Qatar, jugé trop proche de l'Iran et des Frères musulmans, ce que Doha contestait.\n\nPuis Riyad et Abou Dhabi se sont éloignés. Au Yémen, ils ont soutenu des camps différents. En mai 2026, les Émirats ont quitté l'OPEP, le club des pays exportateurs de pétrole, pour produire davantage.\n\nPendant ce temps, l'Arabie saoudite s'est rapprochée d'un ancien rival : le 7 août 2026, elle a signé un pacte de défense avec la Turquie et le Pakistan. Une attaque contre l'un y est traitée comme une attaque contre tous. Le texte complet n'est pas public.",
+      "carte": {
+        "titre": "Le pacte de La Mecque (août 2026)",
+        "bbox": [
+          22,
+          8,
+          80,
+          46
+        ],
+        "groupes": [
+          {
+            "nom": "Signataires du pacte",
+            "pays": [
+              "SA",
+              "TR",
+              "PK"
+            ]
+          },
+          {
+            "nom": "Émirats, brouillés avec Riyad",
+            "pays": [
+              "AE"
+            ]
+          },
+          {
+            "nom": "Iran",
+            "pays": [
+              "IR"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "La Mecque",
+            "lat": 21.42,
+            "lon": 39.83,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Ankara",
+            "lat": 39.93,
+            "lon": 32.86,
+            "cote": "droite"
+          },
+          {
+            "nom": "Islamabad",
+            "lat": 33.69,
+            "lon": 73.05,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Abou Dhabi",
+            "lat": 24.45,
+            "lon": 54.38,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Les trois signataires entourent l'Iran à l'ouest, au sud et à l'est. Le pacte unit l'argent saoudien, l'industrie turque et l'armée pakistanaise, qui possède l'arme nucléaire."
+      }
+    },
+    {
+      "titre": "📍 Et pour Mayotte ?",
+      "texte": "Ces pays sont présents dans notre région. Abou Dhabi a financé une centrale solaire de 6,3 mégawatts qui alimente Moroni, aux Comores. La Turquie est installée en Somalie, au nord du canal du Mozambique.\n\nEt quand Ormuz ou la mer Rouge se ferment, le carburant et le fret coûtent plus cher à Mayotte, qui importe presque tout."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "16e et 19e",
+      "legende": "Rangs économiques de la Turquie et de l'Arabie saoudite (FMI, 2026)",
+      "sens": "Elles pèsent assez pour s'asseoir au G20, pas assez pour y décider seules."
+    },
+    {
+      "valeur": "≈ 25 %",
+      "legende": "Part du pétrole transporté par mer qui passait par Ormuz (AIE, 2025)",
+      "sens": "Un détroit de 39 km de large au plus étroit peut faire monter les prix partout."
+    },
+    {
+      "valeur": "+122 %",
+      "legende": "Hausse des exportations d'armes turques entre 2016-2020 et 2021-2025 (SIPRI)",
+      "sens": "Vendre des drones crée des clients, donc des alliés."
+    },
+    {
+      "valeur": "17 %",
+      "legende": "Capacité d'exportation de gaz du Qatar mise hors service en mars 2026 (QatarEnergy)",
+      "sens": "La richesse ne protège pas des missiles d'un voisin."
+    }
+  ],
+  "racines": {
+    "origines": "Jusqu'en 1918, l'Empire ottoman, dirigé depuis Istanbul, dominait une grande partie de la région. Sa chute a laissé place à la Turquie et à des États souvent dessinés sous influence britannique. Le pétrole, découvert au XXe siècle, a ensuite transformé des royaumes pauvres en pays très riches.",
+    "en_une_phrase": "Nés de la chute d'un empire et enrichis par le pétrole, ces pays cherchent leur place entre les géants.",
+    "dates_cles": [
+      {
+        "date": "1923",
+        "fait": "Naissance de la République de Turquie."
+      },
+      {
+        "date": "1932",
+        "fait": "Fondation du royaume d'Arabie saoudite."
+      },
+      {
+        "date": "1971",
+        "fait": "Le Qatar et les Émirats deviennent indépendants du Royaume-Uni."
+      },
+      {
+        "date": "1979",
+        "fait": "Révolution islamique en Iran, qui rompt avec Washington."
+      },
+      {
+        "date": "2017",
+        "fait": "Blocus du Qatar par ses voisins, jusqu'en 2021."
+      },
+      {
+        "date": "2026",
+        "fait": "Guerre contre l'Iran ; les Émirats quittent l'OPEP ; pacte de La Mecque."
+      }
+    ],
+    "precedent": "En 1973, les pays arabes producteurs avaient réduit leurs livraisons de pétrole pour peser sur la guerre israélo-arabe. Les prix avaient quadruplé. Ils avaient agi ensemble. Aujourd'hui, ils sont divisés, et c'est la guerre qui bloque le pétrole, plus que leur choix."
+  },
+  "a_retenir": [
+    "Une puissance moyenne peut refuser et négocier, rarement imposer.",
+    "Chacune a son atout : le pont turc, la pompe saoudienne, le port émirien, le porte-parole qatari.",
+    "Le Golfe n'est pas un bloc : ses pays sont aussi rivaux entre eux."
+  ],
+  "dans_l_actu": "Dans le briefing du 27 décembre, un missile houthi tue deux femmes à Riyad et l'économie saoudienne recule. Le royaume est riche et bien armé, mais il subit une guerre régionale qu'il ne contrôle pas : c'est la limite d'une puissance moyenne.",
+  "quiz": [
+    {
+      "question": "Qu'est-ce qu'une puissance moyenne ?",
+      "choix": [
+        "Un pays sans armée",
+        "Un pays qui peut refuser un ordre, mais pas imposer le sien au monde",
+        "Un pays dont la population est moyenne"
+      ],
+      "reponse": 1,
+      "explication": "C'est une question d'influence. Le Qatar est minuscule et pèse pourtant."
+    },
+    {
+      "question": "Quel atout géographique la Turquie possède-t-elle ?",
+      "choix": [
+        "Le Bosphore",
+        "Le détroit d'Ormuz",
+        "Le canal de Suez"
+      ],
+      "reponse": 0,
+      "explication": "Le Bosphore commande la sortie de la mer Noire."
+    },
+    {
+      "question": "Pourquoi les Émirats ont-ils quitté l'OPEP en 2026 ?",
+      "choix": [
+        "Ils n'ont plus de pétrole",
+        "Le Qatar les a exclus",
+        "Ils veulent produire plus que leurs quotas"
+      ],
+      "reponse": 2,
+      "explication": "L'Arabie saoudite, elle, préfère limiter l'offre pour garder des prix élevés."
+    },
+    {
+      "question": "Quels pays ont signé le pacte de défense d'août 2026 ?",
+      "choix": [
+        "Arabie saoudite, Turquie, Pakistan",
+        "Arabie saoudite, Émirats, Qatar",
+        "Turquie, Iran, Irak"
+      ],
+      "reponse": 0,
+      "explication": "Il a été signé à La Mecque le 7 août 2026."
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "association",
+        "consigne": "Associe chaque pays à son atout principal.",
+        "paires": [
+          [
+            "Turquie",
+            "Le pont entre Europe et Asie, et ses drones"
+          ],
+          [
+            "Arabie saoudite",
+            "La pompe à pétrole et les lieux saints"
+          ],
+          [
+            "Émirats arabes unis",
+            "Les ports et la finance"
+          ],
+          [
+            "Qatar",
+            "Le gaz et la médiation"
+          ],
+          [
+            "Iran",
+            "Le détroit d'Ormuz et des groupes armés alliés"
+          ]
+        ],
+        "explication": "Le pont, la pompe, le port, le porte-parole. L'Iran, lui, pèse par sa capacité à gêner."
+      },
+      {
+        "type": "association",
+        "consigne": "Associe chaque chiffre à ce qu'il mesure.",
+        "paires": [
+          [
+            "25 %",
+            "Pétrole maritime passant par Ormuz (2025)"
+          ],
+          [
+            "17 %",
+            "Capacité gazière du Qatar mise hors service (2026)"
+          ],
+          [
+            "+122 %",
+            "Hausse des exportations d'armes turques"
+          ],
+          [
+            "16e",
+            "Rang économique de la Turquie (2026)"
+          ]
+        ],
+        "explication": "Des atouts réels, mais aussi des points faibles : un détroit, une usine de gaz."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Tu conseilles le Qatar. Deux grandes puissances ennemies veulent chacune que tu coupes tout contact avec l'autre. Tu as du gaz et de l'argent, mais une petite armée.",
+        "question": "Quelle stratégie ressemble le plus à celle de Doha ?",
+        "choix": [
+          "Choisir le plus fort et rompre avec l'autre",
+          "Fermer ses frontières",
+          "Garder le contact avec les deux et leur proposer une médiation"
+        ],
+        "reponse": 2,
+        "retours": [
+          "Non : tu deviendrais une cible pour l'un, et tu dépendrais totalement de l'autre.",
+          "Non : un pays qui vend du gaz vit de ses échanges.",
+          "Oui : en te rendant utile aux deux, tu augmentes le coût d'une attaque contre toi. Ce n'est pas une garantie absolue, comme l'a montré mars 2026."
+        ],
+        "explication": "La médiation est une forme de protection pour un petit pays."
+      },
+      {
+        "type": "ordre",
+        "consigne": "Remets ces événements dans l'ordre.",
+        "elements": [
+          "Naissance de la République de Turquie (1923)",
+          "Indépendance du Qatar et des Émirats (1971)",
+          "Révolution islamique en Iran (1979)",
+          "Début du blocus du Qatar (2017)",
+          "Pacte de La Mecque (2026)"
+        ],
+        "explication": "D'abord la fin d'un empire, puis les indépendances, la rupture iranienne et les rivalités d'aujourd'hui."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "vrai_faux",
+        "affirmation": "Les pays du Golfe agissent toujours comme un seul bloc.",
+        "reponse": false,
+        "explication": "Faux : blocus du Qatar de 2017 à 2021, puis rupture entre Riyad et Abou Dhabi."
+      },
+      {
+        "type": "qcm",
+        "question": "Pourquoi l'Iran pèse-t-il malgré une économie affaiblie par les sanctions ?",
+        "choix": [
+          "Il est membre de l'OTAN",
+          "Il borde Ormuz et soutient des groupes armés",
+          "Il possède les lieux saints de La Mecque"
+        ],
+        "reponse": 1,
+        "explication": "Il peut gêner le commerce du pétrole et agir par ses alliés."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "Dans quel pays d'Afrique de l'Est se trouve la plus grande base militaire turque à l'étranger ?",
+        "reponses": [
+          "Somalie",
+          "la Somalie",
+          "en Somalie"
+        ],
+        "explication": "À Mogadiscio, la capitale somalienne."
+      },
+      {
+        "type": "classement",
+        "consigne": "Atout ou point faible pour les pays du Golfe ?",
+        "categories": [
+          "Atout",
+          "Point faible"
+        ],
+        "elements": [
+          {
+            "t": "De grandes réserves de pétrole et de gaz",
+            "c": 0
+          },
+          {
+            "t": "La dépendance à un seul détroit",
+            "c": 1
+          },
+          {
+            "t": "Le rôle de médiateur",
+            "c": 0
+          },
+          {
+            "t": "Des villes à portée de missiles",
+            "c": 1
+          },
+          {
+            "t": "De l'argent à investir à l'étranger",
+            "c": 0
+          }
+        ],
+        "explication": "La même géographie qui les enrichit les expose."
+      },
+      {
+        "type": "qcm",
+        "question": "Quand les missiles houthis atteignent Riyad en décembre 2026, qu'est-ce que cela montre ?",
+        "choix": [
+          "Qu'un pays riche et armé peut rester vulnérable",
+          "Que l'Arabie saoudite n'a aucune défense aérienne",
+          "Que les Émirats l'ont attaquée"
+        ],
+        "reponse": 0,
+        "explication": "Le missile a été intercepté, mais ses débris ont tué deux personnes."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "nom": "Visual Capitalist (données FMI)",
+      "titre": "L'économie mondiale à 128 000 milliards de dollars : le classement de tous les pays (octobre 2026)",
+      "url": "https://www.visualcapitalist.com/the-128-trillion-global-economy-in-2026/"
+    },
+    {
+      "nom": "SIPRI",
+      "titre": "Tendances des transferts internationaux d'armes, 2025",
+      "url": "https://www.sipri.org/sites/default/files/2026-03/fs_2603_at_2025.pdf"
+    },
+    {
+      "nom": "Agence internationale de l'énergie",
+      "titre": "Le détroit d'Ormuz (février 2026)",
+      "url": "https://www.iea.org/about/oil-security-and-emergency-response/strait-of-hormuz"
+    },
+    {
+      "nom": "Institut Montaigne",
+      "titre": "Où en sont les puissances moyennes ?",
+      "url": "https://institutmontaigne.org/expressions/ou-en-sont-les-puissances-moyennes"
+    },
+    {
+      "nom": "Institut Montaigne",
+      "titre": "Crise entre Riyad et Abou Dhabi : conséquences régionales",
+      "url": "https://institutmontaigne.org/expressions/crise-entre-riyad-et-abu-dhabi-consequences-regionales-impacts-diplomatiques"
+    },
+    {
+      "nom": "IRIS",
+      "titre": "Retrait de l'OPEP : le pari risqué des Émirats arabes unis",
+      "url": "https://www.iris-france.org/retrait-de-lopep-le-pari-risque-des-emirats-arabes-unis/"
+    },
+    {
+      "nom": "PISM",
+      "titre": "L'accord de La Mecque entre l'Arabie saoudite, la Turquie et le Pakistan",
+      "url": "https://pism.pl/publications/the-saudi-turkish-pakistani-mecca-agreement"
+    },
+    {
+      "nom": "Khaleej Times (Reuters)",
+      "titre": "Une attaque iranienne met hors service 17 % de la capacité gazière du Qatar",
+      "url": "https://www.khaleejtimes.com/business/energy/iran-attack-wipes-out-17-of-qatars-lng-capacity-for-up-to-five-years-qatarenergy-ceo-says"
+    },
+    {
+      "nom": "Al Jazeera",
+      "titre": "Le Qatar poursuit sa médiation entre Washington et Téhéran",
+      "url": "https://aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says"
+    },
+    {
+      "nom": "The National",
+      "titre": "La Turquie envoie un navire de forage en Somalie",
+      "url": "https://www.thenationalnews.com/news/mena/2026/02/16/turkey-sends-offshore-drilling-ship-to-somalia-in-first-overseas-mission"
+    },
+    {
+      "nom": "Zawya",
+      "titre": "Les Comores inaugurent une centrale solaire financée par Abou Dhabi",
+      "url": "https://www.zawya.com/en/business/energy/comoros-inaugurates-63mw-solar-plant-funded-by-adfd-to-enhance-renewable-energy-access-n22pcgcv"
+    },
+    {
+      "nom": "Daily Sabah",
+      "titre": "La population de la Turquie atteint 86 millions",
+      "url": "https://www.dailysabah.com/turkiye/turkiyes-population-reaches-86m-as-growth-rate-increases/news/amp"
+    }
+  ]
+}
