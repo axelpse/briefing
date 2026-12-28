@@ -1,0 +1,780 @@
+{
+ "id": "passe-simple-imparfait",
+ "titre": "Passé simple ou imparfait : -ai ou -ais ?",
+ "debut": "2026-12-28",
+ "accroche": "« Soudain, je tombai » ou « soudain, je tombais » ? Un seul s sépare les deux, et beaucoup de gens ne l'entendent pas. Pourtant, l'un fait avancer l'histoire, l'autre plante le décor.",
+ "rappel": {
+  "regle": "Le passé simple (je tombai) raconte un événement qui fait avancer le récit. L'imparfait (je tombais) décrit un décor, une habitude ou une action en cours.",
+  "astuce": "Remplace « je » par « il ». Tu dis « il tomba » : écris -ai. Tu dis « il tombait » : écris -ais."
+ },
+ "carte_mentale": {
+  "centre": "-ai ou -ais ?",
+  "sous_titre": "passé simple ou imparfait",
+  "branches": [
+   {
+    "titre": "Passé simple : -ai",
+    "ico": "⚡",
+    "points": [
+     "Un **événement** : et soudain…",
+     "Je [tombai], je me [relevai]"
+    ]
+   },
+   {
+    "titre": "Imparfait : -ais",
+    "ico": "🖼️",
+    "points": [
+     "Un **décor**, une **habitude**",
+     "Chaque matin, je [marchais]"
+    ]
+   },
+   {
+    "titre": "Le test",
+    "ico": "🔍",
+    "points": [
+     "Remplace « je » par **il**",
+     "il tomba → -ai ; il tombait → -ais"
+    ]
+   },
+   {
+    "titre": "Quels verbes ?",
+    "ico": "📚",
+    "points": [
+     "Le -ai du passé simple : verbes en **-er**, et eux seuls",
+     "Les autres : je [finis], je [crus], je [vins]"
+    ]
+   },
+   {
+    "titre": "Les pièges",
+    "ico": "⚠️",
+    "points": [
+     "La durée ne décide pas : il [régna] vingt ans",
+     "Pas de s : je mangeai, jamais « je mangeai**s** soudain »"
+    ]
+   }
+  ],
+  "mnemo": {
+   "phrase": "Le S de -aiS, c'est le S de Souvent",
+   "liste": "-ais avec un s : ce qui se passait Souvent, ou ce qui Servait de décor. Sans s : ce qui arriva une fois et fit avancer l'histoire.",
+   "image": "🔁🖼️⚡",
+   "explication": "En cas de doute, le test avec « il » tranche toujours."
+  }
+ },
+ "regle": [
+  {
+   "titre": "📌 La règle",
+   "texte": "Quand on raconte au passé, deux temps se partagent le travail.\n\nLe passé simple raconte les événements, l'un après l'autre : « J'entrai, je posai mon sac, je téléphonai. » À la première personne, les verbes en -er se terminent par -ai, sans s.\n\nL'imparfait montre ce qui était déjà là ou ce qui se répétait : « La pluie tombait, je travaillais près de la fenêtre. » Il se termine toujours par -ais avec « je ».\n\nLe passé simple appartient surtout à l'écrit : romans, récits historiques, certains articles. À l'oral, on dit plutôt « je suis entré ».",
+   "schema": {
+    "type": "tableau",
+    "titre": "Le verbe « entrer » aux deux temps",
+    "colonnes": [
+     "",
+     "Passé simple",
+     "Imparfait"
+    ],
+    "lignes": [
+     [
+      "je",
+      "entr*ai*",
+      "entr*ais*"
+     ],
+     [
+      "tu",
+      "entr*as*",
+      "entr*ais*"
+     ],
+     [
+      "il, elle",
+      "entr*a*",
+      "entr*ait*"
+     ],
+     [
+      "nous",
+      "entr*âmes*",
+      "entr*ions*"
+     ],
+     [
+      "vous",
+      "entr*âtes*",
+      "entr*iez*"
+     ],
+     [
+      "ils, elles",
+      "entr*èrent*",
+      "entr*aient*"
+     ]
+    ],
+    "legende": "Avec « je », seul le s change. Avec « il », la différence s'entend très bien : c'est la clé du test."
+   }
+  },
+  {
+   "titre": "🔍 « Action courte = passé simple, action longue = imparfait » : faux !",
+   "texte": "On l'apprend souvent ainsi, mais la durée ne décide pas.\n\n« Il régna quarante ans. » Quarante ans, c'est long. Pourtant, on emploie le passé simple, car le règne est présenté comme un tout, avec un début et une fin.\n\n« À huit heures, la bombe explosait dans la gare vide. » Une explosion est brève. L'imparfait est possible, parce que l'auteur la peint comme une image arrêtée.\n\nLa bonne question est donc : est-ce que je raconte un fait complet, qui fait avancer l'histoire ? Ou est-ce que je montre une situation de l'intérieur, sans dire quand elle finit ?",
+   "schema": {
+    "type": "manip",
+    "titre": "La même action, deux regards",
+    "lignes": [
+     {
+      "avant": "Il *régna* quarante ans.",
+      "geste": "on ouvre une scène",
+      "apres": "Il *régnait* depuis dix ans quand la guerre éclata.",
+      "verdict": "Fait complet, puis situation en cours."
+     },
+     {
+      "avant": "Chaque soir, je *fermais* le portail.",
+      "geste": "une seule fois",
+      "apres": "Ce soir-là, je *fermai* le portail et je partis.",
+      "verdict": "Habitude, puis événement."
+     },
+     {
+      "avant": "Soudain, le moteur *cala*.",
+      "geste": "imparfait après « soudain »",
+      "apres": "Soudain, le moteur *calait*.",
+      "ok": false,
+      "verdict": "« Soudain » annonce un événement : passé simple."
+     }
+    ],
+    "legende": "Ce n'est pas l'action qui change, c'est la façon de la montrer."
+   }
+  },
+  {
+   "titre": "💡 L'astuce pour ne plus se tromper",
+   "texte": "Remplace « je » par « il » et écoute.\n\n« Soudain, je (trébucher). » Il trébucha : passé simple, donc je trébuchai.\n\n« D'habitude, je (trébucher) sur cette marche. » Il trébuchait : imparfait, donc je trébuchais.\n\nLe a de « il trébucha » se retrouve dans -ai. Le t de « il trébuchait » annonce une lettre muette de plus : le s de -ais.",
+   "schema": {
+    "type": "arbre",
+    "titre": "Le test du « il »",
+    "question": "Remplace « je » par « il » : que dis-tu ?",
+    "branches": [
+     {
+      "si": "-a (il parla)",
+      "alors": "Passé simple : -ai",
+      "nature": "verbe",
+      "exemples": [
+       "Alors je *parlai*."
+      ],
+      "note": "L'histoire avance."
+     },
+     {
+      "si": "-ait (il parlait)",
+      "alors": "Imparfait : -ais",
+      "nature": "verbe",
+      "exemples": [
+       "Autrefois, je *parlais* peu."
+      ],
+      "note": "Décor, habitude, action en cours."
+     }
+    ],
+    "legende": "Un seul a à la fin avec « il » : pas de s avec « je »."
+   }
+  },
+  {
+   "titre": "⚠️ Les pièges",
+   "texte": "Les verbes qui ne sont pas en -er n'ont jamais -ai au passé simple : je finis, je pris, je crus, je vins. Avec eux, si tu entends « -ais », c'est forcément l'imparfait : je finissais, je prenais.\n\n« Aller » suit les verbes en -er : j'allai, j'allais.\n\nLes accents : nous entrâmes, vous entrâtes, avec un accent circonflexe. Mais « il entra » n'en a pas.\n\nLes verbes en -ger et -cer gardent leur son : je mangeai, je mangeais, je commençai, je commençais.\n\nNe confonds pas « je mangeai » (passé simple), « j'ai mangé » (passé composé) et « je mangerai » (futur, vu dans la règle précédente).",
+   "schema": {
+    "type": "tableau",
+    "titre": "Quatre familles au passé simple",
+    "colonnes": [
+     "Famille",
+     "Passé simple",
+     "Imparfait"
+    ],
+    "lignes": [
+     [
+      "parler, aller",
+      "je parl*ai*, il parl*a*",
+      "je parl*ais*"
+     ],
+     [
+      "finir, prendre",
+      "je fin*is*, il pr*it*",
+      "je finiss*ais*"
+     ],
+     [
+      "croire, devoir",
+      "je cr*us*, il d*ut*",
+      "je croy*ais*"
+     ],
+     [
+      "venir, tenir",
+      "je v*ins*, il t*int*",
+      "je ven*ais*"
+     ]
+    ],
+    "legende": "Le -ai du passé simple n'existe que dans la première famille. Toutes prennent -ais à l'imparfait."
+   }
+  }
+ ],
+ "exemples": [
+  {
+   "bon": "Soudain, je remarquai une fumée noire au-dessus du port.",
+   "pourquoi": "Il remarqua : un événement surgit, donc passé simple, sans s."
+  },
+  {
+   "bon": "Chaque vendredi, j'achetais du poisson à Mtsapéré.",
+   "pourquoi": "Il achetait : c'est une habitude, donc imparfait, avec un s."
+  },
+  {
+   "bon": "La foule chantait quand le nouveau président arriva.",
+   "pourquoi": "Le décor est à l'imparfait (chantait), l'événement au passé simple (arriva)."
+  }
+ ],
+ "exercices": [
+  {
+   "jour": 1,
+   "titre": "Découverte : le test du « il »",
+   "items": [
+    {
+     "phrase": "Soudain, je ___ un cri dans la rue.",
+     "choix": [
+      "remarquai",
+      "remarquais"
+     ],
+     "reponse": 0,
+     "explication": "Il remarqua un cri : événement soudain, donc -ai."
+    },
+    {
+     "phrase": "Quand j'étais enfant, je ___ souvent sur cette plage.",
+     "choix": [
+      "jouai",
+      "jouais"
+     ],
+     "reponse": 1,
+     "explication": "Il jouait souvent : habitude, donc -ais."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "parler",
+     "temps": "passé simple",
+     "sujet": "je",
+     "reponses": [
+      "je parlai"
+     ],
+     "explication": "Radical parl- + ai. Avec il : il parla."
+    },
+    {
+     "phrase": "Tous les matins, j'___ la radio avant de partir.",
+     "choix": [
+      "écoutais",
+      "écoutai"
+     ],
+     "reponse": 0,
+     "explication": "Il écoutait tous les matins : habitude, donc -ais."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "écouter",
+     "temps": "imparfait",
+     "sujet": "je",
+     "reponses": [
+      "j'écoutais"
+     ],
+     "explication": "Radical écout- + ais. Avec il : il écoutait."
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "titre": "Décor ou événement ?",
+   "items": [
+    {
+     "phrase": "La nuit tombait quand, tout à coup, je ___ la lampe.",
+     "choix": [
+      "renversais",
+      "renversai"
+     ],
+     "reponse": 1,
+     "explication": "Il renversa la lampe : l'événement surgit dans le décor."
+    },
+    {
+     "phrase": "Je ___ tranquillement quand l'alarme sonna.",
+     "choix": [
+      "travaillais",
+      "travaillai"
+     ],
+     "reponse": 0,
+     "explication": "Il travaillait : action en cours, interrompue par l'alarme."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "éclater",
+     "temps": "passé simple",
+     "sujet": "la guerre",
+     "reponses": [
+      "éclata"
+     ],
+     "phrase": "Le pays vivait en paix quand la guerre ___.",
+     "explication": "Éclat- + a, sans t ni accent : un événement coupe la situation."
+    },
+    {
+     "phrase": "J'ouvris la lettre, puis je la ___ aussitôt.",
+     "choix": [
+      "déchirais",
+      "déchirai"
+     ],
+     "reponse": 1,
+     "explication": "Il la déchira aussitôt : les actions se suivent."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "régner",
+     "temps": "imparfait",
+     "sujet": "un grand silence",
+     "reponses": [
+      "régnait"
+     ],
+     "phrase": "Un grand silence ___ dans la salle quand le juge entra.",
+     "explication": "Régn- + ait : c'est le décor de la scène."
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "titre": "Le piège de la durée",
+   "items": [
+    {
+     "phrase": "Pendant dix ans exactement, je ___ à Mayotte, puis je partis.",
+     "choix": [
+      "travaillais",
+      "travaillai"
+     ],
+     "reponse": 1,
+     "explication": "Il travailla dix ans, puis il partit : période complète et close, donc passé simple, même si elle est longue."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "durer",
+     "temps": "passé simple",
+     "sujet": "la guerre",
+     "reponses": [
+      "dura"
+     ],
+     "phrase": "La guerre de Cent Ans ___ en réalité cent seize ans.",
+     "explication": "Dur- + a : cent seize ans, mais un tout avec un début et une fin."
+    },
+    {
+     "phrase": "Je ___ depuis une minute à peine quand le téléphone sonna.",
+     "choix": [
+      "mangeais",
+      "mangeai"
+     ],
+     "reponse": 0,
+     "explication": "Il mangeait depuis une minute : action en cours, même très courte."
+    },
+    {
+     "phrase": "Je ___ trois ans dans cette ville, puis je déménageai.",
+     "choix": [
+      "restais",
+      "restai"
+     ],
+     "reponse": 1,
+     "explication": "Il resta trois ans : la période est terminée, l'histoire avance."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "vivre",
+     "temps": "imparfait",
+     "sujet": "nous",
+     "reponses": [
+      "vivions"
+     ],
+     "phrase": "Nous ___ là depuis vingt ans quand le cyclone arriva.",
+     "explication": "Viv- + ions : « depuis » montre une situation en cours."
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "titre": "Avec il, elle, ils, elles",
+   "items": [
+    {
+     "phrase": "En 1974, les Mahorais ___ pour rester français.",
+     "choix": [
+      "votèrent",
+      "votaient"
+     ],
+     "reponse": 0,
+     "explication": "Événement daté et complet : passé simple, -èrent."
+    },
+    {
+     "phrase": "Chaque année, les pêcheurs ___ la fin des pluies.",
+     "choix": [
+      "attendirent",
+      "attendaient"
+     ],
+     "reponse": 1,
+     "explication": "Chaque année : habitude, donc imparfait, -aient."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "céder",
+     "temps": "passé simple",
+     "sujet": "le sultan",
+     "reponses": [
+      "céda"
+     ],
+     "phrase": "En 1841, le sultan ___ Mayotte à la France.",
+     "explication": "Céd- + a : un fait daté du récit historique."
+    },
+    {
+     "phrase": "Le ministre se leva, salua et ___ la salle.",
+     "choix": [
+      "quitta",
+      "quittait"
+     ],
+     "reponse": 0,
+     "explication": "Trois actions qui se suivent : se leva, salua, quitta."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "signer",
+     "temps": "passé simple",
+     "sujet": "ils",
+     "reponses": [
+      "ils signèrent"
+     ],
+     "explication": "Sign- + èrent, avec un accent grave."
+    }
+   ]
+  },
+  {
+   "jour": 5,
+   "titre": "Les verbes qui ne sont pas en -er",
+   "items": [
+    {
+     "phrase": "Soudain, je ___ une voiture arriver.",
+     "choix": [
+      "vis",
+      "voyais"
+     ],
+     "reponse": 0,
+     "explication": "Soudain : événement. Voir fait je vis au passé simple."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "croire",
+     "temps": "passé simple",
+     "sujet": "je",
+     "reponses": [
+      "je crus"
+     ],
+     "explication": "Cr- + us. À l'imparfait : je croyais."
+    },
+    {
+     "phrase": "D'habitude, je ___ le bus de sept heures.",
+     "choix": [
+      "pris",
+      "prenais"
+     ],
+     "reponse": 1,
+     "explication": "D'habitude : imparfait, je prenais."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "résoudre",
+     "temps": "passé simple",
+     "sujet": "il",
+     "reponses": [
+      "il résolut"
+     ],
+     "explication": "Résol- + ut. À l'imparfait : il résolvait."
+    },
+    {
+     "phrase": "Le roi mourut et son fils ___ aussitôt roi.",
+     "choix": [
+      "devenait",
+      "devint"
+     ],
+     "reponse": 1,
+     "explication": "Aussitôt : les événements s'enchaînent. Devenir suit venir : il devint."
+    }
+   ]
+  },
+  {
+   "jour": 6,
+   "titre": "Durée, habitude, événement : tout mélangé",
+   "items": [
+    {
+     "phrase": "Cette nuit-là, je ___ trois fois de suite, puis je m'endormis.",
+     "choix": [
+      "éternuai",
+      "éternuais"
+     ],
+     "reponse": 0,
+     "explication": "Il éternua trois fois : le nombre est fixé et l'action est close. Répété ne veut pas dire habituel."
+    },
+    {
+     "phrase": "À cette époque, je ___ peu et je lisais beaucoup.",
+     "choix": [
+      "parlai",
+      "parlais"
+     ],
+     "reponse": 1,
+     "explication": "Il parlait peu : description d'une période, comme « lisais »."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "acquérir",
+     "temps": "passé simple",
+     "sujet": "l'entreprise",
+     "reponses": [
+      "acquit"
+     ],
+     "phrase": "En 1998, l'entreprise ___ son principal concurrent.",
+     "explication": "Acqu- + it, sans s ni accent circonflexe : un événement daté."
+    },
+    {
+     "phrase": "Elle ouvrit la porte, alluma la lampe et ___ aussitôt.",
+     "choix": [
+      "s'assit",
+      "s'asseyait"
+     ],
+     "reponse": 0,
+     "explication": "Trois actions qui se suivent : ouvrit, alluma, s'assit."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "conclure",
+     "temps": "imparfait",
+     "sujet": "je",
+     "reponses": [
+      "je concluais"
+     ],
+     "explication": "Conclu- + ais : je concluais. Au passé simple : je conclus."
+    }
+   ]
+  },
+  {
+   "jour": 7,
+   "titre": "Bilan : deux trous et rappels",
+   "items": [
+    {
+     "phrase": "Je ___ sur le quai quand, soudain, je ___ mon frère.",
+     "choix": [
+      "marchais / remarquai",
+      "marchai / remarquais",
+      "marchais / remarquais"
+     ],
+     "reponse": 0,
+     "explication": "Il marchait (décor), il remarqua (événement)."
+    },
+    {
+     "phrase": "Hier, je ___ un accord ; demain, je le ___.",
+     "choix": [
+      "négociais / signerais",
+      "négociai / signerai",
+      "négociai / signerais"
+     ],
+     "reponse": 1,
+     "explication": "Il négocia hier : passé simple. Nous le signerons demain : futur, -rai. C'est le test du « nous » vu dans la règle précédente."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "devoir",
+     "temps": "passé simple",
+     "sujet": "ils",
+     "reponses": [
+      "ils durent"
+     ],
+     "explication": "D- + urent : ils durent. À l'imparfait : ils devaient."
+    },
+    {
+     "phrase": "Soudain, la foule des manifestants ___ vers le port.",
+     "choix": [
+      "avança",
+      "avancèrent"
+     ],
+     "reponse": 0,
+     "explication": "Rappel : c'est la foule qui avança, donc singulier. « Soudain » appelle le passé simple."
+    },
+    {
+     "type": "conjugaison",
+     "verbe": "commencer",
+     "temps": "passé simple",
+     "sujet": "je",
+     "reponses": [
+      "je commençai"
+     ],
+     "explication": "Commenç- + ai, avec une cédille pour garder le son s."
+    }
+   ]
+  }
+ ],
+ "etapes": {
+  "memoriser": [
+   {
+    "type": "classement",
+    "consigne": "Passé simple ou imparfait ?",
+    "categories": [
+     "Passé simple",
+     "Imparfait"
+    ],
+    "elements": [
+     {
+      "t": "je tombai",
+      "c": 0
+     },
+     {
+      "t": "je tombais",
+      "c": 1
+     },
+     {
+      "t": "il régna",
+      "c": 0
+     },
+     {
+      "t": "ils votaient",
+      "c": 1
+     },
+     {
+      "t": "ils votèrent",
+      "c": 0
+     },
+     {
+      "t": "je crus",
+      "c": 0
+     },
+     {
+      "t": "je croyais",
+      "c": 1
+     }
+    ],
+    "explication": "L'imparfait a toujours -ais, -ais, -ait, -ions, -iez, -aient. Le reste est au passé simple."
+   },
+   {
+    "type": "conjugaison",
+    "verbe": "aller",
+    "temps": "passé simple",
+    "sujet": "je",
+    "reponses": [
+     "j'allai"
+    ],
+    "explication": "Aller suit les verbes en -er : all- + ai. Avec il : il alla."
+   }
+  ],
+  "comprendre": [
+   {
+    "type": "scenario",
+    "situation": "Tu racontes ton arrivée à Mayotte pour un concours de nouvelles. Ta phrase : « L'avion descendait vers le lagon. Tout à coup, je (penser) à ma grand-mère. »",
+    "question": "Comment écris-tu le verbe « penser » ?",
+    "choix": [
+     "je pensais",
+     "je pensai",
+     "je penserai"
+    ],
+    "reponse": 1,
+    "retours": [
+     "« Tout à coup » annonce un événement. Avec il : il pensa, et non « il pensait ».",
+     "Oui : il pensa. Le décor est à l'imparfait (descendait), l'événement au passé simple.",
+     "C'est le futur : cela n'est pas encore arrivé."
+    ],
+    "explication": "Le décor à l'imparfait, ce qui surgit au passé simple."
+   },
+   {
+    "type": "tri",
+    "consigne": "Sélectionne les phrases correctes.",
+    "elements": [
+     {
+      "t": "Soudain, je glissai sur la passerelle.",
+      "ok": true,
+      "pourquoi": "Il glissa : événement."
+     },
+     {
+      "t": "Chaque été, je nageai dans le lagon.",
+      "ok": false,
+      "pourquoi": "Habitude : il nageait, donc je nageais."
+     },
+     {
+      "t": "Il régna trente ans, puis il abdiqua.",
+      "ok": true,
+      "pourquoi": "Période longue, mais complète."
+     },
+     {
+      "t": "Nous arrivames à midi.",
+      "ok": false,
+      "pourquoi": "Accent circonflexe : nous arrivâmes."
+     },
+     {
+      "t": "Je dormais quand la pluie commença.",
+      "ok": true,
+      "pourquoi": "Action en cours, puis événement."
+     }
+    ],
+    "explication": "Cherche le rôle du verbe dans l'histoire, puis fais le test du « il »."
+   }
+  ],
+  "verifier": [
+   {
+    "type": "qcm",
+    "phrase": "Je lisais au salon quand, brusquement, je ___ le livre.",
+    "choix": [
+     "lâchais",
+     "lâchai"
+    ],
+    "reponse": 1,
+    "explication": "Il lâcha brusquement : événement, donc -ai."
+   },
+   {
+    "type": "conjugaison",
+    "verbe": "envoyer",
+    "temps": "imparfait",
+    "sujet": "je",
+    "reponses": [
+     "j'envoyais"
+    ],
+    "explication": "Envoy- + ais. Au passé simple : j'envoyai."
+   },
+   {
+    "type": "vrai_faux",
+    "affirmation": "Une action qui dure longtemps se met toujours à l'imparfait.",
+    "reponse": false,
+    "explication": "Faux : « il régna quarante ans ». La durée close est présentée comme un tout."
+   },
+   {
+    "type": "trous",
+    "texte": "Autrefois, je ___ à pied. Un jour, je ___ un vélo et tout changea.",
+    "reponses": [
+     "voyageais",
+     "trouvai"
+    ],
+    "intrus": [
+     "voyageai",
+     "trouvais"
+    ],
+    "explication": "Il voyageait (habitude), il trouva (événement)."
+   },
+   {
+    "type": "reponse_courte",
+    "question": "Par quel pronom remplaces-tu « je » pour entendre la différence entre -ai et -ais ?",
+    "reponses": [
+     "il",
+     "elle",
+     "il ou elle",
+     "par il",
+     "par elle"
+    ],
+    "explication": "Il tomba / il tombait : la différence s'entend aussitôt."
+   }
+  ]
+ },
+ "sources": [
+  {
+   "nom": "Office québécois de la langue française",
+   "titre": "Formes du passé simple",
+   "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/24207/la-grammaire/le-verbe/conjugaison/formes-du-passe-simple"
+  },
+  {
+   "nom": "Office québécois de la langue française",
+   "titre": "Formes de l'imparfait",
+   "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/24195/la-grammaire/le-verbe/conjugaison/formes-de-limparfait"
+  },
+  {
+   "nom": "Office québécois de la langue française",
+   "titre": "Généralités sur le passé simple",
+   "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/index.php?id=24210"
+  },
+  {
+   "nom": "digiSchool",
+   "titre": "Imparfait et passé simple ; futur et conditionnel",
+   "url": "https://www.digischool.fr/cours/imparfait-et-passe-simple-futur-et-conditionnel"
+  }
+ ]
+}
