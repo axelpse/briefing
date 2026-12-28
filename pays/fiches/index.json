@@ -1,6 +1,12 @@
 {
   "fiches": [
     {
+      "id": "MG",
+      "nom": "Madagascar",
+      "drapeau": "🇲🇬",
+      "date": "2026-12-28"
+    },
+    {
       "id": "KM",
       "nom": "Comores",
       "drapeau": "🇰🇲",

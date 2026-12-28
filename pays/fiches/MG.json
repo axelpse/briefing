@@ -1,0 +1,596 @@
+{
+  "id": "MG",
+  "nom": "Madagascar",
+  "drapeau": "🇲🇬",
+  "date": "2026-12-28",
+  "accroche": "Une île plus grande que la France métropolitaine, à moins de 400 km de Mayotte. Elle a des forêts uniques, du nickel et la vanille la plus recherchée du monde. Pourtant, environ deux habitants sur trois vivent dans la pauvreté. Depuis octobre 2025, un colonel la dirige et la Russie s'y installe. Pourquoi une île si riche reste-t-elle si pauvre ?",
+  "identite": [
+    {
+      "label": "Nom officiel",
+      "valeur": "République de Madagascar"
+    },
+    {
+      "label": "Capitale",
+      "valeur": "Antananarivo (« Tana »)"
+    },
+    {
+      "label": "Population",
+      "valeur": "≈ 32 millions d'habitants (Banque mondiale, 2024)"
+    },
+    {
+      "label": "Superficie",
+      "valeur": "≈ 587 000 km² : l'une des quatre plus grandes îles du monde"
+    },
+    {
+      "label": "Espace maritime",
+      "valeur": "Plus d'un million de km² revendiqués, dont une partie disputée avec la France (îles Éparses)"
+    },
+    {
+      "label": "Langues officielles",
+      "valeur": "Malgache et français"
+    },
+    {
+      "label": "Religions",
+      "valeur": "Christianisme (catholiques et protestants), culte des ancêtres très présent, minorité musulmane surtout au nord-ouest"
+    },
+    {
+      "label": "Monnaie",
+      "valeur": "Ariary"
+    },
+    {
+      "label": "Régime",
+      "valeur": "Transition militaire depuis octobre 2025, en attendant un référendum et une présidentielle"
+    },
+    {
+      "label": "Chef de l'État",
+      "valeur": "Colonel Michaël Randrianirina, « président de la Refondation » (depuis le 17 octobre 2025)"
+    },
+    {
+      "label": "Premier ministre",
+      "valeur": "Mamitiana Rajaonarison (depuis le 15 mars 2026, vérifié en décembre 2026)"
+    },
+    {
+      "label": "Organisations",
+      "valeur": "ONU, Union africaine (suspendu en octobre 2025), SADC, COMESA, Commission de l'océan Indien, Francophonie"
+    }
+  ],
+  "carte": {
+    "points": [
+      {
+        "nom": "Antananarivo",
+        "lat": -18.88,
+        "lon": 47.51
+      },
+      {
+        "nom": "Toamasina (premier port)",
+        "lat": -18.15,
+        "lon": 49.4
+      },
+      {
+        "nom": "Antsiranana (Diego-Suarez)",
+        "lat": -12.28,
+        "lon": 49.29
+      },
+      {
+        "nom": "Mayotte",
+        "lat": -12.8,
+        "lon": 45.15
+      }
+    ],
+    "zoom": {
+      "titre": "Zoom : Madagascar et les îles voisines",
+      "bbox": [
+        36,
+        -27,
+        60,
+        -10
+      ],
+      "points": [
+        {
+          "nom": "Antananarivo",
+          "lat": -18.88,
+          "lon": 47.51
+        },
+        {
+          "nom": "Toamasina",
+          "lat": -18.15,
+          "lon": 49.4
+        },
+        {
+          "nom": "Mahajanga",
+          "lat": -15.72,
+          "lon": 46.32
+        },
+        {
+          "nom": "Toliara",
+          "lat": -23.35,
+          "lon": 43.67
+        },
+        {
+          "nom": "Antsiranana",
+          "lat": -12.28,
+          "lon": 49.29
+        },
+        {
+          "nom": "Mayotte",
+          "lat": -12.8,
+          "lon": 45.15
+        },
+        {
+          "nom": "Juan de Nova",
+          "lat": -17.05,
+          "lon": 42.72
+        },
+        {
+          "nom": "Europa",
+          "lat": -22.35,
+          "lon": 40.36
+        },
+        {
+          "nom": "La Réunion",
+          "lat": -21.11,
+          "lon": 55.53
+        }
+      ]
+    }
+  },
+  "sections": [
+    {
+      "titre": "🗺️ Géographie",
+      "texte": "Madagascar s'étire sur près de 1 600 km du nord au sud, à environ 400 km des côtes du Mozambique. Une longue chaîne de hautes terres, entre 800 et 1 500 mètres, traverse l'île. Antananarivo s'y trouve. Le point culminant, le Maromokotro, atteint 2 876 mètres dans le massif du Tsaratanana, au nord.\n\nLe relief coupe le climat en deux. À l'est, les vents de l'océan Indien apportent la pluie : c'est la côte des forêts, de la vanille et du girofle. À l'ouest, les grandes plaines sont plus sèches. Le Grand Sud est presque aride et souffre de sécheresses à répétition. La saison des pluies va de novembre à avril. C'est aussi celle des cyclones : en février 2026, le cyclone Gezani a durement touché Toamasina, le premier port du pays.\n\nLe lac Alaotra, le plus grand de l'île, est entouré de rizières qui comptent parmi les principales du pays. Des fleuves comme le Mangoky, à l'ouest, et le Mananjary, à l'est, descendent des hautes terres.\n\nL'île s'est séparée des continents il y a des dizaines de millions d'années. Ses plantes et ses animaux ont évolué seuls, d'où les lémuriens et les baobabs que l'on ne trouve nulle part ailleurs. La déforestation menace ce trésor : la forêt recule sous l'effet des cultures sur brûlis, du charbon de bois et du trafic de bois précieux.\n\nPlusieurs îles côtières font partie du pays, comme Nosy Be, au nord-ouest, et Sainte-Marie, à l'est."
+    },
+    {
+      "titre": "🏝️ Les îles Éparses : pourquoi se battre pour 43 km² ?",
+      "texte": "Autour de Madagascar, la France administre de petites îles sans habitants permanents. Antananarivo en revendique quatre : les Glorieuses, Juan de Nova, Europa et Bassas da India. Ensemble, elles font environ 43 km².\n\nL'enjeu est la mer. Ces îlots donneraient des droits sur environ 350 000 km² d'eaux, avec du poisson, un possible gaz et une route maritime très fréquentée.\n\nLa position malgache : la France a détaché ces îles de la colonie en 1960, juste avant l'indépendance, donc de façon arbitraire. En 1979, l'Assemblée générale de l'ONU a demandé à la France de négocier leur réintégration. Cette résolution n'est pas contraignante.\n\nLa position française : ces îles n'appartenaient à personne avant la prise de possession française, et la souveraineté n'est pas négociable. Paris propose une gestion commune.\n\nUne commission mixte, créée en 2019, s'est réunie de nouveau à Paris en juin et juillet 2025. Elle a seulement constaté l'existence d'un différend. Une cinquième île, Tromelin, est surtout disputée entre la France et Maurice."
+    },
+    {
+      "titre": "🏛️ Le système politique",
+      "texte": "En septembre 2025, des jeunes descendent dans la rue contre les coupures d'eau et d'électricité. La répression fait des morts et le mouvement réclame le départ du président Andry Rajoelina. Le 12 octobre, une unité de l'armée, le CAPSAT, rejoint les manifestants. Rajoelina quitte le pays. L'Assemblée nationale le destitue le 14 octobre, et la Haute Cour constitutionnelle invite le colonel Michaël Randrianirina à exercer les fonctions de chef de l'État.\n\nEst-ce un coup d'État ? L'Union africaine l'a jugé ainsi et a suspendu le pays dès octobre 2025. Le colonel le conteste : il dit avoir répondu à l'appel du peuple et s'appuie sur la décision de la Cour.\n\nLe pouvoir est concentré autour de lui. Il a renvoyé son premier gouvernement en mars 2026 et nommé Mamitiana Rajaonarison. Le Premier ministre dirige l'administration, la Présidence fixe la politique. L'Assemblée nationale, elle, est restée en place.\n\nLa suite est floue. Une concertation nationale doit mener à un référendum sur une nouvelle Constitution, puis à une présidentielle avant la fin de 2027. Mais le 26 décembre 2026, la presse a rapporté que la commission électorale excluait un référendum avant novembre 2027. La présidentielle pourrait donc glisser. Des députés proches du pouvoir demandent de ne pas se précipiter ; ses critiques y voient une transition qui s'installe."
+    },
+    {
+      "titre": "💶 Économie et ressources",
+      "texte": "La richesse produite atteint environ 20 milliards de dollars par an, soit un peu plus de 600 dollars par habitant (FMI, 2025). C'est l'un des niveaux les plus bas du monde.\n\nLa répartition du PIB : services 49 %, industrie 24 %, agriculture 22 % (le reste correspond à des taxes et ajustements). Mais l'emploi raconte autre chose : l'agriculture occupe 69 % des travailleurs. Beaucoup de gens produisent donc peu de valeur, surtout du riz pour se nourrir.\n\nLes ressources sont pourtant variées. Le nickel est le premier produit exporté, avec 17,7 % des ventes en 2025. Il vient surtout de la grande mine d'Ambatovy, qui produit aussi du cobalt, un métal utile aux batteries. Viennent ensuite le girofle, les vêtements, la vanille et le titane. Le pays a aussi du graphite, de l'or et des saphirs.\n\nMadagascar est le premier exportateur mondial de vanille. Elle demande un travail immense : chaque fleur est pollinisée à la main. Son prix varie tellement qu'une bonne année peut être suivie d'une ruine.\n\nLes premiers clients sont la France (18 %) et les États-Unis (16 %). Les premiers fournisseurs sont la Chine (25,5 %) et Oman (12 %), surtout pour le carburant dans ce dernier cas."
+    },
+    {
+      "titre": "📉 Pourquoi une île riche reste pauvre",
+      "texte": "Depuis l'indépendance, le niveau de vie moyen a reculé, un cas rare hors des pays en guerre. Quatre causes se renforcent.\n\nLa politique d'abord. Les crises de 1972, 2002, 2009 et 2025 ont chacune chassé un dirigeant sous la pression de la rue ou de l'armée. À chaque fois, des investisseurs partent et une partie de l'aide est gelée.\n\nL'électricité ensuite. Environ 36 % seulement de la population y a accès. La compagnie publique, la JIRAMA, vend le courant en dessous de son coût et accumule les dettes. Fin 2024, la capitale subissait environ six heures de coupure par jour. Sans courant fiable, peu d'usines.\n\nLes routes et les cyclones. Des régions entières sont isolées à la saison des pluies, et chaque cyclone détruit récoltes et ponts.\n\nLa démographie et la corruption enfin. La population augmente d'environ 2,4 % par an, presque aussi vite que l'économie. Le revenu par personne ne bouge donc guère. Et des ressources comme l'or ou le bois de rose sortent en partie en fraude, sans rien rapporter à l'État."
+    },
+    {
+      "titre": "🌐 Place dans le monde",
+      "texte": "Madagascar a longtemps gardé la France comme premier partenaire, avec des hauts et des bas. En 2026, le colonel Randrianirina joue sur plusieurs tableaux.\n\nLe 19 février, il rencontre Vladimir Poutine à Moscou. Le 24 février, il est reçu par Emmanuel Macron à Paris. La Russie livre des fusils et des drones en décembre 2025, puis des hélicoptères en février et des chars en avril. Des instructeurs russes forment l'armée depuis janvier.\n\nPourquoi Moscou s'y intéresse-t-elle ? L'île borde le canal du Mozambique, une route importante quand la mer Rouge est dangereuse. En avril, une délégation russe s'est rendue à Diego-Suarez, dont la baie est un excellent abri naturel pour des navires. Une enquête d'ONG publiée en septembre décrit aussi une campagne d'influence auprès des médias et des jeunes. Le pouvoir répond qu'il coopère avec tous les pays.\n\nLa Chine est le premier fournisseur du pays. L'Afrique du Sud est un voisin influent, par la SADC, l'organisation régionale d'Afrique australe. En janvier 2026, Antananarivo a dit vouloir rejoindre les BRICS, le club vu dans la leçon sur l'Inde."
+    },
+    {
+      "titre": "📍 Et pour Mayotte ?",
+      "texte": "La pointe nord-ouest de Madagascar est à environ 300 km de Mayotte : c'est la plus proche grande terre, bien plus près que La Réunion. Les liens sont anciens. Le kibushi, l'une des deux langues mahoraises, est une langue malgache, encore parlée dans plusieurs villages. Et le sultan qui a cédé Mayotte à la France en 1841, Andriantsoly, était un prince malgache.\n\nAujourd'hui, l'île est à la fois un voisin et une étape. Des barques partent de la région de Nosy Be vers Mayotte, avec des Malgaches mais aussi des migrants venus d'Afrique. La traversée est plus longue que depuis Anjouan, donc très risquée.\n\nMadagascar pourrait aussi mieux nourrir Mayotte : riz, viande, légumes. Les normes sanitaires européennes, le coût du transport et l'instabilité freinent ces échanges.\n\nEnfin, les îles Éparses et la présence russe se jouent dans les eaux voisines. Si Moscou obtenait un accès durable à Diego-Suarez, la France l'aurait à quelques heures de bateau de Mayotte."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "≈ 66,5 %",
+      "legende": "de la population dans la pauvreté (Banque mondiale, estimation 2025)",
+      "sens": "Deux personnes sur trois : une mauvaise récolte ou un cyclone suffit à faire manquer l'essentiel."
+    },
+    {
+      "valeur": "≈ 36 %",
+      "legende": "de la population a accès à l'électricité (FMI, rapport de 2025)",
+      "sens": "Sans courant, difficile d'étudier le soir, de conserver un vaccin ou d'ouvrir une usine. C'est ce qui a fait descendre les jeunes dans la rue en 2025."
+    },
+    {
+      "valeur": "69 % / 22 %",
+      "legende": "l'agriculture occupe 69 % des travailleurs, mais ne produit que 22 % du PIB",
+      "sens": "La plupart des paysans cultivent pour se nourrir, avec peu d'outils : beaucoup de travail pour peu de revenus."
+    },
+    {
+      "valeur": "17,7 %",
+      "legende": "des exportations viennent du nickel (2025)",
+      "sens": "Si le cours mondial baisse, l'État perd vite des recettes et des devises pour importer riz et carburant."
+    }
+  ],
+  "racines": {
+    "origines": "Les premiers Malgaches sont venus en grande partie d'Asie du Sud-Est, en pirogue, il y a plus de mille ans. Ils se sont mêlés à des populations d'Afrique de l'Est. La langue malgache est ainsi cousine de langues parlées à Bornéo. Au XIXe siècle, le royaume merina, installé sur les hautes terres, unifie une grande partie de l'île. La France la conquiert en 1895 et l'annexe en 1896. La colonie s'appuie sur des plantations et sur le travail forcé.",
+    "en_une_phrase": "Peuplée depuis l'Asie et l'Afrique, unifiée par le royaume merina, colonisée par la France, l'île devient indépendante en 1960, puis va de crise politique en crise politique jusqu'à la prise de pouvoir militaire de 2025.",
+    "dates_cles": [
+      {
+        "date": "XIXe siècle",
+        "fait": "Le royaume merina étend son autorité depuis Antananarivo et donne à l'île une première unité politique."
+      },
+      {
+        "date": "1896",
+        "fait": "La France annexe l'île ; le général Gallieni écrase la résistance et exile la reine Ranavalona III l'année suivante."
+      },
+      {
+        "date": "1947",
+        "fait": "Une insurrection contre la colonisation est réprimée dans le sang : le bilan reste discuté, de 11 000 à plus de 100 000 morts selon les sources."
+      },
+      {
+        "date": "1960",
+        "fait": "Madagascar devient indépendante, mais garde des liens étroits avec Paris, que beaucoup jugent trop étroits."
+      },
+      {
+        "date": "1972-1975",
+        "fait": "La rue chasse le président Tsiranana ; Didier Ratsiraka prend ensuite le pouvoir, rompt avec l'influence française et choisit le socialisme."
+      },
+      {
+        "date": "2002",
+        "fait": "Une élection contestée coupe le pays en deux pendant des mois, jusqu'à la victoire de Marc Ravalomanana."
+      },
+      {
+        "date": "2009",
+        "fait": "Andry Rajoelina renverse Ravalomanana avec l'appui d'une partie de l'armée ; l'aide internationale est gelée et l'économie s'effondre."
+      },
+      {
+        "date": "Octobre 2025",
+        "fait": "Après des semaines de manifestations de jeunes, le CAPSAT bascule et le colonel Randrianirina prend la tête de l'État."
+      }
+    ],
+    "precedent": "En 2009, la même unité militaire, le CAPSAT, avait aidé Andry Rajoelina à prendre le pouvoir. La transition devait être courte : elle a duré près de cinq ans. En 2025, le CAPSAT a renversé ce même Rajoelina. La différence : cette fois, un militaire dirige directement, et la Russie propose son aide là où les Occidentaux hésitent."
+  },
+  "a_retenir": [
+    "Une île immense et riche en ressources, mais environ deux habitants sur trois vivent dans la pauvreté.",
+    "Depuis octobre 2025, un colonel dirige une transition dont la fin recule.",
+    "Voisine de Mayotte, elle compte pour la migration, les îles Éparses et la rivalité entre la France et la Russie."
+  ],
+  "jours": [
+    {
+      "jour": 1,
+      "titre": "Carte d'identité et carte",
+      "contenu": [
+        "accroche",
+        "identite",
+        "carte"
+      ],
+      "quiz": [
+        {
+          "question": "Combien d'habitants compte Madagascar, environ ?",
+          "choix": [
+            "12 millions",
+            "32 millions",
+            "75 millions"
+          ],
+          "reponse": 1,
+          "explication": "Environ 32 millions en 2024, selon la Banque mondiale."
+        },
+        {
+          "question": "Qui dirige le pays depuis octobre 2025 ?",
+          "choix": [
+            "Andry Rajoelina",
+            "Marc Ravalomanana",
+            "Le colonel Michaël Randrianirina"
+          ],
+          "reponse": 2,
+          "explication": "Il porte le titre de « président de la Refondation »."
+        },
+        {
+          "question": "Quelles sont les langues officielles ?",
+          "choix": [
+            "Le malgache et le français",
+            "L'anglais et le swahili",
+            "Le malgache et l'arabe"
+          ],
+          "reponse": 0,
+          "explication": "Le malgache est la langue de tous ; le français reste celle d'une partie de l'administration et de l'école."
+        }
+      ]
+    },
+    {
+      "jour": 2,
+      "titre": "Géographie et îles Éparses",
+      "contenu": [
+        "section:0",
+        "section:1"
+      ],
+      "quiz": [
+        {
+          "question": "Quelle partie de l'île souffre le plus de la sécheresse ?",
+          "choix": [
+            "Le Grand Sud",
+            "La côte est",
+            "Les hautes terres du centre"
+          ],
+          "reponse": 0,
+          "explication": "Le Grand Sud est presque aride. La côte est, elle, reçoit les pluies de l'océan Indien."
+        },
+        {
+          "question": "Pourquoi les îles Éparses, si petites, sont-elles disputées ?",
+          "choix": [
+            "Pour leurs plages",
+            "Pour leurs habitants",
+            "Pour la zone maritime qu'elles donnent"
+          ],
+          "reponse": 2,
+          "explication": "43 km² de terre environ, mais des droits sur environ 350 000 km² de mer."
+        },
+        {
+          "question": "Que propose la France au sujet de ces îles ?",
+          "choix": [
+            "De les vendre",
+            "Une gestion commune, sans céder la souveraineté",
+            "De les rendre en 2027"
+          ],
+          "reponse": 1,
+          "explication": "Madagascar demande la restitution ; Paris n'accepte de discuter que de cogestion."
+        }
+      ]
+    },
+    {
+      "jour": 3,
+      "titre": "L'histoire en dates",
+      "contenu": [
+        "racines"
+      ],
+      "quiz": [
+        {
+          "question": "D'où venaient en grande partie les premiers Malgaches ?",
+          "choix": [
+            "D'Asie du Sud-Est",
+            "D'Europe",
+            "D'Australie"
+          ],
+          "reponse": 0,
+          "explication": "La langue malgache est cousine de langues de Bornéo. Des populations d'Afrique de l'Est se sont mêlées à eux."
+        },
+        {
+          "question": "Que s'est-il passé en 1947 ?",
+          "choix": [
+            "L'indépendance",
+            "Une insurrection contre la colonisation, durement réprimée",
+            "La découverte du nickel"
+          ],
+          "reponse": 1,
+          "explication": "Le bilan est encore discuté par les historiens."
+        },
+        {
+          "question": "Quel point commun relie 2009 et 2025 ?",
+          "choix": [
+            "Une guerre avec la France",
+            "Une élection sans incident",
+            "Le rôle décisif de l'unité militaire CAPSAT"
+          ],
+          "reponse": 2,
+          "explication": "Elle a aidé Rajoelina en 2009, puis l'a lâché en 2025."
+        }
+      ]
+    },
+    {
+      "jour": 4,
+      "titre": "Le système politique",
+      "contenu": [
+        "section:2"
+      ],
+      "quiz": [
+        {
+          "question": "Qu'est-ce qui a déclenché les manifestations de septembre 2025 ?",
+          "choix": [
+            "Les coupures d'eau et d'électricité",
+            "Une défaite militaire",
+            "Le prix de la vanille"
+          ],
+          "reponse": 0,
+          "explication": "Les jeunes demandaient d'abord des services de base."
+        },
+        {
+          "question": "Que doit-il se passer avant l'élection présidentielle ?",
+          "choix": [
+            "Une guerre civile",
+            "Un référendum sur une nouvelle Constitution",
+            "L'entrée dans l'Union européenne"
+          ],
+          "reponse": 1,
+          "explication": "C'est la feuille de route annoncée ; la commission électorale l'exclut avant novembre 2027."
+        },
+        {
+          "question": "Comment Michaël Randrianirina présente-t-il sa prise de pouvoir ?",
+          "choix": [
+            "Comme un coup d'État",
+            "Comme une victoire électorale",
+            "Comme une réponse à l'appel du peuple"
+          ],
+          "reponse": 2,
+          "explication": "L'Union africaine, elle, a suspendu le pays."
+        }
+      ]
+    },
+    {
+      "jour": 5,
+      "titre": "Économie : richesses et blocages",
+      "contenu": [
+        "section:3",
+        "section:4"
+      ],
+      "quiz": [
+        {
+          "question": "Quel est le premier produit exporté en 2025 ?",
+          "choix": [
+            "La vanille",
+            "Le nickel",
+            "Le riz"
+          ],
+          "reponse": 1,
+          "explication": "17,7 % des exportations, surtout grâce à la mine d'Ambatovy."
+        },
+        {
+          "question": "Pourquoi la vanille demande-t-elle tant de travail ?",
+          "choix": [
+            "Il faut la plonger en mer",
+            "Elle pousse la nuit",
+            "Chaque fleur est pollinisée à la main"
+          ],
+          "reponse": 2,
+          "explication": "C'est aussi pour cela qu'elle coûte cher."
+        },
+        {
+          "question": "Pourquoi la compagnie d'électricité est-elle en difficulté ?",
+          "choix": [
+            "Elle vend le courant en dessous de son coût",
+            "Elle a trop de clients riches",
+            "Elle n'a plus le droit de produire"
+          ],
+          "reponse": 0,
+          "explication": "La JIRAMA accumule les dettes, ce qui aggrave les coupures."
+        }
+      ]
+    },
+    {
+      "jour": 6,
+      "titre": "Place dans le monde et lien avec Mayotte",
+      "contenu": [
+        "section:5",
+        "section:6"
+      ],
+      "quiz": [
+        {
+          "question": "Quel pays livre des armes et envoie des instructeurs depuis la fin de 2025 ?",
+          "choix": [
+            "Le Japon",
+            "La Russie",
+            "Le Brésil"
+          ],
+          "reponse": 1,
+          "explication": "Fusils, drones, hélicoptères puis chars, entre décembre 2025 et avril 2026."
+        },
+        {
+          "question": "Qu'est-ce que le kibushi ?",
+          "choix": [
+            "Une langue malgache parlée à Mayotte",
+            "Un plat de riz",
+            "Une barque de pêche"
+          ],
+          "reponse": 0,
+          "explication": "C'est l'une des deux langues mahoraises, avec le shimaoré."
+        },
+        {
+          "question": "Pourquoi Diego-Suarez intéresse-t-elle des puissances étrangères ?",
+          "choix": [
+            "Pour ses mines d'or",
+            "Pour son université",
+            "Pour sa baie, un excellent abri pour des navires"
+          ],
+          "reponse": 2,
+          "explication": "Elle se trouve au nord de l'île, près du canal du Mozambique."
+        }
+      ]
+    },
+    {
+      "jour": 7,
+      "titre": "Bilan : chiffres clés et à retenir",
+      "contenu": [
+        "chiffres",
+        "a_retenir"
+      ],
+      "quiz": [
+        {
+          "question": "Quelle part de la population vit dans la pauvreté ?",
+          "choix": [
+            "Environ un quart",
+            "Environ deux tiers",
+            "Environ 95 %"
+          ],
+          "reponse": 1,
+          "explication": "66,5 %, selon l'estimation de la Banque mondiale pour 2025."
+        },
+        {
+          "question": "Que montre l'écart entre 69 % des emplois et 22 % du PIB dans l'agriculture ?",
+          "choix": [
+            "Que les paysans produisent peu de valeur avec beaucoup de travail",
+            "Que l'agriculture est très mécanisée",
+            "Que personne ne cultive le riz"
+          ],
+          "reponse": 0,
+          "explication": "C'est le signe d'une agriculture surtout vivrière."
+        },
+        {
+          "question": "Quelle part de la population a accès à l'électricité ?",
+          "choix": [
+            "Environ 90 %",
+            "Environ 60 %",
+            "Environ 36 %"
+          ],
+          "reponse": 2,
+          "explication": "Un frein majeur pour l'école, la santé et l'industrie."
+        },
+        {
+          "question": "Pourquoi une transition politique longue inquiète-t-elle ?",
+          "choix": [
+            "Celle de 2009 devait être courte et a duré près de cinq ans",
+            "Le pays n'a jamais connu de transition",
+            "Elle supprime la saison des pluies"
+          ],
+          "reponse": 0,
+          "explication": "Le précédent de 2009 explique la méfiance devant le report du calendrier."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Banque mondiale",
+      "titre": "Madagascar : vue d'ensemble (2026)",
+      "url": "https://www.worldbank.org/en/country/madagascar/overview"
+    },
+    {
+      "nom": "Fonds monétaire international",
+      "titre": "Le secteur de l'électricité et les réformes de la JIRAMA (2025)",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2025/english/sipea2025026.pdf.md"
+    },
+    {
+      "nom": "Crédit Agricole International",
+      "titre": "Madagascar : contexte économique (données Banque mondiale, FMI, Comtrade)",
+      "url": "https://international.groupecreditagricole.com/fr/accompagnement-a-l-international/madagascar/contexte-economique"
+    },
+    {
+      "nom": "Lloyds Bank",
+      "titre": "Le commerce extérieur de Madagascar (2025)",
+      "url": "https://www.lloydsbanktrade.com/en/market-potential/madagascar/trade-profile"
+    },
+    {
+      "nom": "Le Club des Juristes",
+      "titre": "Îles Éparses : où en sont les négociations ?",
+      "url": "https://www.leclubdesjuristes.com/international/differend-entre-la-france-et-madagascar-sur-les-iles-eparses-ou-en-sont-les-negociations-11483/"
+    },
+    {
+      "nom": "KOACI",
+      "titre": "Pas de référendum avant novembre 2027 (27 décembre 2026)",
+      "url": "https://www.koaci.com/article/2026/12/27/madagascar/politique/madagascar-pas-de-referendum-avant-novembre-2027-la-presidentielle-devient-incertaine_204153.html"
+    },
+    {
+      "nom": "Newsmada",
+      "titre": "Avertissement du Premier ministre (24 décembre 2026)",
+      "url": "https://newsmada.com/2026/12/24/mahazoarivo-avertissement-a-peine-voile-du-pm-envers-le-tim/"
+    },
+    {
+      "nom": "L'Express de Madagascar (AllAfrica)",
+      "titre": "La Russie livre des chars et des armes (avril 2026)",
+      "url": "https://fr.allafrica.com/stories/202604020516.html"
+    },
+    {
+      "nom": "France 24",
+      "titre": "Comment la Russie renforce sa présence à Madagascar (avril 2026)",
+      "url": "https://www.france24.com/fr/afrique/20260430-livraisons-armes-formation-africa-corps-russie-renforcement-pr%C3%A9sence-madagascar"
+    },
+    {
+      "nom": "Wikipédia",
+      "titre": "Michael Randrianirina",
+      "url": "https://en.wikipedia.org/wiki/Michael_Randrianirina"
+    },
+    {
+      "nom": "Wikipédia",
+      "titre": "Madagascar",
+      "url": "https://fr.wikipedia.org/wiki/Madagascar"
+    },
+    {
+      "nom": "Africanews",
+      "titre": "L'Union africaine suspend Madagascar (octobre 2025)",
+      "url": "https://www.africanews.com/2025/10/16/african-union-suspends-madagascar-from-the-bloc-following-military-coup/"
+    },
+    {
+      "nom": "Université Laval",
+      "titre": "Mayotte : histoire et langues",
+      "url": "https://axl.cefan.ulaval.ca/afrique/mayotte.htm"
+    },
+    {
+      "nom": "Wikipédia",
+      "titre": "Insurrection malgache de 1947",
+      "url": "https://en.wikipedia.org/wiki/Malagasy_Uprising"
+    }
+  ]
+}
