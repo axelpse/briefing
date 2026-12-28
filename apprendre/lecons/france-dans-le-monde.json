@@ -1,0 +1,498 @@
+{
+  "id": "france-dans-le-monde",
+  "titre": "La France dans le monde",
+  "temps_lecture": 5,
+  "accroche": "La France compte moins de 1 % des habitants de la planète. Pourtant, elle peut bloquer seule une décision du Conseil de sécurité de l'ONU. Elle l'a fait en 1976, à propos de Mayotte. D'où lui vient ce poids, et le garde-t-elle ?",
+  "carte_mentale": {
+    "centre": "La France dans le monde",
+    "sous_titre": "une puissance moyenne à portée mondiale",
+    "branches": [
+      {
+        "titre": "Le siège",
+        "ico": "🏛️",
+        "points": [
+          "Membre permanent du Conseil de sécurité",
+          "Droit de **veto**, comme quatre autres pays"
+        ]
+      },
+      {
+        "titre": "L'arme",
+        "ico": "☢️",
+        "points": [
+          "Dissuasion nucléaire indépendante",
+          "2e vendeur d'armes au monde (2021-2025)"
+        ]
+      },
+      {
+        "titre": "Les îles",
+        "ico": "🏝️",
+        "points": [
+          "Des territoires sur trois océans",
+          "2e espace maritime mondial"
+        ]
+      },
+      {
+        "titre": "La langue",
+        "ico": "🗣️",
+        "points": [
+          "396 millions de francophones",
+          "**65 %** vivent en Afrique"
+        ]
+      },
+      {
+        "titre": "Les limites",
+        "ico": "⚠️",
+        "points": [
+          "Dette, moyens militaires étirés",
+          "Recul en Afrique depuis 2022"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "Un SIÈGE, une BOMBE, des ÎLES, une LANGUE",
+      "liste": "Conseil de sécurité, dissuasion nucléaire, outre-mer, francophonie : les quatre piliers qui portent la France au-delà de sa taille.",
+      "image": "🪑💣🏝️👅",
+      "explication": "Imagine une table à quatre pieds : si un pied raccourcit, elle penche."
+    }
+  },
+  "sections": [
+    {
+      "titre": "🏛️ Un siège parmi les cinq",
+      "texte": "Tu as vu dans la leçon sur les acteurs que l'ONU réunit presque tous les États, mais que cinq pèsent plus que les autres. La France est l'un des cinq membres permanents du Conseil de sécurité, avec les États-Unis, la Chine, la Russie et le Royaume-Uni. Chacun peut bloquer une résolution par son veto.\n\nParis s'en sert très peu : son dernier veto date de 1989. Mais il compte même quand il dort, car les autres doivent négocier avec elle.\n\nLe 6 février 1976, la France l'a utilisé seule. Le texte critiquait le référendum qu'elle organisait à Mayotte, alors que les Comores venaient de devenir indépendantes. Pour Paris, les Mahorais devaient choisir. Pour les Comores et beaucoup d'États, l'archipel ne pouvait pas être divisé.\n\nLa France s'appuie aussi sur 166 ambassades. C'est le troisième réseau diplomatique du monde début 2026, derrière la Chine et les États-Unis."
+    },
+    {
+      "titre": "☢️ La bombe, l'assurance vie",
+      "texte": "La France possède l'arme nucléaire depuis 1960. Le principe s'appelle la dissuasion : convaincre un ennemi qu'une attaque contre nos intérêts vitaux lui coûterait trop cher. De Gaulle voulait que cette décision ne dépende de personne, pas même de Washington.\n\nLe stock était d'environ 290 têtes. Le 2 mars 2026, à l'île Longue, Emmanuel Macron a annoncé qu'il augmenterait, sans dire de combien. Il a aussi proposé une « dissuasion avancée » : des avions français pourraient être déployés chez des alliés européens. Le président français garderait seul la décision.\n\nSes partisans y voient une protection face à la Russie et au doute sur l'aide américaine. Ses critiques craignent une nouvelle course aux armements.\n\nLa France vend aussi des armes : 9,8 % des exportations mondiales entre 2021 et 2025, le deuxième rang, selon l'institut SIPRI. Son premier client est l'Inde."
+    },
+    {
+      "titre": "🏝️ Des îles qui font un géant des mers",
+      "texte": "Les outre-mer placent la France dans l'Atlantique, l'océan Indien et le Pacifique. Près de 2,8 millions de personnes y vivent. Ces territoires lui donnent le deuxième espace maritime du monde : 10,2 millions de km², dont 97 % grâce à eux.\n\nLe revers est double. Cet espace est immense à surveiller, avec environ 7 150 marins répartis en cinq zones. Et certaines îles sont contestées : les Comores revendiquent Mayotte, Madagascar plusieurs îles Éparses, Maurice Tromelin. En Nouvelle-Calédonie, l'avenir institutionnel divise les habitants eux-mêmes.",
+      "carte": {
+        "titre": "La France, présente sur trois océans",
+        "groupes": [
+          {
+            "nom": "France métropolitaine",
+            "pays": [
+              "FR"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Guyane",
+            "lat": 4.0,
+            "lon": -53.0
+          },
+          {
+            "nom": "Guadeloupe et Martinique",
+            "lat": 15.4,
+            "lon": -61.3
+          },
+          {
+            "nom": "Saint-Pierre-et-Miquelon",
+            "lat": 46.8,
+            "lon": -56.2
+          },
+          {
+            "nom": "Mayotte",
+            "lat": -12.8,
+            "lon": 45.15
+          },
+          {
+            "nom": "La Réunion",
+            "lat": -21.11,
+            "lon": 55.53
+          },
+          {
+            "nom": "Kerguelen (sans habitants permanents)",
+            "lat": -49.3,
+            "lon": 69.3
+          },
+          {
+            "nom": "Nouvelle-Calédonie",
+            "lat": -21.3,
+            "lon": 165.5
+          },
+          {
+            "nom": "Polynésie française",
+            "lat": -17.6,
+            "lon": -149.4
+          }
+        ],
+        "legende": "Aucun de ces points n'est grand, mais chacun ouvre autour de lui une zone de mer où la France a seule le droit de pêcher et d'exploiter le sous-sol. Quelques territoires ne sont pas indiqués."
+      }
+    },
+    {
+      "titre": "🗣️ Une langue plus africaine que française",
+      "texte": "La langue est un soft power : elle attire étudiants, films, entreprises. En 2026, 396 millions de personnes parlent français, selon l'Organisation internationale de la Francophonie. C'est la quatrième langue du monde. Et 65 % des francophones vivent en Afrique.\n\nL'avenir du français se joue donc à Kinshasa ou à Abidjan plus qu'à Paris. Ce n'est pas toujours un atout pour la France : on peut parler français et refuser sa politique."
+    },
+    {
+      "titre": "📉 L'Afrique, là où le recul se voit",
+      "texte": "Après les indépendances, la France a gardé bases, accords et réseaux dans ses anciennes colonies. Une leçon sera consacrée à cette « Françafrique ».\n\nDepuis 2022, tout s'est accéléré. Le Mali, le Burkina Faso et le Niger ont exigé le départ des soldats français. Le Tchad et le Sénégal ont suivi en 2025. Les raisons se mêlent : échec face aux jihadistes, mémoire coloniale, volonté de souveraineté, et propagande russe. Djibouti reste la grande base permanente sur le continent.",
+      "carte": {
+        "titre": "Les pays quittés par l'armée française depuis 2022",
+        "bbox": [
+          -20,
+          -15,
+          56,
+          30
+        ],
+        "groupes": [
+          {
+            "nom": "Départ des troupes françaises (2022-2025)",
+            "pays": [
+              "ML",
+              "BF",
+              "NE",
+              "TD",
+              "SN",
+              "CI",
+              "CF"
+            ]
+          },
+          {
+            "nom": "Djibouti, principale base restante",
+            "pays": [
+              "DJ"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Dakar",
+            "lat": 14.7,
+            "lon": -17.45,
+            "cote": "droite"
+          },
+          {
+            "nom": "Bamako",
+            "lat": 12.64,
+            "lon": -8.0,
+            "cote": "droite"
+          },
+          {
+            "nom": "N'Djamena",
+            "lat": 12.11,
+            "lon": 15.04,
+            "cote": "droite"
+          },
+          {
+            "nom": "Djibouti",
+            "lat": 11.59,
+            "lon": 43.15,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Mayotte",
+            "lat": -12.8,
+            "lon": 45.15,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Le retrait concerne une bande presque continue, du Sénégal au Tchad. En Côte d'Ivoire et au Sénégal, il a été négocié ; quelques conseillers peuvent rester. La France se recentre sur Djibouti et l'océan Indien."
+      }
+    },
+    {
+      "titre": "⚖️ Alors, grande ou moyenne ?",
+      "texte": "Les deux. Par son économie, la France figure parmi les dix premières, loin derrière les États-Unis et la Chine. Par sa dette, elle est contrainte. Par son siège, sa bombe et ses mers, elle agit comme un pays plus grand.\n\nSa stratégie consiste à utiliser l'Europe comme un levier : seule, elle propose ; à 27, elle peut peser. Mais ses partenaires ne la suivent pas toujours."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "5",
+      "legende": "membres permanents du Conseil de sécurité, dont la France (depuis 1945)",
+      "sens": "Un seul veto suffit à bloquer une résolution : les autres doivent discuter avec Paris."
+    },
+    {
+      "valeur": "10,2 millions de km²",
+      "legende": "espace maritime français, dont 97 % outre-mer",
+      "sens": "Pêche, ressources et présence militaire, mais une surface très difficile à surveiller."
+    },
+    {
+      "valeur": "396 millions",
+      "legende": "francophones dans le monde (OIF, 2026)",
+      "sens": "Une audience mondiale, dont l'avenir dépend surtout des écoles africaines."
+    },
+    {
+      "valeur": "9,8 %",
+      "legende": "des exportations mondiales d'armes, 2e rang (SIPRI, 2021-2025)",
+      "sens": "Chaque vente crée un lien de plusieurs décennies : formation, pièces, entretien."
+    }
+  ],
+  "racines": {
+    "origines": "La France a construit un vaste empire colonial, surtout au XIXe siècle. Vaincue en 1940, elle termine la Seconde Guerre mondiale dans le camp des vainqueurs et obtient son siège à l'ONU. Elle perd ensuite son empire. De Gaulle mise alors sur la bombe, l'Europe et un réseau d'alliés africains pour garder son rang.",
+    "en_une_phrase": "Privée de son empire, la France a gardé un rang mondial grâce à un siège, une bombe, des îles et une langue.",
+    "dates_cles": [
+      {
+        "date": "1945",
+        "fait": "La France devient membre permanent du Conseil de sécurité."
+      },
+      {
+        "date": "1960",
+        "fait": "Premier essai nucléaire ; la plupart des colonies d'Afrique deviennent indépendantes."
+      },
+      {
+        "date": "1966",
+        "fait": "De Gaulle quitte le commandement militaire de l'OTAN, sans quitter l'alliance."
+      },
+      {
+        "date": "1976",
+        "fait": "Veto solitaire au Conseil de sécurité, à propos de Mayotte."
+      },
+      {
+        "date": "2003",
+        "fait": "Paris s'oppose à la guerre américaine en Irak."
+      },
+      {
+        "date": "2025",
+        "fait": "L'armée française quitte le Tchad puis le Sénégal."
+      }
+    ],
+    "precedent": "En 1956, la France et le Royaume-Uni attaquent l'Égypte pour reprendre le canal de Suez. Washington et Moscou les forcent à reculer. Londres en conclut qu'il faut coller aux États-Unis, Paris qu'il faut pouvoir s'en passer. Aujourd'hui, le doute sur l'aide américaine ramène plusieurs Européens vers l'idée française, mais chacun craint d'en payer le prix."
+  },
+  "a_retenir": [
+    "Quatre piliers : le siège à l'ONU, la dissuasion, les outre-mer, la langue.",
+    "L'influence militaire recule en Afrique de l'Ouest, alors que la francophonie y grandit.",
+    "Seule, la France est une puissance moyenne ; l'Europe est son levier."
+  ],
+  "dans_l_actu": "Le mandat des casques bleus au Liban, où servent des soldats français, s'achève le 31 décembre 2026. Et dans le briefing du 28 décembre, l'ONU se prépare à une direction par intérim, faute d'accord entre les grandes puissances : c'est au Conseil de sécurité, où la France siège, que tout se bloque ou se débloque.",
+  "quiz": [
+    {
+      "question": "Que permet le droit de veto au Conseil de sécurité ?",
+      "choix": [
+        "D'imposer une décision aux autres",
+        "De bloquer seul une résolution",
+        "D'exclure un pays de l'ONU"
+      ],
+      "reponse": 1,
+      "explication": "Le veto empêche, il n'impose pas."
+    },
+    {
+      "question": "D'où vient l'essentiel de l'espace maritime français ?",
+      "choix": [
+        "De l'outre-mer",
+        "De la côte atlantique",
+        "De la Méditerranée"
+      ],
+      "reponse": 0,
+      "explication": "97 % des 10,2 millions de km² viennent des outre-mer."
+    },
+    {
+      "question": "Où vivent la plupart des francophones ?",
+      "choix": [
+        "En France",
+        "Au Canada",
+        "En Afrique"
+      ],
+      "reponse": 2,
+      "explication": "65 % d'entre eux, selon l'OIF en 2026."
+    },
+    {
+      "question": "Dans la « dissuasion avancée » annoncée en mars 2026, qui décide d'employer l'arme nucléaire ?",
+      "choix": [
+        "Les 27 pays de l'Union",
+        "Le président français seul",
+        "L'OTAN"
+      ],
+      "reponse": 1,
+      "explication": "Des avions pourraient être déployés chez des alliés, mais la décision reste française."
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "association",
+        "consigne": "Associe chaque chiffre à ce qu'il mesure.",
+        "paires": [
+          [
+            "396 millions",
+            "Francophones dans le monde (2026)"
+          ],
+          [
+            "97 %",
+            "Part de l'outre-mer dans l'espace maritime français"
+          ],
+          [
+            "166",
+            "Ambassades françaises (2026)"
+          ],
+          [
+            "9,8 %",
+            "Part de la France dans les ventes d'armes mondiales"
+          ]
+        ],
+        "explication": "Langue, îles, diplomatie, armes : des atouts de natures très différentes."
+      },
+      {
+        "type": "classement",
+        "consigne": "Contrainte (hard power) ou séduction (soft power) ?",
+        "categories": [
+          "Hard power",
+          "Soft power"
+        ],
+        "elements": [
+          {
+            "t": "La dissuasion nucléaire",
+            "c": 0
+          },
+          {
+            "t": "La francophonie",
+            "c": 1
+          },
+          {
+            "t": "La base de Djibouti",
+            "c": 0
+          },
+          {
+            "t": "Le cinéma français",
+            "c": 1
+          },
+          {
+            "t": "Les sous-marins",
+            "c": 0
+          },
+          {
+            "t": "L'accueil d'étudiants étrangers",
+            "c": 1
+          }
+        ],
+        "explication": "Tu as vu ces deux notions dans la leçon sur la puissance. La France joue sur les deux."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Une résolution de l'ONU gêne la France. Quatorze membres du Conseil de sécurité sur quinze sont prêts à la voter. Tu conseilles le président.",
+        "question": "Quel conseil tient le mieux compte du poids réel du veto ?",
+        "choix": [
+          "Mettre un veto à chaque désaccord : il est fait pour cela",
+          "Négocier d'abord un texte acceptable, et garder le veto en dernier recours",
+          "Quitter le Conseil de sécurité"
+        ],
+        "reponse": 1,
+        "retours": [
+          "C'est légal, mais tu te retrouves isolé et tu relances la critique d'un privilège hérité de 1945.",
+          "Oui : la simple possibilité du veto pousse les autres à modifier le texte.",
+          "Tu perdrais ton principal levier diplomatique."
+        ],
+        "explication": "Le veto pèse surtout comme une menace. La France n'en a plus utilisé depuis 1989."
+      },
+      {
+        "type": "ordre",
+        "consigne": "Remets ces événements dans l'ordre.",
+        "elements": [
+          "Siège permanent à l'ONU (1945)",
+          "Premier essai nucléaire (1960)",
+          "Veto à propos de Mayotte (1976)",
+          "Opposition à la guerre en Irak (2003)",
+          "Départ du Sénégal (2025)"
+        ],
+        "explication": "Le rang s'est construit après 1945, puis il s'est heurté à un monde qui change."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "vrai_faux",
+        "affirmation": "La plupart des francophones vivent en Europe.",
+        "reponse": false,
+        "explication": "Faux : 65 % vivent en Afrique."
+      },
+      {
+        "type": "qcm",
+        "question": "Pourquoi une petite île inhabitée intéresse-t-elle la France ?",
+        "choix": [
+          "Elle ouvre des droits exclusifs sur la mer autour",
+          "Elle donne un siège de plus à l'ONU",
+          "Elle rapporte des impôts"
+        ],
+        "reponse": 0,
+        "explication": "C'est la zone économique exclusive, jusqu'à 370 km des côtes."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "Dans quel pays de la Corne de l'Afrique la France garde-t-elle sa grande base permanente ?",
+        "reponses": [
+          "Djibouti",
+          "à Djibouti",
+          "le Djibouti"
+        ],
+        "explication": "Djibouti borde Bab el-Mandeb, l'un des détroits vus dans la leçon sur les routes maritimes."
+      },
+      {
+        "type": "tri",
+        "consigne": "Sélectionne les pays que l'armée française a quittés entre 2022 et 2025.",
+        "elements": [
+          {
+            "t": "Mali",
+            "ok": true,
+            "pourquoi": "Départ en 2022."
+          },
+          {
+            "t": "Djibouti",
+            "ok": false,
+            "pourquoi": "La base y est maintenue."
+          },
+          {
+            "t": "Niger",
+            "ok": true,
+            "pourquoi": "Départ fin 2023."
+          },
+          {
+            "t": "Sénégal",
+            "ok": true,
+            "pourquoi": "Bases rendues en juillet 2025."
+          }
+        ],
+        "explication": "Le recul touche surtout l'Afrique de l'Ouest et le Sahel."
+      },
+      {
+        "type": "qcm",
+        "question": "Quelle phrase résume le mieux la place de la France ?",
+        "choix": [
+          "Une superpuissance comme les États-Unis",
+          "Un petit pays sans influence",
+          "Une puissance moyenne aux moyens d'action mondiaux"
+        ],
+        "reponse": 2,
+        "explication": "Économie parmi les dix premières, mais siège, bombe et mers qui portent loin."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "nom": "Nations unies",
+      "titre": "Conseil de sécurité, séance du 6 février 1976 sur les Comores (compte rendu)",
+      "url": "https://digitallibrary.un.org/record/70879/files/S_PV.1888-FR.pdf"
+    },
+    {
+      "nom": "Sénat",
+      "titre": "L'organisation du réseau diplomatique français (2026)",
+      "url": "https://www.senat.fr/rap/r25-867/r25-867-syn.pdf"
+    },
+    {
+      "nom": "Ministère des Affaires étrangères",
+      "titre": "Le français devient la 4e langue la plus parlée au monde (2026)",
+      "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/journee-internationale-de-la-francophonie-2026-le-francais-devient-la-4eme-langue-la-plus-parlee-au"
+    },
+    {
+      "nom": "SIPRI",
+      "titre": "Les transferts d'armes mondiaux augmentent de près de 10 % (mars 2026)",
+      "url": "https://www.sipri.org/media/press-release/2026/global-arms-flows-jump-nearly-10-cent-"
+    },
+    {
+      "nom": "The Conversation",
+      "titre": "Dissuasion nucléaire : tournant majeur dans la stratégie française et européenne (mars 2026)",
+      "url": "https://theconversation.com/dissuasion-nucleaire-tournant-majeur-dans-la-strategie-francaise-et-europeenne-277387"
+    },
+    {
+      "nom": "Vie publique",
+      "titre": "Stratégie maritime de la France : quelle place pour les outre-mer ?",
+      "url": "https://www.vie-publique.fr/eclairage/286043-strategie-maritime-de-la-france-quelle-place-pour-les-outre-mer"
+    },
+    {
+      "nom": "Al Jazeera",
+      "titre": "La France rend ses dernières bases militaires au Sénégal (juillet 2025)",
+      "url": "https://www.aljazeera.com/news/2025/7/17/former-colonial-ruler-france-hands-over-its-last-military-bases-in-senegal"
+    }
+  ]
+}
