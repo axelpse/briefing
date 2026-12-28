@@ -1,6 +1,11 @@
 {
   "regles": [
     {
+      "id": "homme-de-paille",
+      "titre": "L'homme de paille : déformer pour mieux réfuter",
+      "debut": "2026-12-28"
+    },
+    {
       "id": "question-rhetorique",
       "titre": "La question rhétorique",
       "debut": "2026-12-07"

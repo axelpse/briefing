@@ -1,0 +1,686 @@
+{
+  "id": "homme-de-paille",
+  "titre": "L'homme de paille : déformer pour mieux réfuter",
+  "debut": "2026-12-28",
+  "accroche": "« Je propose de limiter la vitesse devant l'école. — Ah, vous voulez donc interdire la voiture ! » Personne n'a dit cela. Alors pourquoi te retrouves-tu à te défendre ?",
+  "rappel": {
+    "regle": "L'homme de paille consiste à remplacer la thèse de l'autre par une version exagérée ou fausse, plus facile à battre, puis à réfuter cette version.",
+    "astuce": "Demande-toi : « A-t-il vraiment dit ça ? » Compare la phrase d'origine et la phrase attaquée. Si des mots comme « tout », « jamais », « interdire » sont apparus en route, méfie-toi."
+  },
+  "carte_mentale": {
+    "centre": "L'homme de paille",
+    "sous_titre": "battre une copie, pas l'original",
+    "branches": [
+      {
+        "titre": "C'est quoi ?",
+        "ico": "📌",
+        "points": [
+          "Déformer la thèse, puis réfuter la **déformation**",
+          "La vraie thèse reste debout"
+        ]
+      },
+      {
+        "titre": "Les déformations",
+        "ico": "✂️",
+        "points": [
+          "**Exagérer** : « limiter » devient « interdire »",
+          "**Simplifier**, sortir du **contexte**",
+          "Attaquer le défenseur le plus faible"
+        ]
+      },
+      {
+        "titre": "La repérer",
+        "ico": "🔍",
+        "points": [
+          "« Donc, selon vous… », « En fait, vous voulez… »",
+          "Test : a-t-il vraiment dit ça ?"
+        ]
+      },
+      {
+        "titre": "Y répondre",
+        "ico": "🛡️",
+        "points": [
+          "**Redire** sa thèse exacte en une phrase",
+          "Demander : où ai-je dit cela ?"
+        ]
+      },
+      {
+        "titre": "Faire mieux",
+        "ico": "🤝",
+        "points": [
+          "Reformuler l'autre jusqu'à ce qu'il dise **oui**",
+          "Puis seulement, critiquer"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "Il frappe l'épouvantail, pas le paysan",
+      "liste": "L'épouvantail de paille ressemble à ton adversaire, mais ne rend pas les coups. Cherche toujours où est resté le paysan, c'est-à-dire la vraie thèse.",
+      "image": "🌾🥊👨‍🌾",
+      "explication": "Un mannequin de paille est facile à renverser : c'est tout l'intérêt de la ruse."
+    }
+  },
+  "regle": [
+    {
+      "titre": "📌 C'est quoi ?",
+      "texte": "Un homme de paille est un mannequin. On l'habille comme l'adversaire, on le renverse, et on se déclare vainqueur.\n\nLe mécanisme a trois temps. A soutient une thèse. B la remplace par une version voisine, mais plus fragile. B démolit cette version et conclut que A a tort.\n\nLe raisonnement est faux, parce que la réfutation porte sur autre chose. Même si la version déformée est absurde, la thèse de départ n'a pas été touchée.\n\nC'est le premier stratagème de Schopenhauer, qu'il nomme « l'extension » : étirer l'affirmation de l'autre au-delà de ses limites, et resserrer la sienne au maximum. Plus une thèse est générale, plus elle offre de prises.\n\nCe n'est pas toujours volontaire. On déforme aussi parce qu'on a mal écouté."
+    },
+    {
+      "titre": "🎤 Exemples célèbres",
+      "texte": "Schopenhauer donne lui-même un exemple. Il affirme que les Anglais excellent dans le théâtre. On lui oppose qu'ils sont faibles en opéra. Il répond que la musique n'était pas dans son propos : on avait élargi sa thèse.\n\nAprès la publication de « L'Origine des espèces » par Darwin, en 1859, des caricatures l'ont dessiné en singe. On lui prêtait l'idée que l'homme descend des singes que l'on voit aujourd'hui. Sa théorie parle d'ancêtres communs, ce qui est très différent.\n\nEn 1952, Richard Nixon, candidat à la vice-présidence des États-Unis, est mis en cause pour un fonds payé par des soutiens. À la télévision, il s'explique sur ses comptes, puis raconte qu'on a offert à ses filles un petit chien, Checkers, et qu'elles le garderont. Personne ne réclamait le chien. Ce passage est souvent cité comme un homme de paille : il répond à un reproche que nul n'avait fait, avec beaucoup de pathos."
+    },
+    {
+      "titre": "🔍 Comment la repérer ?",
+      "texte": "Guette les phrases de passage : « Donc, selon vous… », « En fait, ce que vous voulez, c'est… », « Vous êtes de ceux qui pensent que… ».\n\nPuis compare les deux versions. Quatre déformations reviennent :\n\nL'exagération. « Réduire » devient « supprimer », « certains » devient « tous ».\n\nLa simplification. Une position à trois conditions perd ses conditions.\n\nLa sortie de contexte. On cite la moitié d'une phrase.\n\nLe mauvais représentant. On répond au partisan le plus extrême, comme s'il parlait pour tous.\n\nAttention : toute reformulation n'est pas une ruse. Tirer une conséquence logique d'une thèse est permis, à condition de le dire et de montrer le lien. Et si l'adversaire a vraiment tenu un propos extrême, le citer n'est pas le déformer."
+    },
+    {
+      "titre": "🛡️ Comment y répondre ?",
+      "texte": "Première parade : ne défends pas le mannequin. Si tu réponds « Mais non, je ne veux pas interdire la voiture », tu parles déjà de l'idée de l'autre.\n\nDeuxième parade : redis ta thèse, courte et précise. « Je propose 30 km/h devant l'école, aux heures d'entrée et de sortie. Êtes-vous contre cela ? » Schopenhauer donne le même conseil : préciser exactement le point discuté.\n\nTroisième parade : demande la source. « À quel moment ai-je dit cela ? »\n\nPour prévenir l'attaque, annonce tes limites dès le départ : « Je ne parle que des heures d'école. »\n\nPour débattre honnêtement, fais l'inverse de l'homme de paille. Reformule la thèse de l'autre dans sa version la plus solide, jusqu'à ce qu'il dise « oui, c'est cela ». Ta critique n'en sera que plus forte, et ton ethos aussi."
+    }
+  ],
+  "exemples": [
+    {
+      "bon": "« Vous voulez contrôler les dépenses de la commune ? Vous voulez donc fermer les écoles ! »",
+      "pourquoi": "« Contrôler » est devenu « fermer les écoles ». La thèse a été exagérée."
+    },
+    {
+      "bon": "« Les écologistes veulent qu'on retourne vivre dans des grottes. »",
+      "pourquoi": "On prête à tout un camp une idée absurde que ses responsables ne défendent pas."
+    },
+    {
+      "bon": "« Vous dites que ce médicament a des effets secondaires : vous êtes donc contre la médecine. »",
+      "pourquoi": "Une critique précise est transformée en rejet général."
+    }
+  ],
+  "exercices": [
+    {
+      "jour": 1,
+      "titre": "Découverte : vraie thèse ou mannequin ?",
+      "items": [
+        {
+          "consigne": "La réponse vise-t-elle la vraie thèse ?",
+          "phrase": "— Il faudrait plus de pistes cyclables. — Vous voulez supprimer toutes les routes !",
+          "choix": [
+            "Un homme de paille (thèse déformée)",
+            "Une réponse à la vraie thèse"
+          ],
+          "reponse": 0,
+          "explication": "« Plus de pistes » n'est pas « supprimer les routes ». La thèse est exagérée."
+        },
+        {
+          "consigne": "La réponse vise-t-elle la vraie thèse ?",
+          "phrase": "— Il faudrait plus de pistes cyclables. — Elles coûtent cher et peu de gens s'en serviront ici.",
+          "choix": [
+            "Un homme de paille (thèse déformée)",
+            "Une réponse à la vraie thèse"
+          ],
+          "reponse": 1,
+          "explication": "On discute bien des pistes cyclables, avec deux arguments. On peut les contester, mais ils visent la bonne cible."
+        },
+        {
+          "consigne": "La réponse vise-t-elle la vraie thèse ?",
+          "phrase": "— Je préfère qu'on limite les écrans avant six ans. — Donc vous rejetez toute la technologie.",
+          "choix": [
+            "Un homme de paille (thèse déformée)",
+            "Une réponse à la vraie thèse"
+          ],
+          "reponse": 0,
+          "explication": "La limite d'âge a disparu, et « limiter » est devenu « rejeter »."
+        },
+        {
+          "consigne": "La réponse vise-t-elle la vraie thèse ?",
+          "phrase": "— Le port devrait ouvrir le dimanche. — Les salariés n'ont pas été consultés sur ce point.",
+          "choix": [
+            "Un homme de paille (thèse déformée)",
+            "Une réponse à la vraie thèse"
+          ],
+          "reponse": 1,
+          "explication": "L'objection porte sur la proposition telle qu'elle a été faite."
+        },
+        {
+          "consigne": "La réponse vise-t-elle la vraie thèse ?",
+          "phrase": "— Cette loi mérite un débat plus long. — Vous êtes donc du côté des fraudeurs.",
+          "choix": [
+            "Un homme de paille (thèse déformée)",
+            "Une réponse à la vraie thèse"
+          ],
+          "reponse": 0,
+          "explication": "Demander du temps n'est pas défendre la fraude."
+        }
+      ]
+    },
+    {
+      "jour": 2,
+      "titre": "Quelle déformation ?",
+      "items": [
+        {
+          "consigne": "Comment la thèse a-t-elle été déformée ?",
+          "phrase": "— Certains contrôles sont inutiles. — Vous voulez supprimer tous les contrôles !",
+          "choix": [
+            "Exagération",
+            "Sortie de contexte",
+            "Mauvais représentant"
+          ],
+          "reponse": 0,
+          "explication": "« Certains » est devenu « tous »."
+        },
+        {
+          "consigne": "Comment la thèse a-t-elle été déformée ?",
+          "phrase": "Un élu dit : « Augmenter l'impôt serait une erreur, sauf en cas de guerre. » Le tract adverse cite : « Augmenter l'impôt… en cas de guerre. »",
+          "choix": [
+            "Mauvais représentant",
+            "Sortie de contexte",
+            "Exagération"
+          ],
+          "reponse": 1,
+          "explication": "La citation coupée inverse l'idée principale."
+        },
+        {
+          "consigne": "Comment la thèse a-t-elle été déformée ?",
+          "phrase": "— Beaucoup d'agriculteurs demandent des aides. — Un agriculteur a brûlé des pneus hier : voilà ce qu'ils veulent, le chaos.",
+          "choix": [
+            "Sortie de contexte",
+            "Une vraie réfutation",
+            "Mauvais représentant"
+          ],
+          "reponse": 2,
+          "explication": "Un cas extrême est présenté comme la voix de tous."
+        },
+        {
+          "consigne": "Comment la thèse a-t-elle été déformée ?",
+          "phrase": "— Je soutiens l'accord si les contrôles sont publics et s'il est limité à deux ans. — Vous soutenez cet accord les yeux fermés.",
+          "choix": [
+            "Simplification : les conditions ont disparu",
+            "Mauvais représentant",
+            "Une vraie réfutation"
+          ],
+          "reponse": 0,
+          "explication": "Les deux conditions étaient le cœur de la position."
+        },
+        {
+          "consigne": "Comment la thèse a-t-elle été déformée ?",
+          "phrase": "— Il faut négocier avec ce pays. — Vous voulez donc lui céder sur tout.",
+          "choix": [
+            "Sortie de contexte",
+            "Exagération",
+            "Mauvais représentant"
+          ],
+          "reponse": 1,
+          "explication": "Négocier peut vouloir dire obtenir. « Céder sur tout » est un ajout."
+        }
+      ]
+    },
+    {
+      "jour": 3,
+      "titre": "Dans les débats politiques",
+      "items": [
+        {
+          "phrase": "« Je propose de mieux accueillir les réfugiés reconnus par la loi. » Quelle reprise est fidèle ?",
+          "choix": [
+            "« Vous voulez ouvrir toutes les frontières. »",
+            "« Vous voulez améliorer l'accueil de ceux qui ont obtenu l'asile. »",
+            "« Vous êtes contre la loi. »"
+          ],
+          "reponse": 1,
+          "explication": "Elle garde la limite posée par l'orateur : les réfugiés reconnus."
+        },
+        {
+          "phrase": "« Je propose de renforcer les contrôles aux frontières. » Quelle reprise est un homme de paille ?",
+          "choix": [
+            "« Vous voulez plus de contrôles aux frontières. »",
+            "« Avec quels moyens allez-vous contrôler ? »",
+            "« Vous détestez les étrangers. »"
+          ],
+          "reponse": 2,
+          "explication": "On remplace une mesure par une haine supposée. La ruse existe dans tous les camps."
+        },
+        {
+          "phrase": "« Il faut revoir le budget de l'armée. » Pourquoi répondre « Vous voulez nous laisser sans défense » est-il trompeur ?",
+          "choix": [
+            "Parce que « revoir » peut vouloir dire mieux dépenser",
+            "Parce que l'armée ne coûte rien",
+            "Parce qu'on n'a pas le droit de parler de l'armée"
+          ],
+          "reponse": 0,
+          "explication": "« Revoir » a été transformé en « supprimer ». Il fallait d'abord demander ce que l'orateur proposait."
+        },
+        {
+          "phrase": "Lequel de ces mots, ajouté dans la reprise d'une thèse, doit le plus t'alerter ?",
+          "choix": [
+            "« Aujourd'hui »",
+            "« Tous »",
+            "« Peut-être »"
+          ],
+          "reponse": 1,
+          "explication": "Les mots absolus (tous, jamais, rien, toujours) élargissent la thèse et la rendent facile à battre."
+        },
+        {
+          "phrase": "Un candidat cite mot pour mot une phrase extrême que son rival a prononcée et assume. Est-ce un homme de paille ?",
+          "choix": [
+            "Oui, toujours",
+            "Oui, car la phrase est choquante",
+            "Non, si la citation est exacte et en contexte"
+          ],
+          "reponse": 2,
+          "explication": "La ruse consiste à déformer. Citer fidèlement n'est pas déformer."
+        }
+      ]
+    },
+    {
+      "jour": 4,
+      "titre": "Réseaux sociaux, publicité, vie quotidienne",
+      "items": [
+        {
+          "consigne": "La réponse vise-t-elle la vraie thèse ?",
+          "phrase": "« Encore un qui pense que les profs ne travaillent jamais ! », en réponse à : « Les conseils de classe pourraient finir plus tôt. »",
+          "choix": [
+            "Un homme de paille (thèse déformée)",
+            "Une réponse à la vraie thèse"
+          ],
+          "reponse": 0,
+          "explication": "La remarque portait sur un horaire de réunion."
+        },
+        {
+          "phrase": "Publicité : « Certains vous diront de vivre sans aucun plaisir. Nous, on a créé ce soda. » Quel est le mannequin ?",
+          "choix": [
+            "Les gens qui n'aiment pas le soda",
+            "Un adversaire imaginaire qui interdirait tout plaisir",
+            "Le fabricant concurrent"
+          ],
+          "reponse": 1,
+          "explication": "Les médecins conseillent de limiter le sucre, pas de renoncer à tout plaisir."
+        },
+        {
+          "consigne": "Comment la thèse a-t-elle été déformée ?",
+          "phrase": "— Tu pourrais me prévenir quand tu rentres tard ? — Tu veux me surveiller comme un enfant !",
+          "choix": [
+            "Sortie de contexte",
+            "Une vraie réfutation",
+            "Exagération"
+          ],
+          "reponse": 2,
+          "explication": "Un message demandé devient une surveillance."
+        },
+        {
+          "consigne": "La réponse vise-t-elle la vraie thèse ?",
+          "phrase": "— Ce restaurant est un peu cher. — Pour deux plats, 60 euros, c'est le prix habituel ici.",
+          "choix": [
+            "Un homme de paille (thèse déformée)",
+            "Une réponse à la vraie thèse"
+          ],
+          "reponse": 1,
+          "explication": "La réponse parle bien du prix, avec un chiffre et une comparaison."
+        },
+        {
+          "phrase": "Une vidéo montre dix secondes d'un discours d'une heure. Que fais-tu d'abord ?",
+          "choix": [
+            "Je cherche le passage complet",
+            "Je partage, l'image parle d'elle-même",
+            "Je conclus que l'orateur ment"
+          ],
+          "reponse": 0,
+          "explication": "La sortie de contexte est la déformation la plus facile à fabriquer en ligne."
+        }
+      ]
+    },
+    {
+      "jour": 5,
+      "titre": "Diplomatie et Mayotte",
+      "items": [
+        {
+          "phrase": "Un pays demande une enquête internationale sur une frappe. Quelle réponse est un homme de paille ?",
+          "choix": [
+            "« Nous avons déjà notre propre enquête. »",
+            "« Vous nous refusez le droit de nous défendre. »",
+            "« Quelle institution mènerait l'enquête ? »"
+          ],
+          "reponse": 1,
+          "explication": "Demander une enquête ne nie pas le droit de se défendre."
+        },
+        {
+          "consigne": "La réponse vise-t-elle la vraie thèse ?",
+          "phrase": "— Il faut plus de bateaux pour surveiller le lagon. — Selon vous, la police ne fait donc rien.",
+          "choix": [
+            "Un homme de paille (thèse déformée)",
+            "Une réponse à la vraie thèse"
+          ],
+          "reponse": 0,
+          "explication": "Demander des moyens n'est pas accuser les agents d'inaction."
+        },
+        {
+          "consigne": "La réponse vise-t-elle la vraie thèse ?",
+          "phrase": "— Il faudrait une deuxième usine de dessalement. — Sa construction prendra des années : que fait-on d'ici là ?",
+          "choix": [
+            "Un homme de paille (thèse déformée)",
+            "Une réponse à la vraie thèse"
+          ],
+          "reponse": 1,
+          "explication": "L'objection porte sur le délai de la proposition réelle."
+        },
+        {
+          "phrase": "« Ceux qui veulent des normes adaptées à Mayotte veulent une sous-France. » Qu'est-ce qui rend cette phrase trompeuse ?",
+          "choix": [
+            "Elle parle de Mayotte",
+            "Elle est trop courte",
+            "Elle prête une intention que ces personnes n'ont pas exprimée"
+          ],
+          "reponse": 2,
+          "explication": "On peut critiquer les normes adaptées, mais en répondant aux raisons réellement données."
+        },
+        {
+          "phrase": "Un ministre résume ainsi la position d'un pays voisin : « Il revendique l'île et refuse le référendum de 1974. » L'ambassadeur du voisin confirme. C'est…",
+          "choix": [
+            "une reformulation fidèle",
+            "un homme de paille",
+            "une question rhétorique"
+          ],
+          "reponse": 0,
+          "explication": "Le test est réussi : l'autre se reconnaît dans le résumé."
+        }
+      ]
+    },
+    {
+      "jour": 6,
+      "titre": "Répondre et contre-attaquer",
+      "items": [
+        {
+          "consigne": "Quelle est la meilleure parade ?",
+          "phrase": "On te dit : « Donc, tu veux ruiner les commerçants ! » Tu proposais une rue piétonne le dimanche.",
+          "choix": [
+            "« Non, j'adore les commerçants ! »",
+            "« Je propose une rue sans voiture le dimanche. Que reproches-tu à cette idée ? »",
+            "« Et toi, tu veux nous asphyxier ! »"
+          ],
+          "reponse": 1,
+          "explication": "Tu ramènes le débat à ta thèse exacte. La troisième réponse fabrique un autre mannequin."
+        },
+        {
+          "consigne": "Quelle est la meilleure parade ?",
+          "phrase": "On coupe ta phrase en deux dans un article.",
+          "choix": [
+            "Publier la phrase entière, avec la source",
+            "Insulter le journaliste",
+            "Ne plus jamais parler"
+          ],
+          "reponse": 0,
+          "explication": "La version complète suffit souvent à faire tomber le mannequin."
+        },
+        {
+          "phrase": "Tu présentes une mesure limitée et tu crains la caricature. Que dis-tu dès le début ?",
+          "choix": [
+            "« Ceux qui me critiquent sont malhonnêtes. »",
+            "« C'est une mesure générale. »",
+            "« Cette mesure concerne seulement les camions, et seulement la nuit. »"
+          ],
+          "reponse": 2,
+          "explication": "Une thèse bien délimitée est difficile à étirer."
+        },
+        {
+          "phrase": "Tu n'es pas sûr d'avoir compris ton adversaire. Que fais-tu ?",
+          "choix": [
+            "Tu attaques la version la plus facile",
+            "Tu lui demandes : « Si je comprends bien, vous dites que… ? »",
+            "Tu changes de sujet"
+          ],
+          "reponse": 1,
+          "explication": "Vérifier évite l'homme de paille involontaire."
+        },
+        {
+          "phrase": "Pourquoi critiquer la version la plus solide de la thèse adverse ?",
+          "choix": [
+            "Parce que ta critique sera plus convaincante",
+            "Parce que c'est obligatoire par la loi",
+            "Pour perdre avec élégance"
+          ],
+          "reponse": 0,
+          "explication": "Si la meilleure version ne tient pas, les autres non plus."
+        }
+      ]
+    },
+    {
+      "jour": 7,
+      "titre": "Bilan",
+      "items": [
+        {
+          "phrase": "« Qui peut encore soutenir ceux qui veulent affamer le peuple ? », lancé contre un député qui propose de baisser une subvention. Quels procédés repères-tu ?",
+          "choix": [
+            "Question rhétorique + homme de paille",
+            "Logos pur",
+            "Une vraie question"
+          ],
+          "reponse": 0,
+          "explication": "Rappel de la leçon précédente : la question impose sa réponse. Et « baisser une subvention » est devenu « affamer le peuple »."
+        },
+        {
+          "phrase": "— On pourrait réduire un peu les emballages. — Imaginez vos enfants, dans un hôpital sans matériel stérile ! Quel levier renforce ici la déformation ?",
+          "choix": [
+            "Ethos",
+            "Logos",
+            "Pathos"
+          ],
+          "reponse": 2,
+          "explication": "L'image des enfants fait peur. Le pathos aide à oublier que nul ne parlait des hôpitaux."
+        },
+        {
+          "consigne": "Comment la thèse a-t-elle été déformée ?",
+          "phrase": "— Il faut renégocier ce traité. — Vous voulez l'isolement total du pays.",
+          "choix": [
+            "Exagération",
+            "Sortie de contexte",
+            "Une vraie réfutation"
+          ],
+          "reponse": 0,
+          "explication": "Renégocier n'est pas rompre, encore moins s'isoler."
+        },
+        {
+          "consigne": "La réponse vise-t-elle la vraie thèse ?",
+          "phrase": "— Je propose un péage pour les poids lourds. — Les transporteurs répercuteront ce coût sur les prix.",
+          "choix": [
+            "Un homme de paille (thèse déformée)",
+            "Une réponse à la vraie thèse"
+          ],
+          "reponse": 1,
+          "explication": "C'est une conséquence possible de la vraie mesure. On peut la discuter."
+        },
+        {
+          "consigne": "Quelle est la meilleure parade ?",
+          "phrase": "On te prête une thèse que tu n'as pas soutenue.",
+          "choix": [
+            "La défendre quand même",
+            "Quitter la salle",
+            "Redire ta thèse en une phrase et demander une réponse sur ce point"
+          ],
+          "reponse": 2,
+          "explication": "Laisse tomber l'épouvantail, ramène le débat au paysan."
+        }
+      ]
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "association",
+        "consigne": "Associe chaque thèse à sa caricature.",
+        "paires": [
+          [
+            "Réduire la vitesse devant l'école",
+            "« Vous voulez interdire la voiture. »"
+          ],
+          [
+            "Vérifier les comptes de l'association",
+            "« Vous nous traitez de voleurs. »"
+          ],
+          [
+            "Manger un peu moins de viande",
+            "« Vous voulez ruiner tous les éleveurs. »"
+          ],
+          [
+            "Repousser l'examen d'une semaine",
+            "« Vous voulez des diplômes au rabais. »"
+          ]
+        ],
+        "explication": "Chaque fois, une proposition limitée devient une intention extrême."
+      },
+      {
+        "type": "classement",
+        "consigne": "Reformulation fidèle ou homme de paille ?",
+        "categories": [
+          "Fidèle",
+          "Homme de paille"
+        ],
+        "elements": [
+          {
+            "t": "« Vous proposez 30 km/h aux heures d'école, c'est bien cela ? »",
+            "c": 0
+          },
+          {
+            "t": "« Donc, vous voulez que plus personne ne roule. »",
+            "c": 1
+          },
+          {
+            "t": "« Si je vous suis, seuls les camions sont concernés. »",
+            "c": 0
+          },
+          {
+            "t": "« En fait, vous haïssez les entreprises. »",
+            "c": 1
+          },
+          {
+            "t": "« Vous acceptez l'accord, mais avec deux conditions. »",
+            "c": 0
+          }
+        ],
+        "explication": "Une reformulation fidèle garde les limites et les conditions de la thèse."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Réunion publique à Mamoudzou. Tu proposes de fermer une rue aux voitures le samedi matin, pour le marché. Un habitant s'emporte : « Alors vous voulez tuer le centre-ville ! » La salle murmure.",
+        "question": "Que réponds-tu ?",
+        "choix": [
+          "« Pas du tout, je ne veux tuer personne, je vous assure ! »",
+          "« Je parle d'une rue, le samedi, de 7 h à midi. Qu'est-ce qui vous inquiète dans cet horaire ? »",
+          "« Vous, vous voulez que nos enfants respirent des gaz ! »"
+        ],
+        "reponse": 1,
+        "retours": [
+          "Tu te défends contre une idée que tu n'as pas eue. La salle retient « tuer le centre-ville ».",
+          "Oui : tu redonnes les limites exactes, et tu invites l'autre à parler du vrai sujet.",
+          "Tu réponds à un mannequin par un autre. Le débat s'éloigne encore."
+        ],
+        "explication": "Redire la thèse exacte, puis poser une question précise : c'est la parade la plus sûre."
+      },
+      {
+        "type": "tri",
+        "consigne": "Sélectionne les objections qui visent la vraie thèse : « Il faut rendre la cantine gratuite pour les familles pauvres. »",
+        "elements": [
+          {
+            "t": "« Comment la commune financera-t-elle ces repas ? »",
+            "ok": true,
+            "pourquoi": "On interroge le coût de la mesure proposée."
+          },
+          {
+            "t": "« Vous voulez tout donner à tout le monde. »",
+            "ok": false,
+            "pourquoi": "La mesure ne vise que les familles pauvres."
+          },
+          {
+            "t": "« Où placer le seuil de revenus ? »",
+            "ok": true,
+            "pourquoi": "Question précise sur la proposition."
+          },
+          {
+            "t": "« Vous pensez que les parents ne servent à rien. »",
+            "ok": false,
+            "pourquoi": "Personne ne l'a dit."
+          },
+          {
+            "t": "« Des familles juste au-dessus du seuil seront lésées. »",
+            "ok": true,
+            "pourquoi": "C'est un effet possible de la vraie mesure."
+          }
+        ],
+        "explication": "Une bonne objection peut être sévère. Elle doit seulement viser ce qui a été dit."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "qcm",
+        "question": "Pourquoi l'homme de paille est-il un mauvais raisonnement ?",
+        "choix": [
+          "Parce qu'il est impoli",
+          "Parce qu'il réfute une autre thèse que celle qui est défendue",
+          "Parce qu'il utilise des chiffres"
+        ],
+        "reponse": 1,
+        "explication": "La vraie thèse sort intacte de l'attaque."
+      },
+      {
+        "type": "vrai_faux",
+        "affirmation": "Toute reformulation des propos de l'autre est un homme de paille.",
+        "reponse": false,
+        "explication": "Faux : une reformulation fidèle, que l'autre accepte, est au contraire une bonne pratique."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "Quel philosophe a fait de cette ruse, sous le nom d'« extension », son premier stratagème ?",
+        "reponses": [
+          "Schopenhauer",
+          "Arthur Schopenhauer"
+        ],
+        "explication": "Dans « L'Art d'avoir toujours raison »."
+      },
+      {
+        "type": "ordre",
+        "consigne": "Remets la ruse dans l'ordre.",
+        "elements": [
+          "A défend une thèse précise",
+          "B la remplace par une version exagérée",
+          "B démolit cette version",
+          "B conclut que A a tort"
+        ],
+        "explication": "Le glissement se fait à la deuxième étape : c'est là qu'il faut intervenir."
+      },
+      {
+        "type": "scenario",
+        "situation": "Un message circule : « Les scientifiques disent que tout ce qu'on mange est mortel. Ridicule ! » Tu retrouves l'étude : elle conseille de limiter la charcuterie.",
+        "question": "Que conclus-tu ?",
+        "choix": [
+          "L'étude est ridicule",
+          "Le message attaque une version déformée de l'étude",
+          "Il faut arrêter de manger"
+        ],
+        "reponse": 1,
+        "retours": [
+          "Tu juges l'étude sur sa caricature.",
+          "Oui : « limiter la charcuterie » est devenu « tout est mortel ».",
+          "C'est prendre la caricature au sérieux."
+        ],
+        "explication": "Remonter à la source est le meilleur test."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "nom": "Arthur Schopenhauer",
+      "titre": "L'Art d'avoir toujours raison, stratagème 1 (texte traduit)",
+      "url": "https://ango.lycee.ac-normandie.fr/IMG/pdf/l-art-d-avoir-toujours-raison.pdf"
+    },
+    {
+      "nom": "Clément Viktorovitch",
+      "titre": "Le Pouvoir rhétorique (Seuil, 2021)",
+      "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9ment_Viktorovitch"
+    },
+    {
+      "nom": "Wikipédia",
+      "titre": "Straw man (l'homme de paille)",
+      "url": "https://en.wikipedia.org/wiki/Straw_man"
+    },
+    {
+      "nom": "Wikipédia",
+      "titre": "Le discours de Checkers (Nixon, 1952)",
+      "url": "https://en.wikipedia.org/wiki/Checkers_speech"
+    }
+  ]
+}
