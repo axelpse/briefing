@@ -1,0 +1,470 @@
+{
+  "id": "dollar",
+  "titre": "Le dollar, arme géopolitique",
+  "temps_lecture": 5,
+  "accroche": "En 2014, une banque française paie près de 9 milliards de dollars d'amende aux États-Unis, pour des opérations qui étaient légales en Europe. Son tort : les avoir faites en dollars. Comment une monnaie peut-elle donner un tel pouvoir ?",
+  "carte_mentale": {
+    "centre": "Le dollar",
+    "sous_titre": "une monnaie nationale, un pouvoir mondial",
+    "branches": [
+      {
+        "titre": "À quoi il sert",
+        "ico": "💱",
+        "points": [
+          "Payer : pétrole, blé, avions",
+          "Épargner : les **réserves** des États"
+        ]
+      },
+      {
+        "titre": "D'où ça vient",
+        "ico": "📜",
+        "points": [
+          "**1944** : Bretton Woods, dollar lié à l'or",
+          "**1971** : fin du lien avec l'or"
+        ]
+      },
+      {
+        "titre": "Le privilège",
+        "ico": "👑",
+        "points": [
+          "Emprunter facilement dans sa propre monnaie"
+        ]
+      },
+      {
+        "titre": "L'arme",
+        "ico": "⚔️",
+        "points": [
+          "Couper l'accès aux banques américaines",
+          "Geler des avoirs, infliger des amendes"
+        ]
+      },
+      {
+        "titre": "Les limites",
+        "ico": "⚠️",
+        "points": [
+          "Part des réserves : 72 % en 2001, **56 %** en 2026",
+          "Aucun remplaçant complet"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "Qui tient la CAISSE tient la PORTE",
+      "liste": "Le monde paie et épargne en dollars (la caisse) ; Washington peut donc décider qui entre et qui sort du système (la porte).",
+      "image": "💵🚪👮",
+      "explication": "Imagine un marché où tout passe par une seule caisse : le caissier peut refuser un client."
+    }
+  },
+  "sections": [
+    {
+      "titre": "💵 La monnaie de tout le monde",
+      "texte": "Tu as vu dans la leçon sur les États-Unis que le dollar est l'un des piliers de leur puissance. Voyons comment il fonctionne.\n\nQuand une entreprise indienne achète du pétrole au Brésil, elle paie en général en dollars. Aucune des deux n'est américaine. Pourquoi ? Parce que le vendeur sait qu'il pourra réutiliser ces dollars partout.\n\nC'est un effet de réseau, comme pour une langue ou une messagerie : plus il y a d'utilisateurs, plus il est utile d'en être. En avril 2025, le dollar intervenait dans 89 % des échanges de monnaies dans le monde.\n\nLes États s'en servent aussi pour épargner. Leurs banques centrales gardent des réserves, une cagnotte pour payer les importations ou défendre leur monnaie en cas de crise. Au troisième trimestre 2026, 56,3 % de ces réserves étaient en dollars, contre 20,6 % en euros."
+    },
+    {
+      "titre": "📜 1944 : le jour où le dollar devient roi",
+      "texte": "En juillet 1944, 44 pays se réunissent à Bretton Woods, aux États-Unis. L'Europe est en ruine, l'Amérique produit et prête. On décide que les monnaies seront fixées par rapport au dollar, et que le dollar vaudra de l'or : 35 dollars l'once, environ 31 grammes.\n\nMais Washington dépense beaucoup, notamment pour la guerre du Vietnam. Des pays, dont la France de De Gaulle, demandent de l'or contre leurs dollars. En août 1971, le président Nixon met fin à l'échange.\n\nOn aurait pu croire le dollar condamné. C'est l'inverse : faute de meilleure solution, le monde a continué. Depuis, sa valeur repose sur la confiance, dans l'économie américaine, ses lois et ses marchés."
+    },
+    {
+      "titre": "👑 Un « privilège exorbitant »",
+      "texte": "L'expression est attribuée à Valéry Giscard d'Estaing, ministre des Finances dans les années 1960. Elle décrit un avantage rare.\n\nComme tout le monde veut des dollars, tout le monde prête aux États-Unis en achetant leur dette. Ils peuvent donc emprunter beaucoup, dans leur propre monnaie. Un pays comme l'Argentine, endetté en dollars, voit sa dette s'alourdir dès que sa monnaie baisse. Pas eux.\n\nIl y a un revers. Une monnaie très demandée est chère, ce qui handicape les usines américaines à l'exportation. Et quand la banque centrale américaine relève ses taux, le crédit se tend jusqu'en Afrique ou en Asie.",
+      "carte": {
+        "titre": "Des pays qui vivent au rythme du dollar",
+        "groupes": [
+          {
+            "nom": "États-Unis, qui émettent le dollar",
+            "pays": [
+              "US"
+            ]
+          },
+          {
+            "nom": "Exemples de pays où le dollar est la monnaie officielle",
+            "pays": [
+              "EC",
+              "SV",
+              "PA",
+              "TL"
+            ]
+          },
+          {
+            "nom": "Exemples de pays dont la monnaie est fixée au dollar",
+            "pays": [
+              "SA",
+              "AE",
+              "QA",
+              "OM",
+              "JO",
+              "DJ"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Bretton Woods (accords de 1944)",
+            "lat": 44.26,
+            "lon": -71.44
+          },
+          {
+            "nom": "Djibouti",
+            "lat": 11.59,
+            "lon": 43.15
+          }
+        ],
+        "legende": "L'Équateur ou le Salvador ont abandonné leur monnaie pour le dollar. Les pays du Golfe gardent la leur, mais à un taux fixe : ils suivent donc en grande partie les décisions de la banque centrale américaine. La liste n'est pas complète."
+      }
+    },
+    {
+      "titre": "⚔️ Quand la monnaie devient une arme",
+      "texte": "Un paiement en dollars passe presque toujours, à un moment, par une banque aux États-Unis. Pour Washington, cela suffit pour appliquer sa loi. On parle d'extraterritorialité : une loi qui agit hors de son territoire.\n\nEn 2014, la banque française BNP Paribas a plaidé coupable d'avoir contourné les embargos américains contre le Soudan, l'Iran et Cuba. Ses opérations étaient légales en Europe, mais ses dollars passaient par New York. Amende : 8,9 milliards de dollars.\n\nL'effet va plus loin que l'amende. Par peur, beaucoup de banques refusent tout client lié à un pays sanctionné, même quand c'est autorisé.\n\nEn 2022, un cran est franchi. Après l'invasion de l'Ukraine, les Occidentaux gèlent les réserves de la banque centrale russe, en dollars mais surtout en euros : environ 190 milliards d'euros sont bloqués en Belgique, chez Euroclear. Pour ses partisans, c'est une réponse sans tirer un coup de feu. Pour ses critiques, c'est un message inquiétant : votre épargne n'est à vous que si vous êtes en bons termes avec nous."
+    },
+    {
+      "titre": "🐢 La fin du dollar ? Lente, si elle vient",
+      "texte": "Des pays cherchent une sortie, ce qu'on appelle la dédollarisation. La Chine a créé son propre système de paiement, CIPS, et achète de l'or. La Russie vend en yuans. La part du dollar dans les réserves est passée de 72 % en 2001 à 56 % en 2026.\n\nMais qui prendrait la place ? Le yuan pèse environ 2 % des réserves : Pékin contrôle les sorties d'argent, ce qui effraie les épargnants. L'euro n'a pas de grande dette commune à offrir. L'or ne paie pas un cargo de blé.\n\nLe scénario le plus probable n'est donc pas une chute, mais un effritement : un monde où le dollar reste premier, avec plus de chemins pour l'éviter.",
+      "carte": {
+        "titre": "Ceux qui utilisent l'arme, ceux qui la contournent",
+        "groupes": [
+          {
+            "nom": "États-Unis",
+            "pays": [
+              "US"
+            ]
+          },
+          {
+            "nom": "Pays cités dans l'affaire BNP Paribas",
+            "pays": [
+              "CU",
+              "IR",
+              "SD"
+            ]
+          },
+          {
+            "nom": "Pays qui développent des circuits sans dollar",
+            "pays": [
+              "CN",
+              "RU"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "New York (passage des dollars)",
+            "lat": 40.71,
+            "lon": -74.01
+          },
+          {
+            "nom": "Bruxelles (Euroclear)",
+            "lat": 50.85,
+            "lon": 4.35
+          },
+          {
+            "nom": "Shanghai (système CIPS)",
+            "lat": 31.23,
+            "lon": 121.47
+          }
+        ],
+        "legende": "New York n'est pas seulement une ville riche : c'est un point de passage, comme un détroit, mais pour l'argent. Shanghai et Moscou cherchent à construire une autre route."
+      }
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "89 %",
+      "legende": "des échanges de monnaies impliquent le dollar (BRI, avril 2025)",
+      "sens": "Même pour passer du real à la roupie, on passe souvent par le dollar."
+    },
+    {
+      "valeur": "56,3 %",
+      "legende": "des réserves des banques centrales sont en dollars (FMI, 3e trimestre 2026)",
+      "sens": "Plus de la moitié de l'épargne des États dépend des décisions de Washington."
+    },
+    {
+      "valeur": "8,9 milliards $",
+      "legende": "amende de BNP Paribas (2014)",
+      "sens": "Depuis, les banques du monde entier vérifient les sanctions américaines avant d'accepter un client."
+    },
+    {
+      "valeur": "≈ 190 milliards €",
+      "legende": "avoirs russes bloqués chez Euroclear, en Belgique (IFRI, 2026)",
+      "sens": "La preuve que les réserves d'un grand pays peuvent devenir inutilisables en quelques jours."
+    }
+  ],
+  "racines": {
+    "origines": "Au XIXe siècle, la monnaie du monde est la livre sterling, celle de l'Empire britannique. Deux guerres mondiales ruinent Londres et enrichissent les États-Unis, qui détiennent alors une grande partie de l'or mondial. En 1944, le dollar prend officiellement le relais.",
+    "en_une_phrase": "Né de la victoire de 1945 et lié à l'or jusqu'en 1971, le dollar règne depuis par la confiance, et sert de plus en plus à punir.",
+    "dates_cles": [
+      {
+        "date": "1944",
+        "fait": "Les accords de Bretton Woods placent le dollar au centre du système monétaire."
+      },
+      {
+        "date": "1971",
+        "fait": "Nixon met fin à l'échange des dollars contre de l'or."
+      },
+      {
+        "date": "1999",
+        "fait": "L'euro est créé et devient la deuxième monnaie mondiale."
+      },
+      {
+        "date": "2014",
+        "fait": "BNP Paribas est condamnée pour avoir contourné des embargos américains."
+      },
+      {
+        "date": "2015",
+        "fait": "La Chine lance son système de paiement en yuans, CIPS."
+      },
+      {
+        "date": "2022",
+        "fait": "Les réserves de la banque centrale russe sont gelées."
+      }
+    ],
+    "precedent": "En 1956, le Royaume-Uni attaque l'Égypte avec la France et Israël pour le canal de Suez. La livre sterling est attaquée sur les marchés, et Washington refuse de l'aider tant que Londres ne recule pas. Londres recule. La livre avait déjà perdu sa première place, au terme d'un déclin étalé sur des décennies. Différence aujourd'hui : aucun successeur évident n'attend derrière le dollar."
+  },
+  "a_retenir": [
+    "Le dollar domine parce que tout le monde l'utilise, pas parce qu'une loi l'impose.",
+    "Qui paie en dollars passe par des banques américaines, donc sous la loi américaine.",
+    "Chaque sanction renforce Washington à court terme, et donne aux autres une raison de chercher une autre route."
+  ],
+  "dans_l_actu": "Dans le briefing du 29 décembre 2026, l'Iran refuse de négocier tant que les sanctions ne sont pas levées et que ses avoirs restent gelés : le dollar est au cœur du bras de fer. Et Donald Trump veut bloquer les transferts d'argent vers la Somalie (briefing du 28 décembre). Autre exemple proche de nous : le franc comorien, lui, est arrimé à l'euro, pas au dollar.",
+  "quiz": [
+    {
+      "question": "Pourquoi une entreprise indienne paie-t-elle souvent un vendeur brésilien en dollars ?",
+      "choix": [
+        "Parce que l'ONU l'exige",
+        "Parce que le vendeur pourra réutiliser ces dollars partout",
+        "Parce que l'Inde n'a pas de monnaie"
+      ],
+      "reponse": 1,
+      "explication": "C'est l'effet de réseau : une monnaie acceptée partout attire encore plus d'utilisateurs."
+    },
+    {
+      "question": "Que se passe-t-il en 1971 ?",
+      "choix": [
+        "Le dollar n'est plus échangeable contre de l'or",
+        "Le dollar devient la monnaie de l'Europe",
+        "Les États-Unis abandonnent le dollar"
+      ],
+      "reponse": 0,
+      "explication": "Nixon coupe le lien avec l'or. Le dollar repose depuis sur la confiance."
+    },
+    {
+      "question": "Pourquoi BNP Paribas a-t-elle dû payer une amende américaine ?",
+      "choix": [
+        "Elle fabriquait de faux dollars",
+        "Elle refusait de prêter aux États-Unis",
+        "Ses paiements en dollars pour des pays sous embargo passaient par New York"
+      ],
+      "reponse": 2,
+      "explication": "Ces opérations étaient légales en Europe, mais l'usage du dollar les plaçait sous la loi américaine."
+    },
+    {
+      "question": "Comment évolue la part du dollar dans les réserves mondiales ?",
+      "choix": [
+        "Elle baisse lentement",
+        "Elle s'est effondrée en 2022",
+        "Elle augmente sans cesse"
+      ],
+      "reponse": 0,
+      "explication": "De 72 % en 2001 à environ 56 % en 2026 : un effritement, pas une chute."
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "association",
+        "consigne": "Associe chaque chiffre à ce qu'il mesure.",
+        "paires": [
+          [
+            "89 %",
+            "Échanges de monnaies impliquant le dollar (2025)"
+          ],
+          [
+            "56 %",
+            "Part du dollar dans les réserves (2026)"
+          ],
+          [
+            "8,9 milliards $",
+            "Amende de BNP Paribas"
+          ],
+          [
+            "2 %",
+            "Part approximative du yuan dans les réserves"
+          ]
+        ],
+        "explication": "Le dollar écrase les échanges, domine l'épargne, et le yuan reste loin derrière."
+      },
+      {
+        "type": "classement",
+        "consigne": "Avantage pour les États-Unis, ou limite de leur pouvoir ?",
+        "categories": [
+          "Avantage",
+          "Limite"
+        ],
+        "elements": [
+          {
+            "t": "Emprunter dans sa propre monnaie",
+            "c": 0
+          },
+          {
+            "t": "Pouvoir sanctionner des banques étrangères",
+            "c": 0
+          },
+          {
+            "t": "Des exportations plus chères",
+            "c": 1
+          },
+          {
+            "t": "Des pays qui achètent de l'or pour s'en passer",
+            "c": 1
+          },
+          {
+            "t": "Des prêteurs dans le monde entier",
+            "c": 0
+          },
+          {
+            "t": "Des systèmes de paiement concurrents",
+            "c": 1
+          }
+        ],
+        "explication": "Le même succès produit le privilège et la réaction des autres."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Tu diriges une petite banque européenne. Un client veut payer en dollars un fournisseur situé dans un pays sous embargo américain. L'opération est légale en Europe.",
+        "question": "Quel est le raisonnement le plus juste ?",
+        "choix": [
+          "Aucun risque : seule la loi européenne compte",
+          "Il y a un risque réel : le paiement en dollars peut passer par New York et tomber sous la loi américaine",
+          "Le risque n'existe que si ma banque est américaine"
+        ],
+        "reponse": 1,
+        "retours": [
+          "C'est ce que croyaient plusieurs banques : l'usage du dollar a suffi à les exposer.",
+          "Oui : c'est exactement le mécanisme de l'affaire BNP Paribas.",
+          "Non : BNP Paribas est française, et elle a payé."
+        ],
+        "explication": "Ce n'est pas la nationalité de la banque qui compte ici, mais le chemin suivi par les dollars."
+      },
+      {
+        "type": "ordre",
+        "consigne": "Remets ces événements dans l'ordre.",
+        "elements": [
+          "Bretton Woods (1944)",
+          "Fin de l'échange contre l'or (1971)",
+          "Création de l'euro (1999)",
+          "Amende de BNP Paribas (2014)",
+          "Gel des réserves russes (2022)"
+        ],
+        "explication": "D'abord une monnaie garantie par l'or, puis par la confiance, puis de plus en plus utilisée pour sanctionner."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "vrai_faux",
+        "affirmation": "Depuis 1971, chacun peut échanger ses dollars contre de l'or auprès des États-Unis à un prix fixe.",
+        "reponse": false,
+        "explication": "Faux : c'est justement ce que Nixon a supprimé en 1971."
+      },
+      {
+        "type": "qcm",
+        "question": "Comment appelle-t-on une loi qui s'applique hors de son territoire ?",
+        "choix": [
+          "La dédollarisation",
+          "L'extraterritorialité",
+          "La mondialisation"
+        ],
+        "reponse": 1,
+        "explication": "Extra-territorial : hors du territoire."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "Quelle monnaie dominait le monde avant le dollar ?",
+        "reponses": [
+          "la livre sterling",
+          "livre sterling",
+          "la livre",
+          "livre",
+          "sterling"
+        ],
+        "explication": "La livre britannique, affaiblie par deux guerres mondiales."
+      },
+      {
+        "type": "tri",
+        "consigne": "Sélectionne les raisons qui freinent le remplacement du dollar.",
+        "elements": [
+          {
+            "t": "La Chine contrôle les sorties d'argent",
+            "ok": true,
+            "pourquoi": "Les épargnants veulent pouvoir récupérer leurs fonds."
+          },
+          {
+            "t": "La zone euro a peu de dette commune",
+            "ok": true,
+            "pourquoi": "Il manque un grand placement sûr et unique."
+          },
+          {
+            "t": "L'ONU interdit les autres monnaies",
+            "ok": false,
+            "pourquoi": "Aucune règle de ce genre n'existe."
+          },
+          {
+            "t": "Tout le monde utilise déjà le dollar",
+            "ok": true,
+            "pourquoi": "C'est l'effet de réseau."
+          }
+        ],
+        "explication": "Le dollar tient autant par ses qualités que par les défauts de ses rivaux."
+      },
+      {
+        "type": "trous",
+        "consigne": "Complète.",
+        "texte": "Les États gardent des ___ en dollars. Washington peut les ___ en cas de conflit.",
+        "reponses": [
+          "réserves",
+          "geler"
+        ],
+        "intrus": [
+          "embargos",
+          "imprimer"
+        ],
+        "explication": "C'est ce qui est arrivé à la Russie en 2022, avec l'accord des Européens."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "nom": "Fonds monétaire international",
+      "titre": "Composition en monnaies des réserves de change, 3e trimestre 2026",
+      "url": "https://data.imf.org/en/news/imf%20data%20brief%20december%2021"
+    },
+    {
+      "nom": "Banque des règlements internationaux",
+      "titre": "Le marché mondial des changes en avril 2025",
+      "url": "https://www.bis.org/press/p250930.htm"
+    },
+    {
+      "nom": "Réserve fédérale des États-Unis",
+      "titre": "Le rôle international du dollar, édition 2025",
+      "url": "https://www.federalreserve.gov/econres/notes/feds-notes/the-international-role-of-the-u-s-dollar-2025-edition-20250718.html"
+    },
+    {
+      "nom": "Réserve fédérale de Saint-Louis",
+      "titre": "Le rôle du dollar comme monnaie de réserve (2026)",
+      "url": "https://www.stlouisfed.org/open-vault/2026/feb/us-dollar-role-as-reserve-currency"
+    },
+    {
+      "nom": "IFRI",
+      "titre": "Les banques centrales, enjeux et outils des rivalités géopolitiques (mars 2026)",
+      "url": "https://www.ifri.org/sites/default/files/2026-03/ifri_odier_banques_centrales_2026.pdf"
+    },
+    {
+      "nom": "La finance pour tous",
+      "titre": "BNP Paribas paiera une amende de 8,834 milliards de dollars (2014)",
+      "url": "https://www.lafinancepourtous.com/2014/07/03/bnp-paribas-paiera-une-amende-de-8834-milliards-de-dollars/"
+    },
+    {
+      "nom": "Banque centrale des Comores",
+      "titre": "Accord de coopération monétaire entre la France et les Comores",
+      "url": "https://www.banque-comores.km/uploads/DOCUMENTS/AccorddeCooperationMonetaire.pdf"
+    }
+  ]
+}
