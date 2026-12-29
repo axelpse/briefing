@@ -1,6 +1,11 @@
 {
   "regles": [
     {
+      "id": "g-cod-coi",
+      "titre": "COD et COI : la clé de l'accord avec avoir",
+      "debut": "2026-12-29"
+    },
+    {
       "id": "g-sujet",
       "titre": "Trouver le vrai sujet du verbe",
       "debut": "2026-12-26"

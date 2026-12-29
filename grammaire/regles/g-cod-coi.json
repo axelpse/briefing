@@ -1,0 +1,851 @@
+{
+  "id": "g-cod-coi",
+  "titre": "COD et COI : la clé de l'accord avec avoir",
+  "debut": "2026-12-29",
+  "accroche": "« Les élus, je les ai appelés » mais « les élus, je leur ai parlé » : pourquoi un -s dans un cas et pas dans l'autre ? Tout dépend d'un petit mot caché : « à ».",
+  "carte_mentale": {
+    "centre": "COD et COI",
+    "sous_titre": "direct ou indirect ?",
+    "branches": [
+      {
+        "titre": "Le COD",
+        "ico": "🎯",
+        "points": [
+          "Relié au verbe **directement**",
+          "Il signe [l'accord]."
+        ]
+      },
+      {
+        "titre": "Le COI",
+        "ico": "🌉",
+        "points": [
+          "Relié par **à** ou **de**",
+          "Il parle [aux élus]. Il doute [de tout]."
+        ]
+      },
+      {
+        "titre": "Le test",
+        "ico": "🔍",
+        "points": [
+          "Verbe + **qui ? quoi ?** : COD",
+          "Verbe + **à qui ? de quoi ?** : COI"
+        ]
+      },
+      {
+        "titre": "En pronom",
+        "ico": "🔁",
+        "points": [
+          "COD : {pronom:le, la, l', les}",
+          "COI : {pronom:lui, leur}"
+        ]
+      },
+      {
+        "titre": "L'accord",
+        "ico": "✍️",
+        "points": [
+          "COD **avant** avoir : accord",
+          "COI : jamais d'accord"
+        ]
+      },
+      {
+        "titre": "Les pièges",
+        "ico": "⚠️",
+        "points": [
+          "Après être, ce n'est pas un COD",
+          "Il mange [du riz] : COD (il mange quoi ?)"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "Le COD fonce tout droit, le COI prend le pont",
+      "liste": "COD : aucun mot entre le verbe et lui. COI : il lui faut un pont, « à » ou « de ».",
+      "image": "🎯🌉✍️",
+      "explication": "Seul celui qui fonce tout droit, et qui arrive avant avoir, fait bouger le participe."
+    }
+  },
+  "rappel": {
+    "regle": "Le COD complète le verbe directement (appeler quelqu'un). Le COI passe par « à » ou « de » (parler à quelqu'un). Avec avoir, seul un COD placé avant le verbe commande l'accord du participe.",
+    "astuce": "Dis le verbe avec « quelqu'un » ou « quelque chose ». Appeler QUELQU'UN : COD, donc « je les ai appelés ». Parler À quelqu'un : COI, donc « je leur ai parlé »."
+  },
+  "regle": [
+    {
+      "titre": "📌 C'est quoi ?",
+      "texte": "Tu as vu que « le, la, les, lui, leur » remplacent un nom, et qu'avec avoir le participe s'accorde avec le COD placé avant. Allons plus loin : comment être sûr que c'est un COD ?\n\nUn COMPLÉMENT D'OBJET complète le verbe : il dit sur qui ou sur quoi porte l'action.\n\nCOD, complément d'objet DIRECT : rien entre le verbe et lui. « Il signe L'ACCORD. »\n\nCOI, complément d'objet INDIRECT : il passe par « à » ou « de ». « Il parle AUX ÉLUS. »",
+      "schema": {
+        "type": "phrase",
+        "titre": "Tout droit, ou par un pont",
+        "phrases": [
+          [
+            {
+              "t": "Elle",
+              "nature": "pronom"
+            },
+            {
+              "t": "appelle",
+              "nature": "verbe",
+              "id": "a"
+            },
+            {
+              "t": "le maire.",
+              "nature": "nom",
+              "id": "b",
+              "etiquette": "COD"
+            }
+          ],
+          [
+            {
+              "t": "Elle",
+              "nature": "pronom"
+            },
+            {
+              "t": "parle",
+              "nature": "verbe",
+              "id": "c"
+            },
+            {
+              "t": "au",
+              "nature": "preposition",
+              "etiquette": "pont"
+            },
+            {
+              "t": "maire.",
+              "nature": "nom",
+              "id": "d",
+              "etiquette": "COI"
+            }
+          ]
+        ],
+        "liens": [
+          {
+            "de": "a",
+            "vers": "b",
+            "nom": "direct"
+          },
+          {
+            "de": "c",
+            "vers": "d",
+            "nom": "indirect"
+          }
+        ],
+        "legende": "Même personne, deux fonctions. C'est le verbe qui choisit : on appelle quelqu'un, on parle à quelqu'un. « Au » contient « à » (à + le)."
+      }
+    },
+    {
+      "titre": "🔍 Comment le reconnaître ?",
+      "texte": "Pose la question juste après le verbe.\n\nQUI ? ou QUOI ? → COD. « Il signe quoi ? L'accord. »\n\nÀ QUI ? À QUOI ? DE QUI ? DE QUOI ? → COI. « Il parle à qui ? Aux élus. »\n\nPuis vérifie avec un pronom. Le COD devient « le, la, l', les » : « Il LE signe. » La personne précédée de « à » devient souvent « lui, leur » : « Il LEUR parle. »\n\nAttention à « du » : « Il parle DU budget » (de quoi ? COI), mais « Il mange DU riz » (il mange quoi ? COD). Ici, « du » veut dire « une certaine quantité de ».",
+      "schema": {
+        "type": "arbre",
+        "titre": "Quelle question pose le verbe ?",
+        "question": "Que dis-tu naturellement après le verbe ?",
+        "branches": [
+          {
+            "si": "qui ? ou quoi ?",
+            "alors": "COD",
+            "nature": "nom",
+            "exemples": [
+              "Il signe *quoi ?* L'accord."
+            ],
+            "note": "Pronoms : le, la, l', les"
+          },
+          {
+            "si": "à qui ? à quoi ? de qui ? de quoi ?",
+            "alors": "COI",
+            "nature": "preposition",
+            "exemples": [
+              "Il parle *à qui ?* Aux élus."
+            ],
+            "note": "Pronoms : lui, leur, y, en"
+          }
+        ],
+        "legende": "Garde le mot « à » ou « de » dans la question : c'est lui qui fait la différence."
+      }
+    },
+    {
+      "titre": "💡 L'astuce",
+      "texte": "Avant d'accorder un participe avec avoir, dis le verbe à l'infinitif avec « quelqu'un » ou « quelque chose ».\n\nAPPELER quelqu'un → direct. « Les élus, je LES ai appelÉS. »\n\nPARLER À quelqu'un → indirect. « Les élus, je LEUR ai parlÉ. »\n\nRepère très sûr : devant un verbe, « lui » et « leur » sont des COI. Ils ne donnent donc jamais d'accord.",
+      "schema": {
+        "type": "manip",
+        "titre": "Le test avec « quelqu'un » ou « quelque chose »",
+        "lignes": [
+          {
+            "avant": "Je les ai *appelés*.",
+            "geste": "appeler quelqu'un",
+            "apres": "COD avant : on accorde",
+            "ok": true,
+            "verdict": "les → appelés"
+          },
+          {
+            "avant": "Je leur ai *parlé*.",
+            "geste": "parler à quelqu'un",
+            "apres": "COI : on n'accorde pas",
+            "ok": true,
+            "verdict": "leur → parlé"
+          },
+          {
+            "avant": "Je leur ai *parlé*.",
+            "geste": "accorder quand même",
+            "apres": "Je leur ai *parlés*.",
+            "ok": false,
+            "verdict": "Impossible : pas de COD."
+          }
+        ],
+        "legende": "Les deux pronoms désignent les mêmes personnes au pluriel. Seule la construction du verbe change l'accord."
+      }
+    },
+    {
+      "titre": "⚠️ Les pièges et à quoi ça sert",
+      "texte": "ME, TE, NOUS, VOUS ne changent pas de forme. Il faut le test : « Il nous a vuS » (voir quelqu'un, COD), « Il nous a répondU » (répondre à quelqu'un, COI).\n\nAPRÈS ÊTRE, pas de COD : dans « Elle est MINISTRE », le mot décrit le sujet. Ce sera la prochaine leçon.\n\nTOUT CE QUI SUIT LE VERBE n'est pas un COD : « Il travaille LA NUIT » répond à « quand ? ».\n\nDEUX COMPLÉMENTS peuvent se suivre : « Il donne LES CLÉS (COD) AU GARDIEN (COI). »",
+      "schema": {
+        "type": "tableau",
+        "titre": "Avec nous, le test décide",
+        "colonnes": [
+          "Phrase",
+          "Verbe",
+          "Accord"
+        ],
+        "lignes": [
+          [
+            "Il {pronom:nous} a vus",
+            "voir quelqu'un",
+            "oui : COD"
+          ],
+          [
+            "Il {pronom:nous} a appelés",
+            "appeler quelqu'un",
+            "oui : COD"
+          ],
+          [
+            "Il {pronom:nous} a parlé",
+            "parler à quelqu'un",
+            "non : COI"
+          ],
+          [
+            "Il {pronom:nous} a répondu",
+            "répondre à quelqu'un",
+            "non : COI"
+          ]
+        ],
+        "legende": "« Nous » désigne ici un groupe avec au moins un homme. Le pronom ne dit rien de sa fonction : c'est le verbe qui répond."
+      }
+    }
+  ],
+  "exemples": [
+    {
+      "bon": "Les habitants, le préfet les a reçus.",
+      "pourquoi": "Recevoir quelqu'un : « les » est COD, placé avant avoir. On accorde : reçus."
+    },
+    {
+      "bon": "Les habitants, le préfet leur a répondu.",
+      "pourquoi": "Répondre à quelqu'un : « leur » est COI. Aucun accord."
+    },
+    {
+      "bon": "Les lettres qu'elle a envoyées sont arrivées.",
+      "pourquoi": "Envoyer quelque chose : « qu' » remplace les lettres, COD avant. On accorde : envoyées."
+    }
+  ],
+  "type": "grammaire",
+  "exercices": [
+    {
+      "jour": 1,
+      "titre": "Qui ? quoi ? Le COD",
+      "items": [
+        {
+          "consigne": "Quel est le COD du verbe en majuscules ?",
+          "phrase": "Le président SIGNE le traité.",
+          "choix": [
+            "le traité",
+            "le président"
+          ],
+          "reponse": 0,
+          "explication": "Il signe quoi ? Le traité. Le président est le sujet."
+        },
+        {
+          "consigne": "Quel est le COD du verbe en majuscules ?",
+          "phrase": "Demain, la marine ESCORTE un cargo.",
+          "choix": [
+            "demain",
+            "un cargo",
+            "la marine"
+          ],
+          "reponse": 1,
+          "explication": "Elle escorte quoi ? Un cargo."
+        },
+        {
+          "consigne": "Quel est le COD du verbe en majuscules ?",
+          "phrase": "Le juge ÉCOUTE les témoins.",
+          "choix": [
+            "le juge",
+            "les témoins"
+          ],
+          "reponse": 1,
+          "explication": "Il écoute qui ? Les témoins."
+        },
+        {
+          "consigne": "Quel est le COD du verbe en majuscules ?",
+          "phrase": "À Mamoudzou, les élèves ATTENDENT la barge.",
+          "choix": [
+            "la barge",
+            "les élèves",
+            "à Mamoudzou"
+          ],
+          "reponse": 0,
+          "explication": "Ils attendent quoi ? La barge."
+        },
+        {
+          "consigne": "Quelle question permet de trouver le COD ?",
+          "phrase": "Cuba rompt SES RELATIONS avec Washington.",
+          "choix": [
+            "Cuba rompt quand ?",
+            "Cuba rompt quoi ?"
+          ],
+          "reponse": 1,
+          "explication": "Cuba rompt quoi ? Ses relations : c'est le COD."
+        }
+      ]
+    },
+    {
+      "jour": 2,
+      "titre": "À ou de : le COI",
+      "items": [
+        {
+          "consigne": "Quelle est la fonction du groupe en majuscules ?",
+          "phrase": "Le ministre parle AUX JOURNALISTES.",
+          "choix": [
+            "COD",
+            "COI"
+          ],
+          "reponse": 1,
+          "explication": "Il parle à qui ? Aux journalistes : « aux » contient « à »."
+        },
+        {
+          "consigne": "Quelle est la fonction du groupe en majuscules ?",
+          "phrase": "Les députés discutent DU BUDGET.",
+          "choix": [
+            "COD",
+            "COI"
+          ],
+          "reponse": 1,
+          "explication": "Ils discutent de quoi ? Du budget : « du » contient « de »."
+        },
+        {
+          "consigne": "Quelle est la fonction du groupe en majuscules ?",
+          "phrase": "L'ONU condamne L'ATTAQUE.",
+          "choix": [
+            "COD",
+            "COI"
+          ],
+          "reponse": 0,
+          "explication": "Elle condamne quoi ? L'attaque : lien direct."
+        },
+        {
+          "consigne": "Quelle est la fonction du groupe en majuscules ?",
+          "phrase": "L'Iran répond À WASHINGTON.",
+          "choix": [
+            "COD",
+            "COI"
+          ],
+          "reponse": 1,
+          "explication": "Il répond à qui ? À Washington."
+        },
+        {
+          "consigne": "Quelle est la fonction du groupe en majuscules ?",
+          "phrase": "Les pêcheurs réparent LEURS FILETS.",
+          "choix": [
+            "COD",
+            "COI"
+          ],
+          "reponse": 0,
+          "explication": "Ils réparent quoi ? Leurs filets."
+        }
+      ]
+    },
+    {
+      "jour": 3,
+      "titre": "Le, la, les ou lui, leur",
+      "items": [
+        {
+          "consigne": "Complète.",
+          "phrase": "Le maire a des questions pour les experts. Il ___ téléphone.",
+          "choix": [
+            "les",
+            "leur"
+          ],
+          "reponse": 1,
+          "explication": "Téléphoner à quelqu'un : COI, donc « leur »."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les secours cherchent les disparus. Ils ___ cherchent depuis lundi.",
+          "choix": [
+            "les",
+            "leur"
+          ],
+          "reponse": 0,
+          "explication": "Chercher quelqu'un : COD, donc « les »."
+        },
+        {
+          "consigne": "Quelle est la fonction du mot en majuscules ?",
+          "phrase": "Le préfet LEUR répond.",
+          "choix": [
+            "COD",
+            "COI"
+          ],
+          "reponse": 1,
+          "explication": "Répondre à quelqu'un : « leur » est COI."
+        },
+        {
+          "consigne": "Quelle est la fonction du mot en majuscules ?",
+          "phrase": "La loi est prête : le Parlement LA vote.",
+          "choix": [
+            "COD",
+            "COI"
+          ],
+          "reponse": 0,
+          "explication": "Voter quelque chose : « la » est COD."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Ta voisine est seule. Tu ___ rends visite.",
+          "choix": [
+            "la",
+            "lui"
+          ],
+          "reponse": 1,
+          "explication": "Rendre visite à quelqu'un : COI, donc « lui »."
+        }
+      ]
+    },
+    {
+      "jour": 4,
+      "titre": "Les faux amis",
+      "items": [
+        {
+          "consigne": "Le groupe en majuscules est-il un COD ?",
+          "phrase": "Les soldats patrouillent LA NUIT.",
+          "choix": [
+            "Oui",
+            "Non"
+          ],
+          "reponse": 1,
+          "explication": "Ils patrouillent quand ? La nuit : ce n'est pas un COD."
+        },
+        {
+          "consigne": "Le groupe en majuscules est-il un COD ?",
+          "phrase": "Son frère est PÊCHEUR.",
+          "choix": [
+            "Oui",
+            "Non"
+          ],
+          "reponse": 1,
+          "explication": "Après être, le mot décrit le sujet : ce n'est pas un COD."
+        },
+        {
+          "consigne": "Quelle est la fonction du groupe en majuscules ?",
+          "phrase": "Les enfants mangent DU RIZ.",
+          "choix": [
+            "COD",
+            "COI"
+          ],
+          "reponse": 0,
+          "explication": "Ils mangent quoi ? Du riz. Ici, « du » indique une quantité."
+        },
+        {
+          "consigne": "Quelle est la fonction du groupe en majuscules ?",
+          "phrase": "Le débat dépend DU CLIMAT.",
+          "choix": [
+            "COD",
+            "COI"
+          ],
+          "reponse": 1,
+          "explication": "Il dépend de quoi ? Du climat : dépendre de quelque chose."
+        },
+        {
+          "consigne": "Le groupe en majuscules est-il un COD ?",
+          "phrase": "Que demandent LES HABITANTS ?",
+          "choix": [
+            "Oui",
+            "Non"
+          ],
+          "reponse": 1,
+          "explication": "Ce sont les habitants qui demandent : c'est le sujet, placé après le verbe."
+        }
+      ]
+    },
+    {
+      "jour": 5,
+      "titre": "Accorder ou pas ?",
+      "items": [
+        {
+          "consigne": "Complète.",
+          "phrase": "Les ministres, je les ai ___.",
+          "choix": [
+            "vu",
+            "vus"
+          ],
+          "reponse": 1,
+          "explication": "Voir quelqu'un : « les » est COD, placé avant. On accorde."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les ministres, je leur ai ___.",
+          "choix": [
+            "parlé",
+            "parlés"
+          ],
+          "reponse": 0,
+          "explication": "Parler à quelqu'un : « leur » est COI. Pas d'accord."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "La route, les ouvriers l'ont ___.",
+          "choix": [
+            "réparée",
+            "réparé"
+          ],
+          "reponse": 0,
+          "explication": "Réparer quelque chose : « l' » = la route, COD avant."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les voisines ? Il leur a ___ du riz.",
+          "choix": [
+            "donnée",
+            "données",
+            "donné"
+          ],
+          "reponse": 2,
+          "explication": "Le COD « du riz » est après le verbe, et « leur » est COI : pas d'accord."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les photos qu'elle a ___ sont floues.",
+          "choix": [
+            "prises",
+            "pris"
+          ],
+          "reponse": 0,
+          "explication": "Prendre quelque chose : « qu' » = les photos, COD avant."
+        }
+      ]
+    },
+    {
+      "jour": 6,
+      "titre": "Me, te, nous, vous",
+      "items": [
+        {
+          "consigne": "Quelle est la fonction de « nous » ?",
+          "phrase": "Le directeur NOUS écoute.",
+          "choix": [
+            "COD",
+            "COI"
+          ],
+          "reponse": 0,
+          "explication": "Écouter quelqu'un : COD."
+        },
+        {
+          "consigne": "Quelle est la fonction de « vous » ?",
+          "phrase": "L'ambassade VOUS répondra demain.",
+          "choix": [
+            "COD",
+            "COI"
+          ],
+          "reponse": 1,
+          "explication": "Répondre à quelqu'un : COI."
+        },
+        {
+          "consigne": "Paul et Ali parlent. Complète.",
+          "phrase": "« Le juge nous a ___. »",
+          "choix": [
+            "convoqués",
+            "convoqué"
+          ],
+          "reponse": 0,
+          "explication": "Convoquer quelqu'un : « nous » est COD, masculin pluriel."
+        },
+        {
+          "consigne": "Paul et Ali parlent. Complète.",
+          "phrase": "« Le juge nous a ___. »",
+          "choix": [
+            "souris",
+            "souri"
+          ],
+          "reponse": 1,
+          "explication": "Sourire à quelqu'un : « nous » est COI. Pas d'accord."
+        },
+        {
+          "consigne": "Amina parle. Complète.",
+          "phrase": "« Ma sœur m'a ___ au port. »",
+          "choix": [
+            "attendu",
+            "attendue"
+          ],
+          "reponse": 1,
+          "explication": "Attendre quelqu'un : « m' » = Amina, COD avant. On accorde au féminin."
+        }
+      ]
+    },
+    {
+      "jour": 7,
+      "titre": "Bilan",
+      "items": [
+        {
+          "consigne": "Quelle est la fonction de chaque groupe ?",
+          "phrase": "L'ONU envoie DES VIVRES aux réfugiés.",
+          "choix": [
+            "COD",
+            "COI",
+            "Sujet"
+          ],
+          "reponse": 0,
+          "explication": "Elle envoie quoi ? Des vivres. « Aux réfugiés » est le COI."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les sanctions que Washington a ___ frappent les banques.",
+          "choix": [
+            "décidé",
+            "décidées"
+          ],
+          "reponse": 1,
+          "explication": "Décider quelque chose : « que » = les sanctions, COD avant."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les familles attendent. Le maire leur a ___ de l'aide.",
+          "choix": [
+            "promise",
+            "promis"
+          ],
+          "reponse": 1,
+          "explication": "« Leur » est COI, et le COD « de l'aide » est après : pas d'accord."
+        },
+        {
+          "consigne": "Quel est le sujet du verbe en majuscules ?",
+          "phrase": "Les élèves les ÉCOUTENT.",
+          "choix": [
+            "les élèves",
+            "le second « les »"
+          ],
+          "reponse": 0,
+          "explication": "Ce sont les élèves qui écoutent. Le second « les » est COD."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Elles sont ___ ce matin et je les ai saluées.",
+          "choix": [
+            "parties",
+            "parti"
+          ],
+          "reponse": 0,
+          "explication": "Avec être, on accorde avec le sujet : elles sont parties."
+        }
+      ]
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "etiquetage",
+        "consigne": "Touche chaque groupe surligné : COD ou COI ?",
+        "mots": [
+          "Le médecin donne",
+          {
+            "t": "un vaccin",
+            "r": "COD"
+          },
+          {
+            "t": "aux enfants",
+            "r": "COI"
+          },
+          ", puis il",
+          {
+            "t": "les",
+            "r": "COD"
+          },
+          "rassure et",
+          {
+            "t": "leur",
+            "r": "COI"
+          },
+          "sourit."
+        ],
+        "etiquettes": [
+          "COD",
+          "COI"
+        ],
+        "explication": "Donner quelque chose à quelqu'un. Rassurer quelqu'un : COD. Sourire à quelqu'un : COI."
+      },
+      {
+        "type": "classement",
+        "consigne": "Dis le verbe avec « quelqu'un ». Direct ou indirect ?",
+        "categories": [
+          "Verbe + quelqu'un (COD)",
+          "Verbe + à quelqu'un (COI)"
+        ],
+        "elements": [
+          {
+            "t": "appeler",
+            "c": 0
+          },
+          {
+            "t": "téléphoner",
+            "c": 1
+          },
+          {
+            "t": "remercier",
+            "c": 0
+          },
+          {
+            "t": "obéir",
+            "c": 1
+          },
+          {
+            "t": "inviter",
+            "c": 0
+          },
+          {
+            "t": "ressembler",
+            "c": 1
+          }
+        ],
+        "explication": "Appeler quelqu'un, mais téléphoner à quelqu'un : le sens est proche, la construction change."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Tu écris un mail au travail : « Les clientes ont appelé hier. Je leur ai répond… et je les ai rassur… » Tu hésites sur les deux fins.",
+        "question": "Que choisis-tu ?",
+        "choix": [
+          "répondues et rassurées",
+          "répondu et rassuré",
+          "répondu et rassurées"
+        ],
+        "reponse": 2,
+        "retours": [
+          "Non pour le premier : on répond à quelqu'un, « leur » est COI.",
+          "Non pour le second : on rassure quelqu'un, « les » est COD, placé avant.",
+          "Oui : COI, pas d'accord ; COD avant, accord au féminin pluriel."
+        ],
+        "explication": "Mêmes personnes, deux verbes, deux constructions : teste chaque verbe séparément."
+      },
+      {
+        "type": "tri",
+        "consigne": "Sélectionne les phrases où le participe est mal écrit.",
+        "elements": [
+          {
+            "t": "Les élus, il leur a téléphonés.",
+            "ok": true,
+            "pourquoi": "Téléphoner à quelqu'un : « téléphoné »."
+          },
+          {
+            "t": "Ces îles, la France les a gardées.",
+            "ok": false,
+            "pourquoi": "Garder quelque chose : accord correct."
+          },
+          {
+            "t": "Les accords qu'ils ont signé sont fragiles.",
+            "ok": true,
+            "pourquoi": "« Qu' » = les accords, COD avant : « signés »."
+          },
+          {
+            "t": "Elle a remercié ses voisins.",
+            "ok": false,
+            "pourquoi": "Le COD est après : pas d'accord."
+          },
+          {
+            "t": "La trêve, Moscou l'a refusé.",
+            "ok": true,
+            "pourquoi": "« L' » = la trêve, COD avant : « refusée »."
+          }
+        ],
+        "explication": "Deux questions : le complément est-il direct ? est-il avant le verbe ? Deux oui : on accorde."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "qcm",
+        "consigne": "Quelle est la fonction du groupe en majuscules ?",
+        "phrase": "Le Bangladesh refuse L'ENTRÉE à l'ancienne dirigeante.",
+        "choix": [
+          "COD",
+          "COI"
+        ],
+        "reponse": 0,
+        "explication": "Il refuse quoi ? L'entrée. « À l'ancienne dirigeante » est le COI."
+      },
+      {
+        "type": "vrai_faux",
+        "affirmation": "Devant un verbe, « leur » peut entraîner l'accord du participe passé avec avoir.",
+        "reponse": false,
+        "explication": "Faux : « leur » est COI. Seul un COD placé avant commande l'accord."
+      },
+      {
+        "type": "trous",
+        "consigne": "Place chaque mot.",
+        "texte": "Les pêcheurs arrivent : le maire ___ salue et ___ offre un café.",
+        "reponses": [
+          "les",
+          "leur"
+        ],
+        "intrus": [
+          "lui",
+          "la"
+        ],
+        "explication": "Saluer quelqu'un : les. Offrir quelque chose à quelqu'un : leur."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "Écris le participe du verbe « inviter » : « Mes cousines, je les ai … hier. »",
+        "reponses": [
+          "invitées"
+        ],
+        "explication": "Inviter quelqu'un : « les » = mes cousines, COD avant. Féminin pluriel : invitées."
+      },
+      {
+        "type": "classement",
+        "consigne": "On accorde le participe, ou pas ?",
+        "categories": [
+          "On accorde",
+          "On n'accorde pas"
+        ],
+        "elements": [
+          {
+            "t": "Les lois, il les a (voter)",
+            "c": 0
+          },
+          {
+            "t": "Les élus, il leur a (répondre)",
+            "c": 1
+          },
+          {
+            "t": "Il a (voter) les lois",
+            "c": 1
+          },
+          {
+            "t": "La ville qu'il a (défendre)",
+            "c": 0
+          }
+        ],
+        "explication": "Accord seulement si le complément est direct et placé avant le verbe."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "nom": "Office québécois de la langue française",
+      "titre": "Le complément direct",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/24276/la-grammaire/la-grammaire-actuelle/les-fonctions-et-roles-syntaxiques/le-complement-direct"
+    },
+    {
+      "nom": "Office québécois de la langue française",
+      "titre": "Accord du participe passé employé avec l'auxiliaire avoir",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/21546/la-grammaire/le-verbe/accord-du-participe-passe/avec-lauxiliaire-avoir/accord-du-participe-passe-employe-avec-lauxiliaire-avoir"
+    },
+    {
+      "nom": "L'Étudiant",
+      "titre": "COD, COI : pour bien accorder, il faut les identifier",
+      "url": "https://www.letudiant.fr/lycee/cod-coi-pour-bien-accorder-il-faut-les-identifier.html"
+    }
+  ]
+}
