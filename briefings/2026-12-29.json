@@ -1,0 +1,1050 @@
+{
+  "date": "2026-12-29",
+  "titre_du_jour": "Washington bombarde La Havane, l'Iran refuse de négocier sous blocus, Poutine reconnaît l'erreur du missile en Finlande",
+  "temps_lecture": 3,
+  "essentiel": [
+    {
+      "id": "cuba-frappe-la-havane",
+      "titre": "Cuba : les États-Unis bombardent le port de La Havane",
+      "faits": "Dans la nuit de dimanche à lundi, des avions F-35 américains ont frappé un site militaire et un chantier naval du port de La Havane. Cuba annonce un blessé et rompt ses relations diplomatiques avec Washington. Donald Trump prévient : « Nous n'avons pas fini. »",
+      "pourquoi": "La menace est devenue une attaque : tout dépend maintenant de la riposte cubaine, à 145 km de la Floride.",
+      "non_confirme": "Washington dit avoir détruit des drones et des missiles offensifs ; La Havane nie en posséder, et rien n'a été vérifié de façon indépendante. Trump a dit ne pas prévoir d'autres frappes sauf riposte, puis a laissé la porte ouverte (Ouest-France, Reuters).",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Compte Cuba comme le huitième pays attaqué par les États-Unis depuis le retour de Trump au pouvoir, en janvier 2025."
+        },
+        {
+          "media": "Ouest-France (France)",
+          "angle": "Met en avant le droit international : Emmanuel Macron et António Guterres jugent la frappe illégale, la Colombie la soutient."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Cuba est une île d'environ dix millions d'habitants, dirigée par un parti unique communiste. Les États-Unis lui imposent un embargo depuis les années 1960. Depuis le début de 2026, ils bloquent aussi ses livraisons de pétrole. L'économie s'est effondrée, avec de longues coupures de courant.",
+        "racines": {
+          "origines": "Après la guerre de 1898 contre l'Espagne, les États-Unis dominent longtemps l'île. La révolution de Fidel Castro, en 1959, renverse un régime allié de Washington et nationalise des entreprises américaines. Cuba se tourne alors vers Moscou.",
+          "dates_cles": [
+            {
+              "date": "1959",
+              "fait": "Fidel Castro prend le pouvoir."
+            },
+            {
+              "date": "1961",
+              "fait": "Rupture diplomatique, puis échec du débarquement d'exilés soutenus par la CIA dans la baie des Cochons."
+            },
+            {
+              "date": "1962",
+              "fait": "Crise des missiles soviétiques : le monde frôle la guerre nucléaire."
+            },
+            {
+              "date": "2015",
+              "fait": "Les deux pays rouvrent leurs ambassades."
+            },
+            {
+              "date": "Janvier 2026",
+              "fait": "Washington renverse Nicolás Maduro au Venezuela : Cuba perd son grand fournisseur de pétrole."
+            },
+            {
+              "date": "28 décembre 2026",
+              "fait": "Frappe sur La Havane et nouvelle rupture diplomatique."
+            }
+          ],
+          "precedent": "En 1962, des missiles nucléaires soviétiques étaient photographiés à Cuba, et Kennedy avait choisi un blocus naval plutôt qu'une frappe. Une négociation secrète avait suivi. Cette fois, la frappe est venue d'abord, et les preuves n'ont pas été rendues publiques."
+        },
+        "pourquoi_maintenant": "Trump disait encore dimanche avoir « une chance de libérer Cuba ». Il affirme viser une menace de drones. Il se dit aussi prêt à négocier « pendant une courte période » : la frappe sert de moyen de pression.",
+        "gagnants": [
+          "Les partisans américains d'une ligne dure contre La Havane.",
+          "Le pouvoir cubain, à court terme, s'il parvient à rassembler autour du drapeau."
+        ],
+        "perdants": [
+          "Les Cubains, déjà privés de courant et de carburant.",
+          "Les compagnies aériennes et de croisière, dont les actions ont baissé.",
+          "Le Congrès américain, qui n'a pas été consulté selon le chef des démocrates au Sénat."
+        ],
+        "liens": [
+          {
+            "sujet": "Briefing du 28 décembre",
+            "explication": "Des élus et les pays des Caraïbes tentaient de freiner Trump. Du nouveau : il a frappé quelques heures plus tard."
+          },
+          {
+            "sujet": "Pétrole",
+            "explication": "Le marché a à peine réagi : Cuba ne pèse presque rien dans les échanges de brut."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct attendu à Mayotte. L'Union européenne interdit à ses compagnies de survoler Cuba jusqu'au 4 janvier : des vols vers les Antilles ou l'Amérique centrale peuvent être déviés.",
+        "a_retenir": "Une frappe « limitée » ne le reste que si l'autre camp accepte de ne pas répondre."
+      },
+      "sources": [
+        {
+          "nom": "Ouest-France",
+          "pays": "France",
+          "titre": "Frappes américaines sur Cuba : Emmanuel Macron déplore une action en violation du droit international",
+          "url": "https://www.ouest-france.fr/monde/cuba/direct-frappes-americaines-sur-cuba-emmanuel-macron-deplore-une-action-menee-en-violation-du-droit-international-4f47cd63-bd03-408e-85f4-d30fe2173a68"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Les États-Unis frappent Cuba : ce que l'on sait",
+          "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Cuba rompt ses relations diplomatiques avec les États-Unis et promet de répondre avec force",
+          "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
+        },
+        {
+          "nom": "Axios",
+          "pays": "États-Unis",
+          "titre": "Cuba rompt ses liens diplomatiques après une attaque « totalement injustifiée »",
+          "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+        },
+        {
+          "nom": "NPR",
+          "pays": "États-Unis",
+          "titre": "« Nous n'avons pas fini », dit Trump après les frappes sur Cuba",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+        },
+        {
+          "nom": "France Info",
+          "pays": "France",
+          "titre": "Iran, Russie, Mexique, Brésil, France… Les réactions politiques se succèdent",
+          "url": "https://www.franceinfo.fr/monde/cuba/iran-russie-mexique-bresil-france-les-reactions-politiques-se-succedent-apres-l-attaque-des-etats-unis-a-cuba_8347154.html"
+        }
+      ],
+      "carte": {
+        "titre": "La Havane, face à la Floride",
+        "bbox": [
+          -92,
+          17,
+          -66,
+          30
+        ],
+        "groupes": [
+          {
+            "nom": "Pays qui a frappé",
+            "pays": [
+              "US"
+            ]
+          },
+          {
+            "nom": "Pays visé",
+            "pays": [
+              "CU"
+            ]
+          },
+          {
+            "nom": "Voisin qui rejette l'usage de la force",
+            "pays": [
+              "MX"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "La Havane (port visé)",
+            "lat": 23.14,
+            "lon": -82.36,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Miami",
+            "lat": 25.76,
+            "lon": -80.19,
+            "cote": "droite"
+          },
+          {
+            "nom": "Guantánamo (base américaine)",
+            "lat": 19.9,
+            "lon": -75.15,
+            "cote": "droite"
+          }
+        ],
+        "legende": "La Havane est à environ 145 km de la Floride. Les États-Unis ont aussi une base sur l'île même, à Guantánamo : en cas de riposte, elle serait en première ligne."
+      }
+    },
+    {
+      "id": "iran-sept-conditions",
+      "titre": "Iran : pas de négociation tant que dure le blocus américain",
+      "faits": "Lundi, l'Iran a refusé les discussions directes proposées par Washington. Il veut d'abord la levée des sanctions et du blocus de ses ports. Il pose sept conditions pour rouvrir le détroit d'Ormuz. Le même jour, un pétrolier y a été touché : un blessé.",
+      "pourquoi": "Avant la guerre, un cinquième du pétrole mondial passait par ce détroit : chaque refus prolonge l'énergie chère.",
+      "non_confirme": "L'Iran affirme que quatre pétroliers ont heurté des mines samedi ; le centre de surveillance maritime de Bahreïn dit qu'aucune autorité ne le confirme. Selon Axios, l'offre américaine vient du vice-président JD Vance ; la Maison-Blanche n'a pas commenté.",
+      "regards": [
+        {
+          "media": "Business Standard (Inde)",
+          "angle": "Regarde l'effet sur l'Inde, qui achetait près de la moitié de son brut par Ormuz et a dû se tourner vers la Russie."
+        },
+        {
+          "media": "Arab News (Arabie saoudite)",
+          "angle": "Reprend Reuters et souligne que l'offre américaine laissait de côté le blocus et les sanctions."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Le détroit d'Ormuz sépare l'Iran d'Oman. C'est la seule sortie en mer du golfe Persique. Les États-Unis et Israël ont attaqué l'Iran le 28 février 2026. Téhéran a répondu en bloquant le détroit, Washington en bloquant les ports iraniens. Chacun attend que l'autre cède en premier.",
+        "racines": {
+          "origines": "L'Iran et les États-Unis n'ont plus de relations diplomatiques depuis 1980, après la révolution islamique et la prise d'otages de l'ambassade américaine. Leur grand désaccord porte sur le programme nucléaire iranien et sur les alliés armés de Téhéran dans la région.",
+          "dates_cles": [
+            {
+              "date": "1979",
+              "fait": "Révolution islamique et prise d'otages à l'ambassade américaine."
+            },
+            {
+              "date": "2015",
+              "fait": "Accord limitant le nucléaire iranien contre une levée de sanctions."
+            },
+            {
+              "date": "2018",
+              "fait": "Donald Trump en retire les États-Unis."
+            },
+            {
+              "date": "28 février 2026",
+              "fait": "Début de la guerre."
+            },
+            {
+              "date": "17 juin 2026",
+              "fait": "Un accord préliminaire est signé ; il s'effondre en juillet."
+            },
+            {
+              "date": "28 décembre 2026",
+              "fait": "Téhéran refuse les discussions directes."
+            }
+          ],
+          "precedent": "Pendant la « guerre des pétroliers » (1984-1988), l'Iran et l'Irak attaquaient les navires du Golfe, et la marine américaine escortait des pétroliers. Le trafic avait pourtant continué. Aujourd'hui, il a chuté de plus de moitié."
+        },
+        "pourquoi_maintenant": "Le blocus prive l'Iran de ses revenus pétroliers. Washington voudrait discuter vite, sans rien lâcher d'abord. Téhéran craint de perdre son seul levier s'il rouvre le détroit avant d'être payé en retour.",
+        "gagnants": [
+          "La Russie, qui vend davantage de pétrole à l'Inde.",
+          "Le Qatar et le Pakistan, médiateurs devenus indispensables."
+        ],
+        "perdants": [
+          "Les Iraniens, privés de revenus d'exportation.",
+          "Les marins, avec seize navires touchés dans le détroit depuis le 1er décembre.",
+          "Les pays importateurs d'Asie et d'Afrique."
+        ],
+        "liens": [
+          {
+            "sujet": "Yémen",
+            "explication": "Les Houthis, alliés de Téhéran, menacent l'autre porte du pétrole : Bab el-Mandeb."
+          },
+          {
+            "sujet": "Leçon « Mers, détroits et routes maritimes »",
+            "explication": "Ormuz est l'exemple parfait du goulet sans vraie solution de rechange."
+          }
+        ],
+        "pour_moi": "Le carburant et le fret restent chers. À Mayotte, où presque tout arrive par bateau, cela pèse sur les prix en rayon.",
+        "a_retenir": "Deux blocus face à face : chacun veut que l'autre commence par lever le sien."
+      },
+      "sources": [
+        {
+          "nom": "Arab News (Reuters)",
+          "pays": "Arabie saoudite",
+          "titre": "L'Iran exclut tout dialogue avec les États-Unis sans levée des sanctions et du blocus naval",
+          "url": "https://www.arabnews.com/middle-east/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-3017976"
+        },
+        {
+          "nom": "Khaleej Times",
+          "pays": "Émirats arabes unis",
+          "titre": "Guerre en Iran, le direct du 28 décembre 2026",
+          "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-28-2026"
+        },
+        {
+          "nom": "Business Standard",
+          "pays": "Inde",
+          "titre": "L'Iran annonce de nouveaux pétroliers touchés par des mines : quel effet sur l'Inde ?",
+          "url": "https://business-standard.com/blueprint-defence-magazine/reports/iran-reports-new-hormuz-tanker-mine-strikes-how-do-they-impact-india-126122800764_1.html"
+        },
+        {
+          "nom": "Benin Web TV",
+          "pays": "Bénin",
+          "titre": "Téhéran exige la levée du blocus naval avant de négocier avec Washington",
+          "url": "https://beninwebtv.com/iran-teheran-exige-la-levee-du-blocus-naval-avant-de-negocier-avec-washington"
+        }
+      ],
+      "carte": {
+        "titre": "Ormuz, la sortie bloquée du Golfe",
+        "bbox": [
+          43,
+          18,
+          67,
+          32
+        ],
+        "groupes": [
+          {
+            "nom": "Iran, qui pose sept conditions",
+            "pays": [
+              "IR"
+            ]
+          },
+          {
+            "nom": "Pays du Golfe qui exportent par Ormuz",
+            "pays": [
+              "IQ",
+              "KW",
+              "QA",
+              "AE",
+              "SA"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Détroit d'Ormuz",
+            "lat": 26.57,
+            "lon": 56.25,
+            "cote": "droite"
+          },
+          {
+            "nom": "Téhéran",
+            "lat": 35.69,
+            "lon": 51.39
+          },
+          {
+            "nom": "Khasab (Oman)",
+            "lat": 26.18,
+            "lon": 56.25,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Bahreïn",
+            "lat": 26.07,
+            "lon": 50.55,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Le détroit est la seule porte maritime du Golfe. L'Arabie saoudite et les Émirats peuvent contourner en partie par des oléoducs ; le Koweït et le Qatar, non."
+      }
+    },
+    {
+      "id": "poutine-missile-finlande",
+      "titre": "Finlande : Poutine reconnaît l'intrusion d'un missile russe",
+      "faits": "Lundi, Vladimir Poutine a appelé le président finlandais Alexander Stubb. Il a admis qu'un missile russe était entré en Finlande le 23 décembre, à cause d'une « défaillance technique », et promis une enquête. Le même jour, des frappes russes ont tué au moins huit personnes en Ukraine.",
+      "pourquoi": "Cet aveu, rare, évite l'escalade avec l'OTAN sans rien changer à la guerre en Ukraine.",
+      "non_confirme": "La « panne » est la version de Moscou. Helsinki réclame un récit complet des événements. L'annonce d'une attaque imminente avec 70 missiles repose sur les seuls services ukrainiens.",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Relie dans un même article l'aveu de Poutine et les morts du jour en Ukraine."
+        },
+        {
+          "media": "Le Matin (Suisse)",
+          "angle": "Avec l'AFP, insiste sur l'avertissement de Stubb : cela ne doit plus jamais se reproduire."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Le missile, un Kh-101, portait des explosifs. Des avions de chasse finlandais l'ont suivi trente-cinq minutes avant de l'abattre à Pyhäjärvi, au centre du pays. La Finlande partage 1 340 km de frontière avec la Russie. Elle a rejoint l'OTAN, l'alliance militaire occidentale, en 2023.",
+        "racines": {
+          "origines": "La Finlande a appartenu à l'Empire russe jusqu'en 1917, puis a combattu l'URSS de 1939 à 1944. Elle est ensuite restée neutre pour ne pas provoquer son voisin. L'invasion de l'Ukraine, en 2022, l'a fait changer d'avis.",
+          "dates_cles": [
+            {
+              "date": "1917",
+              "fait": "La Finlande devient indépendante de la Russie."
+            },
+            {
+              "date": "1939-1940",
+              "fait": "Guerre d'Hiver contre l'URSS : la Finlande perd des territoires mais reste indépendante."
+            },
+            {
+              "date": "2022",
+              "fait": "La Russie envahit l'Ukraine."
+            },
+            {
+              "date": "Avril 2023",
+              "fait": "La Finlande entre dans l'OTAN."
+            },
+            {
+              "date": "23 décembre 2026",
+              "fait": "Un missile russe est abattu au-dessus du pays."
+            },
+            {
+              "date": "28 décembre 2026",
+              "fait": "Poutine reconnaît l'incursion."
+            }
+          ],
+          "precedent": "Fin décembre 1984, un missile soviétique d'entraînement s'était égaré et écrasé en Laponie finlandaise. Moscou avait présenté ses excuses. Mais il ne portait pas d'explosifs, et la Finlande était neutre. Aujourd'hui, elle fait partie d'une alliance de 32 pays."
+        },
+        "pourquoi_maintenant": "L'enquête finlandaise avait identifié le missile dimanche : nier devenait intenable. L'aveu referme la crise avant la trêve ukrainienne du Nouvel An, prévue du 31 décembre au 2 janvier.",
+        "gagnants": [
+          "La Finlande, dont la version est confirmée.",
+          "Moscou, qui évite une réponse collective de l'OTAN."
+        ],
+        "perdants": [
+          "Les habitants de Barvinkove, dans l'est de l'Ukraine : quatre morts dans des voitures en feu.",
+          "La crédibilité des missiles russes, qui dévient de leur route."
+        ],
+        "liens": [
+          {
+            "sujet": "Briefing du 28 décembre",
+            "explication": "L'enquête confirmait l'origine russe. Du nouveau : le président russe l'admet lui-même."
+          },
+          {
+            "sujet": "Cuba",
+            "explication": "Moscou condamne une « agression » américaine le jour où il s'explique sur son propre missile."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct. La France est dans la même alliance que la Finlande : une attaque volontaire l'aurait engagée aussi.",
+        "a_retenir": "Reconnaître une panne coûte moins cher que d'expliquer une attaque."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Des frappes russes tuent huit personnes en Ukraine, Poutine confirme qu'un missile est entré en Finlande",
+          "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
+        },
+        {
+          "nom": "Le Matin (AFP)",
+          "pays": "Suisse",
+          "titre": "Missile russe abattu : Poutine admet une intrusion en Finlande",
+          "url": "https://www.lematin.ch/story/finlande-missile-russe-abattu-poutine-parle-d-une-defaillance-technique-103693050"
+        },
+        {
+          "nom": "France 24",
+          "pays": "France",
+          "titre": "Poutine admet une « défaillance technique » après qu'un missile russe a été abattu",
+          "url": "https://www.france24.com/fr/europe/20261228-finlande-poutine-admet-d%C3%A9faillance-technique-apr%C3%A8s-missile-russe-abattu-russie-guerre"
+        },
+        {
+          "nom": "La Presse",
+          "pays": "Canada",
+          "titre": "Poutine reconnaît une défaillance technique, selon la présidence finlandaise",
+          "url": "https://www.lapresse.ca/international/europe/2026-12-28/missile-abattu-en-finlande/poutine-reconnait-une-defaillance-technique-selon-la-presidence-finlandaise.php"
+        }
+      ],
+      "carte": {
+        "titre": "Un missile russe très loin de la guerre",
+        "bbox": [
+          2,
+          44,
+          62,
+          70
+        ],
+        "groupes": [
+          {
+            "nom": "Russie",
+            "pays": [
+              "RU"
+            ]
+          },
+          {
+            "nom": "Ukraine, cible habituelle",
+            "pays": [
+              "UA"
+            ]
+          },
+          {
+            "nom": "Finlande, membre de l'OTAN depuis 2023",
+            "pays": [
+              "FI"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Pyhäjärvi (missile abattu)",
+            "lat": 63.68,
+            "lon": 25.98,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Helsinki",
+            "lat": 60.17,
+            "lon": 24.94,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Kiev",
+            "lat": 50.45,
+            "lon": 30.52,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Barvinkove",
+            "lat": 48.91,
+            "lon": 37.02,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Kiev est à près de 1 500 km de Pyhäjärvi : l'écart montre l'ampleur de l'erreur. La trajectoire exacte n'est pas connue, elle n'est donc pas tracée."
+      }
+    },
+    {
+      "id": "bangladesh-hasina-refoulee",
+      "titre": "Bangladesh : Sheikh Hasina refoulée à la frontière, des morts dans tout le pays",
+      "faits": "Lundi, l'ex-Première ministre Sheikh Hasina s'est présentée au poste-frontière de Petrapole, côté indien. Le Bangladesh ne l'a pas laissée entrer. Elle promet de réessayer. Des affrontements ont fait plusieurs morts, surtout dans la région de Gopalganj, son fief.",
+      "pourquoi": "Dacca évite un procès explosif, mais la crise reste ouverte et l'Inde est accusée de s'en mêler.",
+      "non_confirme": "Le bilan varie beaucoup : sept morts selon Reuters, au moins neuf dans la journée selon Al Jazeera, dix-sept selon la chaîne indienne India TV. Hasina veut réessayer le mois prochain ; son fils juge cela « inutile » tant que le gouvernement ne change pas.",
+      "regards": [
+        {
+          "media": "RFI (France)",
+          "angle": "Interroge une analyste : le pouvoir ne l'arrête pas, par peur de relancer le cycle des vengeances."
+        },
+        {
+          "media": "The Federal (Inde)",
+          "angle": "Suit l'événement depuis le côté indien et rapporte les accusations de Dacca contre New Delhi."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Le Bangladesh compte environ 175 millions d'habitants, presque entouré par l'Inde. Sheikh Hasina l'a dirigé d'une main de fer de 2009 à 2024. Sa fuite a suivi un soulèvement étudiant ; la répression a fait plus de 1 400 morts selon l'ONU. Son parti, la Ligue Awami, est interdit.",
+        "racines": {
+          "origines": "Le pays est né en 1971 d'une guerre contre le Pakistan, gagnée avec l'aide de l'Inde. Le père de Hasina en fut le fondateur. Depuis, deux camps rivaux se disputent le pouvoir : la Ligue Awami, proche de l'Inde, et le Parti nationaliste (BNP), aujourd'hui au gouvernement.",
+          "dates_cles": [
+            {
+              "date": "1971",
+              "fait": "Indépendance du Bangladesh."
+            },
+            {
+              "date": "1975",
+              "fait": "Le fondateur, père de Hasina, est assassiné."
+            },
+            {
+              "date": "2009",
+              "fait": "Hasina revient au pouvoir et y reste quinze ans."
+            },
+            {
+              "date": "Août 2024",
+              "fait": "Elle fuit en Inde après un soulèvement."
+            },
+            {
+              "date": "Novembre 2025",
+              "fait": "Elle est condamnée à mort en son absence."
+            },
+            {
+              "date": "Février 2026",
+              "fait": "Le BNP gagne les élections, sans la Ligue Awami."
+            }
+          ],
+          "precedent": "Au Pakistan, Benazir Bhutto était rentrée d'exil en octobre 2007 après un accord avec le pouvoir. Elle a été assassinée deux mois plus tard. Hasina, elle, n'a négocié aucun retour : la porte est restée fermée."
+        },
+        "pourquoi_maintenant": "Hasina voulait montrer que son parti existe encore. Le gouvernement exige une extradition en règle, pas une arrivée devant les caméras. La faire entrer l'obligeait à l'arrêter, et peut-être à l'exécuter.",
+        "gagnants": [
+          "Le gouvernement de Tarique Rahman, qui évite un procès sous tension.",
+          "Les islamistes de Jamaat-e-Islami, qui se posent en gardiens de 2024."
+        ],
+        "perdants": [
+          "Les militants des deux camps, tués ou blessés.",
+          "Les commerçants : les échanges par ce grand poste-frontière sont suspendus.",
+          "L'Inde, qui héberge une invitée embarrassante."
+        ],
+        "liens": [
+          {
+            "sujet": "Briefing du 28 décembre",
+            "explication": "Le retour était annoncé. Du nouveau : il a échoué, et le bilan s'alourdit."
+          },
+          {
+            "sujet": "Mondialisation",
+            "explication": "Le Bangladesh est un géant du vêtement : une crise durable toucherait nos étiquettes."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct. Si les troubles durent, les livraisons de vêtements vers l'Europe pourraient ralentir.",
+        "a_retenir": "Parfois, le plus sûr pour un pouvoir est de ne pas laisser rentrer celui qu'il a condamné."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Sheikh Hasina refoulée du Bangladesh lors de sa première tentative depuis son exil de 2024",
+          "url": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile"
+        },
+        {
+          "nom": "RFI (via Yahoo)",
+          "pays": "France",
+          "titre": "« Sheikh Hasina n'est pas rentrée, mais tout le monde en parle »",
+          "url": "https://fr.news.yahoo.com/bangladesh-sheikh-hasina-nest-rentr%C3%A9e-163116724.html"
+        },
+        {
+          "nom": "TimesLIVE (Reuters)",
+          "pays": "Afrique du Sud",
+          "titre": "Hasina empêchée d'entrer au Bangladesh, sept morts dans des heurts",
+          "url": "https://www.timeslive.co.za/news/world/2026-12-28-hasina-barred-from-entering-bangladesh-seven-killed-in-clashes/"
+        },
+        {
+          "nom": "The Federal",
+          "pays": "Inde",
+          "titre": "Le retour de Sheikh Hasina en direct",
+          "url": "https://thefederal.com/category/news/hasina-return-bangladesh-petrapole-benapole-live-updates-latest-news-267661"
+        },
+        {
+          "nom": "India TV",
+          "pays": "Inde",
+          "titre": "Après l'échec du retour de Hasina, 17 morts et plus de 100 blessés",
+          "url": "https://www.indiatvnews.com/news/world/bangladesh-slips-towards-civil-war-after-sheikh-hasina-return-bid-17-killed-over-100-injured-2026-12-29-1063086"
+        }
+      ],
+      "carte": {
+        "titre": "Une porte fermée entre l'Inde et le Bangladesh",
+        "bbox": [
+          82,
+          19,
+          98,
+          28
+        ],
+        "groupes": [
+          {
+            "nom": "Bangladesh, qui refuse l'entrée",
+            "pays": [
+              "BD"
+            ]
+          },
+          {
+            "nom": "Inde, qui héberge Hasina",
+            "pays": [
+              "IN"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Petrapole-Benapole",
+            "lat": 23.04,
+            "lon": 88.89,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Gopalganj",
+            "lat": 23.01,
+            "lon": 89.83,
+            "cote": "droite"
+          },
+          {
+            "nom": "Dacca",
+            "lat": 23.81,
+            "lon": 90.41,
+            "cote": "droite"
+          },
+          {
+            "nom": "Calcutta",
+            "lat": 22.57,
+            "lon": 88.36,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "L'Inde borde le pays sur presque tout son tour. Le poste de Petrapole-Benapole est sur la route entre Calcutta et Dacca, et Gopalganj, le fief de Hasina, n'est qu'à une centaine de kilomètres."
+      }
+    },
+    {
+      "id": "yemen-marche-taez",
+      "titre": "Yémen : un marché frappé près de Taëz, au moins 18 morts",
+      "faits": "Une frappe a touché dimanche un marché près de Taëz, troisième ville du pays. Les Houthis, rebelles soutenus par l'Iran, annoncent 18 morts et 21 blessés, dont des enfants. Ils accusent l'Arabie saoudite. Le gouvernement yéménite accuse un missile houthi.",
+      "pourquoi": "Chaque camp impute les civils tués à l'autre, et la reprise de la guerre s'installe au bord de la mer Rouge.",
+      "non_confirme": "L'auteur de la frappe n'est pas établi, et le bilan vient de la chaîne des Houthis. Riyad n'avait pas commenté lundi. L'armée gouvernementale dit avoir repéré quatorze missiles balistiques tirés vers la région en 24 heures.",
+      "regards": [
+        {
+          "media": "The National (Émirats arabes unis)",
+          "angle": "Met en titre la version du gouvernement yéménite, que son pays a longtemps soutenu."
+        },
+        {
+          "media": "Bluewin (Suisse)",
+          "angle": "Rappelle qu'un million de personnes sont prises au piège à Taëz, selon l'ONU."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Le Yémen, au sud de l'Arabie saoudite, est l'un des pays les plus pauvres du monde arabe. Les Houthis tiennent la capitale, Sanaa, et le nord-ouest. Le gouvernement reconnu par l'ONU tient surtout le sud, avec l'appui d'une coalition menée par Riyad. Taëz, entre les deux, est assiégée depuis octobre.",
+        "racines": {
+          "origines": "Le Yémen a longtemps été divisé en deux États, unifiés en 1990. Les Houthis sont issus d'une minorité chiite du nord qui s'estimait abandonnée. Profitant du chaos politique, ils ont pris Sanaa en 2014. Riyad est intervenu par crainte d'un allié de l'Iran à sa frontière.",
+          "dates_cles": [
+            {
+              "date": "1990",
+              "fait": "Unification du Yémen du Nord et du Yémen du Sud."
+            },
+            {
+              "date": "2014",
+              "fait": "Les Houthis prennent Sanaa."
+            },
+            {
+              "date": "Mars 2015",
+              "fait": "L'Arabie saoudite entre en guerre avec une coalition."
+            },
+            {
+              "date": "Avril 2022",
+              "fait": "Une trêve négociée par l'ONU ouvre une période plus calme."
+            },
+            {
+              "date": "Juillet 2026",
+              "fait": "Les combats reprennent."
+            },
+            {
+              "date": "23 décembre 2026",
+              "fait": "Les Houthis prennent le mont Al-Arous, au-dessus de Taëz."
+            }
+          ],
+          "precedent": "En février 1994, un obus avait tué 68 personnes sur le marché de Markale, à Sarajevo. Les deux camps s'étaient accusés. La justice internationale a tranché des années plus tard, contre les forces serbes de Bosnie. Au Yémen, aucun enquêteur indépendant n'est sur place."
+        },
+        "pourquoi_maintenant": "Les Houthis veulent prendre Taëz, qui ouvre la route du sud. Ils multiplient aussi les tirs vers l'Arabie saoudite. La coalition répond par des frappes : les civils sont entre les deux.",
+        "gagnants": [
+          "L'Iran, dont l'allié occupe l'armée saoudienne.",
+          "Les Houthis, s'ils prennent la ville."
+        ],
+        "perdants": [
+          "Le million d'habitants pris au piège à Taëz.",
+          "L'Arabie saoudite, touchée jusqu'à Riyad et Djeddah.",
+          "Les navires qui passent par Bab el-Mandeb."
+        ],
+        "liens": [
+          {
+            "sujet": "Briefing du 25 décembre",
+            "explication": "Les Houthis venaient de prendre le sommet qui domine Taëz."
+          },
+          {
+            "sujet": "Iran",
+            "explication": "Téhéran exige l'arrêt des combats « sur tous les fronts » avant de négocier : le Yémen en est un."
+          }
+        ],
+        "pour_moi": "Bab el-Mandeb commande la route entre l'Europe et l'océan Indien. S'il devient trop dangereux, les navires contournent l'Afrique : c'est plus long et plus cher.",
+        "a_retenir": "Quand les deux camps s'accusent, retiens les victimes, et attends les preuves pour le coupable."
+      },
+      "sources": [
+        {
+          "nom": "The National",
+          "pays": "Émirats arabes unis",
+          "titre": "Le gouvernement yéménite affirme qu'un missile houthi a tué 18 personnes sur un marché de Taëz",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/28/houthis-and-yemen-government-forces-trade-blame-over-deadly-market-strike/"
+        },
+        {
+          "nom": "Bluewin",
+          "pays": "Suisse",
+          "titre": "Yémen : 18 morts sur un marché de Taëz, selon les Houthis",
+          "url": "https://www.bluewin.ch/fr/infos/monde/y-men-18-morts-selon-les-houthis-ta-z-li.3729668"
+        },
+        {
+          "nom": "L'Orient-Le Jour",
+          "pays": "Liban",
+          "titre": "18 morts selon les Houthis à Taëz, les belligérants se rejettent la responsabilité",
+          "url": "https://www.lorientlejour.com/article/1558974/yemen-18-morts-selon-les-houthis-a-taez-les-belligerants-se-rejettent-la-responsabilite-de-la-frappe.html"
+        },
+        {
+          "nom": "Al-Monitor (Reuters)",
+          "pays": "États-Unis",
+          "titre": "Houthis et forces gouvernementales s'accusent après la frappe meurtrière sur un marché",
+          "url": "https://www.al-monitor.com/originals/2026/12/houthis-yemeni-government-forces-exchange-blame-over-deadly-taiz-market-strike"
+        }
+      ],
+      "carte": {
+        "titre": "Taëz, entre Sanaa et la mer Rouge",
+        "bbox": [
+          32,
+          10,
+          58,
+          26
+        ],
+        "groupes": [
+          {
+            "nom": "Yémen, en guerre",
+            "pays": [
+              "YE"
+            ]
+          },
+          {
+            "nom": "Arabie saoudite, chef de la coalition",
+            "pays": [
+              "SA"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Taëz",
+            "lat": 13.58,
+            "lon": 44.02,
+            "cote": "droite"
+          },
+          {
+            "nom": "Sanaa (Houthis)",
+            "lat": 15.37,
+            "lon": 44.19,
+            "cote": "droite"
+          },
+          {
+            "nom": "Bab el-Mandeb",
+            "lat": 12.58,
+            "lon": 43.33,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Djeddah",
+            "lat": 21.49,
+            "lon": 39.19,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Riyad",
+            "lat": 24.71,
+            "lon": 46.68,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Taëz est à moins de 150 km du détroit de Bab el-Mandeb, passage vers le canal de Suez. Le marché touché est près de la ville ; sa position exacte n'est pas indiquée."
+      }
+    }
+  ],
+  "economie": [
+    {
+      "id": "petrole-ignore-cuba",
+      "titre": "Le pétrole ignore Cuba et reste à 90 dollars",
+      "faits": "Le baril de Brent, la référence mondiale, a brièvement bondi après la frappe, puis fini en baisse de 0,7 %, à 90,15 dollars. Les réserves stratégiques américaines sont tombées à 255,7 millions de barils, leur plus bas niveau depuis le début des mesures, en 1982.",
+      "pourquoi": "Le prix se joue à Ormuz, pas à La Havane, et le coussin de sécurité américain s'amincit.",
+      "non_confirme": "Un analyste de Rystad Energy juge faible la chance d'une solution rapide à Ormuz : c'est une prévision.",
+      "comprendre": {
+        "cest_quoi": "Les réserves stratégiques sont des stocks de brut gardés par l'État pour les crises. Aux États-Unis, ils dorment dans d'anciennes cavités de sel, près du golfe du Mexique. Les vider fait baisser les prix, mais laisse moins de marge ensuite.",
+        "pourquoi_maintenant": "Cuba n'a plus importé de brut depuis mars : la frapper ne retire aucun baril au marché. La guerre en Iran, elle, en bloque des millions chaque jour.",
+        "gagnants": [
+          "Les exportateurs hors du Golfe, comme la Norvège ou le Brésil."
+        ],
+        "perdants": [
+          "Les pays pauvres importateurs.",
+          "Washington, si une nouvelle crise survient avec des stocks aussi bas."
+        ],
+        "liens": [
+          {
+            "sujet": "Iran",
+            "explication": "Le refus de négocier a limité la baisse des prix."
+          }
+        ],
+        "pour_moi": "Pas de détente rapide à attendre à la pompe, en France comme à Mayotte.",
+        "a_retenir": "Une guerre ne fait monter le pétrole que si elle retire du pétrole."
+      },
+      "sources": [
+        {
+          "nom": "Euronext (Reuters)",
+          "pays": "Europe",
+          "titre": "Le pétrole finit en baisse, sans s'émouvoir de la frappe américaine sur Cuba",
+          "url": "https://live.euronext.com/en/financial-news/oil-prices-settle-lower-shaking-us-strike-cuba"
+        },
+        {
+          "nom": "New Straits Times",
+          "pays": "Malaisie",
+          "titre": "Le pétrole se stabilise après le pic provoqué par la frappe sur Cuba",
+          "url": "https://www.nst.com.my/business/corporate/2026/12/1607929/oil-futures-stabilise-after-spike-us-strike-cuba"
+        },
+        {
+          "nom": "Quartz",
+          "pays": "États-Unis",
+          "titre": "La réserve stratégique américaine au plus bas depuis 1982",
+          "url": "https://qz.com/9-things-to-know-about-the-u-s-oil-reserve-now-at-its-lowest-level-since-1982"
+        }
+      ]
+    },
+    {
+      "id": "terres-rares-bourse",
+      "titre": "Terres rares : la Bourse parie sur une riposte chinoise",
+      "faits": "Lundi, des sociétés minières occidentales ont flambé à Wall Street : + 25 % pour Critical Metals, + 11 % pour USA Rare Earth en séance. Les investisseurs craignent que la Chine limite ces métaux après la loi américaine sur les puces.",
+      "pourquoi": "La Chine raffine environ 91 % des terres rares pour aimants : elle peut gêner nos voitures et nos éoliennes.",
+      "non_confirme": "Pékin n'a rien décidé. Selon Reuters, une interdiction totale est à l'étude. Critical Metals ne vend encore rien : sa hausse est un pari.",
+      "comprendre": {
+        "cest_quoi": "Les terres rares sont 17 métaux utilisés dans les aimants des moteurs, des drones et des éoliennes. On en trouve dans plusieurs pays, mais presque toute la transformation se fait en Chine.",
+        "pourquoi_maintenant": "Trump laisse entrer en vigueur la loi qui limite les ventes de puces d'intelligence artificielle. Une trêve suspend jusqu'au 10 janvier des restrictions chinoises plus larges ; sa prolongation est en discussion.",
+        "gagnants": [
+          "Les mines hors de Chine, au Groenland, au Brésil ou aux États-Unis."
+        ],
+        "perdants": [
+          "Les constructeurs automobiles.",
+          "Le fabricant néerlandais de machines à puces ASML, pris entre Washington et Pékin."
+        ],
+        "liens": [
+          {
+            "sujet": "Briefing du 28 décembre",
+            "explication": "Trump laissait passer la loi sans la signer."
+          },
+          {
+            "sujet": "Leçon « Lithium, cobalt, terres rares »",
+            "explication": "La force de la Chine vient des usines, plus que des mines."
+          }
+        ],
+        "pour_moi": "Une pénurie renchérirait voitures électriques, téléphones et éoliennes, en France aussi.",
+        "a_retenir": "Avoir la mine ne suffit pas : le pouvoir est à qui raffine."
+      },
+      "sources": [
+        {
+          "nom": "24/7 Wall St.",
+          "pays": "États-Unis",
+          "titre": "Les valeurs des terres rares s'envolent par crainte de représailles chinoises",
+          "url": "https://247wallst.com/investing/2026/12/28/critical-metals-soars-25-usa-rare-earth-jumps-11-as-fears-of-china-trade-retaliation-lift-rare-earth-stocks/"
+        },
+        {
+          "nom": "The Edge (Reuters)",
+          "pays": "Malaisie",
+          "titre": "La Chine envisage des restrictions plus larges sur les terres rares",
+          "url": "https://theedgemalaysia.com/node/830829"
+        }
+      ],
+      "carte": {
+        "titre": "Des mines dispersées, une transformation chinoise",
+        "groupes": [
+          {
+            "nom": "Chine, environ 91 % du raffinage pour aimants (2024)",
+            "pays": [
+              "CN"
+            ]
+          },
+          {
+            "nom": "Pays où des projets cités cherchent une alternative",
+            "pays": [
+              "US",
+              "GL",
+              "BR"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Mountain Pass (États-Unis)",
+            "lat": 35.48,
+            "lon": -115.53
+          },
+          {
+            "nom": "Tanbreez (Groenland)",
+            "lat": 60.87,
+            "lon": -45.87
+          }
+        ],
+        "legende": "Les gisements existent ailleurs, mais presque tout passe encore par les usines chinoises. C'est ce passage obligé qui donne son pouvoir à Pékin."
+      }
+    }
+  ],
+  "defense": [
+    {
+      "id": "soudan-ethiopie-onu",
+      "titre": "Soudan-Éthiopie : l'ONU en discute à huis clos",
+      "faits": "Le Conseil de sécurité devait se réunir lundi sur la frontière, à la demande de Khartoum, à huis clos au lieu d'une séance publique. L'Union africaine et l'Union européenne appellent à la retenue. L'Éthiopie se dit neutre et offre d'accueillir des négociations.",
+      "pourquoi": "Les voisins cherchent à éviter qu'une guerre civile devienne une guerre entre États.",
+      "non_confirme": "Le résultat de la réunion n'était pas connu au moment d'écrire, et la raison du huis clos n'est pas donnée. Les accusations soudanaises contre l'aviation éthiopienne ne sont pas vérifiées.",
+      "sources": [
+        {
+          "nom": "The Defense Post",
+          "pays": "États-Unis",
+          "titre": "L'Union africaine et l'UE appellent à la retenue à la frontière entre l'Éthiopie et le Soudan",
+          "url": "https://thedefensepost.com/2026/12/28/african-union-eu-restraint-ethiopia-sudan/"
+        },
+        {
+          "nom": "Sudan Tribune",
+          "pays": "Soudan",
+          "titre": "Le Conseil de sécurité va se réunir sur la crise à la frontière soudanaise",
+          "url": "https://sudantribune.com/article/322825"
+        },
+        {
+          "nom": "Egyptian Gazette",
+          "pays": "Égypte",
+          "titre": "Le Conseil de sécurité passe à huis clos sa réunion sur la frontière",
+          "url": "https://egyptian-gazette.com/world/un-security-council-changes-sudan-ethiopia-border-meeting-to-closed-session/"
+        }
+      ]
+    },
+    {
+      "id": "taiwan-washington-operation",
+      "titre": "Taïwan : Washington dénonce l'opération chinoise, Trump brouille le message",
+      "faits": "La Chine a terminé samedi quatre jours de contrôles en mer à l'est de Taïwan ; des navires ont été inspectés. Le département d'État américain y voit une action « coercitive et déstabilisante ». Mais Donald Trump a encore laissé entendre que l'île est chinoise.",
+      "pourquoi": "La sécurité de Taïwan repose sur l'aide américaine : un doute à Washington vaut un avantage pour Pékin.",
+      "comprendre": {
+        "cest_quoi": "Taïwan se gouverne seule depuis 1949, mais Pékin la considère comme une province. Les États-Unis ne reconnaissent pas l'île comme un État et lui vendent des armes. Officiellement, ils ne prennent pas position sur sa souveraineté.",
+        "pourquoi_maintenant": "C'est la deuxième opération de ce type depuis juin. Pékin dit répondre aux discussions entre le Japon et les Philippines sur leur frontière en mer.",
+        "gagnants": [
+          "Pékin, qui habitue les navires à sa police."
+        ],
+        "perdants": [
+          "Taïwan, protégée par un allié aux messages contradictoires."
+        ],
+        "liens": [
+          {
+            "sujet": "Cuba",
+            "explication": "Washington invoque sa sécurité près de ses côtes ; Pékin tient un discours comparable sur Taïwan."
+          }
+        ],
+        "pour_moi": "L'île fabrique l'essentiel des puces les plus avancées : une crise toucherait vite téléphones et voitures.",
+        "a_retenir": "En diplomatie, une phrase floue peut peser autant qu'un navire."
+      },
+      "sources": [
+        {
+          "nom": "Taipei Times",
+          "pays": "Taïwan",
+          "titre": "Les États-Unis s'opposent aux opérations maritimes chinoises à l'est de Taïwan",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/28/2003870225"
+        },
+        {
+          "nom": "Taipei Times",
+          "pays": "Taïwan",
+          "titre": "Taïwan proteste contre les propos de Trump",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870227"
+        },
+        {
+          "nom": "The Defense Post",
+          "pays": "États-Unis",
+          "titre": "La Chine mène une deuxième opération de police maritime à l'est de Taïwan",
+          "url": "https://thedefensepost.com/2026/12/25/china-stages-second-maritime-law-enforcement-operation-east-of-taiwan/"
+        }
+      ],
+      "carte": {
+        "titre": "Des contrôles du côté du Pacifique",
+        "bbox": [
+          112,
+          15,
+          136,
+          29
+        ],
+        "groupes": [
+          {
+            "nom": "Chine",
+            "pays": [
+              "CN"
+            ]
+          },
+          {
+            "nom": "Taïwan",
+            "pays": [
+              "TW"
+            ]
+          },
+          {
+            "nom": "Pays qui négocient leur frontière en mer",
+            "pays": [
+              "JP",
+              "PH"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Zone des contrôles (approximative)",
+            "lat": 23.3,
+            "lon": 123.2,
+            "cote": "droite"
+          },
+          {
+            "nom": "Taipei",
+            "lat": 25.03,
+            "lon": 121.57,
+            "cote": "droite"
+          }
+        ],
+        "legende": "L'opération a eu lieu à l'est de l'île, entre le Japon et les Philippines, et non dans le détroit face à la Chine. L'emplacement du point est approximatif."
+      }
+    }
+  ],
+  "signaux_faibles": [
+    {
+      "id": "otan-japon-achats",
+      "titre": "L'OTAN proposerait au Japon d'acheter des armes en commun",
+      "faits": "L'OTAN aurait proposé au Japon un traité pour participer à ses achats groupés de matériel militaire. Ce serait leur premier accord de ce type. Tokyo étudie l'offre, que le Parlement devrait approuver.",
+      "pourquoi": "L'alliance de l'Atlantique se rapproche de l'Asie, ce que Pékin dénonce.",
+      "non_confirme": "L'information vient du quotidien japonais Nikkei, qui cite un haut responsable de l'OTAN, reprise par The Defense Post. Aucune annonce officielle n'est citée.",
+      "sources": [
+        {
+          "nom": "The Defense Post",
+          "pays": "États-Unis",
+          "titre": "L'OTAN propose au Japon un traité d'achats de défense en commun, selon la presse",
+          "url": "https://thedefensepost.com/2026/12/27/nato-proposes-joint-defense-procurement-treaty-to-japan-report/"
+        }
+      ]
+    }
+  ],
+  "a_surveiller": [
+    {
+      "quand": "Mardi 29 déc., 18 h à Mayotte",
+      "evenement": "Réunion d'urgence du Conseil de sécurité de l'ONU sur Cuba, demandée par la Russie et la Chine.",
+      "enjeu": "Les États-Unis peuvent bloquer tout texte par leur veto."
+    },
+    {
+      "quand": "Dimanche 10 janv., Chine",
+      "evenement": "Fin de la suspension des restrictions chinoises sur les terres rares.",
+      "enjeu": "Prolongation, ou première riposte à la loi sur les puces ?"
+    }
+  ]
+}
