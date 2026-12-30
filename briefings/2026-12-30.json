@@ -1,0 +1,1066 @@
+{
+  "date": "2026-12-30",
+  "titre_du_jour": "L'ONU impuissante après la frappe sur Cuba, un méthanier qatari touché à Ormuz, Kiev bombardée avant la trêve",
+  "temps_lecture": 3,
+  "essentiel": [
+    {
+      "id": "cuba-onu-sans-decision",
+      "titre": "Cuba : l'ONU se réunit et ne décide rien, Trump promet de « libérer » l'île",
+      "faits": "Mardi, le Conseil de sécurité de l'ONU s'est réuni en urgence sur la frappe américaine de lundi. Il s'est séparé sans décision. Le même jour, en Floride, Donald Trump a réuni quatorze dirigeants et délégués latino-américains.",
+      "pourquoi": "Washington peut bloquer toute sanction par son veto : le frein viendra plutôt du Congrès américain.",
+      "non_confirme": "Washington affirme n'avoir tué ni civil ni militaire et avoir détruit un programme de drones et de missiles. Aucune preuve complète n'est publiée. Des experts cités par PBS en doutent ; l'un d'eux parle d'une « expérience de garage ».",
+      "regards": [
+        {
+          "media": "PBS (États-Unis)",
+          "angle": "Interroge les preuves de la Maison-Blanche et le rôle du Congrès, bientôt démocrate."
+        },
+        {
+          "media": "Seoul Economic Daily (Corée du Sud)",
+          "angle": "Insiste sur l'objectif flou : Trump parle d'un Cuba « libre », sans dire ce que la frappe doit obtenir."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Le Conseil de sécurité est l'organe de l'ONU chargé de la paix. Il compte quinze membres. Cinq sont permanents et ont un droit de veto : États-Unis, Russie, Chine, France et Royaume-Uni. Un seul « non » de l'un d'eux suffit à bloquer une résolution. Une réunion peut donc servir à parler sans rien décider.",
+        "racines": {
+          "origines": "Le veto a été voulu par les vainqueurs de 1945. L'idée : mieux vaut une ONU bloquée qu'une ONU en guerre contre une grande puissance. Le prix à payer est connu depuis le début : les plus forts échappent aux sanctions.",
+          "dates_cles": [
+            {
+              "date": "1945",
+              "fait": "La Charte de l'ONU interdit le recours à la force, sauf légitime défense ou accord du Conseil."
+            },
+            {
+              "date": "1962",
+              "fait": "Crise des missiles de Cuba : Américains et Soviétiques s'affrontent en pleine séance du Conseil."
+            },
+            {
+              "date": "2003",
+              "fait": "Les États-Unis envahissent l'Irak sans accord du Conseil."
+            },
+            {
+              "date": "2022",
+              "fait": "La Russie met son veto à un texte condamnant son invasion de l'Ukraine."
+            },
+            {
+              "date": "29 décembre 2026",
+              "fait": "Réunion d'urgence sur Cuba, sans décision."
+            }
+          ],
+          "precedent": "En 1983, les États-Unis envahissent la Grenade, petite île des Caraïbes. Ils mettent leur veto au texte qui les critique, puis l'Assemblée générale de l'ONU condamne l'opération, sans effet concret. Différence : la Grenade avait été occupée en quelques jours, alors que Cuba a dix millions d'habitants et une vraie armée."
+        },
+        "pourquoi_maintenant": "La Russie et la Chine ont demandé la réunion : elle leur permet de se poser en défenseurs du droit. Trump, lui, montre qu'il garde des alliés dans la région, dont l'Argentin Javier Milei et le Salvadorien Nayib Bukele. Les démocrates prennent la majorité au Congrès le 3 janvier et préparent un texte pour limiter ses pouvoirs de guerre.",
+        "gagnants": [
+          "Moscou et Pékin, qui dénoncent les États-Unis à peu de frais.",
+          "Le Mexique, candidat au rôle de médiateur."
+        ],
+        "perdants": [
+          "L'ONU, dont l'impuissance est exposée.",
+          "Les Cubains, sans garantie contre une nouvelle frappe.",
+          "Les Européens, partagés entre le droit et l'allié américain."
+        ],
+        "liens": [
+          {
+            "sujet": "Ukraine",
+            "explication": "Moscou condamne la frappe sur Cuba et bombarde Kiev la même semaine. Kiev juge cela cynique."
+          },
+          {
+            "sujet": "Soudan-Éthiopie",
+            "explication": "Même Conseil, même blocage : aucune déclaration n'en est sortie lundi."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. Mais la France est membre permanent : elle défend le droit international à New York, alors que les Comores contestent devant la même ONU sa présence à Mayotte.",
+        "a_retenir": "À l'ONU, on peut juger une grande puissance en paroles, presque jamais en actes."
+      },
+      "sources": [
+        {
+          "nom": "PBS",
+          "pays": "États-Unis",
+          "titre": "Frappes américaines sur Cuba : les dernières informations",
+          "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+        },
+        {
+          "nom": "France Info",
+          "pays": "France",
+          "titre": "Réunion de crise à l'ONU : le face-à-face tendu entre les États-Unis et Cuba",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/reunion-de-crise-a-l-onu-le-face-a-face-tendu-entre-les-etats-unis-et-cuba_8348981.html"
+        },
+        {
+          "nom": "Seoul Economic Daily",
+          "pays": "Corée du Sud",
+          "titre": "Trump réunit des dirigeants latino-américains et jure de « libérer Cuba »",
+          "url": "https://en.sedaily.com/world/2026/12/30/trump-convenes-latin-american-leaders-vows-to-liberate-cuba"
+        },
+        {
+          "nom": "Euronews",
+          "pays": "Europe",
+          "titre": "Les démocrates veulent freiner Trump sur Cuba dès qu'ils contrôleront le Congrès, en janvier",
+          "url": "https://www.euronews.com/2026/12/29/democrats-vow-to-restrain-trump-on-cuba-once-they-take-control-of-congress-in-january"
+        }
+      ],
+      "carte": {
+        "titre": "Cinq pays peuvent tout bloquer",
+        "groupes": [
+          {
+            "nom": "A frappé, et dispose du veto",
+            "pays": [
+              "US"
+            ]
+          },
+          {
+            "nom": "Ont demandé la réunion, et disposent du veto",
+            "pays": [
+              "RU",
+              "CN"
+            ]
+          },
+          {
+            "nom": "Ne soutiennent pas la frappe, et disposent du veto",
+            "pays": [
+              "FR",
+              "GB"
+            ]
+          },
+          {
+            "nom": "Pays visé, sans veto",
+            "pays": [
+              "CU"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "New York (siège de l'ONU)",
+            "lat": 40.75,
+            "lon": -73.97
+          },
+          {
+            "nom": "La Havane",
+            "lat": 23.14,
+            "lon": -82.36
+          }
+        ],
+        "legende": "Les cinq membres permanents sont ici répartis selon leur position sur Cuba. Tant que l'un d'eux est concerné, aucune décision contraignante ne peut le viser."
+      }
+    },
+    {
+      "id": "ormuz-methanier-qatari",
+      "titre": "Ormuz : un méthanier du Qatar touché, le gaz devient une cible",
+      "faits": "Lundi, le Bu Samra, un navire qatari de gaz liquéfié, a été touché par des « objets non identifiés » dans le détroit d'Ormuz. L'équipage est indemne. C'est le sixième navire de ce type atteint en décembre, contre quatre pendant les neuf mois précédents.",
+      "pourquoi": "Le Qatar n'a pas d'autre sortie en mer : chaque attaque menace le chauffage et l'électricité de l'Europe et de l'Asie.",
+      "non_confirme": "L'auteur de cette attaque n'est pas établi. Le Qatar avait accusé l'Iran pour un autre navire, l'Al Shamal, touché le 22 décembre. Le total de six vient d'un analyste cité par gCaptain ; Al Jazeera compte quatre incidents contre des navires qataris en décembre.",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Rappelle les lettres de Doha à l'ONU, qui parlent d'un « acte hostile » de l'Iran."
+        },
+        {
+          "media": "gCaptain (États-Unis)",
+          "angle": "Raisonne en marins et en armateurs : décembre concentre un cinquième des navires touchés depuis le début de la guerre."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Un méthanier transporte du gaz naturel liquéfié (GNL) : du gaz refroidi à environ -160 °C, qui prend alors 600 fois moins de place. Le Qatar est l'un des trois premiers exportateurs mondiaux, avec les États-Unis et l'Australie. Avant la guerre, environ un cinquième du GNL mondial passait par Ormuz.",
+        "racines": {
+          "origines": "Le Qatar partage avec l'Iran le plus grand gisement de gaz du monde, sous le Golfe. Les deux voisins ont donc longtemps ménagé leurs relations. Le pays a bâti sa richesse sur le GNL à partir des années 1990, avec un point faible : une seule porte vers le large.",
+          "dates_cles": [
+            {
+              "date": "1971",
+              "fait": "Découverte du gisement géant, côté qatari."
+            },
+            {
+              "date": "1996",
+              "fait": "Le Qatar exporte sa première cargaison de GNL."
+            },
+            {
+              "date": "2017-2021",
+              "fait": "L'Arabie saoudite et ses alliés imposent un blocus au Qatar ; l'Iran lui ouvre son espace aérien."
+            },
+            {
+              "date": "28 février 2026",
+              "fait": "Début de la guerre contre l'Iran ; le trafic à Ormuz s'effondre."
+            },
+            {
+              "date": "28 décembre 2026",
+              "fait": "Le Bu Samra est touché."
+            }
+          ],
+          "precedent": "En 2022, la Russie a coupé l'essentiel de son gaz à l'Europe, qui s'est tournée vers le GNL du Qatar et des États-Unis. La solution de l'époque est devenue une fragilité : un navire se touche plus facilement qu'un gazoduc."
+        },
+        "pourquoi_maintenant": "Les négociations entre Washington et Téhéran sont bloquées. Le détroit ne voit plus passer qu'environ 35 navires par jour sous protection américaine, contre 138 avant la guerre. Moins il y a de navires, plus chacun compte.",
+        "gagnants": [
+          "Les exportateurs de gaz américains, qui vendent plus à l'Europe.",
+          "Les armateurs qui acceptent le risque, payés plus cher."
+        ],
+        "perdants": [
+          "Le Qatar, qui livre moins qu'avant la guerre.",
+          "Les marins.",
+          "Les pays d'Asie très dépendants du GNL qatari."
+        ],
+        "liens": [
+          {
+            "sujet": "Gaz russe (Économie)",
+            "explication": "L'Europe se prive d'un fournisseur au moment où un autre est attaqué."
+          },
+          {
+            "sujet": "Briefing du 29 décembre",
+            "explication": "L'Iran refusait de négocier sous blocus. Le pétrole, lui, a encore baissé mardi."
+          }
+        ],
+        "pour_moi": "En métropole, le prix du gaz pèse sur les factures indexées, avec retard. À Mayotte, l'électricité vient surtout du fioul importé : c'est le pétrole qui compte, plus que le gaz.",
+        "a_retenir": "Le gaz liquéfié a libéré les pays des gazoducs, mais il les a rendus dépendants des détroits."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Un méthanier qatari touché par des objets non identifiés dans le détroit d'Ormuz",
+          "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"
+        },
+        {
+          "nom": "gCaptain",
+          "pays": "États-Unis",
+          "titre": "La flotte de méthaniers du Qatar de plus en plus attaquée",
+          "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens"
+        },
+        {
+          "nom": "Arab News",
+          "pays": "Arabie saoudite",
+          "titre": "La compagnie gazière qatarie confirme qu'un navire a été touché lundi",
+          "url": "https://www.arabnews.com/middle-east/qatari-gas-transport-company-confirms-tanker-hit-in-strait-of-hormuz-monday-3018115"
+        },
+        {
+          "nom": "The Nation",
+          "pays": "Thaïlande",
+          "titre": "Le Brent finit sous 90 dollars malgré les attaques dans le Golfe",
+          "url": "https://www.nationthailand.com/news/world/40075221"
+        }
+      ],
+      "carte": {
+        "titre": "Le gaz du Qatar, enfermé derrière Ormuz",
+        "bbox": [
+          46,
+          21,
+          66,
+          31
+        ],
+        "groupes": [
+          {
+            "nom": "Qatar, exportateur de gaz",
+            "pays": [
+              "QA"
+            ]
+          },
+          {
+            "nom": "Iran, rive nord du détroit",
+            "pays": [
+              "IR"
+            ]
+          },
+          {
+            "nom": "Oman, rive sud",
+            "pays": [
+              "OM"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Ras Laffan",
+            "lat": 25.92,
+            "lon": 51.57,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Détroit d'Ormuz",
+            "lat": 26.57,
+            "lon": 56.25,
+            "cote": "droite"
+          }
+        ],
+        "fleches": [
+          {
+            "nom": "Route des méthaniers (schématique)",
+            "de": [
+              26.2,
+              51.9
+            ],
+            "vers": [
+              26.4,
+              56.2
+            ]
+          },
+          {
+            "nom": "Vers l'océan Indien",
+            "de": [
+              26.3,
+              56.6
+            ],
+            "vers": [
+              23.5,
+              60.5
+            ]
+          }
+        ],
+        "legende": "Ras Laffan est le grand port gazier du Qatar, au fond du Golfe : tout son gaz exporté par bateau longe l'Iran avant d'atteindre l'océan Indien. Le lieu exact de l'attaque n'a pas été publié."
+      }
+    },
+    {
+      "id": "kiev-missiles-avant-treve",
+      "titre": "Ukraine : des missiles sur Kiev à quelques heures de la trêve du Nouvel An",
+      "faits": "Cette nuit, des missiles balistiques russes ont touché deux sites à Kiev. Une trêve de 48 heures doit commencer ce mercredi soir. Kiev et Moscou doivent aussi échanger 700 prisonniers chacun entre mercredi et jeudi.",
+      "pourquoi": "Les deux camps s'entendent sur des prisonniers et des pauses, pas sur la fin de la guerre.",
+      "non_confirme": "Volodymyr Zelensky annonçait une attaque avec 70 missiles : à l'heure d'écrire, rien ne montre que cette frappe ait eu cette ampleur. Le Kyiv Independent compte trois blessés ; l'AFP ne donnait pas de bilan.",
+      "regards": [
+        {
+          "media": "Kyiv Independent (Ukraine)",
+          "angle": "Raconte la nuit minute par minute et rappelle les morts des jours précédents."
+        },
+        {
+          "media": "Le Monde (France)",
+          "angle": "Regarde l'autre côté : l'armée russe peine à recruter et multiplie les enrôlements forcés."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "La Russie a envahi l'Ukraine en février 2022. Washington a obtenu trois trêves de 48 heures : Noël, Nouvel An et Noël orthodoxe, début janvier. Elles suspendent les tirs sans régler le fond : territoires occupés, garanties de sécurité, place de l'Ukraine en Europe.",
+        "racines": {
+          "origines": "L'Ukraine est indépendante depuis la fin de l'URSS, en 1991. Moscou n'a jamais accepté qu'elle s'éloigne de son influence. La guerre commence en 2014 avec la Crimée et le Donbass, puis devient totale en 2022.",
+          "dates_cles": [
+            {
+              "date": "1991",
+              "fait": "Indépendance de l'Ukraine."
+            },
+            {
+              "date": "2014",
+              "fait": "Annexion de la Crimée et guerre dans le Donbass."
+            },
+            {
+              "date": "24 février 2022",
+              "fait": "Invasion russe à grande échelle."
+            },
+            {
+              "date": "Novembre 2026",
+              "fait": "À Abou Dhabi, des négociateurs s'accordent sur un grand échange de prisonniers."
+            },
+            {
+              "date": "23 décembre 2026",
+              "fait": "Première des trois trêves de fin d'année."
+            }
+          ],
+          "precedent": "Pendant la guerre de Corée, les combats ont continué deux ans pendant les négociations, en partie à cause du sort des prisonniers. L'accord sur leur retour a ouvert la voie à l'armistice de 1953. Ici, l'échange se fait avant tout accord : il soulage les familles, sans annoncer la paix."
+        },
+        "pourquoi_maintenant": "Frapper juste avant une pause permet de peser au maximum, puis de se montrer conciliant. Avant la trêve de Noël, Kiev avait déjà subi une journée entière de tirs. Le Kremlin refuse de fondre les trois pauses en une seule.",
+        "gagnants": [
+          "Les 1 400 prisonniers attendus et leurs familles.",
+          "Washington, qui peut afficher un résultat."
+        ],
+        "perdants": [
+          "Les habitants de Kiev, privés de courant jusqu'à 21 heures par jour.",
+          "Zaporijjia, bombardée presque chaque jour."
+        ],
+        "liens": [
+          {
+            "sujet": "Briefing du 29 décembre",
+            "explication": "Zelensky annonçait une attaque imminente. Des missiles sont bien tombés cette nuit."
+          },
+          {
+            "sujet": "Cuba",
+            "explication": "Moscou se dit solidaire d'un pays bombardé, tout en bombardant son voisin."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. En France, la guerre continue de peser sur les dépenses militaires et sur le prix de l'énergie.",
+        "a_retenir": "Une trêve à heure fixe a un défaut : chacun sait jusqu'à quand il peut tirer."
+      },
+      "sources": [
+        {
+          "nom": "Kyiv Independent",
+          "pays": "Ukraine",
+          "titre": "La Russie attaque Kiev avec des missiles balistiques, quelques heures avant la trêve",
+          "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+        },
+        {
+          "nom": "Arab News (AFP)",
+          "pays": "Arabie saoudite",
+          "titre": "La Russie tire des missiles sur Kiev à quelques heures de la trêve du Nouvel An",
+          "url": "https://www.arabnews.com/world/russia-fires-missiles-on-kyiv-hours-before-new-year-truce-3018237"
+        },
+        {
+          "nom": "France 24",
+          "pays": "France",
+          "titre": "Kiev et Moscou annoncent un nouvel échange de 700 prisonniers",
+          "url": "https://www.france24.com/fr/europe/20261229-kiev-et-moscou-annoncent-un-%C3%A9change-de-700-prisonniers-cette-semaine"
+        },
+        {
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "Près de cinq ans après le début de l'offensive, l'armée de Vladimir Poutine peine à recruter",
+          "url": "https://www.lemonde.fr/international/article/2026/12/29/guerre-en-ukraine-pres-de-cinq-ans-apres-le-debut-de-l-offensive-russe-l-armee-de-vladimir-poutine-peine-a-recruter_6826190_3210.html"
+        }
+      ],
+      "carte": {
+        "titre": "Des missiles et un échange de prisonniers",
+        "bbox": [
+          20,
+          43,
+          44,
+          56
+        ],
+        "groupes": [
+          {
+            "nom": "Ukraine",
+            "pays": [
+              "UA"
+            ]
+          },
+          {
+            "nom": "Russie",
+            "pays": [
+              "RU"
+            ]
+          },
+          {
+            "nom": "Biélorussie, lieu prévu de l'échange",
+            "pays": [
+              "BY"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Kiev",
+            "lat": 50.45,
+            "lon": 30.52,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Zaporijjia",
+            "lat": 47.84,
+            "lon": 35.14,
+            "cote": "droite"
+          },
+          {
+            "nom": "Minsk",
+            "lat": 53.9,
+            "lon": 27.57,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Selon le Kyiv Post, l'échange doit se faire en Biélorussie, alliée de Moscou mais voisine de l'Ukraine ; le lieu précis n'est pas publié. Le fond de carte colore la Crimée comme la Russie, qui l'occupe ; l'ONU la reconnaît comme ukrainienne."
+      }
+    },
+    {
+      "id": "soudan-france-ethiopie",
+      "titre": "Soudan : la France affirme que l'attaque est venue d'Éthiopie",
+      "faits": "Lundi, l'ONU a discuté à huis clos des combats de Gallabat, sans déclaration commune. Mardi, la mission française à l'ONU a affirmé que les paramilitaires soudanais des FSR avaient attaqué « depuis l'Éthiopie ». Addis-Abeba nie. Environ 3 550 personnes ont fui en deux jours.",
+      "pourquoi": "Une guerre civile risque de devenir une guerre entre deux États.",
+      "non_confirme": "Selon des sources citées par le Sudan Tribune, la Russie et la Chine auraient bloqué un texte nommant l'Éthiopie. L'armée soudanaise et les FSR disent chacune tenir Gallabat. Khartoum parle de camps de plus de 10 000 combattants en Éthiopie, un chiffre non vérifié.",
+      "regards": [
+        {
+          "media": "Addis Standard (Éthiopie)",
+          "angle": "Publie la position française en alerte : elle affaiblit la version officielle éthiopienne."
+        },
+        {
+          "media": "Ahram Online (Égypte, média d'État)",
+          "angle": "Reprend largement les accusations soudanaises. Le Caire est allié de Khartoum et en conflit avec Addis-Abeba sur le Nil."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Depuis avril 2023, l'armée soudanaise combat les Forces de soutien rapide (FSR), d'anciens alliés devenus rivaux. La guerre a fait des dizaines de milliers de morts et des millions de déplacés. Gallabat est un poste-frontière sur la route de l'Éthiopie, dans l'État agricole de Gedaref, longtemps resté à l'écart des combats.",
+        "racines": {
+          "origines": "La frontière a été fixée en 1902 par un traité entre Londres, qui dominait le Soudan, et l'empereur d'Éthiopie. Les terres fertiles d'Al-Fashaga restent disputées. S'ajoute le grand barrage éthiopien sur le Nil Bleu, que le Soudan et surtout l'Égypte redoutent.",
+          "dates_cles": [
+            {
+              "date": "1902",
+              "fait": "Traité fixant la frontière."
+            },
+            {
+              "date": "2020",
+              "fait": "L'armée soudanaise reprend une grande partie d'Al-Fashaga."
+            },
+            {
+              "date": "Avril 2023",
+              "fait": "Début de la guerre entre l'armée et les FSR."
+            },
+            {
+              "date": "Février 2026",
+              "fait": "Reuters décrit un camp d'entraînement des FSR en Éthiopie."
+            },
+            {
+              "date": "27 décembre 2026",
+              "fait": "Khartoum déclare l'Éthiopie « État agresseur »."
+            }
+          ],
+          "precedent": "De 1998 à 2000, l'Éthiopie et l'Érythrée se sont battues pour une petite ville frontalière, Badme. Bilan : des dizaines de milliers de morts. L'enjeu réel dépassait la ville. Cette fois, des puissances extérieures, Émirats et Égypte, soutiennent des camps opposés."
+        },
+        "pourquoi_maintenant": "Les FSR cherchent un front à l'est pour disperser l'armée. Des analystes cités par Al Jazeera pensent que l'Éthiopie ménage les Émirats, principal soutien présumé des FSR, qui investissent dans le port de Berbera. Les Émirats nient. L'Égypte dit qu'elle considérerait une agression du Soudan comme une attaque contre elle.",
+        "gagnants": [
+          "Les FSR, si l'armée doit se diviser.",
+          "Khartoum sur le plan diplomatique : une grande puissance reprend une partie de sa version."
+        ],
+        "perdants": [
+          "Les habitants de Gedaref, qui accueillent déjà plus de 55 000 réfugiés.",
+          "L'Éthiopie, sous pression."
+        ],
+        "liens": [
+          {
+            "sujet": "Briefings des 28 et 29 décembre",
+            "explication": "Khartoum accusait seul l'Éthiopie. Du nouveau : Paris soutient publiquement ce point."
+          },
+          {
+            "sujet": "Cuba",
+            "explication": "Au Conseil de sécurité, deux crises en deux jours, et aucune décision."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à court terme. Un conflit plus large dans la Corne de l'Afrique pousserait davantage de personnes sur les routes et inquiéterait la navigation en mer Rouge.",
+        "a_retenir": "Une guerre civile s'étend quand les voisins cessent d'être des refuges et deviennent des bases."
+      },
+      "sources": [
+        {
+          "nom": "Addis Standard",
+          "pays": "Éthiopie",
+          "titre": "La France affirme que les attaques des FSR ont été lancées depuis l'Éthiopie",
+          "url": "https://addisstandard.com/news-alert-france-says-rsf-attacks-in-eastern-sudan-were-launched-from-ethiopia-following-closed-door-un-security-council-meeting/"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Des milliers de personnes fuient les combats à la frontière soudanaise",
+          "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+        },
+        {
+          "nom": "The Defense Post",
+          "pays": "États-Unis",
+          "titre": "Le Conseil de sécurité se réunit à huis clos sur la frontière Soudan-Éthiopie",
+          "url": "https://thedefensepost.com/2026/12/29/un-sudan-ethiopia-meeting/"
+        },
+        {
+          "nom": "Ahram Online",
+          "pays": "Égypte",
+          "titre": "La France dit que les attaques des FSR sont parties « d'Éthiopie »",
+          "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586892"
+        }
+      ],
+      "carte": {
+        "titre": "Un poste-frontière, deux camps",
+        "bbox": [
+          20,
+          2,
+          58,
+          31
+        ],
+        "groupes": [
+          {
+            "nom": "Soudan, en guerre civile",
+            "pays": [
+              "SD"
+            ]
+          },
+          {
+            "nom": "Éthiopie, accusée d'aider les FSR",
+            "pays": [
+              "ET"
+            ]
+          },
+          {
+            "nom": "Égypte, alliée de l'armée soudanaise",
+            "pays": [
+              "EG"
+            ]
+          },
+          {
+            "nom": "Émirats, soutien présumé des FSR (ils nient)",
+            "pays": [
+              "AE"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Gallabat",
+            "lat": 12.97,
+            "lon": 36.15,
+            "cote": "droite"
+          },
+          {
+            "nom": "Khartoum",
+            "lat": 15.5,
+            "lon": 32.56,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Addis-Abeba",
+            "lat": 9.03,
+            "lon": 38.74,
+            "cote": "droite"
+          },
+          {
+            "nom": "Berbera",
+            "lat": 10.44,
+            "lon": 45.01,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Gallabat est sur la ligne entre les deux pays. Derrière chaque camp, un soutien plus riche : l'Égypte au nord, qui dépend du Nil, et les Émirats, qui misent sur les ports de la région."
+      }
+    },
+    {
+      "id": "gaza-75000-morts",
+      "titre": "Gaza : le bilan atteint 75 000 morts, malgré le cessez-le-feu",
+      "faits": "Le ministère de la Santé de Gaza, sous l'autorité du Hamas, annonce 75 000 Palestiniens tués depuis octobre 2023. Plus de 1 800 l'ont été depuis le cessez-le-feu d'octobre 2025. L'attaque du Hamas du 7 octobre 2023 avait tué environ 1 200 personnes en Israël.",
+      "pourquoi": "L'armée israélienne tient encore la majorité du territoire : ce n'est pas la paix.",
+      "non_confirme": "Le ministère ne sépare pas civils et combattants ; il indique que femmes et enfants forment environ la moitié des morts. Des milliers de personnes sont portées disparues sous les décombres : le bilan est donc incomplet, selon RFI. Israël dit viser des combattants.",
+      "regards": [
+        {
+          "media": "El País (Espagne)",
+          "angle": "Ouvre sur les morts du jour, dont un infirmier et une femme, près de la « ligne jaune » tenue par Israël."
+        },
+        {
+          "media": "The Hindu (Inde)",
+          "angle": "Met en avant le nouveau ministre israélien Yaïr Lapid, pour qui la crise humanitaire « n'apporte rien » à la sécurité d'Israël."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "La bande de Gaza est un territoire palestinien de 365 km², à peu près la taille de Mayotte (374 km²), pour environ deux millions d'habitants. Ils vivent sur près de 40 % de cette surface, souvent sous tente. Le reste est tenu par l'armée israélienne, derrière une « ligne jaune ».",
+        "racines": {
+          "origines": "En 1948, la création d'Israël est suivie d'une guerre et de l'exode d'environ 700 000 Palestiniens, dont beaucoup se réfugient à Gaza. Israël occupe le territoire en 1967, en retire ses colons en 2005, puis impose un blocus quand le Hamas en prend le contrôle.",
+          "dates_cles": [
+            {
+              "date": "1948",
+              "fait": "Création d'Israël et exode palestinien."
+            },
+            {
+              "date": "1967",
+              "fait": "Israël occupe Gaza et la Cisjordanie."
+            },
+            {
+              "date": "2007",
+              "fait": "Le Hamas prend le contrôle de Gaza ; le blocus se durcit."
+            },
+            {
+              "date": "7 octobre 2023",
+              "fait": "Attaque du Hamas en Israël, puis guerre à Gaza."
+            },
+            {
+              "date": "Octobre 2025",
+              "fait": "Cessez-le-feu négocié par les États-Unis."
+            },
+            {
+              "date": "10 décembre 2026",
+              "fait": "Gadi Eisenkot remplace Benyamin Netanyahou."
+            }
+          ],
+          "precedent": "Au Liban, le cessez-le-feu de novembre 2024 n'avait pas mis fin aux frappes israéliennes, et la guerre a repris en 2026. À Gaza aussi, la trêve a réduit les bombardements sans les arrêter. Différence : ici, un gouvernement israélien neuf dit accepter le plan américain en vingt points."
+        },
+        "pourquoi_maintenant": "Le plan américain prévoit le désarmement du Hamas puis un retrait israélien. Eisenkot donne dix-huit mois pour ce désarmement et garde ses troupes sur place d'ici là. Chacun attend donc que l'autre fasse le premier pas.",
+        "gagnants": [
+          "Personne nettement : c'est un statu quo."
+        ],
+        "perdants": [
+          "Les habitants de Gaza, qui manquent de nourriture, de soins et d'abris.",
+          "Les familles des disparus.",
+          "Les médiateurs, dont le plan avance peu."
+        ],
+        "liens": [
+          {
+            "sujet": "Liban (Défense)",
+            "explication": "Même question : qui surveille une trêve quand les observateurs s'en vont ?"
+          },
+          {
+            "sujet": "Iran",
+            "explication": "Le désarmement du Hamas et du Hezbollah, alliés de Téhéran, dépend aussi de l'issue de cette guerre."
+          }
+        ],
+        "pour_moi": "Pas d'effet économique direct. Le sujet reste très sensible en France, dans le débat politique comme dans la vie quotidienne.",
+        "a_retenir": "Une trêve se juge au nombre de morts qu'elle empêche, pas à sa signature."
+      },
+      "sources": [
+        {
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "Bande de Gaza : 75 000 personnes tuées depuis le début de la guerre, selon le ministère de la santé du Hamas",
+          "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/29/bande-de-gaza-75-000-personnes-ont-ete-tuees-depuis-le-debut-de-la-guerre-selon-le-ministere-de-la-sante-du-hamas_6826223_6325529.html"
+        },
+        {
+          "nom": "RFI",
+          "pays": "France",
+          "titre": "Le bilan des morts à Gaza atteint les 75 000 personnes, selon le ministère de la Santé",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261228-palestine-le-bilan-des-morts-%C3%A0-gaza-atteint-75-000-personnes-selon-le-minist%C3%A8re-de-la-sant%C3%A9"
+        },
+        {
+          "nom": "NPR (St. Louis Public Radio)",
+          "pays": "États-Unis",
+          "titre": "Le bilan palestinien de la guerre entre Israël et le Hamas atteint 75 000 morts",
+          "url": "https://www.stlpr.org/npr/2026-12-29/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75-000"
+        },
+        {
+          "nom": "El País",
+          "pays": "Espagne",
+          "titre": "Plus de 75 000 Palestiniens sont morts à Gaza depuis octobre 2023",
+          "url": "https://elpais.com/internacional/2026-12-28/mas-de-75000-palestinos-han-muerto-en-gaza-desde-octubre-2023.html"
+        },
+        {
+          "nom": "The Hindu",
+          "pays": "Inde",
+          "titre": "Le bilan palestinien atteint 75 000 morts, selon le ministère de la Santé de Gaza",
+          "url": "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece"
+        }
+      ],
+      "carte": {
+        "titre": "Gaza, un petit territoire entre Israël et l'Égypte",
+        "bbox": [
+          32.8,
+          30.6,
+          37,
+          32.7
+        ],
+        "groupes": [
+          {
+            "nom": "Israël",
+            "pays": [
+              "IL"
+            ]
+          },
+          {
+            "nom": "Territoires palestiniens",
+            "pays": [
+              "PS"
+            ]
+          },
+          {
+            "nom": "Égypte, médiatrice et voisine",
+            "pays": [
+              "EG"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Ville de Gaza",
+            "lat": 31.5,
+            "lon": 34.47,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Jérusalem",
+            "lat": 31.78,
+            "lon": 35.22,
+            "cote": "droite"
+          }
+        ],
+        "legende": "La bande de Gaza est une mince bordure côtière, trop petite pour être coloriée à cette échelle : le point montre sa ville principale. Elle touche Israël et l'Égypte. L'autre territoire palestinien, la Cisjordanie, en est séparé par Israël."
+      }
+    }
+  ],
+  "economie": [
+    {
+      "id": "gnl-russe-fin-contrats",
+      "titre": "Gaz : l'Europe tourne la page du GNL russe le 1er janvier",
+      "faits": "Vendredi, l'Union européenne interdit aussi les contrats de long terme pour le gaz liquéfié russe. La Russie passerait de 13 % à environ 6 % de ses importations de gaz. Les stocks européens sont remplis à 54,8 %, contre 73 % d'habitude à cette date.",
+      "pourquoi": "Moscou perd des recettes ; les États-Unis deviennent encore plus indispensables aux Européens.",
+      "non_confirme": "La part de 6 % en 2027 est une projection. Mardi, le prix européen a fini la matinée presque stable, autour de 67 euros le mégawattheure, mais il reste plus du double d'il y a un an.",
+      "sources": [
+        {
+          "nom": "Yahoo Finance (Investing.com)",
+          "pays": "États-Unis",
+          "titre": "Le gaz européen évolue en ordre dispersé",
+          "url": "https://finance.yahoo.com/energy/articles/european-gas-splits-uk-contract-111252469.html"
+        },
+        {
+          "nom": "Il Politico Web",
+          "pays": "Italie",
+          "titre": "Le gaz à 68 euros, un méthanier du Qatar touché dans le détroit d'Ormuz",
+          "url": "https://www.ilpoliticoweb.it/gas-68-euro-metaniera-qatar-hormuz/"
+        },
+        {
+          "nom": "Financial Markets",
+          "pays": "États-Unis",
+          "titre": "L'interdiction européenne du GNL russe arrive avec peu d'exceptions possibles",
+          "url": "https://www.financialmarkets.com/article/europes-russian-lng-ban-arrives-jan-1-with-a-narrower-escape-hatch-than-many-ass"
+        }
+      ],
+      "carte": {
+        "titre": "La route du gaz russe vers l'Europe",
+        "bbox": [
+          -12,
+          38,
+          90,
+          78
+        ],
+        "groupes": [
+          {
+            "nom": "Russie",
+            "pays": [
+              "RU"
+            ]
+          },
+          {
+            "nom": "Pays européens où arrivait ce gaz (exemples)",
+            "pays": [
+              "FR",
+              "BE"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Sabetta (usine de Yamal)",
+            "lat": 71.27,
+            "lon": 72.07,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Dunkerque",
+            "lat": 51.03,
+            "lon": 2.2,
+            "cote": "droite"
+          }
+        ],
+        "fleches": [
+          {
+            "nom": "Route maritime (schématique)",
+            "de": [
+              72.5,
+              70
+            ],
+            "vers": [
+              72.5,
+              17
+            ]
+          },
+          {
+            "nom": "Suite de la route",
+            "de": [
+              71.5,
+              14
+            ],
+            "vers": [
+              53,
+              3
+            ]
+          }
+        ],
+        "legende": "Le gaz liquéfié de Yamal part de l'Arctique et contourne la Scandinavie. Dunkerque en était l'une des portes d'entrée en France. Le trajet dessiné est simplifié."
+      }
+    },
+    {
+      "id": "cxmt-liste-pentagone",
+      "titre": "Puces : le Pentagone retire un géant chinois de sa liste noire",
+      "faits": "Washington enlève CXMT, fabricant chinois de puces mémoire, de sa liste des entreprises liées à l'armée chinoise. La décision suit un jugement d'août dans une affaire comparable. Il pourra l'y remettre.",
+      "pourquoi": "CXMT souffle, mais la nouvelle loi américaine sur les puces serre la vis ailleurs.",
+      "sources": [
+        {
+          "nom": "South China Morning Post",
+          "pays": "Hong Kong",
+          "titre": "Les États-Unis retirent CXMT de la liste du Pentagone",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379605/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows"
+        },
+        {
+          "nom": "The Tribune (ANI)",
+          "pays": "Inde",
+          "titre": "Washington retire le fabricant chinois CXMT de sa liste d'entreprises militaires",
+          "url": "https://www.tribuneindia.com/news/business/us-removes-chinese-chipmaker-cxmt-from-pentagons-list-of-chinese-military-companies"
+        }
+      ]
+    },
+    {
+      "id": "allemagne-machines-chine",
+      "titre": "Machines : la Chine dépasse l'Allemagne dans leurs échanges",
+      "faits": "De janvier à septembre, l'Allemagne a importé 10,84 milliards d'euros de machines chinoises et en a vendu 10,77 milliards à la Chine.",
+      "pourquoi": "C'était le cœur de la puissance allemande : son client est devenu son concurrent.",
+      "sources": [
+        {
+          "nom": "South China Morning Post",
+          "pays": "Hong Kong",
+          "titre": "Comment l'Allemagne en est venue à importer plus de machines de Chine qu'elle n'en exporte",
+          "url": "https://www.scmp.com/economy/global-economy/article/3379563/how-did-germany-end-importing-more-machinery-china-it-exports"
+        },
+        {
+          "nom": "MS Aktuell",
+          "pays": "Allemagne",
+          "titre": "La Chine devrait dépasser l'Allemagne pour la première fois dans le commerce de machines",
+          "url": "https://ms-aktuell.de/welt/maschinenbau-china-defizit-07-12-2026/"
+        },
+        {
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "2026, l'année où le « modèle allemand », bousculé par la concurrence chinoise, a basculé",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/29/2026-l-annee-ou-le-modele-allemand-bouscule-par-la-concurrence-chinoise-a-bascule_6826196_3234.html"
+        }
+      ]
+    }
+  ],
+  "defense": [
+    {
+      "id": "finul-fin-mandat",
+      "titre": "Liban : les Casques bleus finissent leur mission jeudi",
+      "faits": "Le mandat de la Finul, force de l'ONU au Liban sud depuis 1978, expire jeudi. Environ 7 500 soldats ont un an pour partir. L'ONU s'est donné jusqu'au 31 mars pour décider d'une suite.",
+      "pourquoi": "Les témoins neutres s'en vont alors qu'Israël et le Hezbollah se battent encore.",
+      "sources": [
+        {
+          "nom": "ONU Info",
+          "pays": "ONU",
+          "titre": "Le Liban redoute un « vide » au départ des Casques bleus",
+          "url": "https://news.un.org/en/story/2026/12/1169034"
+        },
+        {
+          "nom": "Middle East Eye",
+          "pays": "Royaume-Uni",
+          "titre": "Qu'est-ce que la Finul et pourquoi quitte-t-elle le Liban ?",
+          "url": "https://www.middleeasteye.net/explainers/lebanon-unifil-israel-mission-end"
+        }
+      ],
+      "carte": {
+        "titre": "Le sud du Liban, bientôt sans observateurs",
+        "bbox": [
+          33,
+          31.8,
+          38.6,
+          34.8
+        ],
+        "groupes": [
+          {
+            "nom": "Liban",
+            "pays": [
+              "LB"
+            ]
+          },
+          {
+            "nom": "Israël",
+            "pays": [
+              "IL"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Naqoura (quartier général)",
+            "lat": 33.12,
+            "lon": 35.14,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Beyrouth",
+            "lat": 33.89,
+            "lon": 35.5,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Naqoura est tout près de la frontière israélienne, à une centaine de kilomètres de Beyrouth. La Finul surveillait la zone au sud du fleuve Litani."
+      }
+    },
+    {
+      "id": "bangladesh-j10",
+      "titre": "Le Bangladesh achète vingt avions de combat chinois",
+      "faits": "Dacca a signé le 24 décembre pour vingt J-10CE, estimés à 2,3 milliards de dollars par la presse locale. L'Eurofighter européen est écarté.",
+      "pourquoi": "Pékin s'installe chez un voisin de l'Inde, en pleine brouille autour de Sheikh Hasina.",
+      "sources": [
+        {
+          "nom": "Opex360",
+          "pays": "France",
+          "titre": "Le Bangladesh commande vingt J-10CE à la Chine, aux dépens de l'Eurofighter",
+          "url": "https://www.opex360.com/2026/12/28/le-bangladesh-commande-vingt-avions-de-combat-j-10ce-aupres-de-la-chine-aux-depens-de-leurofighter/"
+        },
+        {
+          "nom": "The Express Tribune (AFP)",
+          "pays": "Pakistan",
+          "titre": "Le Bangladesh signe l'achat de 20 avions de combat chinois J-10CE",
+          "url": "https://tribune.com.pk/story/2647262/bangladesh-signs-deal-to-buy-20-chinese-j-10ce-fighter-jets"
+        }
+      ],
+      "carte": {
+        "titre": "Des avions chinois de chaque côté de l'Inde",
+        "bbox": [
+          52,
+          2,
+          128,
+          46
+        ],
+        "groupes": [
+          {
+            "nom": "Chine, qui vend le J-10",
+            "pays": [
+              "CN"
+            ]
+          },
+          {
+            "nom": "Acheteurs étrangers du J-10",
+            "pays": [
+              "BD",
+              "PK",
+              "UZ"
+            ]
+          },
+          {
+            "nom": "Inde",
+            "pays": [
+              "IN"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Dacca",
+            "lat": 23.81,
+            "lon": 90.41,
+            "cote": "droite"
+          },
+          {
+            "nom": "New Delhi",
+            "lat": 28.61,
+            "lon": 77.21,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Avec le Pakistan à l'ouest et le Bangladesh à l'est, l'Inde se retrouve entre deux voisins équipés par Pékin."
+      }
+    },
+    {
+      "id": "nigeria-zamfara",
+      "titre": "Nigeria : un village brûlé à trois semaines des élections",
+      "faits": "Dimanche, des hommes armés ont attaqué pendant cinq heures le village de Tungar Sakke, dans l'État de Zamfara. Au moins 21 personnes sont mortes. Le pays vote le 16 janvier.",
+      "pourquoi": "L'insécurité sera l'épreuve du président Bola Tinubu, candidat à un second mandat.",
+      "non_confirme": "Le bilan varie : 21 morts selon des habitants cités par Al Jazeera, au moins 18 selon l'agence AP reprise par The Hindu.",
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Des hommes armés tuent au moins 21 personnes dans le nord-ouest du Nigeria",
+          "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally"
+        },
+        {
+          "nom": "The Hindu",
+          "pays": "Inde",
+          "titre": "Au moins 18 morts dans une attaque au nord-ouest du Nigeria",
+          "url": "https://www.thehindu.com/news/international/nigeria-gunman-attack-death-toll-updates-december-29-2026/article71866559.ece"
+        }
+      ]
+    }
+  ],
+  "signaux_faibles": [
+    {
+      "id": "japon-satellite-surveillance",
+      "titre": "Le Japon prépare son premier satellite militaire de surveillance de l'espace",
+      "faits": "Le lancement est prévu le 27 février. L'engin, sans arme, doit repérer les satellites chinois ou russes qui s'approcheraient de ceux du Japon.",
+      "pourquoi": "Les armées dépendent des satellites : l'orbite devient un terrain à surveiller.",
+      "non_confirme": "Information du South China Morning Post, seul média de notre sélection à la rapporter. La date peut changer.",
+      "sources": [
+        {
+          "nom": "South China Morning Post",
+          "pays": "Hong Kong",
+          "titre": "Le Japon va lancer son premier satellite militaire pour détecter les menaces dans l'espace",
+          "url": "https://www.scmp.com/week-asia/politics/article/3379607/japan-launch-first-military-satellite-detect-threats-space"
+        }
+      ]
+    }
+  ],
+  "a_surveiller": [
+    {
+      "quand": "Jeudi 31 déc., 0 h 01 à Mayotte",
+      "evenement": "Début de la trêve du Nouvel An en Ukraine, pour 48 heures.",
+      "enjeu": "Tiendra-t-elle mieux que celle de Noël, violée des milliers de fois selon Kiev ?"
+    },
+    {
+      "quand": "Dimanche 3 janv., Washington",
+      "evenement": "Le nouveau Congrès, à majorité démocrate, entre en fonction.",
+      "enjeu": "Il peut tenter de limiter les pouvoirs de guerre de Trump sur Cuba et l'Iran."
+    }
+  ]
+}
