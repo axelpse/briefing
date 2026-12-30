@@ -1,0 +1,469 @@
+{
+  "id": "sanctions",
+  "titre": "Les sanctions : comment ça marche ?",
+  "temps_lecture": 5,
+  "accroche": "Fin 2007, à Anjouan, le prix de la farine grimpe et les boulangers font grève. La cause ? Un bras de fer avec un colonel qui refuse de quitter le pouvoir, à 70 km de Mayotte. Punir un dirigeant sans punir son peuple, est-ce possible ?",
+  "carte_mentale": {
+    "centre": "Les sanctions",
+    "sous_titre": "faire pression sans faire la guerre",
+    "branches": [
+      {
+        "titre": "Qui décide ?",
+        "ico": "🏛️",
+        "points": [
+          "**ONU** : valable pour tous, mais veto possible",
+          "**UE, États-Unis** : pour leur propre territoire"
+        ]
+      },
+      {
+        "titre": "Viser des personnes",
+        "ico": "🎯",
+        "points": [
+          "**Gel des avoirs** : l'argent est bloqué",
+          "Interdiction de voyager"
+        ]
+      },
+      {
+        "titre": "Viser un pays",
+        "ico": "🚢",
+        "points": [
+          "**Embargo** : interdit de vendre ou d'acheter",
+          "Banques coupées des paiements"
+        ]
+      },
+      {
+        "titre": "Est-ce que ça marche ?",
+        "ico": "📊",
+        "points": [
+          "Succès au moins partiel : environ **1 fois sur 3**",
+          "Mieux si l'objectif est limité"
+        ]
+      },
+      {
+        "titre": "Les limites",
+        "ico": "⚠️",
+        "points": [
+          "La population paie souvent",
+          "Contournement par des pays tiers"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "GEL : Geler, Embarguer, Limiter",
+      "liste": "geler l'argent, embarguer le commerce, limiter les voyages : les trois grandes familles de sanctions",
+      "image": "🧊🚢✈️",
+      "explication": "Une sanction met les relations au froid, sans tirer un coup de feu."
+    }
+  },
+  "sections": [
+    {
+      "titre": "🧊 Punir sans tirer",
+      "texte": "Tu as vu avec le dollar qu'une monnaie peut servir d'arme. Le dollar est un outil parmi d'autres. Prenons maintenant toute la boîte.\n\nUne sanction internationale est une mesure prise par un ou plusieurs États pour obliger un autre à changer de conduite, l'affaiblir ou montrer leur désaccord. Elle se place entre la parole et la guerre.\n\nIl y en a trois grandes familles.\n\nLe gel des avoirs : l'argent et les biens d'une personne ou d'une entreprise sont bloqués. Elle en reste propriétaire, mais ne peut plus s'en servir. C'est différent d'une confiscation.\n\nL'embargo : interdiction de vendre ou d'acheter. Il peut viser un seul produit, comme les armes, ou presque tout le commerce.\n\nL'interdiction de voyager : un ministre ou un général ne peut plus entrer dans certains pays."
+    },
+    {
+      "titre": "🏛️ Qui a le droit de sanctionner ?",
+      "texte": "Le Conseil de sécurité de l'ONU peut imposer des sanctions à tous les pays du monde. C'est la voie la plus solide, mais un seul veto suffit à la fermer. Voilà pourquoi la Russie n'est pas sanctionnée par l'ONU pour l'Ukraine.\n\nLes États et les groupes d'États agissent alors seuls. Dans l'Union européenne, il faut l'accord des 27 pays, d'où de longues négociations. En octobre 2026, la liste européenne liée à l'Ukraine approchait 4 600 personnes et entreprises.\n\nLes États-Unis vont plus loin. Avec les sanctions dites secondaires, ils menacent aussi les entreprises étrangères qui commercent avec le pays visé. Beaucoup d'États, dont la France, contestent cette façon d'appliquer sa loi chez les autres.",
+      "carte": {
+        "titre": "Trois sanctions, trois décideurs",
+        "groupes": [
+          {
+            "nom": "Sanctionnée par l'UE, les États-Unis et leurs alliés, pas par l'ONU",
+            "pays": [
+              "RU"
+            ]
+          },
+          {
+            "nom": "Sous embargo des États-Unis",
+            "pays": [
+              "CU"
+            ]
+          },
+          {
+            "nom": "Visé par l'ONU, l'UE et les États-Unis",
+            "pays": [
+              "KP"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "New York (Conseil de sécurité)",
+            "lat": 40.75,
+            "lon": -73.97
+          },
+          {
+            "nom": "Bruxelles (Union européenne)",
+            "lat": 50.85,
+            "lon": 4.35
+          },
+          {
+            "nom": "Washington",
+            "lat": 38.9,
+            "lon": -77.04
+          }
+        ],
+        "legende": "Trois exemples, pas une liste complète. La Corée du Nord a été sanctionnée par l'ONU avec l'accord de la Chine et de la Russie. La Russie, elle, dispose du veto : elle ne peut pas l'être par cette voie."
+      }
+    },
+    {
+      "titre": "📍 Anjouan, 2007 : un cas à côté de Mayotte",
+      "texte": "Mohamed Bacar dirige l'île comorienne d'Anjouan. En juin 2007, il organise un scrutin déclaré nul et refuse d'en tenir un autre.\n\nLe 10 octobre, l'Union africaine réagit par étapes : interdiction de voyager et gel des avoirs pour lui et son entourage, puis la menace d'un blocus de l'île. En mars 2008, l'Union européenne gèle à son tour les avoirs de huit responsables.\n\nPendant ce temps, les commerçants stockent, la farine augmente, des bateaux sont contrôlés. Bacar, lui, ne cède pas. Le 25 mars 2008, des soldats comoriens et africains débarquent et reprennent l'île. Il s'enfuit vers Mayotte.\n\nLa leçon est nette : les sanctions l'ont isolé, mais c'est la force qui a tranché.",
+      "carte": {
+        "titre": "Anjouan, entre les Comores et Mayotte",
+        "bbox": [
+          38,
+          -16.5,
+          52,
+          -9
+        ],
+        "groupes": [
+          {
+            "nom": "Union des Comores",
+            "pays": [
+              "KM"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Moroni",
+            "lat": -11.7,
+            "lon": 43.25,
+            "cote": "droite"
+          },
+          {
+            "nom": "Mutsamudu (Anjouan)",
+            "lat": -12.17,
+            "lon": 44.4,
+            "cote": "droite"
+          },
+          {
+            "nom": "Mamoudzou (Mayotte)",
+            "lat": -12.78,
+            "lon": 45.23,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Anjouan est l'île comorienne la plus proche de Mayotte, à environ 70 km. Un blocus de l'île se ressent donc aussitôt chez les voisins : passagers, marchandises et départs en kwassa."
+      }
+    },
+    {
+      "titre": "📊 Est-ce que ça marche ?",
+      "texte": "Tout dépend de ce qu'on demande. L'étude la plus citée, du Peterson Institute, à Washington, a examiné plus de 170 cas depuis la Première Guerre mondiale. Elle parle de réussite, au moins partielle, dans environ un cas sur trois. D'autres chercheurs jugent ce chiffre trop généreux.\n\nObtenir la libération d'un prisonnier ? Possible. Faire tomber un régime ou rendre un territoire ? Rare. En 2022, première année des grandes sanctions, l'économie russe devait s'effondrer. Elle n'a reculé que de 3,4 % selon la première estimation du FMI : Moscou a vendu son pétrole à l'Inde et à la Chine.\n\nMais une sanction peut aussi viser autre chose : priver une armée de composants, ou montrer qu'une ligne a été franchie."
+    },
+    {
+      "titre": "⚖️ Qui paie vraiment ?",
+      "texte": "L'Irak a marqué les esprits. De 1990 à 2003, l'ONU lui impose un embargo presque total. Le pays manque de médicaments et de pièces pour ses stations d'eau. L'ampleur des morts d'enfants reste discutée : des chercheurs ont montré en 2017 que la grande enquête de 1999 avait été faussée par le pouvoir irakien. La souffrance de la population, elle, est documentée.\n\nDepuis, on préfère des sanctions dites ciblées, avec des exceptions pour la nourriture et les médicaments. En pratique, des banques refusent quand même ces paiements, par peur de l'amende.\n\nLe débat reste vif. Une étude publiée en 2025 dans The Lancet Global Health associe les sanctions décidées sans l'ONU à environ 564 000 morts par an dans le monde. C'est une estimation statistique, pas un comptage. Ses auteurs ne trouvent pas cet effet pour les sanctions de l'ONU."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "≈ 1 sur 3",
+      "legende": "sanctions jugées efficaces, au moins en partie (Peterson Institute, 2008)",
+      "sens": "C'est un outil de pression, pas une baguette magique : deux fois sur trois, l'objectif n'est pas atteint."
+    },
+    {
+      "valeur": "≈ 4 600",
+      "legende": "personnes et entreprises visées par l'UE pour la guerre en Ukraine (octobre 2026)",
+      "sens": "Elles étaient environ 1 360 en janvier 2023 : la liste s'allonge parce que les réseaux se déplacent."
+    },
+    {
+      "valeur": "−3,4 %",
+      "legende": "recul estimé du PIB russe en 2022 (première estimation du FMI)",
+      "sens": "Une grande économie qui vend du pétrole trouve d'autres clients."
+    },
+    {
+      "valeur": "13 ans",
+      "legende": "durée de l'embargo général contre l'Irak (1990-2003)",
+      "sens": "Saddam Hussein est resté au pouvoir : c'est une guerre qui l'a renversé, pas l'embargo."
+    }
+  ],
+  "racines": {
+    "origines": "L'idée est très ancienne : en 432 avant notre ère, Athènes interdit ses ports et ses marchés à la cité de Mégare. Elle devient une politique mondiale après 1918. La Société des Nations, ancêtre de l'ONU, espère alors remplacer la guerre par l'arme économique.",
+    "en_une_phrase": "D'Athènes à Bruxelles, on coupe le commerce pour éviter la guerre, et parfois cela ne fait que la précéder.",
+    "dates_cles": [
+      {
+        "date": "432 av. J.-C.",
+        "fait": "Athènes ferme ses marchés à Mégare, peu avant la guerre du Péloponnèse."
+      },
+      {
+        "date": "1935",
+        "fait": "La Société des Nations sanctionne l'Italie, qui envahit l'Éthiopie, mais laisse passer le pétrole."
+      },
+      {
+        "date": "1962",
+        "fait": "Les États-Unis imposent un embargo presque total à Cuba."
+      },
+      {
+        "date": "1977",
+        "fait": "L'ONU rend obligatoire l'embargo sur les armes contre l'Afrique du Sud de l'apartheid."
+      },
+      {
+        "date": "1990",
+        "fait": "Embargo général de l'ONU contre l'Irak."
+      },
+      {
+        "date": "2008",
+        "fait": "Mohamed Bacar est chassé d'Anjouan par une intervention militaire."
+      },
+      {
+        "date": "2022",
+        "fait": "Sanctions massives des Occidentaux contre la Russie."
+      }
+    ],
+    "precedent": "L'Afrique du Sud est l'exemple que citent les défenseurs des sanctions. Embargo sur les armes, boycott sportif, retrait d'entreprises : l'isolement a pesé dans la fin de l'apartheid, au début des années 1990. Mais il s'ajoutait à une forte lutte intérieure et à une économie affaiblie. Différence avec la Russie d'aujourd'hui : presque personne ne soutenait Pretoria, alors que Moscou garde de grands clients."
+  },
+  "a_retenir": [
+    "Une sanction cherche à faire pression sans guerre : geler l'argent, bloquer le commerce, limiter les voyages.",
+    "Elle marche mieux quand l'objectif est limité et quand beaucoup de pays participent.",
+    "La population paie souvent plus que les dirigeants visés, même avec des exceptions humanitaires."
+  ],
+  "dans_l_actu": "Dans le briefing du 30 décembre 2026, les sanctions sont partout. L'Union européenne interdit à partir du 1er janvier les contrats de long terme sur le gaz liquéfié russe. Le Pentagone retire le fabricant de puces CXMT de sa liste noire. Le Soudan demande à l'ONU des mesures contre l'Éthiopie. Et au Conseil de sécurité, personne ne peut sanctionner les États-Unis pour Cuba : ils ont le veto.",
+  "quiz": [
+    {
+      "question": "Que se passe-t-il quand les avoirs d'une personne sont gelés ?",
+      "choix": [
+        "L'État vend ses biens",
+        "Elle reste propriétaire, mais ne peut plus les utiliser",
+        "Elle doit payer une amende"
+      ],
+      "reponse": 1,
+      "explication": "Geler n'est pas confisquer : les biens sont bloqués."
+    },
+    {
+      "question": "Pourquoi l'ONU n'a-t-elle pas sanctionné la Russie pour l'invasion de l'Ukraine ?",
+      "choix": [
+        "La Russie a un droit de veto",
+        "L'ONU ne sanctionne jamais",
+        "Personne ne l'a proposé"
+      ],
+      "reponse": 0,
+      "explication": "Un membre permanent peut bloquer toute décision du Conseil de sécurité."
+    },
+    {
+      "question": "Dans quel cas des sanctions ont-elles le plus de chances de réussir ?",
+      "choix": [
+        "Quand elles visent à renverser un régime",
+        "Quand un seul pays les applique",
+        "Quand l'objectif est limité et que beaucoup de pays participent"
+      ],
+      "reponse": 2,
+      "explication": "Peu demander, à plusieurs : c'est la meilleure combinaison."
+    },
+    {
+      "question": "Qu'est-ce qui a mis fin au pouvoir de Mohamed Bacar à Anjouan ?",
+      "choix": [
+        "Le gel de ses comptes",
+        "Une intervention militaire en mars 2008",
+        "Une élection"
+      ],
+      "reponse": 1,
+      "explication": "Les sanctions l'avaient isolé, sans le faire partir."
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "classement",
+        "consigne": "Qui est visé en premier par ces mesures : des personnes, ou l'économie d'un pays ?",
+        "categories": [
+          "Des personnes",
+          "L'économie d'un pays"
+        ],
+        "elements": [
+          {
+            "t": "Geler les comptes d'un général",
+            "c": 0
+          },
+          {
+            "t": "Interdire d'acheter du pétrole",
+            "c": 1
+          },
+          {
+            "t": "Refuser un visa à un ministre",
+            "c": 0
+          },
+          {
+            "t": "Bloquer toutes les importations",
+            "c": 1
+          },
+          {
+            "t": "Empêcher un homme d'affaires de voyager",
+            "c": 0
+          },
+          {
+            "t": "Couper les banques d'un pays des paiements internationaux",
+            "c": 1
+          }
+        ],
+        "explication": "Les sanctions ciblées visent des noms ; les sanctions économiques touchent tout un pays."
+      },
+      {
+        "type": "association",
+        "consigne": "Associe chaque chiffre à ce qu'il mesure.",
+        "paires": [
+          [
+            "≈ 1 sur 3",
+            "Part des sanctions jugées efficaces"
+          ],
+          [
+            "≈ 4 600",
+            "Noms sur la liste de l'UE liée à l'Ukraine"
+          ],
+          [
+            "−3,4 %",
+            "Recul estimé de l'économie russe en 2022"
+          ],
+          [
+            "13 ans",
+            "Durée de l'embargo contre l'Irak"
+          ]
+        ],
+        "explication": "Des listes longues et des années d'attente, pour un succès incertain."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Tu conseilles un gouvernement. Un pays voisin retient illégalement trois journalistes. Tu veux obtenir leur libération vite, sans affamer la population.",
+        "question": "Que proposes-tu en premier ?",
+        "choix": [
+          "Un embargo total sur le commerce",
+          "Le gel des avoirs et l'interdiction de voyager pour les responsables, avec d'autres pays",
+          "Ne rien faire, car les sanctions échouent toujours"
+        ],
+        "reponse": 1,
+        "retours": [
+          "Trop large : la population paierait d'abord, pour un objectif limité.",
+          "Oui : cible précise, objectif limité, plusieurs pays. C'est la configuration la plus favorable.",
+          "Non : elles échouent souvent, pas toujours, et surtout quand l'objectif est immense."
+        ],
+        "explication": "On adapte l'outil à l'objectif : cible étroite pour demande étroite."
+      },
+      {
+        "type": "ordre",
+        "consigne": "Remets ces épisodes dans l'ordre.",
+        "elements": [
+          "Sanctions contre l'Italie (1935)",
+          "Embargo américain contre Cuba (1962)",
+          "Embargo obligatoire sur les armes contre l'Afrique du Sud (1977)",
+          "Embargo contre l'Irak (1990)",
+          "Sanctions massives contre la Russie (2022)"
+        ],
+        "explication": "L'outil est de plus en plus utilisé, et de plus en plus souvent hors de l'ONU."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "vrai_faux",
+        "affirmation": "Dans l'Union européenne, une majorité de pays suffit pour adopter des sanctions.",
+        "reponse": false,
+        "explication": "Faux : il faut l'accord des 27. Un seul pays peut bloquer."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "Comment appelle-t-on l'interdiction de vendre ou d'acheter à un pays ?",
+        "reponses": [
+          "embargo",
+          "un embargo",
+          "l'embargo"
+        ],
+        "explication": "L'embargo peut viser un produit ou presque tout le commerce."
+      },
+      {
+        "type": "qcm",
+        "question": "Tu as vu l'affaire BNP Paribas dans la leçon sur le dollar. Quelle idée illustre-t-elle ici ?",
+        "choix": [
+          "Une sanction américaine peut atteindre une entreprise européenne",
+          "Les banques sont exemptées de sanctions",
+          "Seule l'ONU peut punir une banque"
+        ],
+        "reponse": 0,
+        "explication": "Les paiements en dollars passent par New York : la loi américaine s'applique."
+      },
+      {
+        "type": "tri",
+        "consigne": "Sélectionne ce qui affaiblit l'effet d'une sanction.",
+        "elements": [
+          {
+            "t": "Le pays visé trouve d'autres acheteurs",
+            "ok": true,
+            "pourquoi": "C'est le cas de la Russie avec l'Inde et la Chine."
+          },
+          {
+            "t": "Des marchandises passent par un pays tiers",
+            "ok": true,
+            "pourquoi": "C'est le contournement."
+          },
+          {
+            "t": "Beaucoup de pays l'appliquent",
+            "ok": false,
+            "pourquoi": "Au contraire, cela ferme les issues."
+          },
+          {
+            "t": "L'objectif est de faire tomber le régime",
+            "ok": true,
+            "pourquoi": "Un pouvoir menacé dans sa survie résiste jusqu'au bout."
+          }
+        ],
+        "explication": "Une sanction ressemble à un filet : elle vaut ce que valent ses mailles."
+      },
+      {
+        "type": "trous",
+        "consigne": "Complète.",
+        "texte": "Geler n'est pas ___ : la personne reste ___ de ses biens.",
+        "reponses": [
+          "confisquer",
+          "propriétaire"
+        ],
+        "intrus": [
+          "interdire",
+          "responsable"
+        ],
+        "explication": "C'est tout l'enjeu du débat sur les avoirs russes bloqués en Europe."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "nom": "Vie publique",
+      "titre": "Sanctions économiques : quelle efficacité ? (2023)",
+      "url": "https://www.vie-publique.fr/parole-dexpert/288406-sanctions-economiques-quelle-efficacite-par-marie-obidzinski"
+    },
+    {
+      "nom": "CEPR (VoxEU)",
+      "titre": "Échecs et succès des sanctions économiques",
+      "url": "https://www.cepr.org/voxeu/columns/failure-and-success-economic-sanctions"
+    },
+    {
+      "nom": "Peterson Institute",
+      "titre": "Étude de cas : les sanctions contre l'Afrique du Sud",
+      "url": "https://piie.com/commentary/speeches-papers/case-62-2-and-85-1"
+    },
+    {
+      "nom": "The Brussels Times",
+      "titre": "L'UE adopte sa plus longue liste de sanctions : 1 569 noms (octobre 2026)",
+      "url": "https://www.brusselstimes.com/2357495/largest-eu-sanctions-package-yet-adds-1569-to-russia-military-blacklist"
+    },
+    {
+      "nom": "EUR-Lex (Union européenne)",
+      "titre": "Règlement de 2008 contre les autorités illégales d'Anjouan",
+      "url": "https://eur-lex.europa.eu/eli/reg/2008/243/oj"
+    },
+    {
+      "nom": "Mayotte Hebdo",
+      "titre": "Décembre 2007, embargo sur Anjouan : les derniers jours de Bacar",
+      "url": "https://www.mayottehebdo.com/actualite/en_bref/decembre-2007-embargo-sur-anjouan-les-derniers-jours-de-bacar/"
+    },
+    {
+      "nom": "London School of Economics",
+      "titre": "Irak : les chiffres de mortalité infantile avaient été faussés (2017)",
+      "url": "https://www.lse.ac.uk/news/latest-news-from-lse/iraqi-government-misreported-child-mortality-lse-research-finds"
+    },
+    {
+      "nom": "Center for Economic and Policy Research",
+      "titre": "Étude du Lancet Global Health sur la mortalité liée aux sanctions (2025)",
+      "url": "https://cepr.net/newsroom/new-study-estimates-over-half-a-million-people-die-each-year-due-to-unilateral-economic-sanctions/"
+    }
+  ]
+}
