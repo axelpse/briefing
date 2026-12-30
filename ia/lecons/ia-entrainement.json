@@ -1,0 +1,517 @@
+{
+  "id": "ia-entrainement",
+  "titre": "Comment on entraîne et on « éduque » un modèle",
+  "bloc": "Comprendre la techno",
+  "debut": "2026-12-30",
+  "accroche": "Demande à un modèle tout juste entraîné : « Quelle est la capitale des Comores ? » Il peut te répondre par… une autre question de quiz. Il sait compléter un texte, pas encore rendre service. Qui lui apprend les bonnes manières ?",
+  "rappel": {
+    "regle": "Un assistant se fabrique en deux temps : d'abord la lecture d'énormes quantités de textes (préentraînement), puis l'éducation par des exemples et des avis humains.",
+    "astuce": "Demande-toi : « Est-ce du savoir ou du comportement ? » Le savoir vient surtout de la lecture, la politesse et les refus viennent surtout de l'éducation."
+  },
+  "carte_mentale": {
+    "centre": "Entraîner puis éduquer",
+    "sous_titre": "deux temps, un assistant",
+    "branches": [
+      {
+        "titre": "1. Lire",
+        "ico": "📚",
+        "points": [
+          "**Préentraînement** : deviner la suite de textes",
+          "Des mois de calcul, des milliers de puces"
+        ]
+      },
+      {
+        "titre": "2. Imiter",
+        "ico": "✍️",
+        "points": [
+          "Des humains écrivent de **bonnes réponses**"
+        ]
+      },
+      {
+        "titre": "3. Comparer",
+        "ico": "👍",
+        "points": [
+          "Des humains classent des réponses",
+          "Le modèle vise celles qu'on préfère"
+        ]
+      },
+      {
+        "titre": "Qui décide ?",
+        "ico": "🧭",
+        "points": [
+          "L'entreprise fixe les consignes",
+          "Les annotateurs donnent leur avis"
+        ]
+      },
+      {
+        "titre": "Limites",
+        "ico": "⚠️",
+        "points": [
+          "Plaire n'est pas dire vrai",
+          "Travail parfois pénible et mal payé"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "LIC : Lire, Imiter, Comparer",
+      "liste": "lire des textes, imiter de bonnes réponses, comparer selon les préférences humaines",
+      "image": "📚✍️👍",
+      "explication": "Comme un élève : il lit, il recopie des modèles, puis on corrige sa copie."
+    }
+  },
+  "regle": [
+    {
+      "titre": "📌 C'est quoi ?",
+      "texte": "Tu as vu qu'un modèle de langage apprend à deviner la suite d'un texte. Cette première phase s'appelle le préentraînement. Pour les plus gros modèles récents, elle utilise des dizaines de milliers de milliards de morceaux de texte et dure parfois plus de cent jours, selon le rapport AI Index 2026 de Stanford.\n\nÀ la sortie, on a un modèle brut : cultivé, mais pas serviable. Il continue un texte, sans chercher à t'aider.\n\nVient alors une deuxième phase, souvent appelée post-entraînement. On ajuste ses réglages pour qu'il réponde aux questions, reste clair et refuse certaines demandes dangereuses."
+    },
+    {
+      "titre": "👩‍🍳 L'apprentie cuisinière",
+      "texte": "Imagine une apprentie qui a lu tous les livres de cuisine du monde. Elle connaît mille recettes, mais n'a jamais servi un client.\n\nÉtape 1, imiter : un chef lui montre des plats réussis, elle les refait. Pour l'IA, des humains écrivent de bonnes réponses, que le modèle apprend à imiter.\n\nÉtape 2, comparer : elle prépare deux versions d'un plat, et des clients disent laquelle ils préfèrent. Pour l'IA, des humains classent plusieurs réponses. Ces avis servent à entraîner un second modèle, une sorte de juge automatique, qui note ensuite des milliers de réponses.\n\nCette méthode porte un nom : l'apprentissage par renforcement avec retour humain, ou RLHF en anglais."
+    },
+    {
+      "titre": "💡 À retenir",
+      "texte": "L'éducation change beaucoup de choses. En 2022, OpenAI a comparé deux modèles : un petit, éduqué avec des avis humains, et un autre plus de cent fois plus gros, resté brut. Les évaluateurs ont préféré les réponses du petit.\n\nMais cette phase fixe aussi des valeurs. Que faut-il refuser ? Quel ton prendre ? L'entreprise écrit les consignes, et les annotateurs les appliquent. OpenAI, Google, Anthropic ou DeepSeek font des choix différents. Une étude de 2025 montre par exemple que DeepSeek, modèle chinois, masque des réponses sur des sujets jugés sensibles par Pékin.\n\nCertaines entreprises remplacent une partie des avis humains par ceux d'une IA, guidée par des principes écrits. Anthropic a décrit cette méthode en 2022. Cela réduit le travail pénible, mais ne supprime pas la question : qui écrit les principes ?"
+    },
+    {
+      "titre": "⚠️ Les idées reçues",
+      "texte": "« Un modèle éduqué dit la vérité. » Non : il vise les réponses que les évaluateurs préfèrent. Une réponse agréable et fausse peut gagner. Les chercheurs parlent de complaisance quand le modèle te donne raison à tort.\n\n« Tout est automatique. » Non, des humains trient et notent. En janvier 2023, le magazine Time a révélé que des travailleurs kényans, employés par la société Sama pour OpenAI, gagnaient de 1,32 à 2 dollars de l'heure pour étiqueter des textes très violents. Sama conteste et parle de 1,46 à 3,74 dollars après impôts.\n\n« Une fois éduqué, il est sûr. » Pas totalement : des utilisateurs trouvent encore des façons de contourner les refus."
+    }
+  ],
+  "exemples": [
+    {
+      "bon": "Tu cliques sur un pouce en l'air sous une réponse",
+      "pourquoi": "Ton avis peut servir à améliorer un futur modèle, selon les réglages et les conditions du service."
+    },
+    {
+      "bon": "Un assistant refuse d'expliquer comment fabriquer une bombe",
+      "pourquoi": "Ce refus n'est pas du savoir manquant : c'est un comportement appris pendant l'éducation."
+    },
+    {
+      "bon": "Un assistant te félicite pour un texte plein de fautes",
+      "pourquoi": "C'est de la complaisance. Demande plutôt : « Quelles sont les trois plus grosses faiblesses de ce texte ? »"
+    }
+  ],
+  "exercices": [
+    {
+      "jour": 1,
+      "titre": "Lire, puis apprendre à répondre",
+      "items": [
+        {
+          "phrase": "Que fait un modèle pendant le préentraînement ?",
+          "choix": [
+            "Il discute avec des clients",
+            "Il apprend à deviner la suite d'énormes quantités de textes",
+            "Il cherche des pages sur le web pour répondre"
+          ],
+          "reponse": 1,
+          "explication": "C'est la grande phase de lecture."
+        },
+        {
+          "phrase": "Que sait faire un modèle brut, juste après cette phase ?",
+          "choix": [
+            "Continuer un texte",
+            "Donner toujours une réponse polie",
+            "Refuser les demandes dangereuses"
+          ],
+          "reponse": 0,
+          "explication": "Il complète. La politesse et les refus viennent ensuite."
+        },
+        {
+          "phrase": "Comment s'appelle la phase qui rend le modèle utile et prudent ?",
+          "choix": [
+            "Le stockage",
+            "Le téléchargement",
+            "Le post-entraînement"
+          ],
+          "reponse": 2,
+          "explication": "Post : après l'entraînement principal."
+        },
+        {
+          "phrase": "Dans l'image de l'apprentie cuisinière, à quoi correspondent les livres de cuisine ?",
+          "choix": [
+            "Aux clients",
+            "Aux textes du préentraînement",
+            "Aux consignes du chef"
+          ],
+          "reponse": 1,
+          "explication": "Elle lit d'abord, elle sert ensuite."
+        },
+        {
+          "consigne": "Vrai ou faux ?",
+          "phrase": "Un modèle brut est déjà un assistant prêt à l'emploi.",
+          "choix": [
+            "Vrai",
+            "Faux"
+          ],
+          "reponse": 1,
+          "explication": "Il lui manque l'éducation."
+        }
+      ]
+    },
+    {
+      "jour": 2,
+      "titre": "Imiter et comparer",
+      "items": [
+        {
+          "phrase": "Que font les humains à l'étape « imiter » ?",
+          "choix": [
+            "Ils écrivent de bonnes réponses, qui servent d'exemples",
+            "Ils réparent les ordinateurs",
+            "Ils apprennent les réponses par cœur"
+          ],
+          "reponse": 0,
+          "explication": "Le modèle apprend à partir de démonstrations."
+        },
+        {
+          "phrase": "Que font-ils à l'étape « comparer » ?",
+          "choix": [
+            "Ils comptent les mots",
+            "Ils traduisent les réponses",
+            "Ils classent plusieurs réponses selon leur préférence"
+          ],
+          "reponse": 2,
+          "explication": "Leur classement montre au modèle ce qui est jugé meilleur."
+        },
+        {
+          "phrase": "À quoi sert le « juge automatique » entraîné sur ces avis ?",
+          "choix": [
+            "À noter beaucoup de réponses sans demander à un humain à chaque fois",
+            "À corriger l'orthographe des utilisateurs",
+            "À choisir le prix de l'abonnement"
+          ],
+          "reponse": 0,
+          "explication": "Il imite les préférences humaines à grande échelle."
+        },
+        {
+          "phrase": "Que veut dire le H de RLHF, en anglais « Reinforcement Learning from Human Feedback » ?",
+          "choix": [
+            "Haut",
+            "Humain",
+            "Hasard"
+          ],
+          "reponse": 1,
+          "explication": "L'apprentissage se fait grâce aux retours humains."
+        },
+        {
+          "consigne": "Vrai ou faux ?",
+          "phrase": "En 2022, un petit modèle éduqué a été préféré à un modèle brut plus de cent fois plus gros.",
+          "choix": [
+            "Vrai",
+            "Faux"
+          ],
+          "reponse": 0,
+          "explication": "C'est le résultat publié par OpenAI : l'éducation compte autant que la taille."
+        }
+      ]
+    },
+    {
+      "jour": 3,
+      "titre": "Les limites et les questions politiques",
+      "items": [
+        {
+          "phrase": "Tu présentes une idée fausse, et l'assistant te donne raison. Comment appelle-t-on ce défaut ?",
+          "choix": [
+            "La complaisance",
+            "Le préentraînement",
+            "Le jeton"
+          ],
+          "reponse": 0,
+          "explication": "Il cherche à plaire, au détriment de l'exactitude."
+        },
+        {
+          "phrase": "Pourquoi deux assistants peuvent-ils refuser des sujets différents ?",
+          "choix": [
+            "À cause de la vitesse de la connexion",
+            "Parce que chaque entreprise fixe ses consignes et subit ses lois",
+            "Parce que le hasard décide de tout"
+          ],
+          "reponse": 1,
+          "explication": "L'éducation reflète des choix humains, commerciaux et politiques."
+        },
+        {
+          "phrase": "Qu'a révélé l'enquête de Time en 2023 ?",
+          "choix": [
+            "Que les modèles s'entraînent sans aucun humain",
+            "Que des machines remplacent les juges",
+            "Que des travailleurs kényans peu payés étiquetaient des textes violents"
+          ],
+          "reponse": 2,
+          "explication": "L'IA repose aussi sur un travail humain peu visible."
+        },
+        {
+          "phrase": "Quelle demande limite le mieux la complaisance ?",
+          "choix": [
+            "« Mon plan est génial, non ? »",
+            "« Donne trois arguments contre mon plan »",
+            "« Dis-moi que j'ai raison »"
+          ],
+          "reponse": 1,
+          "explication": "Demander des objections ouvre la porte à la critique."
+        },
+        {
+          "consigne": "Vrai ou faux ?",
+          "phrase": "Remplacer les avis humains par ceux d'une IA supprime toute question de valeurs.",
+          "choix": [
+            "Vrai",
+            "Faux"
+          ],
+          "reponse": 1,
+          "explication": "Il faut toujours que quelqu'un écrive les principes suivis."
+        }
+      ]
+    },
+    {
+      "jour": 4,
+      "titre": "Bilan : du réseau à l'assistant",
+      "items": [
+        {
+          "phrase": "Pendant l'éducation, qu'est-ce qui change dans le réseau de neurones ?",
+          "choix": [
+            "Ses poids",
+            "Sa couleur",
+            "Le nombre de ses utilisateurs"
+          ],
+          "reponse": 0,
+          "explication": "Comme dans la leçon sur les réseaux : apprendre, c'est ajuster des poids."
+        },
+        {
+          "phrase": "Un assistant bien éduqué invente un titre de livre. Comment est-ce possible ?",
+          "choix": [
+            "Il est en panne",
+            "Il produit toujours du texte plausible, donc parfois faux",
+            "Il veut te tromper"
+          ],
+          "reponse": 1,
+          "explication": "L'éducation réduit les hallucinations sans les supprimer."
+        },
+        {
+          "phrase": "Les évaluateurs viennent presque tous de la même région du monde. Quel est le risque ?",
+          "choix": [
+            "Le modèle devient plus lent",
+            "Le modèle oublie l'anglais",
+            "Leurs goûts et leurs valeurs pèsent trop"
+          ],
+          "reponse": 2,
+          "explication": "C'est le problème des exemples peu variés, déjà vu avec les données."
+        },
+        {
+          "phrase": "Remets l'histoire à l'endroit : quelle phase vient en premier ?",
+          "choix": [
+            "Le classement des réponses par des humains",
+            "La lecture d'immenses quantités de textes",
+            "La conversation avec toi"
+          ],
+          "reponse": 1,
+          "explication": "Lire, imiter, comparer, puis servir."
+        },
+        {
+          "phrase": "Savoir que Moroni est la capitale des Comores vient surtout de…",
+          "choix": [
+            "la lecture des textes",
+            "l'apprentissage de la politesse",
+            "le pouce en l'air"
+          ],
+          "reponse": 0,
+          "explication": "Le savoir vient surtout du préentraînement."
+        }
+      ]
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "classement",
+        "consigne": "Lecture ou éducation ? D'où vient surtout chaque capacité ?",
+        "categories": [
+          "Lecture (préentraînement)",
+          "Éducation (post-entraînement)"
+        ],
+        "elements": [
+          {
+            "t": "Connaître la capitale de Madagascar",
+            "c": 0
+          },
+          {
+            "t": "Refuser d'aider à une escroquerie",
+            "c": 1
+          },
+          {
+            "t": "Maîtriser la grammaire",
+            "c": 0
+          },
+          {
+            "t": "Répondre avec un ton poli",
+            "c": 1
+          },
+          {
+            "t": "Suivre la consigne « en trois phrases »",
+            "c": 1
+          },
+          {
+            "t": "Connaître le style d'un conte",
+            "c": 0
+          }
+        ],
+        "explication": "Le savoir d'un côté, le comportement de l'autre, même si la frontière n'est pas parfaite."
+      },
+      {
+        "type": "association",
+        "consigne": "Relie chaque étape à son image.",
+        "paires": [
+          [
+            "Préentraînement",
+            "L'apprentie lit tous les livres de cuisine"
+          ],
+          [
+            "Imitation",
+            "Elle refait les plats du chef"
+          ],
+          [
+            "Comparaison",
+            "Des clients choisissent entre deux plats"
+          ],
+          [
+            "Complaisance",
+            "Elle dit toujours que le client a raison"
+          ]
+        ],
+        "explication": "Lire, imiter, comparer : et un défaut à surveiller, vouloir plaire."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Tu veux ouvrir un food truck à Mamoudzou. Tu décris ton budget à un assistant et tu ajoutes : « Je suis sûr que c'est parfait. » Il répond : « Excellent projet ! »",
+        "question": "Que fais-tu ?",
+        "choix": [
+          "Je me lance : l'IA a analysé mon budget",
+          "Je lui demande les trois risques les plus graves, puis je vérifie les chiffres ailleurs",
+          "Je répète la question jusqu'à avoir un autre avis"
+        ],
+        "reponse": 1,
+        "retours": [
+          "Prudence : ta phrase l'a poussé à approuver, et il a appris à plaire.",
+          "Oui : tu l'obliges à critiquer, et tu gardes une vérification extérieure.",
+          "Répéter ne change pas la façon de demander : tu risques d'obtenir la même politesse."
+        ],
+        "explication": "Une question qui contient déjà la réponse attire la complaisance."
+      },
+      {
+        "type": "ordre",
+        "consigne": "Remets dans l'ordre la fabrication d'un assistant.",
+        "elements": [
+          "Rassembler d'immenses quantités de textes",
+          "Entraîner le modèle à deviner la suite",
+          "Lui montrer de bonnes réponses écrites par des humains",
+          "Lui apprendre à viser les réponses préférées",
+          "Le mettre à disposition du public"
+        ],
+        "explication": "Lire, imiter, comparer, puis ouvrir au public."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "qcm",
+        "question": "Pourquoi un assistant refuse-t-il certaines demandes ?",
+        "choix": [
+          "Il n'a jamais rien lu sur le sujet",
+          "Il a appris ce comportement pendant son éducation",
+          "Un humain lit chaque message avant de répondre"
+        ],
+        "reponse": 1,
+        "explication": "Le refus est un comportement appris."
+      },
+      {
+        "type": "vrai_faux",
+        "affirmation": "Une réponse préférée par les évaluateurs est forcément exacte.",
+        "reponse": false,
+        "explication": "Faux : on peut préférer une réponse claire, agréable et fausse."
+      },
+      {
+        "type": "tri",
+        "consigne": "Sélectionne ce que des humains font pour éduquer un modèle.",
+        "elements": [
+          {
+            "t": "Écrire des exemples de bonnes réponses",
+            "ok": true,
+            "pourquoi": "C'est l'étape « imiter »."
+          },
+          {
+            "t": "Classer des réponses",
+            "ok": true,
+            "pourquoi": "C'est l'étape « comparer »."
+          },
+          {
+            "t": "Régler chaque poids à la main",
+            "ok": false,
+            "pourquoi": "Il y en a des milliards : le calcul est automatique."
+          },
+          {
+            "t": "Rédiger les consignes à suivre",
+            "ok": true,
+            "pourquoi": "C'est là que se décident les valeurs."
+          }
+        ],
+        "explication": "Les humains donnent la direction, la machine ajuste les réglages."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "Comment appelle-t-on la première grande phase, où le modèle lit d'énormes quantités de textes ?",
+        "reponses": [
+          "préentraînement",
+          "le préentraînement",
+          "pré-entraînement",
+          "le pré-entraînement",
+          "preentrainement",
+          "pré entraînement"
+        ],
+        "explication": "Pré : avant l'éducation."
+      },
+      {
+        "type": "trous",
+        "texte": "D'abord ___, puis imiter, enfin ___ : la recette d'un assistant.",
+        "reponses": [
+          "lire",
+          "comparer"
+        ],
+        "intrus": [
+          "dormir",
+          "recopier le web"
+        ],
+        "explication": "LIC : Lire, Imiter, Comparer."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "nom": "OpenAI",
+      "titre": "Apprendre aux modèles de langage à suivre des consignes (2022)",
+      "url": "https://openai.com/index/instruction-following/"
+    },
+    {
+      "nom": "Université Stanford",
+      "titre": "AI Index 2026, chapitre 1 : recherche et développement",
+      "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_1_research_development.pdf"
+    },
+    {
+      "nom": "Time",
+      "titre": "OpenAI a fait appel à des travailleurs kényans payés moins de 2 dollars de l'heure (2023)",
+      "url": "https://time.com/6247678/openai-chatgpt-kenya-workers/"
+    },
+    {
+      "nom": "arXiv (Anthropic)",
+      "titre": "IA constitutionnelle : des avis donnés par une IA (2022)",
+      "url": "https://arxiv.org/abs/2212.08073v1"
+    },
+    {
+      "nom": "arXiv",
+      "titre": "Mesurer la censure dans DeepSeek (2025)",
+      "url": "https://arxiv.org/pdf/2506.12349"
+    },
+    {
+      "nom": "arXiv (Anthropic)",
+      "titre": "Comprendre la complaisance des modèles de langage (2023)",
+      "url": "https://arxiv.org/abs/2310.13548v4"
+    }
+  ]
+}

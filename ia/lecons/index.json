@@ -1,6 +1,11 @@
 {
   "regles": [
     {
+      "id": "ia-entrainement",
+      "titre": "Comment on entraîne et on « éduque » un modèle",
+      "debut": "2026-12-30"
+    },
+    {
       "id": "ia-llm",
       "titre": "Les grands modèles de langage : prédire le mot suivant",
       "debut": "2026-12-27"
