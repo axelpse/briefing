@@ -706,10 +706,10 @@
       "carte": {
         "titre": "Gaza, un petit territoire entre Israël et l'Égypte",
         "bbox": [
-          32.8,
-          30.6,
-          37,
-          32.7
+          29,
+          28,
+          41,
+          34.5
         ],
         "groupes": [
           {
@@ -910,10 +910,10 @@
       "carte": {
         "titre": "Le sud du Liban, bientôt sans observateurs",
         "bbox": [
-          33,
-          31.8,
-          38.6,
-          34.8
+          29.5,
+          30.8,
+          41.5,
+          36.5
         ],
         "groupes": [
           {
