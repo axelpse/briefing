@@ -1,0 +1,759 @@
+{
+ "id": "quel-quelle",
+ "titre": "quel, quelle, qu'elle",
+ "debut": "2026-12-30",
+ "accroche": "« Quelle heure est-il ? », « il faut qu'elle parte » : à l'oreille, c'est identique. Pourtant, l'un s'écrit en un mot et l'autre en deux. Comment choisir en deux secondes ?",
+ "rappel": {
+  "regle": "« Quel » (quelle, quels, quelles) questionne ou s'exclame sur un nom, et s'accorde avec lui. « Qu'elle » = que + elle : un sujet ou une personne, en deux mots.",
+  "astuce": "Remplace par « qu'il » ou « que lui ». Ça marche ? Écris qu'elle. Ça ne marche pas ? Écris quel, et accorde-le avec le nom."
+ },
+ "carte_mentale": {
+  "centre": "quel, quelle, qu'elle",
+  "branches": [
+   {
+    "titre": "quel : un seul mot",
+    "ico": "❓",
+    "points": [
+     "Question : [quelle] heure ?",
+     "Exclamation : [quelle] chance !"
+    ]
+   },
+   {
+    "titre": "Il s'accorde",
+    "ico": "🔗",
+    "points": [
+     "Avec le nom, même loin : [quelles] sont vos **idées** ?"
+    ]
+   },
+   {
+    "titre": "qu'elle = que + elle",
+    "ico": "👩",
+    "points": [
+     "Il faut [qu'elle] parte",
+     "Plus grand [qu'elle]"
+    ]
+   },
+   {
+    "titre": "Le test",
+    "ico": "🧪",
+    "points": [
+     "« qu'il » ou « que lui » possible → [qu'elle]"
+    ]
+   },
+   {
+    "titre": "Pièges",
+    "ico": "⚠️",
+    "points": [
+     "Au pluriel : [qu'elles] = qu'ils",
+     "[quelle que] soit la décision : en deux mots, accordé"
+    ]
+   }
+  ],
+  "mnemo": {
+   "phrase": "Si IL peut prendre sa place, ELLE prend l'apostrophe",
+   "liste": "qu'il parte → qu'elle parte ; mais « qu'il heure » est impossible → quelle heure",
+   "image": "👨🔄👩",
+   "explication": "Le masculin sert de test : s'il entre dans la phrase, on écrit en deux mots."
+  }
+ },
+ "regle": [
+  {
+   "titre": "📌 La règle",
+   "texte": "Tu as vu que l'adjectif s'accorde avec son nom, même quand un verbe les sépare. « Quel » suit la même logique.\n\nQuel, quelle, quels, quelles : un seul mot. Il sert à poser une question ou à s'exclamer, et il s'accorde avec un nom.\n- Il est collé au nom : quelle décision, quels pays.\n- Ou il en est séparé par le verbe être : quelles sont les conséquences ?\n\nQu'elle, qu'elles : deux mots, que + elle(s). On y trouve le pronom « elle », qui remplace une personne ou une chose : je crois qu'elle viendra.",
+   "schema": {
+    "type": "phrase",
+    "titre": "Un nom d'un côté, un pronom de l'autre",
+    "phrases": [
+     [
+      {
+       "t": "Quelle",
+       "nature": "determinant",
+       "etiquette": "fém. singulier",
+       "id": "a"
+      },
+      {
+       "t": "décision",
+       "nature": "nom",
+       "id": "b"
+      },
+      "prendre ?"
+     ],
+     [
+      "Je crois",
+      {
+       "t": "qu'",
+       "nature": "conjonction",
+       "etiquette": "que"
+      },
+      {
+       "t": "elle",
+       "nature": "pronom",
+       "etiquette": "sujet",
+       "id": "c"
+      },
+      {
+       "t": "viendra.",
+       "nature": "verbe",
+       "id": "d"
+      }
+     ]
+    ],
+    "liens": [
+     {
+      "de": "a",
+      "vers": "b",
+      "nom": "s'accorde avec"
+     },
+     {
+      "de": "c",
+      "vers": "d",
+      "nom": "sujet de"
+     }
+    ],
+    "legende": "« Quelle » accompagne un nom. Dans « qu'elle », il y a deux mots, dont un pronom qui fait souvent l'action."
+   }
+  },
+  {
+   "titre": "🔍 « Devant un verbe, c'est toujours qu'elle » : faux !",
+   "texte": "C'est l'astuce la plus répandue, et elle piège souvent. « Quelle est la capitale du Soudan ? » : il y a bien un verbe juste après, et pourtant on écrit quelle, en un mot.\n\nDécomposons. Quelle (interrogatif) + est (verbe être) + la capitale (sujet, féminin singulier). « Quelle » s'accorde avec « la capitale », placée plus loin.\n\nCompare avec « Je sais qu'elle est à Khartoum ». Que (relie les deux parties) + elle (sujet) + est (verbe). On peut dire « je sais qu'il est à Khartoum ».\n\nCe n'est donc pas le mot suivant qui décide, mais le remplacement.",
+   "schema": {
+    "type": "tableau",
+    "titre": "Le même verbe, deux écritures",
+    "colonnes": [
+     "",
+     "quelle est",
+     "qu'elle est"
+    ],
+    "lignes": [
+     [
+      "Exemple",
+      "*Quelle* est la capitale ?",
+      "Je sais *qu'elle* est là."
+     ],
+     [
+      "Test « qu'il »",
+      "Qu'il est la capitale ? Non",
+      "Je sais qu'il est là. Oui"
+     ],
+     [
+      "Avec quoi ?",
+      "Le nom : la capitale",
+      "{pronom:elle}, sujet du verbe"
+     ]
+    ],
+    "legende": "Le verbe « est » suit dans les deux cas : seul le test du masculin permet de trancher."
+   }
+  },
+  {
+   "titre": "💡 L'astuce pour ne plus se tromper",
+   "texte": "1. Remplace par « qu'il » ou, après une comparaison, par « que lui ».\n2. La phrase fonctionne ? Écris qu'elle, en deux mots. « Il faut qu'elle signe » : il faut qu'il signe.\n3. Elle ne fonctionne pas ? Écris quel en un mot. « Quelle chance ! » : « qu'il chance » est impossible.\n4. Cherche alors le nom et accorde : masculin ou féminin, singulier ou pluriel.\n\nAu pluriel, le test devient « qu'ils » ou « qu'eux ».",
+   "schema": {
+    "type": "manip",
+    "titre": "Le test du masculin",
+    "lignes": [
+     {
+      "avant": "Il faut *qu'elle* signe.",
+      "geste": "→ qu'il",
+      "apres": "Il faut *qu'il* signe.",
+      "verdict": "Possible : deux mots, qu'elle",
+      "ok": true
+     },
+     {
+      "avant": "Il est plus prudent *qu'elle*.",
+      "geste": "→ que lui",
+      "apres": "Il est plus prudent *que lui*.",
+      "verdict": "Possible : deux mots, qu'elle",
+      "ok": true
+     },
+     {
+      "avant": "*Quelle* heure est-il ?",
+      "geste": "→ qu'il",
+      "apres": "*Qu'il* heure est-il ?",
+      "verdict": "Impossible : un mot, quelle",
+      "ok": false
+     }
+    ],
+    "legende": "Le masculin change le son : l'oreille répond à ta place."
+   }
+  },
+  {
+   "titre": "⚠️ Les pièges",
+   "texte": "Le nom caché derrière être. « Quels sont les risques ? » : l'accord se fait avec « risques », masculin pluriel. À l'oral, rien ne signale le s.\n\nLa question indirecte. « Je me demande quelle route prendre » : pas de point d'interrogation, mais c'est toujours une question sur le nom « route ».\n\n« Quel que soit ». Devant être au subjonctif, on écrit quel que en deux mots, accordé avec le sujet : quelle que soit la décision, quels que soient les risques. Et si le sujet est « elle » : quelle qu'elle soit, avec les deux formes côte à côte. Une prochaine leçon reviendra sur quelque.\n\nTel quel, telle quelle. La règle de l'accord vaut aussi : elle a rendu la lettre telle quelle."
+  }
+ ],
+ "exemples": [
+  {
+   "bon": "Quelles sont les conditions de l'Iran ?",
+   "pourquoi": "« Qu'ils sont les conditions » est impossible : un seul mot, accordé avec « conditions », féminin pluriel."
+  },
+  {
+   "bon": "L'ONU craint qu'elle ne soit plus écoutée.",
+   "pourquoi": "On peut dire « qu'il ne soit plus écouté » : que + elle, deux mots."
+  },
+  {
+   "bon": "Quelle que soit l'issue du vote, le pays restera divisé.",
+   "pourquoi": "Quel que devant être, en deux mots, accordé avec « issue », féminin singulier."
+  }
+ ],
+ "exercices": [
+  {
+   "jour": 1,
+   "titre": "Découverte : le test « qu'il »",
+   "items": [
+    {
+     "phrase": "___ heure est-il à Mamoudzou ?",
+     "choix": [
+      "Quelle",
+      "Qu'elle"
+     ],
+     "reponse": 0,
+     "explication": "« Qu'il heure » est impossible : un seul mot, accordé avec heure."
+    },
+    {
+     "phrase": "Il faut ___ signe avant midi.",
+     "choix": [
+      "quelle",
+      "qu'elle"
+     ],
+     "reponse": 1,
+     "explication": "Il faut qu'il signe : possible, donc que + elle."
+    },
+    {
+     "phrase": "___ belle vue sur le lagon !",
+     "choix": [
+      "Quelle",
+      "Qu'elle"
+     ],
+     "reponse": 0,
+     "explication": "Exclamation sur le nom « vue » : quelle."
+    },
+    {
+     "phrase": "La ministre annonce ___ démissionne.",
+     "choix": [
+      "quelle",
+      "qu'elle"
+     ],
+     "reponse": 1,
+     "explication": "Elle annonce qu'il démissionne : possible, donc qu'elle."
+    },
+    {
+     "phrase": "Je pense ___ arrivera par la barge.",
+     "choix": [
+      "qu'elle",
+      "quelle"
+     ],
+     "reponse": 0,
+     "explication": "Je pense qu'il arrivera : deux mots."
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "titre": "Accorder quel avec son nom",
+   "items": [
+    {
+     "phrase": "___ pays exportent du gaz liquéfié ?",
+     "choix": [
+      "Quel",
+      "Quels",
+      "Quelles"
+     ],
+     "reponse": 1,
+     "explication": "Pays est ici masculin pluriel, comme le montre « exportent » : quels."
+    },
+    {
+     "phrase": "À ___ date commence la trêve ?",
+     "choix": [
+      "quel",
+      "quelle",
+      "quelles"
+     ],
+     "reponse": 1,
+     "explication": "Date, féminin singulier : quelle."
+    },
+    {
+     "phrase": "___ langues parle-t-on à Mayotte ?",
+     "choix": [
+      "Quelle",
+      "Quels",
+      "Quelles"
+     ],
+     "reponse": 2,
+     "explication": "Langues, féminin pluriel : quelles."
+    },
+    {
+     "phrase": "Dans ___ port le navire est-il arrivé ?",
+     "choix": [
+      "quel",
+      "quelle",
+      "quels"
+     ],
+     "reponse": 0,
+     "explication": "Port, masculin singulier : quel."
+    },
+    {
+     "phrase": "___ mauvaises nouvelles ce matin !",
+     "choix": [
+      "Quels",
+      "Quelles",
+      "Quelle"
+     ],
+     "reponse": 1,
+     "explication": "Nouvelles, féminin pluriel, même avec un adjectif entre les deux : quelles."
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "titre": "Le piège du verbe être",
+   "items": [
+    {
+     "phrase": "___ est la capitale de l'Éthiopie ?",
+     "choix": [
+      "Qu'elle",
+      "Quelle"
+     ],
+     "reponse": 1,
+     "explication": "« Qu'il est la capitale » ne marche pas ici : quelle, accordé avec capitale."
+    },
+    {
+     "phrase": "Tout le monde sait ___ est très compétente.",
+     "choix": [
+      "qu'elle",
+      "quelle"
+     ],
+     "reponse": 0,
+     "explication": "On sait qu'il est très compétent : deux mots."
+    },
+    {
+     "phrase": "___ sont les conséquences du blocus ?",
+     "choix": [
+      "Qu'elles",
+      "Quels",
+      "Quelles"
+     ],
+     "reponse": 2,
+     "explication": "Conséquences, féminin pluriel : quelles, même séparé par le verbe."
+    },
+    {
+     "phrase": "___ sont les risques pour les marins ?",
+     "choix": [
+      "Quels",
+      "Quelles",
+      "Quel"
+     ],
+     "reponse": 0,
+     "explication": "Risques, masculin pluriel : quels."
+    },
+    {
+     "phrase": "Il paraît ___ est rentrée à Dacca.",
+     "choix": [
+      "quelle",
+      "qu'elle"
+     ],
+     "reponse": 1,
+     "explication": "Il paraît qu'il est rentré : que + elle."
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "titre": "Comparer, dépendre, ne parler que d'elle",
+   "items": [
+    {
+     "phrase": "Son frère est plus patient ___.",
+     "choix": [
+      "quelle",
+      "qu'elle"
+     ],
+     "reponse": 1,
+     "explication": "Plus patient que lui : deux mots."
+    },
+    {
+     "phrase": "Dans ce débat, on n'a entendu ___.",
+     "choix": [
+      "qu'elle",
+      "quelle"
+     ],
+     "reponse": 0,
+     "explication": "On n'a entendu que lui : ne… que + elle."
+    },
+    {
+     "phrase": "Les députés sont mieux préparés ___ ; elles découvrent le dossier.",
+     "choix": [
+      "quelles",
+      "qu'elles"
+     ],
+     "reponse": 1,
+     "explication": "Mieux préparés qu'eux : que + elles, au pluriel."
+    },
+    {
+     "phrase": "Le président est plus âgé ___ de dix ans.",
+     "choix": [
+      "quelle",
+      "qu'elle"
+     ],
+     "reponse": 1,
+     "explication": "Plus âgé que lui : deux mots."
+    },
+    {
+     "phrase": "___ différence d'âge entre les deux candidates !",
+     "choix": [
+      "Quelle",
+      "Qu'elle"
+     ],
+     "reponse": 0,
+     "explication": "Exclamation sur « différence » : quelle."
+    }
+   ]
+  },
+  {
+   "jour": 5,
+   "titre": "Les questions indirectes",
+   "items": [
+    {
+     "phrase": "Je me demande ___ route prendre.",
+     "choix": [
+      "qu'elle",
+      "quelle"
+     ],
+     "reponse": 1,
+     "explication": "La question porte sur le nom route : quelle."
+    },
+    {
+     "phrase": "Personne ne sait ___ sanctions seront votées.",
+     "choix": [
+      "quelles",
+      "qu'elles",
+      "quels"
+     ],
+     "reponse": 0,
+     "explication": "Sanctions, féminin pluriel : quelles."
+    },
+    {
+     "phrase": "La directrice confirme ___ acceptera le poste.",
+     "choix": [
+      "qu'elle",
+      "quelle"
+     ],
+     "reponse": 0,
+     "explication": "Il confirme qu'il acceptera : deux mots."
+    },
+    {
+     "phrase": "Dis-moi ___ sont tes projets.",
+     "choix": [
+      "quel",
+      "quelles",
+      "quels"
+     ],
+     "reponse": 2,
+     "explication": "Projets, masculin pluriel : quels."
+    },
+    {
+     "phrase": "Les pêcheuses disent ___ partiront à l'aube.",
+     "choix": [
+      "quelles",
+      "qu'elles"
+     ],
+     "reponse": 1,
+     "explication": "Ils disent qu'ils partiront : qu'elles, en deux mots."
+    }
+   ]
+  },
+  {
+   "jour": 6,
+   "titre": "Quel que soit… et autres cas délicats",
+   "items": [
+    {
+     "phrase": "___ que soit la décision, elle fera des mécontents.",
+     "choix": [
+      "Quelle",
+      "Quel",
+      "Qu'elle"
+     ],
+     "reponse": 0,
+     "explication": "Quel que devant être s'accorde avec le sujet : la décision, féminin singulier."
+    },
+    {
+     "phrase": "___ que soient les résultats, il faudra négocier.",
+     "choix": [
+      "Quel",
+      "Quels",
+      "Quelles"
+     ],
+     "reponse": 1,
+     "explication": "Résultats, masculin pluriel : quels que."
+    },
+    {
+     "phrase": "Toute guerre, quelle ___ soit, laisse des traces.",
+     "choix": [
+      "qu'elle",
+      "quelle",
+      "que"
+     ],
+     "reponse": 0,
+     "explication": "Quelle que + elle : on retrouve les deux écritures côte à côte."
+    },
+    {
+     "phrase": "Elle a publié la lettre telle ___.",
+     "choix": [
+      "qu'elle",
+      "quel",
+      "quelle"
+     ],
+     "reponse": 2,
+     "explication": "Tel quel s'accorde : la lettre, telle quelle."
+    },
+    {
+     "phrase": "La loi ___ défend divise son parti.",
+     "choix": [
+      "quelle",
+      "qu'elle"
+     ],
+     "reponse": 1,
+     "explication": "La loi qu'il défend : que (pronom relatif) + elle."
+    }
+   ]
+  },
+  {
+   "jour": 7,
+   "titre": "Bilan : deux trous et rappels",
+   "items": [
+    {
+     "phrase": "___ que soit la réponse, il faut ___ soit claire.",
+     "choix": [
+      "Quelle / qu'elle",
+      "Qu'elle / quelle",
+      "Quelle / quelle"
+     ],
+     "reponse": 0,
+     "explication": "Quelle que, accordé avec réponse. Puis « qu'il soit clair » : qu'elle."
+    },
+    {
+     "phrase": "___ sont les villes ___ a visitées ?",
+     "choix": [
+      "Quelles / quelle",
+      "Quelles / qu'elle",
+      "Qu'elles / qu'elle"
+     ],
+     "reponse": 1,
+     "explication": "Quelles s'accorde avec villes. « Les villes qu'il a visitées » : qu'elle."
+    },
+    {
+     "phrase": "Rappel du participe passé : les lettres qu'elle a ___ sont arrivées.",
+     "choix": [
+      "écrit",
+      "écrites",
+      "écrite"
+     ],
+     "reponse": 1,
+     "explication": "Le COD « que », mis pour les lettres, est placé avant : féminin pluriel, écrites."
+    },
+    {
+     "phrase": "Rappel de l'adjectif : quelles décisions ___ faut-il prendre ?",
+     "choix": [
+      "urgentes",
+      "urgents",
+      "urgente"
+     ],
+     "reponse": 0,
+     "explication": "Décisions, féminin pluriel : quelles et urgentes portent le même accord."
+    },
+    {
+     "phrase": "On ignore ___ route ___ empruntera.",
+     "choix": [
+      "qu'elle / quelle",
+      "quelle / quelle",
+      "quelle / qu'elle"
+     ],
+     "reponse": 2,
+     "explication": "Quelle route : un nom. « Qu'il empruntera » : qu'elle."
+    }
+   ]
+  }
+ ],
+ "etapes": {
+  "memoriser": [
+   {
+    "type": "classement",
+    "consigne": "Quel mot faut-il écrire dans le trou ?",
+    "categories": [
+     "quelle",
+     "qu'elle"
+    ],
+    "elements": [
+     {
+      "t": "… surprise !",
+      "c": 0
+     },
+     {
+      "t": "Je veux … reste.",
+      "c": 1
+     },
+     {
+      "t": "… est ta question ?",
+      "c": 0
+     },
+     {
+      "t": "Il court plus vite …",
+      "c": 1
+     },
+     {
+      "t": "On dit … est partie.",
+      "c": 1
+     },
+     {
+      "t": "Par … porte entrer ?",
+      "c": 0
+     }
+    ],
+    "explication": "« Qu'il » ou « que lui » possible : qu'elle. Sinon : quelle."
+   },
+   {
+    "type": "association",
+    "consigne": "Associe chaque nom à la bonne forme.",
+    "paires": [
+     [
+      "… pays (un seul)",
+      "quel"
+     ],
+     [
+      "… île",
+      "quelle"
+     ],
+     [
+      "… accords",
+      "quels"
+     ],
+     [
+      "… frontières",
+      "quelles"
+     ]
+    ],
+    "explication": "Quel prend le genre et le nombre du nom, comme un adjectif."
+   }
+  ],
+  "comprendre": [
+   {
+    "type": "scenario",
+    "situation": "Tu écris un courriel à la mairie : « Je voudrais savoir (kèl) sont les pièces à fournir. »",
+    "question": "Comment écris-tu le mot entre parenthèses ?",
+    "choix": [
+     "qu'elles",
+     "quelles",
+     "quels"
+    ],
+    "reponse": 1,
+    "retours": [
+     "« Savoir qu'ils sont les pièces » ne marche pas : ce n'est pas que + elles.",
+     "Oui : la question porte sur « les pièces », féminin pluriel.",
+     "Un seul mot, oui, mais « pièces » est féminin."
+    ],
+    "explication": "Test du masculin, puis accord avec le nom, même s'il est placé après le verbe."
+   },
+   {
+    "type": "tri",
+    "consigne": "Sélectionne les phrases correctes.",
+    "elements": [
+     {
+      "t": "Quelle est la date du vote ?",
+      "ok": true,
+      "pourquoi": "Accord avec date."
+     },
+     {
+      "t": "Je crois quelle a raison.",
+      "ok": false,
+      "pourquoi": "Je crois qu'il a raison : qu'elle."
+     },
+     {
+      "t": "Quels que soient les coûts, le port sera agrandi.",
+      "ok": true,
+      "pourquoi": "Accord avec coûts, masculin pluriel."
+     },
+     {
+      "t": "Qu'elle belle île !",
+      "ok": false,
+      "pourquoi": "Exclamation sur île : quelle."
+     },
+     {
+      "t": "Il est moins connu qu'elle.",
+      "ok": true,
+      "pourquoi": "Moins connu que lui."
+     }
+    ],
+    "explication": "Fais le test du masculin sur chaque phrase."
+   }
+  ],
+  "verifier": [
+   {
+    "type": "qcm",
+    "phrase": "___ sont les langues officielles des Comores ?",
+    "choix": [
+     "Qu'elles",
+     "Quelles",
+     "Quels"
+    ],
+    "reponse": 1,
+    "explication": "Langues, féminin pluriel, séparé par le verbe être : quelles."
+   },
+   {
+    "type": "vrai_faux",
+    "affirmation": "Devant le verbe « est », on écrit toujours « qu'elle ».",
+    "reponse": false,
+    "explication": "Faux : « Quelle est la capitale ? » C'est le test du masculin qui décide."
+   },
+   {
+    "type": "trous",
+    "texte": "___ que soit l'heure, je sais ___ répondra.",
+    "reponses": [
+     "Quelle",
+     "qu'elle"
+    ],
+    "intrus": [
+     "Quel",
+     "quelles"
+    ],
+    "explication": "Quelle que, accordé avec heure ; « qu'il répondra », donc qu'elle."
+   },
+   {
+    "type": "reponse_courte",
+    "question": "Par quel mot remplaces-tu « qu'elle » pour vérifier, dans « il faut qu'elle parte » ?",
+    "reponses": [
+     "qu'il",
+     "qu’il",
+     "par qu'il",
+     "qu il",
+     "que il"
+    ],
+    "explication": "Il faut qu'il parte : ça marche, donc deux mots."
+   },
+   {
+    "type": "qcm",
+    "phrase": "L'Inde s'inquiète plus ___ ne le dit.",
+    "choix": [
+     "quelle",
+     "qu'elle"
+    ],
+    "reponse": 1,
+    "explication": "Plus qu'il ne le dit : que + elle."
+   }
+  ]
+ },
+ "sources": [
+  {
+   "nom": "Office québécois de la langue française",
+   "titre": "Les homophones qu'elle et quelle",
+   "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/22601/la-grammaire/les-homophones-grammaticaux/les-homophones-quelle-et-quelle"
+  },
+  {
+   "nom": "Office québécois de la langue française",
+   "titre": "Les homophones quelque et quel que",
+   "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/21570/la-grammaire/les-homophones-grammaticaux/les-homophones-quelque-et-quel-que"
+  },
+  {
+   "nom": "Académie française",
+   "titre": "Quelque, quelque… que, quel que",
+   "url": "https://dictionnaire-academie.fr/article/QDL071"
+  }
+ ]
+}

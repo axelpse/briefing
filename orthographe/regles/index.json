@@ -1,6 +1,11 @@
 {
  "regles": [
   {
+   "id": "quel-quelle",
+   "titre": "quel, quelle, qu'elle",
+   "debut": "2026-12-30"
+  },
+  {
    "id": "passe-simple-imparfait",
    "titre": "Passé simple ou imparfait : -ai ou -ais ?",
    "debut": "2026-12-28"
