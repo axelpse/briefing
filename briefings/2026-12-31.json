@@ -1,0 +1,1062 @@
+{
+  "date": "2026-12-31",
+  "titre_du_jour": "Trump hésite à refrapper l'Iran, la trêve du Nouvel An commence en Ukraine, Riyad vit sous la menace des Houthis",
+  "temps_lecture": 3,
+  "essentiel": [
+    {
+      "id": "iran-frappes-decision",
+      "titre": "Iran : Trump réunit ses chefs militaires et envisage de nouvelles frappes",
+      "faits": "Mercredi soir, en Floride, Donald Trump a réuni son équipe de sécurité pour discuter de l'Iran. Il envisage de reprendre des frappes majeures. Aucune décision n'est annoncée. Israël s'est mis en alerte maximale.",
+      "pourquoi": "Une reprise de la guerre menacerait les installations pétrolières du Golfe, donc les prix de l'énergie partout.",
+      "non_confirme": "Le calendrier varie : mardi, Axios parlait des « semaines » à venir, mercredi des « jours » à venir. Un responsable américain relativise : ce serait « la même discussion » que plusieurs fois ces derniers mois. Selon une source citée par Reuters, la réunion pouvait aussi porter sur Cuba.",
+      "regards": [
+        {
+          "media": "Axios (États-Unis)",
+          "angle": "Présente les frappes comme un moyen de ramener l'Iran à la table des négociations."
+        },
+        {
+          "media": "Times of Israel (Israël)",
+          "angle": "Insiste sur le risque d'une attaque de l'Iran ou de ses alliés contre Israël."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Les États-Unis et Israël ont attaqué l'Iran le 28 février 2026. Depuis, trêves et reprises se succèdent. Washington bloque les ports iraniens ; l'Iran, lui, gêne le passage dans le détroit d'Ormuz, la sortie du Golfe. Chacun attend que l'autre cède : l'Iran exige la fin du blocus avant de négocier, Washington veut négocier d'abord.",
+        "racines": {
+          "origines": "Les deux pays étaient alliés jusqu'en 1979. Mais beaucoup d'Iraniens n'ont pas oublié 1953, quand les services américains et britanniques ont aidé à renverser leur Premier ministre, qui avait nationalisé le pétrole. La révolution islamique a ensuite fait des États-Unis l'ennemi officiel.",
+          "dates_cles": [
+            {
+              "date": "1953",
+              "fait": "Un coup d'État soutenu par Washington et Londres renverse Mohammad Mossadegh."
+            },
+            {
+              "date": "1979",
+              "fait": "Révolution islamique et prise d'otages à l'ambassade américaine."
+            },
+            {
+              "date": "2015",
+              "fait": "Accord sur le nucléaire iranien ; Trump en sort en 2018."
+            },
+            {
+              "date": "28 février 2026",
+              "fait": "Début des frappes américaines et israéliennes."
+            },
+            {
+              "date": "Juin-juillet 2026",
+              "fait": "Un accord pour finir la guerre est signé, puis le cessez-le-feu s'effondre en trois semaines."
+            }
+          ],
+          "precedent": "En 1988, pendant la guerre Iran-Irak, une mine iranienne endommage un navire américain. Washington détruit en une journée une partie de la marine iranienne, et l'Iran accepte un cessez-le-feu trois mois plus tard. Différence : l'Iran était alors épuisé par huit ans de guerre contre l'Irak, et ses missiles ne couvraient pas toute la région."
+        },
+        "pourquoi_maintenant": "Les attaques de navires se multiplient à Ormuz et Téhéran a refusé cette semaine des discussions directes. Le Congrès passe aux démocrates dimanche : agir avant, c'est éviter un vote gênant. En Israël, le nouveau Premier ministre Gadi Eisenkot a envoyé son conseiller voir le vice-président JD Vance mardi.",
+        "gagnants": [
+          "Les exportateurs de pétrole hors du Golfe, si les prix remontent.",
+          "Les partisans de la ligne dure, à Washington comme à Téhéran."
+        ],
+        "perdants": [
+          "Les Iraniens, pris entre blocus et bombardements.",
+          "Les pays du Golfe, à portée de riposte.",
+          "Les pays importateurs d'énergie."
+        ],
+        "liens": [
+          {
+            "sujet": "Cuba",
+            "explication": "Deux jours après La Havane, Trump pourrait frapper un deuxième pays. Les démocrates promettent des enquêtes."
+          },
+          {
+            "sujet": "Houthis",
+            "explication": "Alliés de l'Iran, ils peuvent ouvrir un second front contre l'Arabie saoudite."
+          }
+        ],
+        "pour_moi": "Le pétrole a baissé mercredi, à 87 dollars le baril de Brent, avant de remonter ce matin en Asie. Si elle a lieu, l'essence peut remonter en France en quelques jours. À Mayotte, les prix des carburants sont fixés chaque mois par le préfet : l'effet arriverait avec retard.",
+        "a_retenir": "Menacer de frapper est aussi une façon de négocier, jusqu'au jour où la menace est exécutée."
+      },
+      "sources": [
+        {
+          "nom": "Axios",
+          "pays": "États-Unis",
+          "titre": "Trump réunit son équipe sur l'Iran et envisage de nouvelles frappes",
+          "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+        },
+        {
+          "nom": "Times of Israel",
+          "pays": "Israël",
+          "titre": "Israël en alerte maximale pendant que Trump discute d'une reprise des frappes",
+          "url": "https://www.timesofisrael.com/liveblog_entry/israel-on-high-alert-as-trump-huddles-with-aides-on-whether-to-renew-iran-strikes/"
+        },
+        {
+          "nom": "Quartz",
+          "pays": "États-Unis",
+          "titre": "Trump envisage de nouvelles frappes majeures contre l'Iran",
+          "url": "https://fr.qz.com/trump-weighing-major-strikes-iran-123026"
+        },
+        {
+          "nom": "InvestingLive",
+          "pays": "International",
+          "titre": "Trump envisage de reprendre les frappes dans les prochains jours",
+          "url": "https://investinglive.com/commodities/trump-weighs-resuming-major-iran-strikes-in-days-as-security-team-meets/"
+        }
+      ],
+      "carte": {
+        "titre": "L'Iran et ceux qui se préparent",
+        "bbox": [
+          30,
+          18,
+          66,
+          41
+        ],
+        "groupes": [
+          {
+            "nom": "Iran, cible possible",
+            "pays": [
+              "IR"
+            ]
+          },
+          {
+            "nom": "Israël, en alerte maximale",
+            "pays": [
+              "IL"
+            ]
+          },
+          {
+            "nom": "Voisins du Golfe, exposés à une riposte",
+            "pays": [
+              "SA",
+              "AE",
+              "QA",
+              "KW",
+              "BH"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Téhéran",
+            "lat": 35.69,
+            "lon": 51.39,
+            "cote": "droite"
+          },
+          {
+            "nom": "Tel-Aviv",
+            "lat": 32.08,
+            "lon": 34.78,
+            "cote": "droite"
+          },
+          {
+            "nom": "Détroit d'Ormuz",
+            "lat": 26.57,
+            "lon": 56.25,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Environ 1 600 km séparent Tel-Aviv de Téhéran, mais les pays du Golfe sont juste en face des côtes iraniennes. Ils seraient les premiers à portée de tir."
+      }
+    },
+    {
+      "id": "ukraine-treve-nouvel-an",
+      "titre": "Ukraine : la trêve commence, des pourparlers annoncés pour janvier",
+      "faits": "Une trêve de 48 heures a commencé cette nuit, à 0 h 01 à Mayotte. Quelques heures plus tôt, des frappes russes avaient privé 420 000 foyers d'électricité. Mercredi, Kiev et Moscou ont échangé des centaines de prisonniers. Poutine et Trump se sont parlé : le Kremlin annonce des discussions à Abou Dhabi en janvier.",
+      "pourquoi": "Trêves et échanges fonctionnent, mais la question des territoires occupés reste entière.",
+      "non_confirme": "Euronews compte 350 prisonniers libérés de chaque côté mercredi, le reste devant suivre jeudi. Trump annonce 1 404 prisonniers au total. Kiev n'avait pas commenté mercredi soir les discussions de janvier.",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Insiste sur les 223 mineurs bloqués sous terre à Kryvyï Rih par une panne ; tous sont remontés."
+        },
+        {
+          "media": "CBS News (États-Unis)",
+          "angle": "Rappelle aussi les dix morts d'une attaque ukrainienne à Lgov, en Russie."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "C'est la deuxième de trois trêves courtes négociées par les États-Unis aux Émirats : Noël, Nouvel An, puis Noël orthodoxe du 6 au 8 janvier. Elle concerne toutes les armes, le territoire ukrainien et la mer Noire. Une trêve suspend les tirs ; elle ne règle rien sur le fond. L'échange de prisonniers est le sujet sur lequel les deux camps s'entendent le mieux.",
+        "racines": {
+          "origines": "L'Ukraine est indépendante depuis 1991. Moscou n'a jamais vraiment accepté qu'elle se tourne vers l'Europe et l'OTAN. En 2014, la Russie annexe la Crimée et soutient des séparatistes dans l'est, avant l'invasion générale de 2022.",
+          "dates_cles": [
+            {
+              "date": "1991",
+              "fait": "Indépendance de l'Ukraine."
+            },
+            {
+              "date": "2014",
+              "fait": "Annexion de la Crimée et guerre dans le Donbass."
+            },
+            {
+              "date": "2015",
+              "fait": "Accords de Minsk : un cessez-le-feu très souvent violé."
+            },
+            {
+              "date": "24 février 2022",
+              "fait": "Invasion russe."
+            },
+            {
+              "date": "Novembre 2026",
+              "fait": "Discussions à Abou Dhabi : accord sur les prisonniers, pas sur les territoires."
+            },
+            {
+              "date": "31 décembre 2026",
+              "fait": "Début de la trêve du Nouvel An."
+            }
+          ],
+          "precedent": "Les accords de Minsk, en 2015, devaient arrêter la guerre du Donbass. Les tirs n'ont jamais complètement cessé et le volet politique est resté lettre morte. Différence : cette fois, les trêves sont courtes et limitées, donc plus faciles à tenir, mais elles promettent aussi beaucoup moins."
+        },
+        "pourquoi_maintenant": "Trump veut un succès diplomatique. Poutine, qui a pris l'initiative de l'appel selon le Kremlin, se montre ouvert au dialogue tout en frappant jusqu'à la dernière heure. Pour lui, il faut un règlement global plutôt qu'un simple cessez-le-feu.",
+        "gagnants": [
+          "Les prisonniers libérés et leurs familles.",
+          "Les Émirats, qui s'imposent comme lieu de négociation."
+        ],
+        "perdants": [
+          "Les Ukrainiens privés de courant en plein hiver.",
+          "Les Européens, absents de la table annoncée."
+        ],
+        "liens": [
+          {
+            "sujet": "Cuba",
+            "explication": "Pendant l'appel, Poutine a transmis à Trump une proposition du président cubain, selon la presse sud-coréenne."
+          },
+          {
+            "sujet": "Pologne (Défense)",
+            "explication": "Moscou négocie avec Washington et nie en même temps le drone tombé en Pologne."
+          }
+        ],
+        "pour_moi": "Pas d'effet immédiat. Une paix durable pèserait sur les prix du blé, des engrais et de l'énergie, qui comptent dans le coût de la vie à Mayotte, où presque tout est importé.",
+        "a_retenir": "Une trêve arrête les tirs, un accord de paix doit régler la raison des tirs."
+      },
+      "sources": [
+        {
+          "nom": "Euronews",
+          "pays": "Europe",
+          "titre": "La trêve du Nouvel An entre en vigueur entre la Russie et l'Ukraine",
+          "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "La trêve commence après des attaques meurtrières et un échange de prisonniers",
+          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+        },
+        {
+          "nom": "CBS News",
+          "pays": "États-Unis",
+          "titre": "L'Ukraine et la Russie entament une trêve après une nuit de frappes",
+          "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+        },
+        {
+          "nom": "Meduza",
+          "pays": "Lettonie (média russe en exil)",
+          "titre": "Le Kremlin annonce de nouveaux pourparlers en janvier après un appel Poutine-Trump",
+          "url": "https://meduza.io/en/news/2026/12/30/kremlin-announces-new-round-of-ukraine-peace-talks-in-january-after-putin-calls-trump"
+        },
+        {
+          "nom": "The Kyunghyang Shinmun",
+          "pays": "Corée du Sud",
+          "titre": "Trump et Poutine se parlent quarante minutes",
+          "url": "https://www.khan.co.kr/en/article/202612310801007/"
+        }
+      ],
+      "carte": {
+        "titre": "Les dernières frappes avant la trêve",
+        "bbox": [
+          20,
+          43,
+          44,
+          54
+        ],
+        "groupes": [
+          {
+            "nom": "Ukraine",
+            "pays": [
+              "UA"
+            ]
+          },
+          {
+            "nom": "Russie",
+            "pays": [
+              "RU"
+            ]
+          },
+          {
+            "nom": "Biélorussie, où passent les prisonniers échangés",
+            "pays": [
+              "BY"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Kiev",
+            "lat": 50.45,
+            "lon": 30.52,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Kryvyï Rih",
+            "lat": 47.91,
+            "lon": 33.39,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Lgov (Russie)",
+            "lat": 51.66,
+            "lon": 35.26,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Les frappes russes visent l'électricité jusque loin du front. Lgov, côté russe, a été touchée par une attaque ukrainienne. La Crimée est de la couleur de la Russie, qui l'a annexée en 2014 ; presque aucun pays ne le reconnaît."
+      }
+    },
+    {
+      "id": "houthis-ports-saoudiens",
+      "titre": "Mer Rouge : les Houthis visent le pétrole saoudien, explosion à Riyad",
+      "faits": "Mercredi, un pétrolier a été touché à la raffinerie saoudienne de Jazan ; l'équipage est sauf. Les Houthis, rebelles yéménites alliés de l'Iran, revendiquent quatre attaques et appellent à évacuer sept ports saoudiens. Cette nuit, une explosion a retenti à Riyad après leurs menaces contre une tour.",
+      "pourquoi": "Le port de Yanbu permet au pétrole saoudien d'éviter Ormuz : s'il est visé, cette porte de secours se ferme aussi.",
+      "non_confirme": "Riyad n'a confirmé ni les quatre attaques ni leurs dégâts. À Riyad, un journaliste de l'AFP à six kilomètres n'a vu ni fumée ni gros dégâts. Le ministère de la Santé houthi parle de 37 morts à Mokha dans des frappes attribuées aux Saoudiens ; The National n'a pas pu vérifier.",
+      "regards": [
+        {
+          "media": "Al Jazeera (Qatar)",
+          "angle": "Donne les deux récits : riposte aux frappes sur le Yémen, ou défense du royaume."
+        },
+        {
+          "media": "Gulf News (Émirats)",
+          "angle": "Pense aux entreprises du Golfe : fret, assurances et délais vers l'Europe."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Les Houthis sont un mouvement armé du nord du Yémen. Ils tiennent la capitale, Sanaa, et une grande partie de la côte de la mer Rouge. L'Arabie saoudite soutient le gouvernement reconnu par l'ONU, leur adversaire. Un oléoduc relie les champs saoudiens de l'est au port de Yanbu, à l'ouest : il évite le détroit d'Ormuz, déjà presque bloqué.",
+        "racines": {
+          "origines": "Le mouvement naît dans la minorité zaïdite, une branche du chiisme, qui se sentait délaissée et redoutait l'influence religieuse saoudienne. Il affronte le pouvoir yéménite dès 2004. En 2015, l'Arabie saoudite intervient pour l'arrêter, sans y parvenir.",
+          "dates_cles": [
+            {
+              "date": "2004",
+              "fait": "Première guerre entre les Houthis et le pouvoir yéménite."
+            },
+            {
+              "date": "2014",
+              "fait": "Les Houthis prennent Sanaa."
+            },
+            {
+              "date": "2015",
+              "fait": "Une coalition menée par l'Arabie saoudite entre en guerre."
+            },
+            {
+              "date": "2022",
+              "fait": "Trêve entre les deux camps."
+            },
+            {
+              "date": "Juillet 2026",
+              "fait": "La trêve s'effondre pendant la guerre d'Iran."
+            },
+            {
+              "date": "Septembre 2026",
+              "fait": "Les Houthis prennent Mokha, sur la mer Rouge."
+            }
+          ],
+          "precedent": "En septembre 2019, une attaque contre Abqaiq coupe environ la moitié de la production saoudienne. Les Houthis la revendiquent, Washington accuse l'Iran. Le pétrole bondit, puis tout est réparé en quelques semaines. Différence : à l'époque Ormuz était ouvert, et l'attaque était unique."
+        },
+        "pourquoi_maintenant": "Chaque camp dit riposter à l'autre : raids saoudiens sur les ports et ateliers yéménites, missiles houthis sur l'énergie du royaume. Autour de Taëz, ville encerclée, les combats s'intensifient. Et l'Iran a intérêt à ce que son allié occupe les Saoudiens.",
+        "gagnants": [
+          "L'Iran, dont la pression s'étend à une deuxième mer.",
+          "Les armateurs qui passent par le cap de Bonne-Espérance."
+        ],
+        "perdants": [
+          "Les civils yéménites, sous les tirs des deux camps.",
+          "L'Arabie saoudite, qui veut rassurer les investisseurs.",
+          "L'Égypte, qui vit en partie des droits du canal de Suez."
+        ],
+        "liens": [
+          {
+            "sujet": "Iran",
+            "explication": "Si Washington frappe Téhéran, les Houthis ont une raison de plus d'attaquer."
+          },
+          {
+            "sujet": "Briefing du 29 décembre",
+            "explication": "Le marché bombardé près de Taëz faisait partie de la même bataille."
+          }
+        ],
+        "pour_moi": "Plus les navires évitent la mer Rouge, plus ils contournent l'Afrique, et certains empruntent le canal du Mozambique. Pour Mayotte, cela signifie davantage de trafic au large et un fret qui peut coûter plus cher.",
+        "a_retenir": "Une route de secours n'est utile que si personne ne peut l'attaquer."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Les Houthis revendiquent des attaques sur l'énergie saoudienne et menacent les ports",
+          "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+        },
+        {
+          "nom": "The National",
+          "pays": "Émirats arabes unis",
+          "titre": "Un pétrolier touché par un projectile à la raffinerie d'Aramco",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/30/tanker-at-aramco-refinery-struck-by-projectile-ukmto-says/"
+        },
+        {
+          "nom": "AFP (via Malay Mail)",
+          "pays": "International",
+          "titre": "Explosion entendue à Riyad après des menaces houthies contre une tour",
+          "url": "https://www.malaymail.com/news/world/2026/12/31/explosion-heard-in-saudi-capital-after-houthis-threaten-iconic-tower/249019"
+        },
+        {
+          "nom": "Gulf News",
+          "pays": "Émirats arabes unis",
+          "titre": "Moyen-Orient : six choses à savoir ce mercredi soir",
+          "url": "https://gulfnews.com/uae/middle-east-war-6-things-uae-residents-need-to-know-this-evening-dec-30-2026-1.500800772"
+        }
+      ],
+      "carte": {
+        "titre": "Yanbu, la porte de secours du pétrole saoudien",
+        "bbox": [
+          32,
+          11,
+          60,
+          30
+        ],
+        "groupes": [
+          {
+            "nom": "Arabie saoudite",
+            "pays": [
+              "SA"
+            ]
+          },
+          {
+            "nom": "Yémen, en grande partie tenu par les Houthis à l'ouest",
+            "pays": [
+              "YE"
+            ]
+          },
+          {
+            "nom": "Iran, allié des Houthis",
+            "pays": [
+              "IR"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Yanbu",
+            "lat": 24.09,
+            "lon": 38.06,
+            "cote": "droite"
+          },
+          {
+            "nom": "Jazan",
+            "lat": 16.89,
+            "lon": 42.55,
+            "cote": "droite"
+          },
+          {
+            "nom": "Riyad",
+            "lat": 24.71,
+            "lon": 46.68,
+            "cote": "droite"
+          },
+          {
+            "nom": "Sanaa",
+            "lat": 15.37,
+            "lon": 44.19,
+            "cote": "droite"
+          }
+        ],
+        "fleches": [
+          {
+            "nom": "Oléoduc est-ouest (tracé schématique)",
+            "de": [
+              25.94,
+              49.67
+            ],
+            "vers": [
+              24.09,
+              38.06
+            ]
+          }
+        ],
+        "legende": "L'oléoduc traverse le désert pour éviter Ormuz. Mais il débouche sur la mer Rouge, à portée des missiles houthis."
+      }
+    },
+    {
+      "id": "cuba-pas-de-negociation",
+      "titre": "Cuba : Trump parle de discussions, La Havane dément négocier",
+      "faits": "Trump affirme que son secrétaire d'État, Marco Rubio, a transmis les « conditions » américaines à Cuba. Mercredi, le vice-ministre cubain des Affaires étrangères a reconnu des contacts, mais « aucun processus de négociation ». Trump a aussi notifié la frappe de lundi au Congrès, la disant « limitée ».",
+      "pourquoi": "Si les deux camps ne s'accordent même pas sur l'existence d'un dialogue, une nouvelle frappe reste possible.",
+      "non_confirme": "Le contenu des « conditions » n'est pas public. Selon une source citée par AP, Rubio a appelé brièvement Raúl Guillermo Rodríguez Castro, petit-fils de Raúl Castro. Le département d'État refuse de dire avec qui il parle.",
+      "regards": [
+        {
+          "media": "AP (États-Unis)",
+          "angle": "Cherche qui, à La Havane, parle vraiment au nom du pouvoir."
+        },
+        {
+          "media": "teleSUR (média d'État vénézuélien)",
+          "angle": "Relaie la position officielle cubaine : une agression, et un peuple uni."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Lundi, des avions américains ont frappé un chantier naval du port de La Havane. Washington dit viser un programme de drones et de missiles ; Cuba nie posséder des armes offensives. Une loi américaine de 1973 oblige le président à prévenir le Congrès sous 48 heures et limite l'opération à 60 jours sans son accord. Les présidents la contournent souvent.",
+        "racines": {
+          "origines": "Après la guerre de 1898 contre l'Espagne, Washington a longtemps contrôlé la vie politique de Cuba et a gardé la base de Guantánamo. La révolution de Fidel Castro, en 1959, a rompu ce lien. Depuis, chaque président américain hésite entre étouffer l'île et lui parler.",
+          "dates_cles": [
+            {
+              "date": "1903",
+              "fait": "Les États-Unis obtiennent la base de Guantánamo."
+            },
+            {
+              "date": "1959",
+              "fait": "Fidel Castro prend le pouvoir."
+            },
+            {
+              "date": "1961",
+              "fait": "Échec du débarquement d'exilés armés à la baie des Cochons."
+            },
+            {
+              "date": "1962",
+              "fait": "Crise des missiles, puis embargo durable."
+            },
+            {
+              "date": "2014",
+              "fait": "Obama et Raúl Castro annoncent un rapprochement."
+            },
+            {
+              "date": "28 décembre 2026",
+              "fait": "Frappe américaine sur La Havane."
+            }
+          ],
+          "precedent": "En 2013 et 2014, Washington et La Havane ont négocié en secret pendant dix-huit mois, avec l'aide du Canada et du Vatican, avant de l'annoncer. Le démenti public d'aujourd'hui n'exclut donc pas de vrais contacts. Différence : à l'époque, aucune bombe n'était tombée."
+        },
+        "pourquoi_maintenant": "Trump veut montrer que la force produit des résultats. Le pouvoir cubain, lui, ne peut pas paraître céder sous les bombes devant sa population. D'où deux récits opposés sur les mêmes appels. Le pape Léon XIV demande un « dialogue sincère » et la Suisse propose sa médiation.",
+        "gagnants": [
+          "Les médiateurs possibles, comme la Suisse ou le Vatican.",
+          "Rubio, fils d'immigrés cubains, au centre du jeu."
+        ],
+        "perdants": [
+          "Les Cubains, entre pénuries et peur d'une nouvelle frappe.",
+          "Les opposants, dont des ONG signalent des arrestations."
+        ],
+        "liens": [
+          {
+            "sujet": "Iran",
+            "explication": "Même méthode : frapper ou menacer, puis poser ses conditions."
+          },
+          {
+            "sujet": "Briefing du 30 décembre",
+            "explication": "L'ONU s'était réunie sans rien décider ; la suite se joue entre les deux capitales."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. Aux Antilles et en Guyane, la crise est plus proche : elle peut perturber des vols et le tourisme dans la région.",
+        "a_retenir": "Parler à un adversaire n'est pas encore négocier avec lui."
+      },
+      "sources": [
+        {
+          "nom": "AP (via KSAT)",
+          "pays": "International",
+          "titre": "Trump notifie officiellement au Congrès la frappe sur Cuba",
+          "url": "https://www.ksat.com/news/politics/2026/12/30/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/"
+        },
+        {
+          "nom": "El Comercio",
+          "pays": "Pérou",
+          "titre": "Le gouvernement cubain assure qu'il n'y a pas de négociation en ce moment",
+          "url": "https://elcomercio.pe/mundo/centroamerica/gobierno-de-cuba-asegura-que-en-estos-momentos-no-hay-una-negociacion-con-estados-unidos-noticia"
+        },
+        {
+          "nom": "CBS News",
+          "pays": "États-Unis",
+          "titre": "Cuba : Trump parle de discussions « extrêmement bonnes »",
+          "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+        },
+        {
+          "nom": "teleSUR (position officielle cubaine)",
+          "pays": "Venezuela",
+          "titre": "Cuba dément l'existence de négociations avec les États-Unis",
+          "url": "https://www.telesurenglish.net/cuba-denies-talks-with-united-states/"
+        }
+      ],
+      "carte": {
+        "titre": "Cuba, à 150 km des États-Unis",
+        "bbox": [
+          -88,
+          17,
+          -70,
+          28
+        ],
+        "groupes": [
+          {
+            "nom": "États-Unis",
+            "pays": [
+              "US"
+            ]
+          },
+          {
+            "nom": "Cuba",
+            "pays": [
+              "CU"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "La Havane",
+            "lat": 23.14,
+            "lon": -82.36,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Guantánamo (base américaine)",
+            "lat": 19.9,
+            "lon": -75.15,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Miami",
+            "lat": 25.76,
+            "lon": -80.19,
+            "cote": "droite"
+          }
+        ],
+        "legende": "La base de Guantánamo est sur l'île elle-même. Trump dit que ses forces y restent prêtes à se défendre : c'est là qu'une riposte cubaine serait la plus simple."
+      }
+    },
+    {
+      "id": "somalie-offensive-baidoa",
+      "titre": "Somalie : 3 000 soldats massés pour reprendre Baidoa",
+      "faits": "Le gouvernement somalien prépare une offensive vers Baidoa, grande ville du sud-ouest perdue début décembre. Elle est tenue par les forces d'Abdiaziz Laftagareen, ex-président de la région. Mogadiscio veut la reprendre avant des discussions avec l'opposition, prévues en janvier.",
+      "pourquoi": "Quand l'armée se bat contre d'autres Somaliens, les jihadistes chababs avancent.",
+      "non_confirme": "Le chiffre de 3 000 soldats vient du Somali Guardian, très critique envers le pouvoir. Les discussions sont annoncées au 10 janvier par ce média, « mi-janvier » par Garowe Online. Mogadiscio accuse Laftagareen de travailler avec les chababs ; il dément.",
+      "regards": [
+        {
+          "media": "Garowe Online (Somalie)",
+          "angle": "Proche du Puntland, région en conflit avec Mogadiscio : conteste la légalité du pouvoir."
+        },
+        {
+          "media": "The Defense Post (États-Unis)",
+          "angle": "Suit surtout les pertes et le rôle des soldats éthiopiens à Baidoa."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "La Somalie est un État fédéral : des régions ont leur propre président et leurs propres forces. Baidoa est la grande ville du Sud-Ouest et accueille des centaines de milliers de déplacés. Les chababs, liés à Al-Qaïda, contrôlent une bonne partie des campagnes. Une force de l'Union africaine protège les villes ; l'ONU vient de la prolonger jusqu'à fin 2027.",
+        "racines": {
+          "origines": "L'État somalien s'est effondré en 1991. Clans et chefs de guerre ont pris sa place. Le système fédéral, adopté en 2012, devait partager le pouvoir. Mais on n'a jamais vraiment tranché qui commande : la capitale ou les régions.",
+          "dates_cles": [
+            {
+              "date": "1991",
+              "fait": "Chute du dictateur Siad Barre et guerre civile."
+            },
+            {
+              "date": "2006",
+              "fait": "L'armée éthiopienne intervient depuis Baidoa contre les Tribunaux islamiques."
+            },
+            {
+              "date": "2012",
+              "fait": "Constitution fédérale provisoire."
+            },
+            {
+              "date": "Mars 2026",
+              "fait": "L'armée fédérale prend Baidoa et écarte Laftagareen."
+            },
+            {
+              "date": "Mai 2026",
+              "fait": "Fin du mandat du président Hassan Sheikh Mohamud, sans élection."
+            },
+            {
+              "date": "8 décembre 2026",
+              "fait": "Les forces de Laftagareen reprennent l'essentiel de Baidoa."
+            }
+          ],
+          "precedent": "En 2021, le président Farmajo avait prolongé son mandat. Des soldats s'étaient divisés et affrontés dans Mogadiscio ; il avait reculé et accepté des élections. Différence : cette fois le conflit s'étend à plusieurs régions, et le président compte aller au bout."
+        },
+        "pourquoi_maintenant": "Qui tient Baidoa pèse sur le choix de dizaines de députés, donc sur la prochaine présidentielle, prévue en mai. La Cour suprême vient de donner raison au président sur la durée de son mandat, ce que l'opposition refuse. Une première offensive, en octobre, avait tourné au désastre dans une embuscade.",
+        "gagnants": [
+          "Les chababs, qui profitent des divisions.",
+          "L'Éthiopie, dont les troupes à Baidoa deviennent indispensables."
+        ],
+        "perdants": [
+          "Les déplacés de Baidoa, qui dépendent de l'aide.",
+          "L'armée somalienne, minée par les désertions selon la presse locale."
+        ],
+        "liens": [
+          {
+            "sujet": "Soudan-Éthiopie",
+            "explication": "Addis-Abeba est accusée d'aider les paramilitaires soudanais et tient en même temps une base au cœur de la crise somalienne."
+          },
+          {
+            "sujet": "Briefing du 28 décembre",
+            "explication": "Trump veut interdire les transferts d'argent vers la Somalie : un revenu vital disparaîtrait en pleine crise."
+          }
+        ],
+        "pour_moi": "C'est l'une des crises les plus proches de Mayotte, à environ 1 700 km. Des Somaliens demandent l'asile sur l'île depuis plusieurs années. Une guerre plus large pourrait pousser d'autres personnes à partir, sans qu'on puisse le chiffrer.",
+        "a_retenir": "Un État qui se bat contre ses propres régions laisse le champ libre à ses pires ennemis."
+      },
+      "sources": [
+        {
+          "nom": "Somali Guardian",
+          "pays": "Somalie",
+          "titre": "La Somalie masse 3 000 soldats pour une offensive sur Baidoa",
+          "url": "https://www.somaliguardian.com/news/somalia-news/somalia-baidoa-offensive-3000-troops-january-talks/"
+        },
+        {
+          "nom": "Garowe Online",
+          "pays": "Somalie",
+          "titre": "Une offensive au Sud-Ouest avant les discussions de janvier",
+          "url": "https://www.garoweonline.com/en/news/somalia/morning-brief-south-west-offensive-before-january-talks"
+        },
+        {
+          "nom": "The Defense Post",
+          "pays": "États-Unis",
+          "titre": "Des forces rivales prennent la plus grande partie de Baidoa (8 décembre)",
+          "url": "https://thedefensepost.com/2026/12/08/rival-forces-seize-somalia-baidoa/"
+        },
+        {
+          "nom": "Somalia Today",
+          "pays": "Somalie",
+          "titre": "L'ONU prolonge la mission africaine en Somalie",
+          "url": "https://somaliatoday.com/security/un-extends-au-mission-in-somalia-seeks-base-handover-plan-2026-12-24/"
+        }
+      ],
+      "carte": {
+        "titre": "Baidoa, entre Mogadiscio et l'Éthiopie",
+        "bbox": [
+          28,
+          -14,
+          64,
+          12
+        ],
+        "groupes": [
+          {
+            "nom": "Somalie",
+            "pays": [
+              "SO"
+            ]
+          },
+          {
+            "nom": "Éthiopie, qui a des soldats à Baidoa",
+            "pays": [
+              "ET"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Baidoa",
+            "lat": 3.12,
+            "lon": 43.65,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Mogadiscio",
+            "lat": 2.05,
+            "lon": 45.32,
+            "cote": "droite"
+          },
+          {
+            "nom": "Mayotte",
+            "lat": -12.78,
+            "lon": 45.23,
+            "cote": "droite"
+          }
+        ],
+        "fleches": [
+          {
+            "nom": "Axe de l'offensive (schématique)",
+            "de": [
+              2.05,
+              45.32
+            ],
+            "vers": [
+              3.12,
+              43.65
+            ]
+          }
+        ],
+        "legende": "Baidoa est à environ 250 km de Mogadiscio par la route, un axe où les chababs tendent des embuscades. Mayotte est au sud, de l'autre côté de l'équateur."
+      }
+    }
+  ],
+  "economie": [
+    {
+      "id": "fed-minutes-hausses-2027",
+      "titre": "États-Unis : la banque centrale prépare d'autres hausses de taux",
+      "faits": "Le compte rendu de la réunion de décembre, publié mercredi, montre que presque tous les responsables de la Fed jugent d'autres hausses probables en 2027. Son taux est de 4 à 4,25 %, l'inflation d'environ 3,8 %. Wall Street a reculé.",
+      "pourquoi": "Des taux américains élevés renforcent le dollar : les pays endettés dans cette monnaie remboursent plus cher.",
+      "sources": [
+        {
+          "nom": "The National News Desk (KTXS)",
+          "pays": "États-Unis",
+          "titre": "La Fed juge probables d'autres hausses de taux en 2027",
+          "url": "https://ktxs.com/news/nation-world/fed-minutes-more-rate-increases-likely-ahead-in-2027-to-tackle-stubborn-inflation"
+        },
+        {
+          "nom": "Yahoo Finance",
+          "pays": "États-Unis",
+          "titre": "Wall Street recule après le compte rendu de la Fed",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+        },
+        {
+          "nom": "Boursorama",
+          "pays": "France",
+          "titre": "Wall Street sous pression avant le compte rendu de la Fed",
+          "url": "https://www.boursorama.com/bourse/actualites/wall-street-sous-pression-avant-les-minutes-de-la-fed-be12ac52c91b7d122e63c80418ddf6f3"
+        }
+      ]
+    },
+    {
+      "id": "ue-loi-deforestation",
+      "titre": "Cacao, café, soja : l'Europe ferme la porte à la déforestation",
+      "faits": "Depuis mercredi, les grandes et moyennes entreprises doivent prouver que ces produits, comme l'huile de palme, le caoutchouc, le bois ou le bœuf, ne viennent pas de terres déboisées après 2020. Les petites suivront le 30 juin.",
+      "pourquoi": "Les pays bien équipés pour tracer leurs récoltes gagnent un avantage ; les petits planteurs risquent d'être exclus.",
+      "sources": [
+        {
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "L'Europe ferme une partie de ses marchés aux produits issus de terres déforestées",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/30/l-europe-ferme-une-partie-de-ses-marches-aux-produits-issus-de-terres-deforestees-une-mesure-phare-du-pacte-vert_6826484_3244.html"
+        },
+        {
+          "nom": "Euronews",
+          "pays": "Europe",
+          "titre": "Les règles européennes contre la déforestation s'appliquent après des années de résistance",
+          "url": "https://www.euronews.com/2026/12/30/eu-anti-deforestation-rules-kick-in-after-years-of-resistance"
+        },
+        {
+          "nom": "Mongabay",
+          "pays": "États-Unis",
+          "titre": "L'Europe ferme ses portes à la déforestation : le monde suivra-t-il ?",
+          "url": "https://news.mongabay.com/2026/12/europe-is-closing-its-doors-to-deforestation-whether-the-world-can-catch-up-remains-unclear/"
+        }
+      ],
+      "carte": {
+        "titre": "Quelques grands producteurs concernés",
+        "groupes": [
+          {
+            "nom": "Union européenne, qui impose la règle",
+            "pays": [
+              "FR",
+              "DE",
+              "IT",
+              "ES",
+              "PT",
+              "BE",
+              "NL",
+              "LU",
+              "IE",
+              "DK",
+              "SE",
+              "FI",
+              "AT",
+              "PL",
+              "CZ",
+              "SK",
+              "HU",
+              "SI",
+              "HR",
+              "RO",
+              "BG",
+              "GR",
+              "EE",
+              "LV",
+              "LT",
+              "CY",
+              "MT"
+            ]
+          },
+          {
+            "nom": "Cacao",
+            "pays": [
+              "CI",
+              "GH"
+            ]
+          },
+          {
+            "nom": "Soja, bœuf et café",
+            "pays": [
+              "BR"
+            ]
+          },
+          {
+            "nom": "Huile de palme",
+            "pays": [
+              "ID",
+              "MY"
+            ]
+          }
+        ],
+        "legende": "Exemples, pas une liste complète. La règle est européenne, mais l'effort de preuve se fait surtout sous les tropiques."
+      }
+    },
+    {
+      "id": "coree-nord-crypto",
+      "titre": "La Corée du Nord aurait volé 7 milliards de dollars en cryptomonnaies",
+      "faits": "C'est un record, selon les services sud-coréens. L'essentiel viendrait du piratage de la plateforme Binance en octobre, attribué par le FBI à des pirates liés à Pyongyang.",
+      "pourquoi": "Cet argent permet au régime de contourner les sanctions.",
+      "non_confirme": "L'estimation vient de Séoul, adversaire direct. Pyongyang nie et parle de propos « absurdes ».",
+      "sources": [
+        {
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "Séoul accuse Pyongyang d'avoir volé 7 milliards de dollars en cryptomonnaies",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html"
+        },
+        {
+          "nom": "Al Jazeera (via Yahoo)",
+          "pays": "Qatar",
+          "titre": "La Corée du Nord a volé un montant record en 2026, selon Séoul",
+          "url": "https://www.yahoo.com/news/world/articles/north-korea-stole-record-7bn-045925104.html"
+        },
+        {
+          "nom": "Le Temps",
+          "pays": "Suisse",
+          "titre": "Pyongyang aurait volé un montant record de cryptomonnaies",
+          "url": "https://www.letemps.ch/cyber/la-coree-du-nord-aurait-vole-le-montant-record-de-7-milliards-de-dollars-en-cryptomonnaies-en-2026-selon-seoul"
+        }
+      ]
+    }
+  ],
+  "defense": [
+    {
+      "id": "turquie-s400-partis",
+      "titre": "Les missiles russes S-400 ont quitté la Turquie",
+      "faits": "Ankara l'a annoncé mercredi, sans dire où ils sont partis. C'était la condition de Washington pour lui vendre des avions F-35.",
+      "pourquoi": "La Turquie se rapproche des États-Unis, et l'acheteur mystère peut changer un équilibre régional.",
+      "non_confirme": "L'Éthiopie est citée par des observateurs, à partir d'un vol cargo du 25 décembre : c'est une hypothèse, sans preuve. L'Indonésie dément avoir acheté. Moscou dit seulement que les missiles appartiennent à la Turquie. Ankara promet des détails ce jeudi.",
+      "comprendre": {
+        "cest_quoi": "Le S-400 est un système russe qui abat avions et missiles à longue distance. Le F-35 est l'avion furtif américain, conçu pour échapper aux radars. Washington craignait qu'un S-400 installé à côté d'un F-35 n'apprenne à le repérer.",
+        "pourquoi_maintenant": "Trump s'entend bien avec Erdogan. Mais Rubio doit encore certifier le départ au Congrès, où des démocrates s'opposent à la vente. Israël y est hostile aussi.",
+        "gagnants": [
+          "La Turquie, si elle obtient ses avions.",
+          "Lockheed Martin, le fabricant."
+        ],
+        "perdants": [
+          "La Russie, qui perd un symbole au sein de l'OTAN.",
+          "Israël et la Grèce, face à une armée de l'air turque renforcée."
+        ],
+        "liens": [
+          {
+            "sujet": "Soudan-Éthiopie",
+            "explication": "Si l'hypothèse éthiopienne se confirmait, elle pèserait sur la crise avec le Soudan."
+          }
+        ],
+        "pour_moi": "Aucun effet direct. La France vend des Rafale à la Grèce : l'équilibre entre Athènes et Ankara la concerne.",
+        "a_retenir": "Acheter une arme, c'est aussi choisir un camp."
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "La Turquie annonce le départ des S-400 russes",
+          "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country"
+        },
+        {
+          "nom": "Türkiye Today",
+          "pays": "Turquie",
+          "titre": "Les S-400 appartiennent à la Turquie, dit le Kremlin",
+          "url": "https://www.turkiyetoday.com/nation/s-400-systems-belong-to-turkiye-not-russia-kremlin-says-after-departure-3235568"
+        },
+        {
+          "nom": "bne IntelliNews",
+          "pays": "Allemagne",
+          "titre": "Les S-400 ont quitté la Turquie, des spéculations visent l'Éthiopie",
+          "url": "https://www.intellinews.com/turkey-says-russian-s-400-have-left-country-speculation-points-to-ethiopia-as-buyer/"
+        }
+      ]
+    },
+    {
+      "id": "chine-piste-paracels",
+      "titre": "Mer de Chine : une nouvelle piste militaire face au Vietnam",
+      "faits": "La Chine devrait finir en 2027 une piste de près de 3,2 km sur le récif Antelope, dans les Paracels, selon des images satellites. Hanoï et Taipei revendiquent aussi ce récif.",
+      "pourquoi": "Avions et navires chinois pourraient surveiller de plus près les pêcheurs vietnamiens et une grande route commerciale.",
+      "sources": [
+        {
+          "nom": "The Guardian",
+          "pays": "Royaume-Uni",
+          "titre": "La Chine achève bientôt une piste militaire en mer de Chine méridionale",
+          "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea"
+        },
+        {
+          "nom": "Taipei Times",
+          "pays": "Taïwan",
+          "titre": "Patrouilles chinoises près du récif de Scarborough",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/31/2003870379"
+        }
+      ],
+      "carte": {
+        "titre": "Le récif Antelope, à moins de 325 km du Vietnam",
+        "bbox": [
+          103,
+          8,
+          125,
+          24
+        ],
+        "groupes": [
+          {
+            "nom": "Chine, qui construit",
+            "pays": [
+              "CN"
+            ]
+          },
+          {
+            "nom": "Vietnam et Taïwan, qui revendiquent aussi le récif",
+            "pays": [
+              "VN",
+              "TW"
+            ]
+          },
+          {
+            "nom": "Philippines, en conflit avec Pékin à Scarborough",
+            "pays": [
+              "PH"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Récif Antelope",
+            "lat": 16.46,
+            "lon": 111.59,
+            "cote": "droite"
+          },
+          {
+            "nom": "Scarborough",
+            "lat": 15.15,
+            "lon": 117.76,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Da Nang",
+            "lat": 16.05,
+            "lon": 108.2,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "Le récif est entre le Vietnam et le grand large. Une base à cet endroit rapproche l'aviation chinoise des côtes vietnamiennes."
+      }
+    },
+    {
+      "id": "pologne-drone-tusk",
+      "titre": "Drone en Pologne : Varsovie contredit Poutine",
+      "faits": "Le Premier ministre Donald Tusk affirme que le drone tombé le 26 décembre est russe. Poutine le nie, alors qu'il a reconnu le missile tombé en Finlande.",
+      "pourquoi": "Traiter différemment deux pays de l'OTAN est, selon Tusk, une façon de diviser l'alliance.",
+      "non_confirme": "Le parquet polonais identifie un modèle russe, le Geran-5, mais son enquête continue. L'armée évoquait une déviation par un brouillage ukrainien.",
+      "sources": [
+        {
+          "nom": "Notes from Poland",
+          "pays": "Pologne",
+          "titre": "Tusk : le drone est « sans équivoque » russe",
+          "url": "https://notesfrompoland.com/2026/12/29/downed-drone-unequivocally-russian-and-ill-send-evidence-to-kremlin-says-polish-pm-after-putin-denial/"
+        },
+        {
+          "nom": "Interfax-Ukraine",
+          "pays": "Ukraine",
+          "titre": "Tusk confirme l'origine russe du drone",
+          "url": "https://en.interfax.com.ua/news/general/1259485.html"
+        }
+      ]
+    }
+  ],
+  "a_surveiller": [
+    {
+      "quand": "Samedi 2 janv., 0 h 01 à Mayotte",
+      "evenement": "Fin de la trêve du Nouvel An en Ukraine.",
+      "enjeu": "Les frappes reprendront-elles aussitôt, avant la trêve du Noël orthodoxe ?"
+    },
+    {
+      "quand": "Mi-janvier, Somalie",
+      "evenement": "Discussions entre le gouvernement et l'opposition.",
+      "enjeu": "Une offensive sur Baidoa pourrait les faire échouer."
+    }
+  ]
+}
