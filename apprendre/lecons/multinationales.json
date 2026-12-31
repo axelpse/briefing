@@ -1,0 +1,461 @@
+{
+  "id": "multinationales",
+  "titre": "Les multinationales plus puissantes que des États ?",
+  "temps_lecture": 5,
+  "accroche": "En 2025, Amazon a encaissé environ 717 milliards de dollars. Madagascar, avec ses quelque 30 millions d'habitants, a produit près de 20 milliards de richesse. Amazon est-elle pour autant 36 fois plus puissante ? Pas si vite.",
+  "carte_mentale": {
+    "centre": "Les multinationales",
+    "sous_titre": "géantes, mais pas des États",
+    "branches": [
+      {
+        "titre": "C'est quoi ?",
+        "ico": "🏭",
+        "points": [
+          "Une entreprise présente dans **plusieurs pays**",
+          "Une maison mère, des filiales"
+        ]
+      },
+      {
+        "titre": "Leur poids",
+        "ico": "📊",
+        "points": [
+          "Environ **la moitié** des exportations mondiales (2014)",
+          "Les 500 premières : 43 100 Md$ de ventes (2025)"
+        ]
+      },
+      {
+        "titre": "Leurs leviers",
+        "ico": "🎛️",
+        "points": [
+          "**Choisir** où investir et où payer l'impôt",
+          "Faire du **lobbying**",
+          "Attaquer un État en arbitrage"
+        ]
+      },
+      {
+        "titre": "Leurs limites",
+        "ico": "⚖️",
+        "points": [
+          "Pas d'armée, pas de lois",
+          "Un État peut taxer, interdire, punir"
+        ]
+      },
+      {
+        "titre": "Le piège",
+        "ico": "⚠️",
+        "points": [
+          "Chiffre d'affaires ≠ PIB",
+          "Ventes totales contre richesse **créée**"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "L'entreprise a le CHÉQUIER, l'État a le CODE et le CANON",
+      "liste": "chéquier : investir, embaucher, influencer. Code : faire la loi, taxer, juger. Canon : la police et l'armée.",
+      "image": "💳📜🛡️",
+      "explication": "Le chéquier peut peser sur celui qui écrit le code, mais il ne le remplace pas."
+    }
+  },
+  "sections": [
+    {
+      "titre": "🏭 Qui sont ces géantes ?",
+      "texte": "Tu as vu que les multinationales font partie des grands acteurs du monde, à côté des États et de l'ONU. Mesurons maintenant leur pouvoir.\n\nUne multinationale a une maison mère dans un pays et des filiales dans d'autres. La plus grande par les ventes est désormais Amazon, qui a dépassé Walmart dans le classement 2026 du magazine Fortune.\n\nEnsemble, les 500 premières entreprises du monde ont vendu pour 43 100 milliards de dollars en 2025 et emploient 70 millions de personnes. Selon une étude de l'OCDE sur l'année 2014, les multinationales réalisaient environ la moitié des exportations mondiales.\n\nLeurs sièges se concentrent dans quelques pays : 141 aux États-Unis, 122 en Chine, Hong Kong et Taïwan compris. La puissance des entreprises suit donc de près celle des États.",
+      "carte": {
+        "titre": "Où sont les sièges des 500 plus grandes ?",
+        "groupes": [
+          {
+            "nom": "États-Unis : 141 entreprises",
+            "pays": [
+              "US"
+            ]
+          },
+          {
+            "nom": "Chine, Hong Kong et Taïwan : 122 entreprises",
+            "pays": [
+              "CN",
+              "TW"
+            ]
+          }
+        ],
+        "legende": "Plus de la moitié des 500 plus grandes entreprises ont leur siège dans ces deux ensembles, que Fortune regroupe ainsi.",
+        "source": "Fortune Global 500, édition 2026"
+      }
+    },
+    {
+      "titre": "🧮 Le piège de la comparaison",
+      "texte": "On lit souvent que « 69 des 100 plus grandes puissances économiques sont des entreprises ». Ce chiffre vient d'une ONG, Global Justice Now, en 2016. Elle comparait les ventes des entreprises aux recettes des États.\n\nD'autres comparent les ventes au PIB. C'est encore plus trompeur. Le chiffre d'affaires additionne tout ce qui est vendu. Le PIB ne compte que la richesse créée.\n\nImagine un magasin qui achète un sac de riz 9 euros et le revend 10. Son chiffre d'affaires est de 10 euros. Il n'a ajouté qu'un euro de valeur. Amazon revend beaucoup de produits fabriqués par d'autres : son poids réel est donc bien plus petit que 717 milliards.\n\nLa taille compte, mais elle ne suffit pas. La vraie question est : que peut faire une entreprise à un État ?"
+    },
+    {
+      "titre": "🎛️ Leurs trois leviers",
+      "texte": "Le choix du lieu. Une usine ou un siège peut s'installer ailleurs. Les pays se font donc concurrence, souvent en baissant l'impôt. L'Irlande a ainsi accordé à Apple un traitement que l'Union européenne a jugé illégal.\n\nL'influence. Le lobbying consiste à défendre ses intérêts auprès de ceux qui décident. C'est légal et encadré. À Bruxelles, le secteur du numérique y consacrait 151 millions d'euros par an, selon un rapport de deux ONG publié en 2025.\n\nLe tribunal. Certains traités permettent à une entreprise d'attaquer un État devant des arbitres privés. En 2010, Philip Morris a visé l'Uruguay, qui imposait de grands avertissements sur les paquets de cigarettes. L'Uruguay a gagné en 2016, et le cigarettier a dû lui rembourser 7 millions de dollars. Mais la procédure a duré six ans : de quoi faire hésiter un petit pays."
+    },
+    {
+      "titre": "🍌 Guatemala, 1954 : le cas extrême",
+      "texte": "Au début des années 1950, l'américaine United Fruit, reine de la banane, possède environ 220 000 hectares au Guatemala. Elle n'en cultive que 15 %.\n\nLe président élu, Jacobo Arbenz, redistribue des terres inutilisées aux paysans. Il propose une indemnité calculée sur la valeur que l'entreprise déclarait elle-même aux impôts, très basse. Washington réclame environ 25 fois plus.\n\nEn juin 1954, une opération montée par la CIA le pousse à démissionner.\n\nLes historiens débattent encore. Pour les uns, l'entreprise et ses amis au gouvernement américain ont été décisifs. Pour d'autres, la peur du communisme a surtout compté. Un point est sûr : l'entreprise n'a pas renversé Arbenz seule. Il a fallu un État.",
+      "carte": {
+        "titre": "Le Guatemala, dans le voisinage des États-Unis",
+        "bbox": [
+          -104,
+          6,
+          -72,
+          32
+        ],
+        "groupes": [
+          {
+            "nom": "Guatemala, où le président est renversé en 1954",
+            "pays": [
+              "GT"
+            ]
+          },
+          {
+            "nom": "États-Unis, siège de United Fruit et de la CIA",
+            "pays": [
+              "US"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Guatemala (capitale)",
+            "lat": 14.63,
+            "lon": -90.51,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Miami",
+            "lat": 25.76,
+            "lon": -80.19,
+            "cote": "gauche"
+          }
+        ],
+        "legende": "L'expression « république bananière » vient de cette région, où des compagnies fruitières contrôlaient terres, ports et chemins de fer."
+      }
+    },
+    {
+      "titre": "⚖️ Quand les États reprennent la main",
+      "texte": "Une entreprise ne vote pas de loi, n'a pas d'armée et dépend d'un marché que l'État peut fermer.\n\nEn septembre 2024, la Cour de justice de l'Union européenne a donné raison à la Commission : Apple devait rembourser 13 milliards d'euros à l'Irlande. L'entreprise contestait avoir reçu un avantage, et l'Irlande aussi.\n\nSeuls, beaucoup d'États pèsent peu. Ensemble, ils pèsent davantage. Plus de 140 pays ont négocié un impôt minimum mondial de 15 % sur les grandes multinationales. Mais en janvier 2026, un accord en a largement exempté les groupes américains, à la demande de Washington.\n\nLa leçon : une multinationale est rarement plus forte qu'un grand État. Elle peut l'être face à un petit pays pauvre, ou quand un grand État la soutient."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "≈ 717 Md$",
+      "legende": "chiffre d'affaires d'Amazon en 2025 (Fortune)",
+      "sens": "C'est tout ce qu'elle a vendu, pas ce qu'elle a gagné ni créé."
+    },
+    {
+      "valeur": "≈ 50 %",
+      "legende": "des exportations mondiales faites par des multinationales (OCDE, 2014)",
+      "sens": "Quand on parle du commerce entre pays, on parle souvent d'échanges organisés par des entreprises."
+    },
+    {
+      "valeur": "151 M€",
+      "legende": "dépensés par an en lobbying par le numérique à Bruxelles (rapport d'ONG, 2025)",
+      "sens": "L'influence coûte peu à l'échelle de ces groupes : une loi modifiée peut leur rapporter bien plus."
+    },
+    {
+      "valeur": "13 Md€",
+      "legende": "à rembourser par Apple à l'Irlande (décision de 2024)",
+      "sens": "Un bloc de 27 pays peut faire plier l'une des entreprises les plus riches du monde."
+    }
+  ],
+  "racines": {
+    "origines": "La question est vieille de quatre siècles. En 1602, les Provinces-Unies, les Pays-Bas d'alors, créent la Compagnie des Indes orientales. Elle vend des actions au public, mais elle peut aussi signer des traités, frapper monnaie, avoir une armée et faire la guerre.",
+    "en_une_phrase": "Des compagnies qui avaient leur propre armée aux géants du numérique, les entreprises ont perdu le canon et gardé l'influence.",
+    "dates_cles": [
+      {
+        "date": "1602",
+        "fait": "Création de la Compagnie néerlandaise des Indes orientales, avec armée et monnaie."
+      },
+      {
+        "date": "1799",
+        "fait": "Endettée et minée par la corruption, elle est dissoute."
+      },
+      {
+        "date": "1911",
+        "fait": "La justice américaine démantèle Standard Oil, le géant du pétrole."
+      },
+      {
+        "date": "1954",
+        "fait": "Renversement de Jacobo Arbenz au Guatemala."
+      },
+      {
+        "date": "2016",
+        "fait": "L'Uruguay gagne contre Philip Morris."
+      },
+      {
+        "date": "2024",
+        "fait": "La justice européenne tranche contre Apple."
+      }
+    ],
+    "precedent": "En 1911, Standard Oil dominait le pétrole américain. La Cour suprême des États-Unis l'a fait découper en 34 sociétés. Les débats actuels sur les géants du numérique y ressemblent. Différence : leurs services passent les frontières en un clic, et aucun État ne contrôle seul tout leur marché."
+  },
+  "a_retenir": [
+    "Comparer le chiffre d'affaires d'une entreprise au PIB d'un pays exagère son poids.",
+    "Leur pouvoir vient de trois leviers : choisir où s'installer, influencer les lois, attaquer en justice.",
+    "Face à un petit État, elles peuvent dominer ; face à un grand État ou à un bloc uni, elles cèdent souvent."
+  ],
+  "dans_l_actu": "Dans le briefing du 31 décembre 2026, l'Union européenne oblige les grandes entreprises à prouver que leur cacao, leur café ou leur soja ne viennent pas de terres déboisées. C'est un État, ou plutôt 27, qui fixe la règle. Mais le texte a été repoussé deux fois et allégé, sous la pression de pays producteurs et d'une partie de la droite européenne : l'influence joue aussi.",
+  "quiz": [
+    {
+      "question": "Pourquoi comparer le chiffre d'affaires d'une entreprise au PIB d'un pays est-il trompeur ?",
+      "choix": [
+        "Le PIB est toujours faux",
+        "Le chiffre d'affaires compte toutes les ventes, le PIB seulement la richesse créée",
+        "Les entreprises cachent leurs ventes"
+      ],
+      "reponse": 1,
+      "explication": "Un sac de riz acheté 9 euros et revendu 10 : 10 euros de ventes, 1 euro de valeur ajoutée."
+    },
+    {
+      "question": "Comment s'est terminée l'affaire Philip Morris contre l'Uruguay ?",
+      "choix": [
+        "L'Uruguay a gagné et s'est fait rembourser des frais",
+        "L'Uruguay a retiré ses avertissements",
+        "Les deux camps ont abandonné"
+      ],
+      "reponse": 0,
+      "explication": "Tous les recours ont été rejetés en 2016, mais après six ans de procédure."
+    },
+    {
+      "question": "Qu'est-ce qui a permis de renverser Arbenz au Guatemala en 1954 ?",
+      "choix": [
+        "L'armée privée de United Fruit",
+        "Un vote du Parlement",
+        "Une opération de la CIA, donc d'un État"
+      ],
+      "reponse": 2,
+      "explication": "Le rôle exact de l'entreprise est débattu ; celui de la CIA est établi."
+    },
+    {
+      "question": "Que pouvait faire la Compagnie néerlandaise des Indes orientales que ne peut pas faire Amazon ?",
+      "choix": [
+        "Vendre dans plusieurs pays",
+        "Déclarer la guerre et frapper sa monnaie",
+        "Avoir des actionnaires"
+      ],
+      "reponse": 1,
+      "explication": "Elle agissait en partie comme un État."
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "association",
+        "consigne": "Associe chaque chiffre à ce qu'il mesure.",
+        "paires": [
+          [
+            "717 Md$",
+            "Ventes d'Amazon en 2025"
+          ],
+          [
+            "13 Md€",
+            "Somme due par Apple à l'Irlande"
+          ],
+          [
+            "151 M€",
+            "Lobbying annuel du numérique à Bruxelles"
+          ],
+          [
+            "15 %",
+            "Impôt minimum mondial"
+          ]
+        ],
+        "explication": "Un chiffre n'a de sens que si l'on sait ce qu'il compte : des ventes, une dette ou un taux."
+      },
+      {
+        "type": "classement",
+        "consigne": "Qui a ce pouvoir ?",
+        "categories": [
+          "Une multinationale",
+          "Un État"
+        ],
+        "elements": [
+          {
+            "t": "Voter une loi",
+            "c": 1
+          },
+          {
+            "t": "Choisir le pays d'une usine",
+            "c": 0
+          },
+          {
+            "t": "Lever un impôt",
+            "c": 1
+          },
+          {
+            "t": "Fermer une filiale",
+            "c": 0
+          },
+          {
+            "t": "Interdire un produit sur un marché",
+            "c": 1
+          },
+          {
+            "t": "Payer des lobbyistes pour défendre son produit",
+            "c": 0
+          }
+        ],
+        "explication": "Le chéquier d'un côté, le code et le canon de l'autre."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Tu diriges un petit pays. Une grande entreprise minière menace d'investir ailleurs si tu ne supprimes pas son impôt. Tes voisins reçoivent la même menace.",
+        "question": "Quelle réponse te donne le plus de poids ?",
+        "choix": [
+          "Supprimer l'impôt avant les voisins",
+          "Fixer un taux minimum commun avec les voisins",
+          "Interdire toutes les entreprises étrangères"
+        ],
+        "reponse": 1,
+        "retours": [
+          "Tu gagnes peut-être l'usine, mais les voisins baisseront aussi : tout le monde perd des recettes.",
+          "Oui : l'entreprise ne peut plus jouer un pays contre l'autre. C'est l'idée de l'impôt minimum mondial.",
+          "Tu perds les emplois et le savoir-faire, sans gagner de poids."
+        ],
+        "explication": "Le levier de l'entreprise est la concurrence entre États. S'unir le réduit."
+      },
+      {
+        "type": "ordre",
+        "consigne": "Remets ces épisodes dans l'ordre.",
+        "elements": [
+          "Création de la Compagnie des Indes orientales (1602)",
+          "Démantèlement de Standard Oil (1911)",
+          "Renversement d'Arbenz (1954)",
+          "Victoire de l'Uruguay sur Philip Morris (2016)",
+          "Décision européenne contre Apple (2024)"
+        ],
+        "explication": "Le rapport de force change de camp selon les époques et selon la taille de l'État."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "vrai_faux",
+        "affirmation": "Le lobbying est interdit dans l'Union européenne.",
+        "reponse": false,
+        "explication": "Faux : il est légal et encadré, avec un registre des lobbyistes."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "Une boutique achète un tissu 30 euros et le revend 50. Combien d'euros de valeur a-t-elle ajoutés ?",
+        "reponses": [
+          "20",
+          "20 euros",
+          "vingt",
+          "20 €"
+        ],
+        "explication": "50 − 30 = 20. Son chiffre d'affaires, lui, est de 50."
+      },
+      {
+        "type": "qcm",
+        "question": "Quel pays compte le plus d'entreprises parmi les 500 plus grandes en 2026 ?",
+        "choix": [
+          "L'Allemagne",
+          "Les États-Unis",
+          "Le Japon"
+        ],
+        "reponse": 1,
+        "explication": "141 entreprises, devant l'ensemble Chine, Hong Kong et Taïwan (122)."
+      },
+      {
+        "type": "tri",
+        "consigne": "Sélectionne ce qui renforce une entreprise face à un État.",
+        "elements": [
+          {
+            "t": "Elle peut facilement partir ailleurs",
+            "ok": true,
+            "pourquoi": "La menace de départ est crédible."
+          },
+          {
+            "t": "L'État est pauvre et a peu d'autres investisseurs",
+            "ok": true,
+            "pourquoi": "Il a plus à perdre."
+          },
+          {
+            "t": "Les pays voisins appliquent la même règle",
+            "ok": false,
+            "pourquoi": "L'entreprise ne peut plus les mettre en concurrence."
+          },
+          {
+            "t": "Un grand État la soutient",
+            "ok": true,
+            "pourquoi": "C'est le cas du Guatemala en 1954."
+          }
+        ],
+        "explication": "Le pouvoir d'une entreprise dépend surtout de celui qu'elle a en face."
+      },
+      {
+        "type": "trous",
+        "consigne": "Complète.",
+        "texte": "Le chiffre d'affaires additionne les ___ ; le PIB mesure la richesse ___.",
+        "reponses": [
+          "ventes",
+          "créée"
+        ],
+        "intrus": [
+          "dettes",
+          "exportée"
+        ],
+        "explication": "C'est l'erreur la plus fréquente dans les comparaisons entre entreprises et pays."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "nom": "Fortune",
+      "titre": "Classement Fortune Global 500, édition 2026",
+      "url": "https://fortune.com/global500/2026/"
+    },
+    {
+      "nom": "Visual Capitalist",
+      "titre": "Les 30 plus grandes entreprises par chiffre d'affaires en 2026",
+      "url": "https://www.visualcapitalist.com/the-worlds-30-largest-companies-by-revenue-in-2026/"
+    },
+    {
+      "nom": "OCDE",
+      "titre": "Les multinationales et les chaînes de valeur mondiales",
+      "url": "https://www.oecd.org/industry-and-services/multinational-enterprises-and-global-value-chains_194ddb63-en"
+    },
+    {
+      "nom": "Banque mondiale (via FRED)",
+      "titre": "PIB de Madagascar en dollars courants",
+      "url": "https://fred.stlouisfed.org/data/MKTGDPMGA646NWDB"
+    },
+    {
+      "nom": "Forum économique mondial",
+      "titre": "Entreprises et États : la liste des plus grandes entités économiques (2016)",
+      "url": "https://weforum.org/agenda/2016/10/corporations-not-countries-dominate-the-list-of-the-world-s-biggest-economic-entities"
+    },
+    {
+      "nom": "Euronews",
+      "titre": "Le lobbying des géants du numérique à Bruxelles atteint un record (2025)",
+      "url": "https://euronews.com/next/2025/10/29/big-tech-spending-on-brussels-lobbying-hits-record-high-report-claims"
+    },
+    {
+      "nom": "IISD",
+      "titre": "Philip Morris contre l'Uruguay : tous les recours sont rejetés",
+      "url": "https://www.iisd.org/itn/fr/2016/08/10/philip-morris-c-luruguay-tous-les-recours-sont-rejetes-luruguay-recevra-7-millions-usd-en-remboursement/"
+    },
+    {
+      "nom": "EBSCO",
+      "titre": "United Fruit et le coup d'État au Guatemala",
+      "url": "https://www.ebsco.com/research-starters/history/united-fruit-company-instigates-coup-guatemala"
+    },
+    {
+      "nom": "Actu-Juridique",
+      "titre": "Apple doit rembourser 13 milliards d'euros à l'Irlande",
+      "url": "https://www.actu-juridique.fr/breves/affaires/tax-rulings-apple-doit-rembourser-13-milliards-deuros-a-lirlande/"
+    },
+    {
+      "nom": "CFO Dive",
+      "titre": "Impôt minimum mondial : les groupes américains exemptés (janvier 2026)",
+      "url": "https://www.cfodive.com/news/us-multinationals-get-global-minimum-tax-relief-deal/808801/"
+    },
+    {
+      "nom": "World History Encyclopedia",
+      "titre": "La Compagnie néerlandaise des Indes orientales",
+      "url": "https://www.worldhistory.org/trans/fr/1-22368/compagnie-neerlandaise-des-indes-orientales/"
+    }
+  ]
+}
