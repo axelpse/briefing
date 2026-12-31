@@ -1,0 +1,853 @@
+{
+  "id": "g-attribut",
+  "titre": "L'attribut du sujet",
+  "debut": "2026-12-31",
+  "accroche": "« Elle rencontre une ministre » et « Elle devient ministre » : le même mot après le verbe, mais pas la même fonction. Dans un cas il y a deux personnes, dans l'autre une seule. Comment le voir à coup sûr ?",
+  "carte_mentale": {
+    "centre": "L'attribut du sujet",
+    "sous_titre": "il dit ce qu'est le sujet",
+    "branches": [
+      {
+        "titre": "À quoi ça sert ?",
+        "ico": "🪞",
+        "points": [
+          "Dire **ce qu'est** ou **comment est** le sujet",
+          "La mer est [calme]."
+        ]
+      },
+      {
+        "titre": "Les verbes d'état",
+        "ico": "🔗",
+        "points": [
+          "être, sembler, paraître, devenir",
+          "rester, demeurer, avoir l'air"
+        ]
+      },
+      {
+        "titre": "Sa nature",
+        "ico": "🎭",
+        "points": [
+          "{adjectif:Adjectif} : Il est [prudent].",
+          "{nom:Nom} : Il devient [maire]."
+        ]
+      },
+      {
+        "titre": "Le test",
+        "ico": "🔍",
+        "points": [
+          "Remplace le verbe par **être**",
+          "Le sens tient : attribut. Sinon : COD."
+        ]
+      },
+      {
+        "titre": "L'accord",
+        "ico": "✍️",
+        "points": [
+          "L'adjectif suit le **sujet**",
+          "Les routes restent [fermées]."
+        ]
+      },
+      {
+        "titre": "Le piège",
+        "ico": "⚠️",
+        "points": [
+          "Après *être*, jamais de COD"
+        ]
+      }
+    ],
+    "mnemo": {
+      "phrase": "L'attribut est un miroir, le COD est une cible",
+      "liste": "miroir : l'attribut renvoie au sujet (une seule personne ou chose). Cible : le COD reçoit l'action, et ce n'est en général pas le sujet.",
+      "image": "🪞🎯",
+      "explication": "Elle devient ministre : je vois la même personne dans le miroir. Elle rencontre une ministre : elle vise quelqu'un d'autre."
+    }
+  },
+  "rappel": {
+    "regle": "L'attribut du sujet dit ce qu'est ou comment est le sujet, à travers un verbe d'état (être, sembler, devenir, rester…). Si c'est un adjectif, il s'accorde avec le sujet.",
+    "astuce": "Remplace le verbe par « être ». « Elle devient ministre » → « Elle est ministre » : le sens tient, c'est un attribut. « Elle rencontre une ministre » → « Elle est une ministre » : le sens change, c'est un COD."
+  },
+  "regle": [
+    {
+      "titre": "📌 C'est quoi ?",
+      "texte": "Tu as vu que l'adjectif peut être attribut : « La crise est GRAVE. » Tu as vu aussi que le COD suit souvent le verbe. Allons plus loin : l'attribut n'est pas toujours un adjectif, et il ressemble parfois à un COD.\n\nL'ATTRIBUT DU SUJET dit ce qu'est le sujet, ou comment il est. Un verbe d'état fait le lien : être, sembler, paraître, devenir, rester, demeurer, avoir l'air.\n\nIl peut être un adjectif : « Le port reste CALME. »\n\nOu un nom, seul ou avec son groupe : « Elle devient MINISTRE. » « Mayotte est UNE ÎLE. »",
+      "schema": {
+        "type": "phrase",
+        "titre": "Le miroir et la cible",
+        "phrases": [
+          [
+            {
+              "t": "Elle",
+              "nature": "pronom",
+              "id": "a"
+            },
+            {
+              "t": "devient",
+              "nature": "verbe",
+              "etiquette": "verbe d'état"
+            },
+            {
+              "t": "ministre.",
+              "nature": "nom",
+              "etiquette": "attribut",
+              "id": "b"
+            }
+          ],
+          [
+            {
+              "t": "Elle",
+              "nature": "pronom"
+            },
+            {
+              "t": "rencontre",
+              "nature": "verbe",
+              "etiquette": "action",
+              "id": "c"
+            },
+            {
+              "t": "une ministre.",
+              "nature": "nom",
+              "etiquette": "COD",
+              "id": "d"
+            }
+          ]
+        ],
+        "liens": [
+          {
+            "de": "b",
+            "vers": "a",
+            "nom": "même personne"
+          },
+          {
+            "de": "c",
+            "vers": "d",
+            "nom": "vise"
+          }
+        ],
+        "legende": "En haut, « elle » et « ministre » désignent une seule personne. En bas, il y a deux personnes : l'une rencontre l'autre."
+      }
+    },
+    {
+      "titre": "🔍 Comment le reconnaître ?",
+      "texte": "Remplace le verbe par « être ».\n\n« Il DEVIENT maire. » → « Il EST maire. » Le lien avec le sujet reste : attribut.\n\n« Il CRITIQUE le maire. » → « Il EST le maire. » Le sens change complètement : c'était un COD.\n\nEt si le verbe est déjà « être » ? Demande-toi si le mot dit ce qu'est le sujet ou comment il est. « Il est MAIRE » : oui, attribut. « Il est À MAMOUDZOU » : non, cela dit où il se trouve.",
+      "schema": {
+        "type": "arbre",
+        "titre": "Attribut ou COD ?",
+        "question": "Je remplace le verbe par « être » : que se passe-t-il ?",
+        "branches": [
+          {
+            "si": "Le sens tient : on parle toujours du sujet",
+            "alors": "Attribut du sujet",
+            "nature": "adjectif",
+            "exemples": [
+              "Il devient {nom:maire}. → Il *est* maire."
+            ],
+            "note": "Une seule personne"
+          },
+          {
+            "si": "Le sens change complètement",
+            "alors": "COD",
+            "nature": "nom",
+            "exemples": [
+              "Il critique {nom:le maire}. → Il *est* le maire ?"
+            ],
+            "note": "Deux personnes"
+          }
+        ],
+        "legende": "Le test sert quand un nom ou un adjectif suit directement le verbe, sans « à » ni « de »."
+      }
+    },
+    {
+      "titre": "💡 L'astuce",
+      "texte": "Pense au miroir. L'attribut renvoie l'image du sujet : c'est la même personne ou la même chose.\n\nPour l'accord, regarde qui se tient devant le miroir : le SUJET. S'il est féminin pluriel, l'adjectif l'est aussi. « Les négociations semblent LONGUES. »\n\nMéthode : trouve le verbe, demande « qui est-ce qui… ? » pour avoir le sujet, puis accorde.",
+      "schema": {
+        "type": "etapes",
+        "titre": "Accorder l'attribut en trois questions",
+        "etapes": [
+          {
+            "question": "Le verbe exprime-t-il une action sur autre chose ?",
+            "oui": "Cherche un COD, pas un attribut.",
+            "non": "C'est un verbe d'état : continue.",
+            "nature": "verbe"
+          },
+          {
+            "question": "L'attribut est-il un nom ?",
+            "oui": "Il garde son genre : un outil.",
+            "non": "C'est un adjectif : continue.",
+            "nature": "nom"
+          },
+          {
+            "question": "Le sujet est-il féminin ou pluriel ?",
+            "oui": "L'adjectif prend la même marque : longues.",
+            "non": "Il reste au masculin singulier.",
+            "nature": "adjectif"
+          }
+        ],
+        "fin": "Les négociations avec l'Iran semblent *longues*.",
+        "legende": "On accorde avec « négociations », pas avec « Iran », même si ce mot est juste avant le verbe."
+      }
+    },
+    {
+      "titre": "⚠️ Les pièges et à quoi ça sert",
+      "texte": "LE NOM ATTRIBUT garde souvent son genre : « Les sanctions sont UN OUTIL. » « Outil » reste masculin singulier.\n\nÊTRE N'EST PAS TOUJOURS SUIVI D'UN ATTRIBUT : « Le navire est AU PORT » indique un lieu.\n\nLE SUJET PEUT ÊTRE LOIN : « Les routes du nord restent DANGEREUSES. »\n\nÀ quoi ça sert ? À ne plus oublier un accord après « sembler », « rester » ou « devenir », et à ne plus chercher un COD après « être ».",
+      "schema": {
+        "type": "tableau",
+        "titre": "Adjectif ou nom : l'accord change",
+        "colonnes": [
+          "Sujet",
+          "Verbe",
+          "Attribut"
+        ],
+        "lignes": [
+          [
+            "Les routes",
+            "restent",
+            "{adjectif:dangereuses}"
+          ],
+          [
+            "La trêve",
+            "semble",
+            "{adjectif:fragile}"
+          ],
+          [
+            "Les sanctions",
+            "sont",
+            "{nom:un outil}"
+          ],
+          [
+            "Ces îles",
+            "deviennent",
+            "{nom:un refuge}"
+          ]
+        ],
+        "legende": "L'adjectif copie le genre et le nombre du sujet. Le nom, lui, garde son propre genre : un outil, un refuge."
+      }
+    }
+  ],
+  "exemples": [
+    {
+      "bon": "Les routes du nord restent dangereuses.",
+      "pourquoi": "« Restent » peut devenir « sont » : « dangereuses » est attribut et s'accorde avec « les routes »."
+    },
+    {
+      "bon": "Sa sœur est devenue infirmière.",
+      "pourquoi": "« Infirmière » est un nom attribut : sa sœur et l'infirmière sont une seule personne."
+    },
+    {
+      "bon": "Les sanctions sont un outil.",
+      "pourquoi": "Le nom attribut garde son genre : un outil, même si le sujet est féminin pluriel."
+    }
+  ],
+  "type": "grammaire",
+  "exercices": [
+    {
+      "jour": 1,
+      "titre": "Repérer l'attribut",
+      "items": [
+        {
+          "consigne": "Quel est l'attribut du sujet ?",
+          "phrase": "La mer est calme ce matin.",
+          "choix": [
+            "la mer",
+            "calme",
+            "ce matin"
+          ],
+          "reponse": 1,
+          "explication": "Comment est la mer ? Calme."
+        },
+        {
+          "consigne": "Quel est l'attribut du sujet ?",
+          "phrase": "Demain, la route restera fermée.",
+          "choix": [
+            "fermée",
+            "demain",
+            "la route"
+          ],
+          "reponse": 0,
+          "explication": "« Restera » peut devenir « sera » : la route sera fermée."
+        },
+        {
+          "consigne": "Quel est l'attribut du sujet ?",
+          "phrase": "Mayotte est un département français.",
+          "choix": [
+            "Mayotte",
+            "un département français"
+          ],
+          "reponse": 1,
+          "explication": "Il dit ce qu'est Mayotte. Ici, l'attribut est un groupe nominal."
+        },
+        {
+          "consigne": "Quel est l'attribut du sujet ?",
+          "phrase": "Le dialogue semble difficile entre les deux pays.",
+          "choix": [
+            "difficile",
+            "le dialogue",
+            "entre les deux pays"
+          ],
+          "reponse": 0,
+          "explication": "Le dialogue est comment ? Difficile."
+        },
+        {
+          "consigne": "Quel est l'attribut du sujet ?",
+          "phrase": "À Moroni, son cousin devient avocat.",
+          "choix": [
+            "à Moroni",
+            "son cousin",
+            "avocat"
+          ],
+          "reponse": 2,
+          "explication": "Son cousin et l'avocat sont une seule personne."
+        }
+      ]
+    },
+    {
+      "jour": 2,
+      "titre": "Les verbes d'état",
+      "items": [
+        {
+          "consigne": "Le verbe en majuscules est-il un verbe d'état ici ?",
+          "phrase": "La situation DEVIENT tendue.",
+          "choix": [
+            "Oui",
+            "Non"
+          ],
+          "reponse": 0,
+          "explication": "La situation est tendue : le lien avec le sujet reste."
+        },
+        {
+          "consigne": "Le verbe en majuscules est-il un verbe d'état ici ?",
+          "phrase": "Le navire TRANSPORTE du gaz.",
+          "choix": [
+            "Oui",
+            "Non"
+          ],
+          "reponse": 1,
+          "explication": "« Le navire est du gaz » : absurde. C'est une action."
+        },
+        {
+          "consigne": "Le verbe en majuscules est-il un verbe d'état ici ?",
+          "phrase": "Les habitants DEMEURENT prudents.",
+          "choix": [
+            "Oui",
+            "Non"
+          ],
+          "reponse": 0,
+          "explication": "Les habitants sont prudents : le sens tient."
+        },
+        {
+          "consigne": "Quel verbe peut compléter la phrase ?",
+          "phrase": "La ministre ___ fatiguée.",
+          "choix": [
+            "semble",
+            "visite",
+            "signe"
+          ],
+          "reponse": 0,
+          "explication": "Seul « semble » relie un adjectif au sujet."
+        },
+        {
+          "consigne": "Le verbe en majuscules est-il un verbe d'état ici ?",
+          "phrase": "Le juge INTERROGE le témoin.",
+          "choix": [
+            "Oui",
+            "Non"
+          ],
+          "reponse": 1,
+          "explication": "Le juge n'est pas le témoin : « le témoin » est COD."
+        }
+      ]
+    },
+    {
+      "jour": 3,
+      "titre": "Attribut ou COD ?",
+      "items": [
+        {
+          "consigne": "Quelle est la fonction du groupe en majuscules ?",
+          "phrase": "Son frère est devenu PILOTE.",
+          "choix": [
+            "Attribut du sujet",
+            "COD"
+          ],
+          "reponse": 0,
+          "explication": "Son frère est pilote : une seule personne."
+        },
+        {
+          "consigne": "Quelle est la fonction du groupe en majuscules ?",
+          "phrase": "Son frère admire UN PILOTE.",
+          "choix": [
+            "Attribut du sujet",
+            "COD"
+          ],
+          "reponse": 1,
+          "explication": "Il admire qui ? Un pilote : deux personnes."
+        },
+        {
+          "consigne": "Quelle est la fonction du groupe en majuscules ?",
+          "phrase": "Le blocus reste UNE MENACE.",
+          "choix": [
+            "Attribut du sujet",
+            "COD"
+          ],
+          "reponse": 0,
+          "explication": "Le blocus est une menace : le sens tient."
+        },
+        {
+          "consigne": "Quelle est la fonction du groupe en majuscules ?",
+          "phrase": "Le blocus provoque UNE PÉNURIE.",
+          "choix": [
+            "Attribut du sujet",
+            "COD"
+          ],
+          "reponse": 1,
+          "explication": "Il provoque quoi ? Une pénurie. Le blocus n'est pas la pénurie : il la cause."
+        },
+        {
+          "consigne": "Quelle est la fonction du groupe en majuscules ?",
+          "phrase": "L'ancien général paraît AFFAIBLI.",
+          "choix": [
+            "Attribut du sujet",
+            "COD"
+          ],
+          "reponse": 0,
+          "explication": "Il est affaibli : attribut du sujet."
+        }
+      ]
+    },
+    {
+      "jour": 4,
+      "titre": "Adjectif ou nom ?",
+      "items": [
+        {
+          "consigne": "Quelle est la nature du mot en majuscules ?",
+          "phrase": "Le ciel est GRIS.",
+          "choix": [
+            "Adjectif",
+            "Nom"
+          ],
+          "reponse": 0,
+          "explication": "« Gris » décrit le ciel. Il s'accorderait : la mer est grise."
+        },
+        {
+          "consigne": "Quelle est la nature du mot en majuscules ?",
+          "phrase": "Sa tante est JOURNALISTE.",
+          "choix": [
+            "Adjectif",
+            "Nom"
+          ],
+          "reponse": 1,
+          "explication": "C'est un métier : on peut dire « une journaliste »."
+        },
+        {
+          "consigne": "Quelle est la nature du mot principal du groupe en majuscules ?",
+          "phrase": "La Somalie est UN ÉTAT FÉDÉRAL.",
+          "choix": [
+            "Nom : État",
+            "Adjectif : fédéral"
+          ],
+          "reponse": 0,
+          "explication": "Le groupe est construit autour du nom « État » ; « fédéral » est son épithète."
+        },
+        {
+          "consigne": "Quelle est la nature du mot en majuscules ?",
+          "phrase": "Les prix restent ÉLEVÉS.",
+          "choix": [
+            "Adjectif",
+            "Nom"
+          ],
+          "reponse": 0,
+          "explication": "Il décrit les prix et s'accorde avec eux."
+        },
+        {
+          "consigne": "Quelle est la nature du mot en majuscules ?",
+          "phrase": "Cet homme est devenu PRÉSIDENT.",
+          "choix": [
+            "Nom",
+            "Adjectif"
+          ],
+          "reponse": 0,
+          "explication": "C'est une fonction : « un président »."
+        }
+      ]
+    },
+    {
+      "jour": 5,
+      "titre": "Accorder l'attribut",
+      "items": [
+        {
+          "consigne": "Complète.",
+          "phrase": "Les rues semblent ___ ce soir.",
+          "choix": [
+            "désert",
+            "déserte",
+            "désertes"
+          ],
+          "reponse": 2,
+          "explication": "Sujet : les rues, féminin pluriel."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les négociations avec le voisin restent ___.",
+          "choix": [
+            "tendues",
+            "tendu",
+            "tendus"
+          ],
+          "reponse": 0,
+          "explication": "Ce sont les négociations qui restent tendues, pas le voisin."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "La liste des pays visés est ___.",
+          "choix": [
+            "longs",
+            "longue",
+            "longues"
+          ],
+          "reponse": 1,
+          "explication": "Sujet : la liste, féminin singulier."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Le président et la ministre paraissent ___.",
+          "choix": [
+            "inquiète",
+            "inquiets",
+            "inquiètes"
+          ],
+          "reponse": 1,
+          "explication": "Un masculin et un féminin : masculin pluriel."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "L'eau et la nourriture deviennent ___.",
+          "choix": [
+            "rare",
+            "rares"
+          ],
+          "reponse": 1,
+          "explication": "Deux sujets : pluriel."
+        }
+      ]
+    },
+    {
+      "jour": 6,
+      "titre": "Les pièges d'être",
+      "items": [
+        {
+          "consigne": "Le groupe en majuscules est-il attribut du sujet ?",
+          "phrase": "Le bateau est AU PORT.",
+          "choix": [
+            "Oui",
+            "Non"
+          ],
+          "reponse": 1,
+          "explication": "Il dit où est le bateau, pas ce qu'il est."
+        },
+        {
+          "consigne": "Le groupe en majuscules est-il attribut du sujet ?",
+          "phrase": "Ce bateau est UN PÉTROLIER.",
+          "choix": [
+            "Oui",
+            "Non"
+          ],
+          "reponse": 0,
+          "explication": "Il dit ce qu'est le bateau."
+        },
+        {
+          "consigne": "Le groupe en majuscules est-il attribut du sujet ?",
+          "phrase": "La réunion est DEMAIN.",
+          "choix": [
+            "Oui",
+            "Non"
+          ],
+          "reponse": 1,
+          "explication": "Il dit quand elle a lieu."
+        },
+        {
+          "consigne": "Complète avec le groupe correct.",
+          "phrase": "Les récifs sont ___ pour les navires.",
+          "choix": [
+            "un danger",
+            "une danger"
+          ],
+          "reponse": 0,
+          "explication": "Le nom attribut garde son genre : un danger, même si le sujet est pluriel."
+        },
+        {
+          "consigne": "Quelle affirmation est juste ?",
+          "phrase": "Les pêcheurs sont prudents.",
+          "choix": [
+            "« prudents » est un COD",
+            "« prudents » est attribut du sujet"
+          ],
+          "reponse": 1,
+          "explication": "Après « être », jamais de COD."
+        }
+      ]
+    },
+    {
+      "jour": 7,
+      "titre": "Bilan",
+      "items": [
+        {
+          "consigne": "Quelle est la fonction du groupe en majuscules ?",
+          "phrase": "La trêve reste FRAGILE.",
+          "choix": [
+            "Attribut du sujet",
+            "COD"
+          ],
+          "reponse": 0,
+          "explication": "La trêve est fragile : attribut du sujet."
+        },
+        {
+          "consigne": "Quelle est la fonction du groupe en majuscules ?",
+          "phrase": "Les deux camps respectent LA TRÊVE.",
+          "choix": [
+            "Attribut du sujet",
+            "COD"
+          ],
+          "reponse": 1,
+          "explication": "Ils respectent quoi ? La trêve."
+        },
+        {
+          "consigne": "Quelle est la fonction du mot en majuscules ?",
+          "phrase": "Une trêve FRAGILE commence ce soir.",
+          "choix": [
+            "Attribut du sujet",
+            "Épithète"
+          ],
+          "reponse": 1,
+          "explication": "Il est collé au nom « trêve », sans verbe d'état entre les deux."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Les îles que nous avons ___ sont magnifiques.",
+          "choix": [
+            "visité",
+            "visitées"
+          ],
+          "reponse": 1,
+          "explication": "« Que » = les îles, COD placé avant avoir : accord."
+        },
+        {
+          "consigne": "Complète.",
+          "phrase": "Elles sont ___ hier et elles semblent ___.",
+          "choix": [
+            "arrivées / contentes",
+            "arrivé / contentes",
+            "arrivées / contente"
+          ],
+          "reponse": 0,
+          "explication": "Avec être, le participe s'accorde avec le sujet ; l'attribut aussi."
+        }
+      ]
+    }
+  ],
+  "etapes": {
+    "memoriser": [
+      {
+        "type": "etiquetage",
+        "consigne": "Touche chaque groupe surligné : attribut ou COD ?",
+        "mots": [
+          "Le port semble",
+          {
+            "t": "calme",
+            "r": "Attribut"
+          },
+          ", mais les marins craignent",
+          {
+            "t": "une tempête",
+            "r": "COD"
+          },
+          ". Leur chef reste",
+          {
+            "t": "prudent",
+            "r": "Attribut"
+          },
+          "et il garde",
+          {
+            "t": "son navire",
+            "r": "COD"
+          },
+          "à quai."
+        ],
+        "etiquettes": [
+          "Attribut",
+          "COD"
+        ],
+        "explication": "Le port est calme, le chef est prudent : miroir. Craindre quelque chose, garder quelque chose : cible."
+      },
+      {
+        "type": "classement",
+        "consigne": "Verbe d'état ou verbe d'action ?",
+        "categories": [
+          "Verbe d'état",
+          "Verbe d'action"
+        ],
+        "elements": [
+          {
+            "t": "sembler",
+            "c": 0
+          },
+          {
+            "t": "construire",
+            "c": 1
+          },
+          {
+            "t": "devenir",
+            "c": 0
+          },
+          {
+            "t": "attaquer",
+            "c": 1
+          },
+          {
+            "t": "paraître (fatigué)",
+            "c": 0
+          },
+          {
+            "t": "envoyer",
+            "c": 1
+          }
+        ],
+        "explication": "Un verbe d'état peut être remplacé par « être » sans changer de sujet de conversation."
+      }
+    ],
+    "comprendre": [
+      {
+        "type": "scenario",
+        "situation": "Tu écris un message au travail : « Les réponses du fournisseur restent flou… » Tu hésites sur la fin.",
+        "question": "Que choisis-tu ?",
+        "choix": [
+          "flou, car « fournisseur » est juste avant",
+          "floues, car ce sont les réponses qui restent floues",
+          "flous, car c'est le pluriel"
+        ],
+        "reponse": 1,
+        "retours": [
+          "Non : le mot juste avant le verbe n'est pas toujours le sujet.",
+          "Oui : « floues » est attribut du sujet « les réponses », féminin pluriel.",
+          "Presque : c'est bien le pluriel, mais « réponses » est féminin."
+        ],
+        "explication": "Demande « qu'est-ce qui reste… ? » avant d'accorder."
+      },
+      {
+        "type": "tri",
+        "consigne": "Sélectionne les phrases où l'attribut est mal accordé.",
+        "elements": [
+          {
+            "t": "Les frappes deviennent plus rare.",
+            "ok": true,
+            "pourquoi": "Sujet : les frappes. Il faut « rares »."
+          },
+          {
+            "t": "La situation des réfugiés reste difficile.",
+            "ok": false,
+            "pourquoi": "Sujet : la situation, au singulier. C'est correct."
+          },
+          {
+            "t": "Les îles voisines semblent isolés.",
+            "ok": true,
+            "pourquoi": "« Îles » est féminin : « isolées »."
+          },
+          {
+            "t": "Ces élections sont un tournant.",
+            "ok": false,
+            "pourquoi": "Le nom attribut garde son genre : un tournant."
+          },
+          {
+            "t": "La capitale et le port paraissent calme.",
+            "ok": true,
+            "pourquoi": "Deux sujets : « calmes »."
+          }
+        ],
+        "explication": "Trouve le sujet, puis regarde si l'attribut est un adjectif ou un nom."
+      }
+    ],
+    "verifier": [
+      {
+        "type": "qcm",
+        "consigne": "Quelle est la fonction du groupe en majuscules ?",
+        "phrase": "Cette île est devenue UNE BASE MILITAIRE.",
+        "choix": [
+          "COD",
+          "Attribut du sujet"
+        ],
+        "reponse": 1,
+        "explication": "L'île est une base militaire : c'est la même chose."
+      },
+      {
+        "type": "vrai_faux",
+        "affirmation": "Dans « Le ministre est à Paris », le groupe « à Paris » est attribut du sujet.",
+        "reponse": false,
+        "explication": "Faux : il indique un lieu, il ne dit pas ce qu'est le ministre."
+      },
+      {
+        "type": "trous",
+        "consigne": "Place chaque mot.",
+        "texte": "Les discussions semblent ___, mais l'accord reste ___.",
+        "reponses": [
+          "longues",
+          "possible"
+        ],
+        "intrus": [
+          "long",
+          "possibles"
+        ],
+        "explication": "Longues avec « les discussions », possible avec « l'accord »."
+      },
+      {
+        "type": "reponse_courte",
+        "question": "Accorde l'adjectif « prudent » : « Les autorités de l'île restent … »",
+        "reponses": [
+          "prudentes"
+        ],
+        "explication": "Sujet : les autorités, féminin pluriel."
+      },
+      {
+        "type": "classement",
+        "consigne": "Quelle est la fonction des mots en majuscules ?",
+        "categories": [
+          "Attribut du sujet",
+          "COD",
+          "Épithète"
+        ],
+        "elements": [
+          {
+            "t": "Il devient CÉLÈBRE.",
+            "c": 0
+          },
+          {
+            "t": "Il écrit UN LIVRE.",
+            "c": 1
+          },
+          {
+            "t": "C'est arrivé dans un pays VOISIN.",
+            "c": 2
+          },
+          {
+            "t": "Elle reste MAIRE.",
+            "c": 0
+          }
+        ],
+        "explication": "Miroir : attribut. Cible : COD. Collé au nom : épithète."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "nom": "Office québécois de la langue française",
+      "titre": "L'attribut",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/24285/la-grammaire/la-grammaire-actuelle/les-fonctions-et-roles-syntaxiques/lattribut"
+    },
+    {
+      "nom": "Office québécois de la langue française",
+      "titre": "Accord de l'adjectif attribut du sujet",
+      "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/23495/la-grammaire/ladjectif/accord-de-ladjectif/accord-de-ladjectif-attribut/accord-de-ladjectif-attribut-du-sujet"
+    },
+    {
+      "nom": "digiSchool",
+      "titre": "L'attribut du sujet",
+      "url": "https://www.digischool.fr/cours/l-attribut-du-sujet-1"
+    }
+  ]
+}

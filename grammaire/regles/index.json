@@ -1,6 +1,11 @@
 {
   "regles": [
     {
+      "id": "g-attribut",
+      "titre": "L'attribut du sujet",
+      "debut": "2026-12-31"
+    },
+    {
       "id": "g-cod-coi",
       "titre": "COD et COI : la clé de l'accord avec avoir",
       "debut": "2026-12-29"
