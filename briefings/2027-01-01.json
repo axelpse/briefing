@@ -1,0 +1,1037 @@
+{
+  "date": "2027-01-01",
+  "titre_du_jour": "Le pétrole bondit de 7 % sur fond de menace de guerre en Iran, la trêve tient à peu près en Ukraine, la CIA contredit Trump sur Cuba",
+  "temps_lecture": 3,
+  "essentiel": [
+    {
+      "id": "iran-petrole-bondit",
+      "titre": "Iran : Trump n'a « rien décidé », mais le pétrole bondit de 7 %",
+      "faits": "Jeudi, Donald Trump a dit à Axios n'avoir pris « aucune décision » sur de nouvelles frappes. L'Iran promet une riposte « immédiate et illimitée ». Il affirme aussi que plusieurs pétroliers ont brûlé sur des mines à Ormuz. Le baril de Brent a gagné 7 %, à environ 90 dollars.",
+      "pourquoi": "La seule menace d'une guerre renchérit l'énergie : les pays importateurs paient avant le premier tir.",
+      "non_confirme": "Seul l'Iran parle de mines. Il a annoncé sept pétroliers en feu, puis neuf. Reuters n'a pas pu le vérifier. Le centre d'information maritime dirigé par les États-Unis compte 22 navires touchés depuis le 1er décembre, mais par des projectiles.",
+      "regards": [
+        {
+          "media": "Axios (États-Unis)",
+          "angle": "Rappelle qu'avant la guerre de février, Trump disait aussi n'avoir rien décidé, alors que l'ordre était déjà donné."
+        },
+        {
+          "media": "SBS (Australie)",
+          "angle": "Souligne que Téhéran se dit prêt à la guerre, mais aussi ouvert à la diplomatie."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Le détroit d'Ormuz est la seule sortie maritime du Golfe. L'Iran borde sa rive nord, Oman sa rive sud. Avant la guerre, environ un cinquième du pétrole consommé dans le monde y passait. Les États-Unis bloquent les ports iraniens, et l'Iran rend le passage dangereux. Une mine marine coûte peu et fait peur longtemps : même quand il n'y en a pas, il faut vérifier.",
+        "racines": {
+          "origines": "L'Iran ne peut pas battre la marine américaine en bataille ouverte. Depuis les années 1980, il mise donc sur ce qui gêne sans affronter : mines, vedettes rapides, drones, missiles côtiers. Le détroit est son principal moyen de pression sur le reste du monde.",
+          "dates_cles": [
+            {
+              "date": "1979",
+              "fait": "La révolution islamique rompt l'alliance avec Washington."
+            },
+            {
+              "date": "1984-1988",
+              "fait": "« Guerre des pétroliers » : l'Iran et l'Irak attaquent les navires dans le Golfe."
+            },
+            {
+              "date": "Avril 1988",
+              "fait": "Une mine endommage un navire américain ; Washington détruit une partie de la marine iranienne."
+            },
+            {
+              "date": "28 février 2026",
+              "fait": "Les États-Unis et Israël attaquent l'Iran."
+            },
+            {
+              "date": "Juin-juillet 2026",
+              "fait": "Un cessez-le-feu est conclu, puis s'effondre en quelques semaines."
+            }
+          ],
+          "precedent": "Pendant la guerre des pétroliers, des centaines de navires ont été attaqués, mais le détroit n'a jamais été fermé complètement. Différence : les drones et missiles d'aujourd'hui sont plus précis, et les Houthis menacent en même temps la mer Rouge, l'autre grande route."
+        },
+        "pourquoi_maintenant": "Mercredi, Trump a réuni ses conseillers sans trancher. Les démocrates prennent le contrôle du Congrès la semaine prochaine et veulent limiter ses pouvoirs de guerre. Le dernier jour de l'année, peu d'investisseurs étaient actifs : les mouvements de prix ont été amplifiés, selon un analyste de Saxo Bank.",
+        "gagnants": [
+          "Les producteurs de pétrole hors du Golfe, comme la Norvège ou le Brésil.",
+          "Les partisans de la fermeté, à Washington comme à Téhéran."
+        ],
+        "perdants": [
+          "Les Iraniens, sous blocus et sous la menace de bombardements.",
+          "Les équipages des pétroliers.",
+          "Les pays pauvres qui importent leur carburant."
+        ],
+        "liens": [
+          {
+            "sujet": "Mer Rouge",
+            "explication": "La coalition saoudienne accuse les Houthis d'y poser aussi des mines (voir Défense)."
+          },
+          {
+            "sujet": "Cuba",
+            "explication": "Trump devra justifier deux fronts devant un Congrès hostile."
+          }
+        ],
+        "pour_moi": "Si la hausse dure, l'essence montera en France en quelques jours. À Mayotte, le préfet fixe les prix chaque mois : l'effet viendrait plus tard, puis toucherait aussi le fret, donc les produits importés.",
+        "a_retenir": "Sur le marché du pétrole, la peur d'une pénurie fait monter les prix autant que la pénurie."
+      },
+      "sources": [
+        {
+          "nom": "Axios",
+          "pays": "États-Unis",
+          "titre": "Trump à Axios : « Nous n'avons pas pris de décision » sur de nouvelles frappes en Iran",
+          "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Guerre en Iran, en direct : Téhéran promet une réponse « immédiate » alors que Trump envisage des frappes",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+        },
+        {
+          "nom": "Reuters (via Yahoo)",
+          "pays": "Agence",
+          "titre": "L'Iran affirme que sept pétroliers ont pris feu sur des mines à Ormuz",
+          "url": "https://www.yahoo.com/news/world/articles/iran-says-seven-tankers-caught-072201633.html"
+        },
+        {
+          "nom": "SBS",
+          "pays": "Australie",
+          "titre": "« Plus prêts que jamais » : l'Iran défie Trump",
+          "url": "https://www.sbs.com.au/news/article/we-are-more-ready-than-any-time-before-iran-dares-trump-as-threat-of-new-strikes-looms/g4x9cgx1q"
+        },
+        {
+          "nom": "Global Oil Shock",
+          "pays": "International",
+          "titre": "Le Brent termine à 90,33 dollars alors que Trump envisage des frappes",
+          "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
+        }
+      ],
+      "carte": {
+        "titre": "Deux détroits sous tension en même temps",
+        "bbox": [
+          28,
+          8,
+          68,
+          34
+        ],
+        "groupes": [
+          {
+            "nom": "Iran, qui menace Ormuz",
+            "pays": [
+              "IR"
+            ]
+          },
+          {
+            "nom": "Yémen, d'où tirent les Houthis",
+            "pays": [
+              "YE"
+            ]
+          },
+          {
+            "nom": "Pays du Golfe qui exportent surtout par Ormuz",
+            "pays": [
+              "KW",
+              "QA",
+              "BH",
+              "AE",
+              "IQ"
+            ]
+          },
+          {
+            "nom": "Arabie saoudite, qui utilise aussi la mer Rouge",
+            "pays": [
+              "SA"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Détroit d'Ormuz",
+            "lat": 26.57,
+            "lon": 56.25,
+            "cote": "droite"
+          },
+          {
+            "nom": "Bab el-Mandeb",
+            "lat": 12.58,
+            "lon": 43.33,
+            "cote": "droite"
+          },
+          {
+            "nom": "Riyad",
+            "lat": 24.71,
+            "lon": 46.68,
+            "cote": "droite"
+          }
+        ],
+        "legende": "L'Arabie saoudite peut contourner Ormuz en exportant par la mer Rouge. Si les deux passages deviennent dangereux, cette solution de secours s'affaiblit."
+      }
+    },
+    {
+      "id": "ukraine-treve-tient",
+      "titre": "Ukraine : la trêve tient à peu près, mais trois civils ont été tués",
+      "faits": "Depuis jeudi, aucune frappe à longue portée n'est signalée, selon l'armée américaine en Europe. Kiev annonce pourtant trois morts et onze blessés. Un enfant a été tué à Kharkiv. Jeudi, 350 prisonniers de chaque camp ont encore été échangés, soit 1 702 de part et d'autre en décembre.",
+      "pourquoi": "Les deux camps savent s'entendre sur les prisonniers et les pauses, pas encore sur la fin de la guerre.",
+      "non_confirme": "Kiev compte 3 940 violations russes, Moscou 420 violations ukrainiennes : aucun chiffre n'est vérifiable. Le Kremlin évoque des pourparlers dès janvier ; un responsable américain répond que « rien n'est confirmé ».",
+      "regards": [
+        {
+          "media": "Arab News, avec l'AFP (Arabie saoudite)",
+          "angle": "Raconte un rare répit à Kiev, sans alerte aérienne."
+        },
+        {
+          "media": "RFE/RL (média financé par les États-Unis)",
+          "angle": "Insiste sur les violations dont chaque camp accuse l'autre."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "C'est la deuxième de trois pauses de 48 heures négociées par Washington : Noël, Nouvel An, puis Noël orthodoxe les 6 et 7 janvier. Une trêve suspend les tirs pour un temps. Un armistice arrête la guerre sans régler le fond. Un traité de paix fixe les frontières et les garanties. L'Ukraine n'en est qu'à la première marche.",
+        "racines": {
+          "origines": "L'Ukraine est indépendante depuis 1991. Moscou accepte mal son rapprochement avec l'Union européenne et l'OTAN. La Russie a annexé la Crimée en 2014, puis lancé une invasion générale en 2022.",
+          "dates_cles": [
+            {
+              "date": "1991",
+              "fait": "L'Ukraine devient indépendante à la chute de l'URSS."
+            },
+            {
+              "date": "2014",
+              "fait": "La Russie annexe la Crimée ; la guerre commence dans le Donbass."
+            },
+            {
+              "date": "2014-2015",
+              "fait": "Les accords de Minsk prévoient un cessez-le-feu, jamais vraiment respecté."
+            },
+            {
+              "date": "24 février 2022",
+              "fait": "Invasion à grande échelle."
+            },
+            {
+              "date": "Décembre 2026",
+              "fait": "Première des trois trêves de fin d'année et grand échange de prisonniers."
+            }
+          ],
+          "precedent": "En Corée, les négociations ont duré de 1951 à 1953 pendant que les combats continuaient, en partie à cause des prisonniers. L'armistice signé alors tient toujours, sans traité de paix. Différence : en Ukraine, le sort des prisonniers avance, mais les territoires bloquent."
+        },
+        "pourquoi_maintenant": "Washington cherche des succès visibles. Un nouvel échange de 500 prisonniers par camp est prévu vers le 7 janvier, selon un négociateur ukrainien. Mais dans leurs vœux, Vladimir Poutine a promis la victoire et Volodymyr Zelensky a appelé à continuer le combat.",
+        "gagnants": [
+          "Les 3 404 prisonniers rentrés chez eux et leurs familles.",
+          "Les civils, qui ont eu une nuit de calme dans une grande partie du pays."
+        ],
+        "perdants": [
+          "Les habitants proches du front, où les drones continuent.",
+          "Ceux qui espéraient une trêve longue et surveillée."
+        ],
+        "liens": [
+          {
+            "sujet": "Italie",
+            "explication": "Un soutien européen de Kiev suspend ses nouvelles livraisons d'armes (voir Défense)."
+          },
+          {
+            "sujet": "Cuba",
+            "explication": "Un ancien ambassadeur américain, cité par Defense News, estime que la frappe sur La Havane donne un argument à Moscou."
+          }
+        ],
+        "pour_moi": "Pas d'effet immédiat. Une paix durable ferait baisser la pression sur les prix de l'énergie et des céréales, importées à Mayotte comme à Madagascar.",
+        "a_retenir": "Une trêve ne dit pas que la paix approche, seulement que les deux camps y trouvent un intérêt pendant deux jours."
+      },
+      "sources": [
+        {
+          "nom": "RFE/RL",
+          "pays": "États-Unis",
+          "titre": "L'Ukraine et la Russie s'accusent de violer la trêve au passage à la nouvelle année",
+          "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html"
+        },
+        {
+          "nom": "Arab News (avec l'AFP)",
+          "pays": "Arabie saoudite",
+          "titre": "La trêve du Nouvel An semble tenir entre la Russie et l'Ukraine",
+          "url": "https://www.arabnews.com/world/russia-ukraine-new-year-truce-appears-to-hold-3018462"
+        },
+        {
+          "nom": "ABC News",
+          "pays": "Australie",
+          "titre": "La Russie et l'Ukraine s'accusent de rompre la trêve, 700 prisonniers échangés",
+          "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+        },
+        {
+          "nom": "BBC",
+          "pays": "Royaume-Uni",
+          "titre": "La trêve du Nouvel An semble tenir",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "carte": {
+        "titre": "Kharkiv, à portée immédiate de la Russie",
+        "bbox": [
+          20,
+          43,
+          48,
+          57
+        ],
+        "groupes": [
+          {
+            "nom": "Ukraine",
+            "pays": [
+              "UA"
+            ]
+          },
+          {
+            "nom": "Russie",
+            "pays": [
+              "RU"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Kiev",
+            "lat": 50.45,
+            "lon": 30.52,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Kharkiv",
+            "lat": 49.99,
+            "lon": 36.23,
+            "cote": "droite"
+          },
+          {
+            "nom": "Moscou",
+            "lat": 55.75,
+            "lon": 37.62,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Kharkiv est à une trentaine de kilomètres de la frontière russe, Kiev en est bien plus loin. Une ville si proche reste exposée aux petits drones. Le fond de carte rattache la Crimée à la Russie, qui l'a annexée en 2014 ; l'ONU la reconnaît comme ukrainienne."
+      }
+    },
+    {
+      "id": "cuba-cia-drones",
+      "titre": "Cuba : la CIA contredit la raison donnée par Trump pour frapper",
+      "faits": "Selon des responsables cités par CNN et CBS, la CIA estimait que les drones cubains ne pouvaient pas atteindre les États-Unis. Trump avait justifié la frappe de lundi par cette menace. L'ambassade américaine suggère à ses ressortissants d'envisager de quitter l'île. À Cuba, des opposants ont été arrêtés.",
+      "pourquoi": "Si la menace n'était pas réelle, la légalité de l'attaque s'effondre, et le Congrès peut enquêter.",
+      "non_confirme": "L'évaluation de la CIA n'est pas publique : elle est rapportée par des sources anonymes. Selon Reuters, l'alerte sur les drones venait du renseignement israélien, sans confirmation américaine. Des ONG comptent sept opposants interpellés, dont un libéré.",
+      "regards": [
+        {
+          "media": "El País (Espagne)",
+          "angle": "Titre que la CIA « dément » Trump."
+        },
+        {
+          "media": "Le Monde (France)",
+          "angle": "Juge aussi « peu étayé » l'argument des bases d'espionnage russes et chinoises."
+        },
+        {
+          "media": "The Hindu (Inde)",
+          "angle": "Note que les démocrates promettent d'examiner les raisons de l'attaque."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Cuba est une île de moins de dix millions d'habitants, à 150 kilomètres de la Floride, dirigée par un parti communiste unique. Les États-Unis lui imposent un embargo depuis les années 1960. Lundi, ils ont bombardé un site du port de La Havane, en parlant de drones d'attaque. En droit international, un pays ne peut frapper sans feu vert de l'ONU que pour se défendre.",
+        "racines": {
+          "origines": "Il y a 68 ans aujourd'hui, le 1er janvier 1959, le dictateur Fulgencio Batista fuyait Cuba et la révolution de Fidel Castro l'emportait. Le nouveau pouvoir a nationalisé des biens américains et s'est rapproché de Moscou. L'hostilité ne s'est jamais éteinte.",
+          "dates_cles": [
+            {
+              "date": "1er janvier 1959",
+              "fait": "Victoire de la révolution de Fidel Castro."
+            },
+            {
+              "date": "Avril 1961",
+              "fait": "Échec du débarquement de la baie des Cochons, organisé par la CIA."
+            },
+            {
+              "date": "Octobre 1962",
+              "fait": "Crise des missiles soviétiques, au bord de la guerre nucléaire."
+            },
+            {
+              "date": "2015",
+              "fait": "Rétablissement des relations diplomatiques, avant un nouveau durcissement sous Trump."
+            },
+            {
+              "date": "28 décembre 2026",
+              "fait": "Les États-Unis bombardent le port de La Havane."
+            }
+          ],
+          "precedent": "En 2003, Washington a envahi l'Irak au nom d'armes de destruction massive qui n'existaient pas. Différence : à l'époque, la CIA avait soutenu la thèse du gouvernement. Cette fois, son doute sort dans la presse en quelques jours."
+        },
+        "pourquoi_maintenant": "Trump dit que son secrétaire d'État Marco Rubio a de « très bonnes » discussions avec La Havane, qui nie toute négociation. La frappe ressemble à un moyen de pression. Le nouveau Congrès, à majorité démocrate, arrive dimanche.",
+        "gagnants": [
+          "Les démocrates, qui tiennent un argument pour limiter les pouvoirs de guerre.",
+          "Les durs du régime cubain, qui peuvent traiter toute critique de trahison."
+        ],
+        "perdants": [
+          "Les opposants restés sur l'île.",
+          "Les Cubains, déjà éprouvés par les pénuries.",
+          "La crédibilité des États-Unis quand ils invoquent une menace."
+        ],
+        "liens": [
+          {
+            "sujet": "Iran",
+            "explication": "Les deux dossiers posent la même question : qui décide d'une guerre, le président ou le Congrès ?"
+          },
+          {
+            "sujet": "ONU",
+            "explication": "Le Conseil de sécurité s'est séparé mardi sans décision (briefing du 30 décembre)."
+          }
+        ],
+        "pour_moi": "Aucun effet direct à Mayotte. En France, le sujet est entré dans la campagne présidentielle, où Jean-Luc Mélenchon est critiqué pour sa position sur Cuba.",
+        "a_retenir": "Devant une guerre dite « préventive », la première question est : qui a vu la menace, et qui l'a vérifiée ?"
+      },
+      "sources": [
+        {
+          "nom": "El País",
+          "pays": "Espagne",
+          "titre": "La CIA dément Trump : les drones cubains ne peuvent pas atteindre les États-Unis",
+          "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html"
+        },
+        {
+          "nom": "CBS News (via Yahoo)",
+          "pays": "États-Unis",
+          "titre": "La CIA jugeait que les drones cubains ne pouvaient pas atteindre les États-Unis",
+          "url": "https://www.yahoo.com/news/us/articles/cia-assessed-cuban-made-drones-033530453.html"
+        },
+        {
+          "nom": "France Info",
+          "pays": "France",
+          "titre": "Les États-Unis suggèrent à leurs ressortissants d'envisager de quitter Cuba",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html#xtor=RSS-3-%5Bmonde%5D"
+        },
+        {
+          "nom": "Libération",
+          "pays": "France",
+          "titre": "Plusieurs ONG réclament la libération des opposants arrêtés",
+          "url": "https://www.liberation.fr/international/amerique/a-cuba-des-ong-alertent-sur-plusieurs-arrestations-dopposants-politiques-apres-les-frappes-americaines-20261229_A7LB3I57TRAMFEOGAVUQGG3SCA/"
+        },
+        {
+          "nom": "The Hindu",
+          "pays": "Inde",
+          "titre": "Le renseignement américain n'a pas trouvé les missiles évoqués par Trump",
+          "url": "https://www.thehindu.com/news/international/us-intelligence-has-not-found-cuba-developing-missiles-cited-by-trump-report/article71875622.ece"
+        }
+      ],
+      "carte": {
+        "titre": "Cuba, tout près de la Floride",
+        "bbox": [
+          -92,
+          16,
+          -68,
+          30
+        ],
+        "groupes": [
+          {
+            "nom": "Cuba, frappée lundi",
+            "pays": [
+              "CU"
+            ]
+          },
+          {
+            "nom": "États-Unis",
+            "pays": [
+              "US"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "La Havane",
+            "lat": 23.13,
+            "lon": -82.38,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Miami",
+            "lat": 25.76,
+            "lon": -80.19,
+            "cote": "droite"
+          }
+        ],
+        "legende": "La Havane est à environ 370 km de Miami. La proximité rend la menace facile à raconter, mais avoir des drones ne suffit pas : il faut qu'ils aient la portée."
+      }
+    },
+    {
+      "id": "soudan-ethiopie-metema",
+      "titre": "Soudan-Éthiopie : chacun accuse l'autre de tuer ses civils",
+      "faits": "Jeudi, un drone a frappé un hôtel de Gedaref, dans l'est du Soudan. Trois personnes sont mortes, dont un caméraman d'Al Jazeera. Khartoum dit que l'engin venait d'Éthiopie. La veille, Addis-Abeba avait accusé l'armée soudanaise d'avoir bombardé dimanche la ville éthiopienne de Metema.",
+      "pourquoi": "Quand deux États comptent leurs morts et s'accusent, un simple incident peut déclencher une guerre ouverte.",
+      "non_confirme": "L'Éthiopie parle de nombreux civils tués à Metema, sans donner de bilan. Elle affirme aussi que des brigades érythréennes opèrent au Soudan. Aucune de ces accusations n'est vérifiée. Elle nie soutenir les paramilitaires soudanais des FSR.",
+      "regards": [
+        {
+          "media": "Sudan Tribune (média soudanais)",
+          "angle": "Attribue le drone aux FSR, sur la foi de médecins et de sources militaires."
+        },
+        {
+          "media": "The Defense Post (États-Unis)",
+          "angle": "Donne la version éthiopienne et rappelle que rien n'est vérifié."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Depuis avril 2023, l'armée soudanaise combat les Forces de soutien rapide (FSR), un groupe paramilitaire. Le 25 décembre, les combats ont atteint la frontière éthiopienne. Gallabat, au Soudan, et Metema, en Éthiopie, se font face de part et d'autre d'un poste-frontière. Gedaref, grande ville agricole, est un peu plus loin à l'intérieur du Soudan.",
+        "racines": {
+          "origines": "Dans la région, chaque pays a souvent soutenu les rebelles du voisin. L'Érythrée a quitté l'Éthiopie en 1993 et l'a privée de tout accès à la mer. Les deux pays se méfient toujours. Le Soudan, lui, se dispute avec l'Éthiopie des terres fertiles et le partage des eaux du Nil.",
+          "dates_cles": [
+            {
+              "date": "1902",
+              "fait": "Un traité fixe la frontière entre l'Éthiopie et le Soudan, alors dominé par les Britanniques."
+            },
+            {
+              "date": "1993",
+              "fait": "L'Érythrée devient indépendante."
+            },
+            {
+              "date": "1998-2000",
+              "fait": "Guerre entre l'Éthiopie et l'Érythrée."
+            },
+            {
+              "date": "2020-2022",
+              "fait": "Guerre du Tigré, dans le nord de l'Éthiopie ; des dizaines de milliers de réfugiés passent au Soudan."
+            },
+            {
+              "date": "Avril 2023",
+              "fait": "Début de la guerre au Soudan."
+            },
+            {
+              "date": "25 décembre 2026",
+              "fait": "Combats à Gallabat."
+            }
+          ],
+          "precedent": "En 1998, un accrochage pour le village de Badme a déclenché entre l'Éthiopie et l'Érythrée une guerre qui a fait des dizaines de milliers de morts. Différence : cette fois, l'un des deux pays est déjà en guerre civile, et aucun n'a intérêt à ouvrir un front de plus."
+        },
+        "pourquoi_maintenant": "Le Soudan a rappelé son ambassadeur dimanche. Mardi, la Ligue arabe a soutenu son droit de se défendre. L'Éthiopie, mise en cause par Londres et Paris, contre-attaque en dénonçant à son tour des bombardements et une présence érythréenne.",
+        "gagnants": [
+          "Les FSR, si l'armée doit se disperser.",
+          "Les fournisseurs étrangers de drones et d'armes."
+        ],
+        "perdants": [
+          "Les habitants de Gedaref et de Metema.",
+          "Les journalistes, privés d'accès et pris pour cibles.",
+          "Les réfugiés soudanais, dont la route de fuite vers l'Éthiopie se ferme."
+        ],
+        "liens": [
+          {
+            "sujet": "Briefing du 30 décembre",
+            "explication": "La France affirmait que les FSR avaient attaqué depuis l'Éthiopie. Addis-Abeba répond maintenant."
+          },
+          {
+            "sujet": "Mer Rouge",
+            "explication": "Le Soudan et l'Érythrée bordent la mer où la coalition saoudienne dit avoir trouvé des mines."
+          }
+        ],
+        "pour_moi": "Pas d'effet direct à Mayotte. Une guerre plus large dans la Corne de l'Afrique pousserait davantage de personnes sur les routes de l'exil vers le sud.",
+        "a_retenir": "Une guerre entre États commence souvent par une guerre civile que les voisins n'ont pas su laisser chez l'autre."
+      },
+      "sources": [
+        {
+          "nom": "Sudan Tribune",
+          "pays": "Soudan",
+          "titre": "Un caméraman d'Al Jazeera et deux civils tués à Gedaref",
+          "url": "https://sudantribune.com/article/322974"
+        },
+        {
+          "nom": "The Defense Post",
+          "pays": "États-Unis",
+          "titre": "L'Éthiopie dit que l'armée soudanaise a tué de nombreux civils à Metema",
+          "url": "https://thedefensepost.com/2026/12/31/ethiopia-sudan-metema-shelling/"
+        },
+        {
+          "nom": "RFI",
+          "pays": "France",
+          "titre": "Attaque de drones sur Gedaref, un caméraman d'Al Jazeera tué",
+          "url": "https://www.rfi.fr/fr/afrique/20261231-est-du-soudan-attaque-de-drones-sur-gedaref-un-cam%C3%A9raman-d-al-jazeera-tu%C3%A9"
+        },
+        {
+          "nom": "BBC",
+          "pays": "Royaume-Uni",
+          "titre": "Un caméraman d'Al Jazeera tué dans la frappe d'un hôtel au Soudan",
+          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "nom": "Le Temps",
+          "pays": "Suisse",
+          "titre": "Une attaque de drones cible Gedaref",
+          "url": "https://www.letemps.ch/monde/une-attaque-de-drones-cible-gedaref-au-soudan-un-cameraman-tue"
+        }
+      ],
+      "carte": {
+        "titre": "Une frontière, trois pays qui se méfient",
+        "bbox": [
+          28,
+          6,
+          50,
+          19
+        ],
+        "groupes": [
+          {
+            "nom": "Soudan, en guerre civile",
+            "pays": [
+              "SD"
+            ]
+          },
+          {
+            "nom": "Éthiopie, accusée d'abriter les FSR",
+            "pays": [
+              "ET"
+            ]
+          },
+          {
+            "nom": "Érythrée, accusée par l'Éthiopie d'aider Khartoum",
+            "pays": [
+              "ER"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Gedaref",
+            "lat": 14.03,
+            "lon": 35.38,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Metema",
+            "lat": 12.96,
+            "lon": 36.15,
+            "cote": "droite"
+          },
+          {
+            "nom": "Khartoum",
+            "lat": 15.5,
+            "lon": 32.56,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Addis-Abeba",
+            "lat": 9.03,
+            "lon": 38.74,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Moins de 150 km séparent Gedaref de Metema, à vol d'oiseau. L'Érythrée touche les deux pays : son entrée dans le conflit l'élargirait aussitôt."
+      }
+    },
+    {
+      "id": "mozambique-niassa-reaction",
+      "titre": "Mozambique : l'État dénonce une « persécution religieuse » après le massacre de Niassa",
+      "faits": "Le 20 décembre, des hommes armés ont enlevé une cinquantaine de fidèles catholiques dans la province de Niassa. Trente-quatre ont été retrouvés décapités. Mercredi, le ministère de la Défense et l'ONU ont condamné ces violences. Le 25, huit personnes ont été tuées sur un marché du Cabo Delgado.",
+      "pourquoi": "L'insurrection jihadiste déborde de son foyer, dans le pays qui fait face à Mayotte.",
+      "non_confirme": "L'organisation État islamique est soupçonnée, mais aucune revendication n'est citée. Seize personnes restent disparues. Le ministère n'a pas donné de bilan ; les chiffres viennent de l'Église et de la police.",
+      "regards": [
+        {
+          "media": "BBC (Royaume-Uni)",
+          "angle": "Donne la parole à l'évêque, qui craint un bilan plus lourd."
+        },
+        {
+          "media": "Democracy in Africa (site de chercheurs)",
+          "angle": "Estimait déjà, après une attaque en septembre, que l'armée protège surtout la zone gazière."
+        }
+      ],
+      "comprendre": {
+        "cest_quoi": "Depuis 2017, un groupe lié à l'État islamique attaque le Cabo Delgado, à l'extrême nord-est du Mozambique. Plus de 6 600 personnes sont mortes et plus d'un million ont fui. La province est pauvre, mais sa mer contient d'immenses réserves de gaz. Niassa, sa voisine à l'ouest, est très peu peuplée et couverte en partie par une grande réserve naturelle.",
+        "racines": {
+          "origines": "Le nord du Mozambique, loin de la capitale Maputo, se sent délaissé depuis longtemps. Les musulmans y sont plus nombreux qu'au sud. Pauvreté, chômage, trafics et prédication radicale ont nourri la révolte, puis le gaz a aiguisé la frustration.",
+          "dates_cles": [
+            {
+              "date": "1975",
+              "fait": "Indépendance, après près de cinq siècles de présence portugaise."
+            },
+            {
+              "date": "1977-1992",
+              "fait": "Guerre civile."
+            },
+            {
+              "date": "Octobre 2017",
+              "fait": "Premières attaques jihadistes au Cabo Delgado."
+            },
+            {
+              "date": "Mars 2021",
+              "fait": "Attaque de Palma ; TotalEnergies suspend son projet gazier."
+            },
+            {
+              "date": "Juillet 2021",
+              "fait": "Arrivée des troupes rwandaises."
+            },
+            {
+              "date": "Janvier 2026",
+              "fait": "TotalEnergies relance le chantier de 20 milliards de dollars."
+            }
+          ],
+          "precedent": "Au Nigeria, Boko Haram a lancé son insurrection en 2009 dans un nord-est pauvre, puis a débordé au Cameroun, au Tchad et au Niger. Différence : le groupe mozambicain est bien plus petit, 500 combattants au maximum selon un analyste de l'ONG ACLED."
+        },
+        "pourquoi_maintenant": "Les soldats rwandais et mozambicains tiennent les villes et le site gazier. Les insurgés se déplacent donc vers des zones mal défendues. Attaquer des églises leur apporte aussi une attention mondiale.",
+        "gagnants": [
+          "Les insurgés, qui montrent qu'ils peuvent frapper loin de leur base.",
+          "Le Rwanda, dont l'armée devient indispensable à Maputo."
+        ],
+        "perdants": [
+          "Les villageois : plus de 1 800 ont fui après l'attaque de Niassa.",
+          "La cohabitation entre chrétiens et musulmans, longtemps paisible.",
+          "L'État, critiqué pour protéger d'abord le gaz."
+        ],
+        "liens": [
+          {
+            "sujet": "Briefing du 28 décembre",
+            "explication": "Ce massacre était un signal faible ; il est maintenant confirmé par l'Église, la police et condamné par l'ONU."
+          },
+          {
+            "sujet": "ONU",
+            "explication": "L'une des dernières condamnations d'António Guterres. Catherine Pollard assure l'intérim à partir d'aujourd'hui."
+          }
+        ],
+        "pour_moi": "Pemba, capitale du Cabo Delgado, est à environ 500 km de Mayotte. Les articles consultés ne signalent aucune menace directe contre l'île. Le lien est surtout économique, avec le chantier du français TotalEnergies, et humanitaire si les déplacements s'aggravent.",
+        "a_retenir": "Protéger une richesse sans protéger les gens autour déplace la violence au lieu de l'arrêter."
+      },
+      "sources": [
+        {
+          "nom": "BBC",
+          "pays": "Royaume-Uni",
+          "titre": "Un évêque annonce plus de 30 chrétiens décapités au Mozambique",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "nom": "ONU",
+          "pays": "International",
+          "titre": "Le secrétaire général condamne l'extension des violences au Mozambique",
+          "url": "https://press.un.org/en/2026/sgsm23426.doc.htm"
+        },
+        {
+          "nom": "Catholic World Report",
+          "pays": "États-Unis",
+          "titre": "Le ministère de la Défense condamne une « persécution religieuse »",
+          "url": "https://catholicworldreport.com/2026/12/31/mozambique-ministry-of-national-defense-condemns-religious-persecution-after-34-catholics-beheaded"
+        },
+        {
+          "nom": "Democracy in Africa",
+          "pays": "Royaume-Uni",
+          "titre": "L'enclave protégée du Mozambique : ce que Niassa révèle de la guerre",
+          "url": "https://democracyinafrica.org/mozambiques-protected-enclave-what-niassa-reveals-about-the-war/"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Total relance son projet gazier de 20 milliards de dollars au Mozambique (janvier 2026)",
+          "url": "https://www.aljazeera.com/news/2026/1/29/total-restarts-20bn-lng-project-in-mozambique-after-five-year-freeze"
+        }
+      ],
+      "carte": {
+        "titre": "Du gaz de Palma aux villages de Niassa",
+        "bbox": [
+          30,
+          -18,
+          50,
+          -8
+        ],
+        "groupes": [
+          {
+            "nom": "Mozambique",
+            "pays": [
+              "MZ"
+            ]
+          },
+          {
+            "nom": "Tanzanie, pays voisin",
+            "pays": [
+              "TZ"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Palma",
+            "lat": -10.78,
+            "lon": 40.47,
+            "cote": "droite"
+          },
+          {
+            "nom": "Pemba",
+            "lat": -12.97,
+            "lon": 40.52,
+            "cote": "droite"
+          },
+          {
+            "nom": "Lichinga",
+            "lat": -13.31,
+            "lon": 35.24,
+            "cote": "gauche"
+          },
+          {
+            "nom": "Mayotte",
+            "lat": -12.8,
+            "lon": 45.15,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Palma est proche du site gazier, bien gardé. Lichinga est la capitale de Niassa, à l'ouest. Le village attaqué n'est pas localisé précisément dans les articles consultés."
+      }
+    }
+  ],
+  "economie": [
+    {
+      "id": "cuivre-taxe-trump",
+      "titre": "Cuivre : Trump taxe les importations à 15 % dès aujourd'hui",
+      "faits": "La taxe vise le cuivre raffiné et doublera en 2028. À Londres, la tonne a bondi de plus de 9 %, à 13 088 dollars, avant de retomber. Le Chili, premier producteur mondial, conteste la mesure.",
+      "pourquoi": "Câbles, réseaux et centres de données coûteront plus cher, d'abord aux Américains eux-mêmes.",
+      "comprendre": {
+        "cest_quoi": "Le cuivre conduit très bien l'électricité : on en trouve dans les câbles, les moteurs, les voitures électriques et les centres de données. On extrait le minerai, puis on le fond et on le raffine en plaques, les cathodes. Ce sont elles que Washington taxe, pas le minerai. En 2025, les États-Unis ont raffiné 850 000 tonnes, environ la moitié de leurs besoins.",
+        "racines": {
+          "origines": "Les États-Unis ont fermé la plupart de leurs fonderies, coûteuses et polluantes. Il ne leur en reste que deux en activité pour le minerai. La fusion s'est déplacée vers l'Asie, surtout la Chine.",
+          "dates_cles": [
+            {
+              "date": "1962",
+              "fait": "Une loi américaine permet de taxer des importations au nom de la sécurité nationale."
+            },
+            {
+              "date": "2018",
+              "fait": "Trump l'utilise contre l'acier et l'aluminium."
+            },
+            {
+              "date": "2025",
+              "fait": "Les importations de cuivre raffiné battent un record, par peur d'une taxe."
+            },
+            {
+              "date": "1er janvier 2027",
+              "fait": "Entrée en vigueur des 15 %."
+            }
+          ],
+          "precedent": "En 2018, la taxe sur l'acier a aidé les aciéries américaines, mais renchéri les coûts des usines qui utilisent de l'acier. Différence : ouvrir une fonderie de cuivre prend des années."
+        },
+        "pourquoi_maintenant": "Washington veut réduire sa dépendance. Les entreprises avaient anticipé : environ 95 % du cuivre stocké par les grandes Bourses de métaux se trouve déjà aux États-Unis, selon Saxo Bank. Cela raréfie le métal ailleurs.",
+        "gagnants": [
+          "Freeport-McMoRan et Rio Tinto, qui exploitent les deux fonderies américaines.",
+          "Ceux qui avaient stocké du cuivre aux États-Unis."
+        ],
+        "perdants": [
+          "Le Chili et la RD Congo, grands fournisseurs des États-Unis.",
+          "Les fabricants américains de câbles et d'équipements."
+        ],
+        "liens": [
+          {
+            "sujet": "RD Congo",
+            "explication": "Devenue deuxième fournisseur de cathodes des États-Unis en 2025, elle est exposée."
+          },
+          {
+            "sujet": "Chili",
+            "explication": "Une mine géante y était déjà à l'arrêt (briefing du 20 décembre)."
+          }
+        ],
+        "pour_moi": "Un cuivre plus cher renchérit les travaux électriques partout, y compris la reconstruction à Mayotte. L'effet dépendra de la durée de la hausse.",
+        "a_retenir": "Une taxe sur une matière première est payée d'abord par les usines du pays qui la taxe."
+      },
+      "sources": [
+        {
+          "nom": "Blick (ATS)",
+          "pays": "Suisse",
+          "titre": "Donald Trump impose 15 % de droits de douane sur le cuivre",
+          "url": "https://www.blick.ch/fr/economie/donald-trump-impose-15percent-de-droits-de-douane-sur-le-cuivre/0qtyf88"
+        },
+        {
+          "nom": "Axios",
+          "pays": "États-Unis",
+          "titre": "Les prix du cuivre bondissent après l'annonce de Trump",
+          "url": "https://www.axios.com/2026/12/31/trump-tariff-copper-ai"
+        },
+        {
+          "nom": "Boursorama",
+          "pays": "France",
+          "titre": "Que couvrent les nouveaux droits de douane et qui approvisionne les États-Unis ?",
+          "url": "https://www.boursorama.com/bourse/actualites/que-couvrent-les-nouveaux-droits-de-douane-de-trump-sur-le-cuivre-et-qui-approvisionne-les-etats-unis-416f8cdc7f7de1478424f218eaae3b51"
+        }
+      ],
+      "carte": {
+        "titre": "D'où vient le cuivre des Américains",
+        "groupes": [
+          {
+            "nom": "États-Unis, qui taxent le cuivre raffiné",
+            "pays": [
+              "US"
+            ]
+          },
+          {
+            "nom": "Chili et RD Congo : environ 70 % des importations d'octobre 2026",
+            "pays": [
+              "CL",
+              "CD"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Chili",
+            "lat": -33.45,
+            "lon": -70.67,
+            "cote": "droite"
+          },
+          {
+            "nom": "RD Congo",
+            "lat": -4.32,
+            "lon": 15.31,
+            "cote": "droite"
+          }
+        ],
+        "legende": "En octobre 2026, le Chili fournissait près de 40 % du cuivre raffiné importé par les États-Unis, et la RD Congo près de 31 %.",
+        "source": "Chiffres cités par Boursorama"
+      }
+    },
+    {
+      "id": "voitures-chinoises-signature",
+      "titre": "Voitures chinoises : Trump signe l'interdiction jusqu'en 2042",
+      "faits": "La loi votée mi-décembre est signée. Elle bannit du marché américain les voitures chinoises et certains logiciels automobiles. Pékin critique la mesure et promet de défendre ses intérêts.",
+      "pourquoi": "Les constructeurs chinois chercheront des clients ailleurs, surtout en Europe et dans les pays émergents.",
+      "sources": [
+        {
+          "nom": "Deutsche Welle",
+          "pays": "Allemagne",
+          "titre": "Trump signe la loi interdisant les voitures chinoises jusqu'en 2042",
+          "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "nom": "BBC",
+          "pays": "Royaume-Uni",
+          "titre": "Trump signe l'interdiction des voitures chinoises",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "nom": "The Hindu",
+          "pays": "Inde",
+          "titre": "Trump signe une loi bannissant les voitures chinoises au moins jusqu'en 2042",
+          "url": "https://www.thehindu.com/news/international/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/article71875274.ece"
+        }
+      ]
+    }
+  ],
+  "defense": [
+    {
+      "id": "mer-rouge-mines",
+      "titre": "Mer Rouge : la coalition saoudienne dit avoir retiré 26 mines",
+      "faits": "Jeudi, la coalition menée par Riyad a accusé les Houthis de poser des mines dérivantes dans le sud de la mer Rouge. Le gouvernement yéménite, son allié, en a trouvé quatre sur une île.",
+      "pourquoi": "Une mine qui dérive menace tous les navires, même ceux des pays neutres.",
+      "non_confirme": "Aucune confirmation indépendante. On ignore si les quatre mines font partie des 26. L'article de The New Arab ne cite aucune réponse des Houthis.",
+      "sources": [
+        {
+          "nom": "The New Arab (avec Reuters)",
+          "pays": "Royaume-Uni",
+          "titre": "La coalition accuse les Houthis de miner la mer Rouge",
+          "url": "https://www.newarab.com/news/yemens-houthis-mining-red-sea-saudi-led-coalition-says"
+        },
+        {
+          "nom": "Arab News",
+          "pays": "Arabie saoudite",
+          "titre": "La coalition accuse les Houthis de poser des mines en mer Rouge",
+          "url": "https://www.arabnews.com/saudi-arabia/coalition-accuses-houthis-of-planting-naval-mines-in-southern-red-sea-3018425"
+        },
+        {
+          "nom": "Yemen Monitor",
+          "pays": "Yémen",
+          "titre": "La coalition annonce le retrait de 26 mines marines",
+          "url": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/192678"
+        }
+      ],
+      "carte": {
+        "titre": "Le sud de la mer Rouge, un couloir étroit",
+        "bbox": [
+          34,
+          10,
+          54,
+          21
+        ],
+        "groupes": [
+          {
+            "nom": "Yémen",
+            "pays": [
+              "YE"
+            ]
+          },
+          {
+            "nom": "Arabie saoudite, chef de la coalition",
+            "pays": [
+              "SA"
+            ]
+          }
+        ],
+        "points": [
+          {
+            "nom": "Midi",
+            "lat": 16.32,
+            "lon": 42.81,
+            "cote": "droite"
+          },
+          {
+            "nom": "Bab el-Mandeb",
+            "lat": 12.58,
+            "lon": 43.33,
+            "cote": "droite"
+          }
+        ],
+        "legende": "Les quatre mines ont été trouvées au large de Midi. L'emplacement exact des 26 autres n'est pas donné. Tout navire allant de Suez à l'océan Indien passe par ce couloir."
+      }
+    },
+    {
+      "id": "italie-armes-ukraine",
+      "titre": "Italie : plus de nouvelles armes pour Kiev avant les élections",
+      "faits": "Mardi, le gouvernement de Giorgia Meloni a prolongé son aide à l'Ukraine pour 2027. Mais il suspend les nouvelles livraisons d'armes jusqu'aux législatives, sous la pression de la Ligue de Matteo Salvini.",
+      "pourquoi": "Le soutien européen s'use de l'intérieur : 56 % des Italiens s'opposent aux livraisons, selon un sondage.",
+      "sources": [
+        {
+          "nom": "Le Monde",
+          "pays": "France",
+          "titre": "L'Italie suspend ses livraisons d'armes à l'Ukraine",
+          "url": "https://www.lemonde.fr/international/article/2026/12/30/l-italie-suspend-ses-livraisons-d-armes-a-l-ukraine_6826636_3210.html"
+        },
+        {
+          "nom": "Censor.net (avec Reuters)",
+          "pays": "Ukraine",
+          "titre": "L'Italie prolonge son aide, mais ne livrera pas de nouvelles armes avant les élections",
+          "url": "https://censor.net/en/news/4041186/italy-has-extended-its-aid-to-ukraine-into-2027-but-will-not-supply-any-new-weapons-before"
+        }
+      ]
+    },
+    {
+      "id": "niger-mahamid-delai-expire",
+      "titre": "Niger : le délai donné aux Mahamid a expiré",
+      "faits": "Jeudi était le dernier jour pour que cette minorité arabe quitte le pays. La junte l'accuse de soutenir des groupes armés, ce qu'elle nie. Des dizaines de milliers de personnes ont déjà fui.",
+      "pourquoi": "Privés de papiers, beaucoup risquent de n'appartenir à aucun État.",
+      "non_confirme": "Les chiffres varient fortement : l'ONU comptait au moins 14 759 départs avant Noël, The Guardian et France 24 parlent de dizaines de milliers. On ignore comment la junte traitera ceux qui restent.",
+      "sources": [
+        {
+          "nom": "France 24",
+          "pays": "France",
+          "titre": "Les Mahamid expulsés fuient le Niger alors que l'échéance approche",
+          "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261230-les-mahamid-expuls%C3%A9s-fuient-le-niger-alors-que-les-fronti%C3%A8res-se-ferment-et-que-l-%C3%A9ch%C3%A9ance-approche"
+        },
+        {
+          "nom": "The Guardian",
+          "pays": "Royaume-Uni",
+          "titre": "Des dizaines de milliers d'Arabes fuient le Niger avant l'expulsion",
+          "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+        },
+        {
+          "nom": "Al Jazeera",
+          "pays": "Qatar",
+          "titre": "Pourquoi les Arabes Mahamid fuient le Niger vers le Nigeria",
+          "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria"
+        }
+      ]
+    }
+  ],
+  "signaux_faibles": [
+    {
+      "id": "moteurs-chinois-drones-russes",
+      "titre": "Des moteurs chinois dans les nouveaux drones russes",
+      "faits": "Des experts cités par The Guardian affirment que les drones russes à réaction, capables d'atteindre 600 km/h, volent surtout avec des moteurs venus de Chine.",
+      "pourquoi": "Plus rapides, ils échappent mieux à la défense ukrainienne.",
+      "non_confirme": "Une seule source pour l'instant. Il s'agit de technologies à double usage, civil et militaire : cela ne prouve pas une livraison décidée par Pékin.",
+      "sources": [
+        {
+          "nom": "The Guardian",
+          "pays": "Royaume-Uni",
+          "titre": "Des moteurs chinois propulsent la nouvelle vague de drones russes",
+          "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine"
+        }
+      ]
+    }
+  ],
+  "a_surveiller": [
+    {
+      "quand": "Samedi 2 janv., 0 h 01 à Mayotte",
+      "evenement": "Fin de la trêve du Nouvel An en Ukraine.",
+      "enjeu": "Après celle de Noël, Moscou avait frappé en quelques minutes."
+    },
+    {
+      "quand": "Dimanche 3 janv., Washington",
+      "evenement": "Entrée en fonction du nouveau Congrès, à majorité démocrate.",
+      "enjeu": "Il veut limiter les pouvoirs de guerre de Trump sur l'Iran et Cuba."
+    }
+  ]
+}
