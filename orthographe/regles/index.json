@@ -1,6 +1,11 @@
 {
  "regles": [
   {
+   "id": "leur-leurs",
+   "titre": "leur ou leurs ?",
+   "debut": "2027-01-01"
+  },
+  {
    "id": "quel-quelle",
    "titre": "quel, quelle, qu'elle",
    "debut": "2026-12-30"

@@ -1,0 +1,743 @@
+{
+ "id": "leur-leurs",
+ "titre": "leur ou leurs ?",
+ "debut": "2027-01-01",
+ "accroche": "« Je leurs ai dit » : la faute paraît logique, puisqu'on parle à plusieurs personnes. Pourtant, ce s n'existe pas. Pourquoi ?",
+ "rappel": {
+  "regle": "Devant un verbe, « leur » est un pronom : jamais de s. Devant un nom, c'est un déterminant : il prend un s si le nom est au pluriel.",
+  "astuce": "Remplace par « lui ». Ça marche ? Écris leur, sans s. Ça ne marche pas ? Regarde le nom : pluriel, leurs."
+ },
+ "carte_mentale": {
+  "centre": "leur ou leurs ?",
+  "branches": [
+   {
+    "titre": "Devant un verbe",
+    "ico": "🗣️",
+    "points": [
+     "Pronom : **jamais** de s",
+     "Je [leur] parle, on [leur] a dit"
+    ]
+   },
+   {
+    "titre": "Devant un nom",
+    "ico": "📦",
+    "points": [
+     "Il s'accorde avec le nom",
+     "[leur] île, [leurs] îles"
+    ]
+   },
+   {
+    "titre": "Le test",
+    "ico": "🧪",
+    "points": [
+     "« lui » possible → [leur]"
+    ]
+   },
+   {
+    "titre": "Le leur, les leurs",
+    "ico": "🔑",
+    "points": [
+     "Singulier : le [leur], la [leur]",
+     "Pluriel : les [leurs]"
+    ]
+   },
+   {
+    "titre": "Pièges",
+    "ico": "⚠️",
+    "points": [
+     "Un adjectif peut cacher le nom : [leurs] vraies **raisons**",
+     "Jamais « leures »"
+    ]
+   }
+  ],
+  "mnemo": {
+   "phrase": "Si LUI peut entrer, le S reste dehors",
+   "liste": "je lui parle → je leur parle ; mais « lui cahiers » est impossible → leurs cahiers",
+   "image": "🚪👤🐍",
+   "explication": "Lui n'a pas de s, et leur, son pluriel, n'en prend pas non plus."
+  }
+ },
+ "regle": [
+  {
+   "titre": "📌 La règle",
+   "texte": "Tu as vu en grammaire que le pronom remplace un nom et que le déterminant l'accompagne. « Leur » peut être l'un ou l'autre, et tout part de là.\n\nDevant un verbe, leur est un pronom. Il veut dire « à eux » ou « à elles ». Il ne prend jamais de s : je leur écris.\n\nDevant un nom, leur est un déterminant. Il dit à qui appartient la chose. Il s'accorde en nombre avec ce nom : leur maison, leurs maisons.",
+   "schema": {
+    "type": "phrase",
+    "titre": "Le voisin de droite décide",
+    "phrases": [
+     [
+      "Je",
+      {
+       "t": "leur",
+       "nature": "pronom",
+       "etiquette": "à eux",
+       "id": "a"
+      },
+      {
+       "t": "écris.",
+       "nature": "verbe",
+       "id": "b"
+      }
+     ],
+     [
+      "Ils vendent",
+      {
+       "t": "leurs",
+       "nature": "determinant",
+       "etiquette": "pluriel",
+       "id": "c"
+      },
+      {
+       "t": "bateaux.",
+       "nature": "nom",
+       "id": "d"
+      }
+     ]
+    ],
+    "liens": [
+     {
+      "de": "a",
+      "vers": "b",
+      "nom": "complète"
+     },
+     {
+      "de": "c",
+      "vers": "d",
+      "nom": "s'accorde avec"
+     }
+    ],
+    "legende": "Un verbe à droite : pas de s. Un nom pluriel à droite : un s."
+   }
+  },
+  {
+   "titre": "🔍 « Il y a plusieurs personnes, donc leurs » : faux !",
+   "texte": "C'est la croyance qui cause presque toutes les fautes. Le s ne dépend pas du nombre de personnes.\n\n« Je leur ai parlé » : à dix personnes ou à mille, on écrit leur. Ce mot est déjà le pluriel de lui. Lui ajouter un s reviendrait à le mettre deux fois au pluriel.\n\nDécomposons. Je (sujet) + leur (pronom, à eux) + ai (auxiliaire) + parlé (participe).\n\nDevant un nom, le s ne compte pas non plus les propriétaires, mais les choses. « Les Comoriens et leur président » : des milliers de personnes, un seul président, donc pas de s.",
+   "schema": {
+    "type": "tableau",
+    "titre": "Ce que compte le s",
+    "colonnes": [
+     "",
+     "Devant un verbe",
+     "Devant un nom"
+    ],
+    "lignes": [
+     [
+      "Nature",
+      "{pronom:Pronom}",
+      "{determinant:Déterminant}"
+     ],
+     [
+      "Le s dépend de…",
+      "Rien : jamais de s",
+      "Du nom qui suit"
+     ],
+     [
+      "Exemple",
+      "Je *leur* ai parlé",
+      "*leur* président, *leurs* ministres"
+     ]
+    ],
+    "legende": "Le nombre de personnes n'apparaît nulle part : il ne décide jamais du s."
+   }
+  },
+  {
+   "titre": "💡 L'astuce pour ne plus se tromper",
+   "texte": "1. Remplace par « lui », comme s'il n'y avait qu'une personne.\n2. La phrase marche ? C'est le pronom : leur, sans s. « Je leur réponds » : je lui réponds.\n3. Elle ne marche pas ? Cherche le nom qui suit. Singulier : leur. Pluriel : leurs.\n\nAutre test devant un nom : remplace par « son » ou « ses ». « Ses cahiers » donne leurs cahiers ; « son cahier » donne leur cahier.",
+   "schema": {
+    "type": "manip",
+    "titre": "Le test de « lui »",
+    "lignes": [
+     {
+      "avant": "Je *leur* réponds.",
+      "geste": "→ lui",
+      "apres": "Je *lui* réponds.",
+      "verdict": "Possible : leur, sans s",
+      "ok": true
+     },
+     {
+      "avant": "On *leur* a menti.",
+      "geste": "→ lui",
+      "apres": "On *lui* a menti.",
+      "verdict": "Possible : leur, sans s",
+      "ok": true
+     },
+     {
+      "avant": "Ils rangent *leurs* cahiers.",
+      "geste": "→ lui",
+      "apres": "Ils rangent *lui* cahiers.",
+      "verdict": "Impossible : accord avec cahiers",
+      "ok": false
+     }
+    ],
+    "legende": "Si « lui » entre dans la phrase, le s reste dehors."
+   }
+  },
+  {
+   "titre": "⚠️ Les pièges",
+   "texte": "L'adjectif entre les deux. « Leurs vraies raisons » : le nom est « raisons », pas « vraies ».\n\nUn objet chacun. « Ils ont mis leur casque » : chacun en a un. Le singulier est le plus courant, mais le pluriel se rencontre aussi. Les deux se défendent, donc aucun exercice ne te piégera là-dessus.\n\nLe leur, la leur, les leurs. Après le, la ou les, il remplace un nom déjà cité et prend un s au pluriel : nos bateaux et les leurs.\n\nPas de féminin. On écrit leur maison, jamais « leure »."
+  }
+ ],
+ "exemples": [
+  {
+   "bon": "Le Conseil de sécurité leur a demandé de reculer.",
+   "pourquoi": "« Lui a demandé » marche : pronom, pas de s."
+  },
+  {
+   "bon": "Les réfugiés ont perdu leurs papiers.",
+   "pourquoi": "« Papiers » est un nom pluriel : leurs."
+  },
+  {
+   "bon": "Notre accord est signé, le leur attend encore.",
+   "pourquoi": "Après « le », singulier : il remplace « leur accord »."
+  }
+ ],
+ "exercices": [
+  {
+   "jour": 1,
+   "titre": "Découverte : verbe ou nom juste après ?",
+   "items": [
+    {
+     "phrase": "Le maire ___ parle en shimaoré.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 0,
+     "explication": "Derrière, un verbe : parle. « Il lui parle » marche : leur, sans s."
+    },
+    {
+     "phrase": "Les élèves rangent ___ cahiers.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 1,
+     "explication": "Derrière, un nom pluriel : cahiers. On écrit leurs."
+    },
+    {
+     "phrase": "Je ___ donne rendez-vous à la barge.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 0,
+     "explication": "« Je lui donne » marche : pronom, jamais de s."
+    },
+    {
+     "phrase": "Les deux pays ferment ___ frontière commune.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 0,
+     "explication": "Frontière est au singulier : leur."
+    },
+    {
+     "phrase": "Les ministres défendent ___ projets.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 1,
+     "explication": "Projets est au pluriel : leurs."
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "titre": "Devant un verbe : jamais de s",
+   "items": [
+    {
+     "phrase": "L'ONU ___ demande de cesser les combats.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 0,
+     "explication": "« L'ONU lui demande » : pronom invariable, même s'il désigne dix pays."
+    },
+    {
+     "phrase": "On ___ a promis de l'eau potable.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 0,
+     "explication": "Derrière, l'auxiliaire « a » : on lui a promis, donc leur."
+    },
+    {
+     "phrase": "Ce traité ne ___ plaît pas.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 0,
+     "explication": "« Ne lui plaît pas » : pronom, sans s."
+    },
+    {
+     "phrase": "Il faut ___ expliquer les règles du vote.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 0,
+     "explication": "Derrière, un infinitif : lui expliquer, donc leur."
+    },
+    {
+     "phrase": "Dites-___ que le bateau est annulé.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 0,
+     "explication": "« Dites-lui » : après l'impératif aussi, c'est le pronom, sans s."
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "titre": "Devant un nom : il s'accorde",
+   "items": [
+    {
+     "phrase": "Les pêcheurs réparent ___ filets.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 1,
+     "explication": "Filets, pluriel : leurs."
+    },
+    {
+     "phrase": "Les Comoriens élisent ___ président.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 0,
+     "explication": "Un seul président : leur."
+    },
+    {
+     "phrase": "Les navires ont changé ___ itinéraires habituels.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 1,
+     "explication": "Itinéraires habituels, pluriel : leurs."
+    },
+    {
+     "phrase": "Les insulaires attendent ___ courrier.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 0,
+     "explication": "Courrier, singulier : leur."
+    },
+    {
+     "phrase": "Les entreprises paient ___ impôts en mai.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 1,
+     "explication": "Impôts, pluriel : leurs."
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "titre": "Le nom caché derrière un adjectif",
+   "items": [
+    {
+     "phrase": "Les diplomates cachent ___ vraies intentions.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 1,
+     "explication": "Le nom est intentions, au pluriel : leurs."
+    },
+    {
+     "phrase": "Les joueurs fêtent ___ première victoire.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 0,
+     "explication": "Le nom est victoire, au singulier : leur."
+    },
+    {
+     "phrase": "Les habitants racontent ___ longues nuits sans électricité.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 1,
+     "explication": "Le nom est nuits, au pluriel : leurs."
+    },
+    {
+     "phrase": "Les alliés ont revu ___ ancien accord.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 0,
+     "explication": "Le nom est accord, au singulier : leur."
+    },
+    {
+     "phrase": "Les juges donnent ___ premiers avis.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 1,
+     "explication": "Avis ne change pas, mais premiers montre le pluriel : leurs."
+    }
+   ]
+  },
+  {
+   "jour": 5,
+   "titre": "Le verbe n'est pas toujours collé",
+   "items": [
+    {
+     "phrase": "Je ___ en parlerai demain.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 0,
+     "explication": "« Je lui en parlerai » : pronom, même si « en » s'intercale."
+    },
+    {
+     "phrase": "La mairie ne ___ a rien dit.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 0,
+     "explication": "« Ne lui a rien dit » : pronom."
+    },
+    {
+     "phrase": "Les voisins ? Je vais ___ rendre les clés.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 0,
+     "explication": "« Je vais lui rendre » : pronom devant un infinitif."
+    },
+    {
+     "phrase": "Les voisins ? J'ai retrouvé ___ clés.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 1,
+     "explication": "Derrière, un nom pluriel : clés. Leurs."
+    },
+    {
+     "phrase": "Ces accords, on ___ doit dix ans de paix.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 0,
+     "explication": "« On lui doit » : pronom, même pour des choses."
+    }
+   ]
+  },
+  {
+   "jour": 6,
+   "titre": "Le leur, la leur, les leurs",
+   "items": [
+    {
+     "phrase": "Nos bateaux sont au port, les ___ sont en mer.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 1,
+     "explication": "Après « les », leurs prend un s : les leurs."
+    },
+    {
+     "phrase": "Notre île est petite, la ___ est immense.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 0,
+     "explication": "Après « la », singulier : la leur."
+    },
+    {
+     "phrase": "Nous avons un budget ; ils attendent toujours le ___.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 0,
+     "explication": "Après « le », singulier : le leur."
+    },
+    {
+     "phrase": "Mes papiers sont prêts, mais pas les ___.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 1,
+     "explication": "Après « les » : les leurs."
+    },
+    {
+     "phrase": "Ils sont rentrés passer les fêtes auprès des ___.",
+     "choix": [
+      "leur",
+      "leurs"
+     ],
+     "reponse": 1,
+     "explication": "« Auprès des leurs », c'est-à-dire de leurs proches : de + les leurs."
+    }
+   ]
+  },
+  {
+   "jour": 7,
+   "titre": "Bilan : deux trous et rappels",
+   "items": [
+    {
+     "phrase": "Je ___ ai rendu ___ passeports.",
+     "choix": [
+      "leur / leurs",
+      "leurs / leurs",
+      "leur / leur"
+     ],
+     "reponse": 0,
+     "explication": "Je lui ai rendu : leur. Passeports, pluriel : leurs."
+    },
+    {
+     "phrase": "___ avocats ___ conseillent d'attendre.",
+     "choix": [
+      "Leurs / leurs",
+      "Leurs / leur",
+      "Leur / leur"
+     ],
+     "reponse": 1,
+     "explication": "Avocats, pluriel : leurs. « Lui conseillent » : leur."
+    },
+    {
+     "phrase": "Rappel du participe passé : leurs filles sont ___ hier.",
+     "choix": [
+      "parties",
+      "parti",
+      "partie"
+     ],
+     "reponse": 0,
+     "explication": "Avec être, accord avec le sujet « leurs filles », féminin pluriel : parties."
+    },
+    {
+     "phrase": "Rappel de quel : je leur demande ___ route ils prendront.",
+     "choix": [
+      "qu'elle",
+      "quelle",
+      "quel"
+     ],
+     "reponse": 1,
+     "explication": "La question porte sur route, féminin singulier : quelle."
+    },
+    {
+     "phrase": "La banque ___ refuse un prêt malgré ___ efforts.",
+     "choix": [
+      "leurs / leurs",
+      "leur / leur",
+      "leur / leurs"
+     ],
+     "reponse": 2,
+     "explication": "« Lui refuse » : leur. Efforts, pluriel : leurs."
+    }
+   ]
+  }
+ ],
+ "etapes": {
+  "memoriser": [
+   {
+    "type": "classement",
+    "consigne": "Quel mot faut-il écrire dans le trou ?",
+    "categories": [
+     "leur",
+     "leurs"
+    ],
+    "elements": [
+     {
+      "t": "Tu … écris.",
+      "c": 0
+     },
+     {
+      "t": "… valises (plusieurs)",
+      "c": 1
+     },
+     {
+      "t": "On … a répondu.",
+      "c": 0
+     },
+     {
+      "t": "… capitale (une seule)",
+      "c": 0
+     },
+     {
+      "t": "… longs voyages",
+      "c": 1
+     },
+     {
+      "t": "les … (ceux d'eux)",
+      "c": 1
+     }
+    ],
+    "explication": "« Lui » possible ou nom singulier : leur. Nom pluriel, ou après « les » : leurs."
+   },
+   {
+    "type": "etiquetage",
+    "consigne": "Donne la nature de chaque mot à étiqueter.",
+    "mots": [
+     "Je",
+     {
+      "t": "leur",
+      "r": "Pronom"
+     },
+     "rends",
+     {
+      "t": "leurs",
+      "r": "Déterminant"
+     },
+     "livres",
+     ", et ils",
+     {
+      "t": "leur",
+      "r": "Pronom"
+     },
+     "manquaient."
+    ],
+    "etiquettes": [
+     "Pronom",
+     "Déterminant"
+    ],
+    "explication": "Devant rends et manquaient, des verbes : pronom. Devant livres, un nom : déterminant."
+   }
+  ],
+  "comprendre": [
+   {
+    "type": "scenario",
+    "situation": "Tu écris à tes collègues au sujet de deux clients : « Je (leur) ai envoyé le devis hier. »",
+    "question": "Comment écris-tu le mot entre parenthèses ?",
+    "choix": [
+     "leurs, car il y a deux clients",
+     "leur, car un verbe suit",
+     "leurs, car le devis est pour eux"
+    ],
+    "reponse": 1,
+    "retours": [
+     "Le nombre de personnes ne compte pas : leur est déjà un pluriel.",
+     "Oui : « je lui ai envoyé » marche, donc pas de s.",
+     "« À eux », c'est justement le sens du pronom leur, invariable."
+    ],
+    "explication": "Derrière, il y a l'auxiliaire « ai » : c'est le pronom."
+   },
+   {
+    "type": "tri",
+    "consigne": "Sélectionne les phrases correctes.",
+    "elements": [
+     {
+      "t": "Je leurs téléphone ce soir.",
+      "ok": false,
+      "pourquoi": "Je lui téléphone : leur."
+     },
+     {
+      "t": "Ils ont vendu leurs deux voitures.",
+      "ok": true,
+      "pourquoi": "Voitures, pluriel : leurs."
+     },
+     {
+      "t": "Le juge leur a donné raison.",
+      "ok": true,
+      "pourquoi": "Lui a donné : leur."
+     },
+     {
+      "t": "Les parents accompagnent leur enfants.",
+      "ok": false,
+      "pourquoi": "Enfants, pluriel : leurs."
+     },
+     {
+      "t": "Vos idées valent les leurs.",
+      "ok": true,
+      "pourquoi": "Après « les » : leurs."
+     }
+    ],
+    "explication": "Essaie d'abord « lui », puis regarde le nom."
+   }
+  ],
+  "verifier": [
+   {
+    "type": "qcm",
+    "phrase": "Les deux présidents ont confronté ___ points de vue.",
+    "choix": [
+     "leur",
+     "leurs"
+    ],
+    "reponse": 1,
+    "explication": "Points, pluriel : leurs."
+   },
+   {
+    "type": "vrai_faux",
+    "affirmation": "Quand on parle à plusieurs personnes, on écrit « je leurs parle ».",
+    "reponse": false,
+    "explication": "Faux : devant un verbe, leur ne prend jamais de s."
+   },
+   {
+    "type": "trous",
+    "texte": "On ___ a confisqué ___ papiers.",
+    "reponses": [
+     "leur",
+     "leurs"
+    ],
+    "intrus": [
+     "leures"
+    ],
+    "explication": "On lui a confisqué : leur. Papiers, pluriel : leurs."
+   },
+   {
+    "type": "reponse_courte",
+    "question": "Par quel mot remplaces-tu « leur » pour vérifier que c'est un pronom ?",
+    "reponses": [
+     "lui",
+     "par lui",
+     "le mot lui"
+    ],
+    "explication": "Je leur parle, je lui parle : ça marche, donc pas de s."
+   },
+   {
+    "type": "qcm",
+    "phrase": "Nos écoles rouvrent lundi, les ___ restent fermées.",
+    "choix": [
+     "leur",
+     "leurs"
+    ],
+    "reponse": 1,
+    "explication": "Après « les », il remplace « leurs écoles » : les leurs, avec un s."
+   }
+  ]
+ },
+ "sources": [
+  {
+   "nom": "Office québécois de la langue française",
+   "titre": "Les homophones leur et leur(s)",
+   "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/22360/la-grammaire/les-homophones-grammaticaux/les-homophones-leur-et-leurs"
+  },
+  {
+   "nom": "Office québécois de la langue française",
+   "titre": "Accord du déterminant possessif leur",
+   "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/22773/la-grammaire/les-determinants/determinants-possessifs/accord-du-determinant-possessif-leur"
+  },
+  {
+   "nom": "Larousse",
+   "titre": "leur, leurs",
+   "url": "https://www.larousse.fr/dictionnaires/francais/leur"
+  }
+ ]
+}
