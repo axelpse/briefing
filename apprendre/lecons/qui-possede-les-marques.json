@@ -1,0 +1,512 @@
+{
+ "id": "qui-possede-les-marques",
+ "titre": "Qui possède les marques ?",
+ "temps_lecture": 5,
+ "accroche": "En France, une lessive Persil, un bouillon Knorr, un savon Dove : trois marques, trois rayons, l'impression d'avoir choisi. Pourtant, ces noms ont longtemps rempli la même caisse, celle d'Unilever. Qui se cache derrière les étiquettes ?",
+ "carte_mentale": {
+  "centre": "Qui possède les marques ?",
+  "sous_titre": "derrière l'étiquette, un groupe",
+  "branches": [
+   {
+    "titre": "Marque ou groupe ?",
+    "ico": "🏷️",
+    "points": [
+     "La **marque** : le nom sur le produit",
+     "Le **groupe** : celui qui la possède"
+    ]
+   },
+   {
+    "titre": "Pourquoi tant de marques ?",
+    "ico": "🧺",
+    "points": [
+     "Viser **plusieurs clients** à la fois",
+     "Occuper le rayon, répartir le risque"
+    ]
+   },
+   {
+    "titre": "Exemples",
+    "ico": "🔎",
+    "points": [
+     "**Nestlé** : Nescafé, Maggi, KitKat",
+     "**LVMH** : Louis Vuitton, Dior, Sephora",
+     "**Kering** : Gucci"
+    ]
+   },
+   {
+    "titre": "Ce que ça change",
+    "ico": "⚖️",
+    "points": [
+     "Moins de concurrence qu'il n'y paraît",
+     "Un scandale touche une marque, pas le nom du groupe"
+    ]
+   },
+   {
+    "titre": "Comment vérifier ?",
+    "ico": "🔍",
+    "points": [
+     "Lire les petites lignes au dos",
+     "Chercher le site du groupe"
+    ]
+   }
+  ],
+  "mnemo": {
+   "phrase": "La marque est le MASQUE, le groupe est le VISAGE",
+   "liste": "marque = nom que l'on voit ; groupe = propriétaire qui décide et encaisse",
+   "image": "🎭🏢",
+   "explication": "Un même visage peut porter des dizaines de masques, et vendre un masque à un autre."
+  }
+ },
+ "sections": [
+  {
+   "titre": "🏷️ La marque et le groupe",
+   "texte": "Tu as vu que les multinationales pèsent par leurs investissements et leur influence. Voyons maintenant comment elles entrent dans ta cuisine, souvent sans dire leur nom.\n\nUne marque est un nom protégé par la loi, attaché à un produit. Un groupe est l'entreprise qui possède ce nom, décide du prix et encaisse les ventes. Le groupe apparaît rarement en grand : il faut lire le dos du paquet.\n\nEn 2013, l'ONG Oxfam a étudié les dix plus grandes entreprises mondiales de l'alimentation et des boissons : Nestlé, Unilever, Danone, Coca-Cola, PepsiCo, Mars, Mondelez, General Mills, Kellogg's et Associated British Foods. Ensemble, elles vendaient pour environ un milliard de dollars par jour.\n\nAttention à une image très partagée, selon laquelle « dix entreprises contrôlent tout ce que nous mangeons ». C'est exagéré : elle oublie les produits frais, les marchés, les marques locales et celles des supermarchés.",
+   "carte": {
+    "titre": "D'où viennent les dix géants étudiés par Oxfam",
+    "bbox": [
+     -130,
+     15,
+     30,
+     65
+    ],
+    "groupes": [
+     {
+      "nom": "États-Unis : six groupes",
+      "pays": [
+       "US"
+      ]
+     },
+     {
+      "nom": "Royaume-Uni : Unilever et Associated British Foods",
+      "pays": [
+       "GB"
+      ]
+     },
+     {
+      "nom": "Suisse : Nestlé",
+      "pays": [
+       "CH"
+      ]
+     },
+     {
+      "nom": "France : Danone",
+      "pays": [
+       "FR"
+      ]
+     }
+    ],
+    "legende": "Les dix sièges se trouvent dans quatre pays riches. Les matières premières, comme le cacao ou le café, viennent surtout de pays du Sud.",
+    "source": "Liste d'Oxfam, 2013 ; pays des sièges"
+   }
+  },
+  {
+   "titre": "🧺 Pourquoi garder plusieurs noms ?",
+   "texte": "Pour parler à des clients différents. Un même groupe peut vendre un produit bon marché et un autre haut de gamme. S'ils portaient le même nom, le premier abîmerait l'image du second.\n\nPour occuper le rayon. Trois marques du même groupe côte à côte laissent moins de place aux concurrents.\n\nPour limiter les dégâts. Si une marque subit un scandale, les autres continuent de se vendre.\n\nPour grandir plus vite. Créer une marque connue prend des décennies. L'acheter prend quelques mois. Nestlé a ainsi acquis Maggi en 1947, Perrier en 1992 et San Pellegrino en 1998. Le groupe vend aujourd'hui dans 185 pays, pour 89,5 milliards de francs suisses en 2025."
+  },
+  {
+   "titre": "👜 Le luxe : des maisons rivales, un propriétaire",
+   "texte": "LVMH est né en 1987 de la fusion de Louis Vuitton et de Moët Hennessy. Le groupe possède plus de 75 « maisons » : Louis Vuitton, Dior, Bulgari, Tiffany, mais aussi les parfumeries Sephora. En 2025, il a vendu pour 80,8 milliards d'euros.\n\nDepuis février 2026, la famille de Bernard Arnault détient un peu plus de 50 % du capital et près de 66 % des droits de vote. L'écart s'explique : certaines actions gardées longtemps comptent double lors des votes.\n\nSon grand rival français, Kering, possède Gucci. Beaucoup de gens connaissent Gucci ; bien moins connaissent Kering. Les groupes de luxe entretiennent cette discrétion, car ils vendent l'histoire d'une maison et non celle d'un groupe."
+  },
+  {
+   "titre": "🔄 Les marques changent de mains",
+   "texte": "Une marque se vend comme un immeuble. Unilever, né vers 1930 de l'union d'un fabricant de savon britannique et d'un fabricant de margarine néerlandais, a longtemps vendu de tout.\n\nIl se recentre maintenant sur la beauté et l'hygiène. Fin 2025, il s'est séparé de ses glaces, dont Magnum et Ben & Jerry's. En mars 2026, il a annoncé le mariage de son alimentation, avec Knorr et Hellmann's, et de l'américain McCormick, le géant des épices. L'opération doit se conclure d'ici mi-2027, si les autorités l'acceptent.\n\nNestlé, lui, a annoncé en juillet 2026 la vente de la moitié de ses eaux, dont Perrier et Vittel, au fonds américain Platinum Equity.\n\nUn même nom peut aussi être exploité par deux rivaux. La lessive Persil est vendue par Unilever en France et au Royaume-Uni, mais par l'allemand Henkel en Allemagne. Une marque est un droit, et ce droit se découpe par pays."
+  },
+  {
+   "titre": "⚖️ Et pour nous ?",
+   "texte": "Savoir qui possède quoi sert à trois choses.\n\nComparer les prix. Deux marques d'un même groupe ne se font pas une vraie guerre des prix.\n\nDemander des comptes. En mai 2025, une commission d'enquête du Sénat a reproché à Nestlé Waters d'avoir contourné pendant des années les règles sur la filtration de ses eaux minérales. Elle a aussi accusé l'État d'avoir dissimulé l'affaire. Devant les sénateurs, les dirigeants ont assuré que leurs eaux étaient pures à la source. Un rapport parlementaire n'est pas un jugement. Un juge d'instruction enquête depuis 2025, après des plaintes de l'association Foodwatch.\n\nComprendre son île. À Mayotte, la question se pose surtout pour les magasins. En 2020, le groupe martiniquais GBH a racheté Vindemia, propriétaire des enseignes Jumbo et Score. Une étude prévoyait que deux groupes tiendraient 84 % du marché. GBH conteste toute position dominante, et l'Autorité de la concurrence avait donné son accord.",
+   "carte": {
+    "titre": "GBH : de la Martinique à l'océan Indien",
+    "bbox": [
+     -70,
+     -30,
+     65,
+     52
+    ],
+    "groupes": [
+     {
+      "nom": "France",
+      "pays": [
+       "FR"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Martinique",
+      "lat": 14.64,
+      "lon": -61.02,
+      "cote": "droite"
+     },
+     {
+      "nom": "Mayotte",
+      "lat": -12.8,
+      "lon": 45.15,
+      "cote": "gauche"
+     },
+     {
+      "nom": "La Réunion",
+      "lat": -21.11,
+      "lon": 55.53,
+      "cote": "gauche"
+     }
+    ],
+    "fleches": [
+     {
+      "nom": "Expansion de GBH (schématique)",
+      "de": [
+       14.64,
+       -61.02
+      ],
+      "vers": [
+       -12.8,
+       45.15
+      ]
+     }
+    ],
+    "legende": "Un groupe né en Martinique vend à Mayotte, à plus de 11 000 km. Derrière une enseigne locale, le propriétaire peut être très loin."
+   }
+  }
+ ],
+ "chiffres": [
+  {
+   "valeur": "89,5 Md CHF",
+   "legende": "ventes de Nestlé en 2025",
+   "sens": "Une seule entreprise vend dans 185 pays : ses choix de recettes touchent presque toute la planète."
+  },
+  {
+   "valeur": "75+",
+   "legende": "maisons possédées par LVMH (2025)",
+   "sens": "Des marques qui semblent rivales rapportent au même propriétaire."
+  },
+  {
+   "valeur": "65,94 %",
+   "legende": "des droits de vote de LVMH détenus par la famille Arnault (février 2026)",
+   "sens": "Une famille peut décider presque seule pour un groupe de 211 000 salariés."
+  },
+  {
+   "valeur": "≈ 1 Md$",
+   "legende": "de ventes par jour pour dix géants de l'alimentation (Oxfam, 2013)",
+   "sens": "Quand ces dix groupes changent une règle d'achat, des millions d'agriculteurs le ressentent."
+  }
+ ],
+ "racines": {
+  "origines": "Les marques modernes naissent au 19e siècle. Avec le chemin de fer et l'emballage, on achète loin du fabricant. Un nom imprimé rassure : il promet la même qualité partout. Au 20e siècle, les fabricants les plus riches achètent les noms des autres.",
+  "en_une_phrase": "Le nom du fabricant est devenu une marque, puis la marque est devenue un bien que l'on achète et que l'on revend.",
+  "dates_cles": [
+   {
+    "date": "1905",
+    "fait": "Nestlé fusionne avec l'Anglo-Swiss, un fabricant de lait condensé."
+   },
+   {
+    "date": "Vers 1930",
+    "fait": "Un savonnier britannique et un fabricant de margarine néerlandais forment Unilever."
+   },
+   {
+    "date": "1987",
+    "fait": "Louis Vuitton et Moët Hennessy créent LVMH."
+   },
+   {
+    "date": "1992",
+    "fait": "Nestlé rachète Perrier."
+   },
+   {
+    "date": "2021",
+    "fait": "LVMH rachète le joaillier américain Tiffany."
+   },
+   {
+    "date": "Mars 2026",
+    "fait": "Unilever annonce l'union de son alimentation avec McCormick."
+   }
+  ],
+  "precedent": "Tu as vu Standard Oil, découpée par la justice en 1911 parce qu'elle dominait le pétrole. Les groupes de marques ressemblent à ces empires, avec une différence : ils sont puissants dans beaucoup de produits sans être seuls dans aucun. C'est pourquoi la loi les découpe rarement ; elle surveille surtout leurs rachats."
+ },
+ "a_retenir": [
+  "La marque est le nom que tu vois ; le groupe est le propriétaire qui décide.",
+  "Plusieurs marques en rayon ne veulent pas dire plusieurs concurrents.",
+  "Les marques s'achètent, se vendent et se partagent par pays : la réponse change avec le temps."
+ ],
+ "dans_l_actu": "Fin décembre 2026, le patron de Kering, Luca de Meo, s'est excusé après la fuite de propos comparant les gros clients de Gucci à des vaches à lait. La presse a parlé du « patron de Gucci », et l'action de Kering a baissé : quand le masque tombe, c'est le groupe qui paie.",
+ "quiz": [
+  {
+   "question": "Quelle est la différence entre une marque et un groupe ?",
+   "choix": [
+    "Aucune, ce sont des synonymes",
+    "La marque est le nom du produit, le groupe en est le propriétaire",
+    "Le groupe fabrique, la marque transporte"
+   ],
+   "reponse": 1,
+   "explication": "La marque est le masque, le groupe est le visage."
+  },
+  {
+   "question": "Pourquoi un groupe garde-t-il plusieurs marques dans un même rayon ?",
+   "choix": [
+    "Parce que la loi l'y oblige",
+    "Pour payer moins d'emballages",
+    "Pour viser plusieurs clients et occuper la place"
+   ],
+   "reponse": 2,
+   "explication": "Il touche plusieurs budgets et laisse moins d'espace aux concurrents."
+  },
+  {
+   "question": "Qui possède Gucci ?",
+   "choix": [
+    "Kering",
+    "LVMH",
+    "Nestlé"
+   ],
+   "reponse": 0,
+   "explication": "Kering est le grand rival français de LVMH."
+  },
+  {
+   "question": "Que prévoit Unilever pour Knorr et Hellmann's ?",
+   "choix": [
+    "Les supprimer",
+    "Les unir à l'américain McCormick",
+    "Les donner à Nestlé"
+   ],
+   "reponse": 1,
+   "explication": "L'accord annoncé en mars 2026 doit se conclure d'ici mi-2027."
+  }
+ ],
+ "etapes": {
+  "memoriser": [
+   {
+    "type": "association",
+    "consigne": "Associe chaque chiffre à ce qu'il mesure.",
+    "paires": [
+     [
+      "185",
+      "Pays où Nestlé vend ses produits"
+     ],
+     [
+      "75+",
+      "Maisons de LVMH"
+     ],
+     [
+      "65,94 %",
+      "Droits de vote de la famille Arnault chez LVMH"
+     ],
+     [
+      "1 milliard de dollars",
+      "Ventes par jour de dix géants en 2013"
+     ]
+    ],
+    "explication": "Un nombre de pays, un nombre de marques, une part de pouvoir, un montant de ventes."
+   },
+   {
+    "type": "classement",
+    "consigne": "À quel groupe appartient chaque marque ?",
+    "categories": [
+     "Nestlé",
+     "LVMH",
+     "Kering"
+    ],
+    "elements": [
+     {
+      "t": "Maggi",
+      "c": 0
+     },
+     {
+      "t": "Tiffany",
+      "c": 1
+     },
+     {
+      "t": "Gucci",
+      "c": 2
+     },
+     {
+      "t": "Nescafé",
+      "c": 0
+     },
+     {
+      "t": "Sephora",
+      "c": 1
+     },
+     {
+      "t": "Louis Vuitton",
+      "c": 1
+     }
+    ],
+    "explication": "Nestlé nourrit, LVMH et Kering habillent et parent."
+   }
+  ],
+  "comprendre": [
+   {
+    "type": "scenario",
+    "situation": "Au supermarché, tu hésites entre deux boissons de marques différentes. Au dos des deux bouteilles, tu lis le nom du même groupe.",
+    "question": "Que peux-tu en conclure ?",
+    "choix": [
+     "Les deux boissons sont forcément identiques",
+     "Ton choix profite au même propriétaire dans les deux cas",
+     "La vente est illégale"
+    ],
+    "reponse": 1,
+    "retours": [
+     "Pas forcément : recette, qualité et prix peuvent différer.",
+     "Oui : tu choisis un produit, pas un concurrent.",
+     "Non : posséder plusieurs marques est légal."
+    ],
+    "explication": "Plusieurs noms ne veulent pas dire plusieurs propriétaires."
+   },
+   {
+    "type": "ordre",
+    "consigne": "Remets ces étapes dans l'ordre.",
+    "elements": [
+     "Nestlé fusionne avec l'Anglo-Swiss (1905)",
+     "Naissance de LVMH (1987)",
+     "Nestlé rachète Perrier (1992)",
+     "LVMH rachète Tiffany (2021)",
+     "Unilever annonce l'accord avec McCormick (2026)"
+    ],
+    "explication": "Les groupes ont grossi par rachats pendant un siècle ; certains se recentrent aujourd'hui."
+   }
+  ],
+  "verifier": [
+   {
+    "type": "vrai_faux",
+    "affirmation": "Une même marque peut être exploitée par des groupes différents selon les pays.",
+    "reponse": true,
+    "explication": "Vrai : Persil est vendue par Henkel en Allemagne et par Unilever en France."
+   },
+   {
+    "type": "qcm",
+    "question": "Que peut-on reprocher à l'affirmation « dix entreprises contrôlent tout ce que nous mangeons » ?",
+    "choix": [
+     "Ces entreprises n'existent pas",
+     "Elle oublie le frais, les marchés et les marques locales",
+     "Elles ne vendent que des boissons"
+    ],
+    "reponse": 1,
+    "explication": "Ces groupes sont énormes, mais ils ne vendent pas tout."
+   },
+   {
+    "type": "trous",
+    "consigne": "Complète.",
+    "texte": "La ___ est le nom sur le paquet ; le ___ est celui qui la possède.",
+    "reponses": [
+     "marque",
+     "groupe"
+    ],
+    "intrus": [
+     "boutique",
+     "client"
+    ],
+    "explication": "Le masque et le visage."
+   },
+   {
+    "type": "reponse_courte",
+    "question": "Quel groupe français possède Louis Vuitton et Sephora ?",
+    "reponses": [
+     "LVMH",
+     "le groupe LVMH",
+     "Moët Hennessy Louis Vuitton",
+     "LVMH Moët Hennessy Louis Vuitton"
+    ],
+    "explication": "LVMH, contrôlé par la famille Arnault."
+   },
+   {
+    "type": "tri",
+    "consigne": "Sélectionne les bonnes raisons, pour un groupe, d'avoir plusieurs marques.",
+    "elements": [
+     {
+      "t": "Toucher des clients aux budgets différents",
+      "ok": true,
+      "pourquoi": "Une marque bon marché et une marque chère."
+     },
+     {
+      "t": "Limiter les dégâts d'un scandale",
+      "ok": true,
+      "pourquoi": "Les autres marques continuent de se vendre."
+     },
+     {
+      "t": "Être dispensé d'impôts",
+      "ok": false,
+      "pourquoi": "Le nombre de marques ne dispense d'aucun impôt."
+     },
+     {
+      "t": "Prendre plus de place en rayon",
+      "ok": true,
+      "pourquoi": "Les concurrents en ont moins."
+     }
+    ],
+    "explication": "Clients, place et risque : trois raisons commerciales."
+   }
+  ]
+ },
+ "sources": [
+  {
+   "nom": "Oxfam",
+   "titre": "Une campagne classe les politiques sociales des dix géants de l'alimentation (2013)",
+   "url": "https://www.oxfam.org/en/node/10057"
+  },
+  {
+   "nom": "Nestlé",
+   "titre": "Faits et chiffres du rapport annuel 2025",
+   "url": "https://www.nestle.com/investors/annual-report/facts-figures"
+  },
+  {
+   "nom": "Dictionnaire historique de la Suisse",
+   "titre": "Nestlé",
+   "url": "https://hls-dhs-dss.ch/articles/041776"
+  },
+  {
+   "nom": "LVMH",
+   "titre": "Chiffres clés 2025",
+   "url": "https://www.lvmh.com/fr/actionnaires/chiffres-cles"
+  },
+  {
+   "nom": "LVMH",
+   "titre": "Notre histoire",
+   "url": "https://www.lvmh.com/fr/notre-groupe/notre-histoire"
+  },
+  {
+   "nom": "La Libre Belgique",
+   "titre": "La famille Arnault détient désormais plus de 50 % du capital de LVMH (février 2026)",
+   "url": "https://www.lalibre.be/economie/entreprises-startup/2026/02/24/la-famille-arnault-detient-desormais-plus-de-50-du-capital-lvmh-MEV3FIQR7FDMJPXYEBNPNVFZGE/"
+  },
+  {
+   "nom": "EBSCO",
+   "titre": "Unilever : histoire et marques",
+   "url": "https://ebsco.com/research-starters/business-and-management/unilever"
+  },
+  {
+   "nom": "Fortune",
+   "titre": "McCormick s'unit à la division alimentaire d'Unilever (mars 2026)",
+   "url": "https://fortune.com/2026/03/31/mccormick-combines-unilevers-food-division/"
+  },
+  {
+   "nom": "Public Sénat",
+   "titre": "Eaux minérales : après le rapport du Sénat, quelles suites judiciaires ? (2025)",
+   "url": "https://www.publicsenat.fr/actualites/parlementaire/scandale-des-eaux-minerales-apres-le-rapport-au-vitriol-du-senat-quelles-suites-judiciaires"
+  },
+  {
+   "nom": "Public Sénat",
+   "titre": "Information judiciaire contre Nestlé et Alma Sources (février 2025)",
+   "url": "https://www.publicsenat.fr/actualites/parlementaire/information-judiciaire-contre-nestle-et-alma-sources-naturellement-on-respecte-lenquete-en-cours-affirme-le-rapporteur-de-la-commission-denquete-du-s"
+  },
+  {
+   "nom": "Allnews",
+   "titre": "Nestlé officialise la cession de la moitié de ses eaux (juillet 2026)",
+   "url": "https://allnews.ch/node/157250"
+  },
+  {
+   "nom": "Wikipédia (en anglais)",
+   "titre": "Persil, une marque partagée entre Henkel et Unilever",
+   "url": "https://en.wikipedia.org/wiki/Persil"
+  },
+  {
+   "nom": "Euronews",
+   "titre": "L'action Kering chute après les propos de son patron sur ses clients (décembre 2026)",
+   "url": "https://www.euronews.com/2026/12/30/kering-shares-tumble-after-gucci-owners-ceo-compares-clients-to-cows"
+  },
+  {
+   "nom": "Mayotte Hebdo",
+   "titre": "Rachat de Vindemia par GBH : la menace d'une concentration inédite (2020)",
+   "url": "https://www.mayottehebdo.com/actualite/economie/rachat-de-vindemia-par-gbh-la-grande-distribution-de-mayotte-face-a-la-menace-d-une-concentration-inedite/"
+  },
+  {
+   "nom": "Mayotte Hebdo",
+   "titre": "GBH dément toute position dominante (2020)",
+   "url": "https://www.mayottehebdo.com/actualite/entretien/rachat-de-vindemia-a-mayotte-gbh-dement-toute-position-dominante/"
+  }
+ ]
+}
