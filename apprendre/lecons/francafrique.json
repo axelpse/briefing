@@ -1,0 +1,507 @@
+{
+ "id": "francafrique",
+ "titre": "La Françafrique : origines et héritage",
+ "temps_lecture": 5,
+ "accroche": "En 1960, une grande partie des colonies françaises d'Afrique deviennent indépendantes. Pourtant, pendant des décennies, un conseiller de l'Élysée continue d'appeler leurs présidents presque comme des voisins. Comment peut-on partir tout en restant ?",
+ "carte_mentale": {
+  "centre": "La Françafrique",
+  "sous_titre": "partir sans vraiment partir",
+  "branches": [
+   {
+    "titre": "C'est quoi ?",
+    "ico": "🕸️",
+    "points": [
+     "Des liens **souvent informels** entre Paris et ses ex-colonies",
+     "Un mot devenu critique"
+    ]
+   },
+   {
+    "titre": "Les hommes",
+    "ico": "📞",
+    "points": [
+     "**Foccart**, le « Monsieur Afrique » de De Gaulle",
+     "**Houphouët-Boigny**, président ivoirien"
+    ]
+   },
+   {
+    "titre": "Les outils",
+    "ico": "🧰",
+    "points": [
+     "Armée : bases et interventions",
+     "Monnaie : franc **CFA**",
+     "Pétrole : **Elf**"
+    ]
+   },
+   {
+    "titre": "Ce qui a changé",
+    "ico": "📦",
+    "points": [
+     "Bases rendues de 2022 à 2025",
+     "Siège français quitté à la banque ouest-africaine"
+    ]
+   },
+   {
+    "titre": "Ce qui reste",
+    "ico": "⚓",
+    "points": [
+     "Djibouti",
+     "Un CFA toujours fixé à l'euro",
+     "Des entreprises et une langue"
+    ]
+   }
+  ],
+  "mnemo": {
+   "phrase": "La RAMPE de la Françafrique : Réseaux, Armée, Monnaie, Pétrole, Entreprises",
+   "liste": "Réseaux (Foccart), Armée (bases), Monnaie (franc CFA), Pétrole (Elf), Entreprises françaises",
+   "image": "🪜🌍",
+   "explication": "Une rampe sert à se tenir : Paris s'est tenu à ces cinq appuis après 1960."
+  }
+ },
+ "sections": [
+  {
+   "titre": "🕸️ Un mot pour des liens discrets",
+   "texte": "Tu as vu que la France a gardé des bases, des accords et des réseaux en Afrique après les indépendances. Ouvrons ce dossier.\n\nLa Françafrique désigne les relations étroites, et souvent informelles, entre Paris et ses anciennes colonies africaines. Informelles veut dire qu'elles passent par des amitiés, des appels et des services rendus plutôt que par les ambassades.\n\nLe mot a changé de sens. « France-Afrique » apparaît dans un journal dès 1945 et sonne alors comme une promesse. En 1998, le militant François-Xavier Verschave en fait le titre d'un livre qui dénonce un système de corruption et de soutien à des dictateurs. C'est ce sens critique qui est resté.\n\nAttention : toute relation entre la France et un pays africain n'est pas de la Françafrique. Le mot vise l'opacité et l'inégalité, pas le commerce ordinaire."
+  },
+  {
+   "titre": "📞 1960 : l'homme du téléphone",
+   "texte": "En 1960, quatorze territoires français d'Afrique deviennent indépendants. De Gaulle accepte leur départ, mais veut garder des alliés, des matières premières et des voix à l'ONU.\n\nIl confie le dossier à Jacques Foccart, secrétaire général aux affaires africaines et malgaches de 1960 à 1974. Son bureau dépend de l'Élysée, pas du ministère des Affaires étrangères. Il connaît les présidents personnellement. Son principal partenaire est Félix Houphouët-Boigny, président de la Côte d'Ivoire : les deux hommes se parlent, dit-on, chaque semaine.\n\nDes accords de coopération complètent ces liens : aide, conseillers, formation des armées, parfois défense. Chacun y trouve son compte. Paris garde son influence ; les dirigeants reçoivent une protection, y compris contre leurs propres opposants.",
+   "carte": {
+    "titre": "Les deux zones du franc CFA",
+    "bbox": [
+     -20,
+     -8,
+     52,
+     26
+    ],
+    "groupes": [
+     {
+      "nom": "Franc CFA de l'Ouest (8 pays)",
+      "pays": [
+       "BJ",
+       "BF",
+       "CI",
+       "GW",
+       "ML",
+       "NE",
+       "SN",
+       "TG"
+      ]
+     },
+     {
+      "nom": "Franc CFA du Centre (6 pays)",
+      "pays": [
+       "CM",
+       "CF",
+       "TD",
+       "CG",
+       "GQ",
+       "GA"
+      ]
+     },
+     {
+      "nom": "Djibouti, grande base française",
+      "pays": [
+       "DJ"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Abidjan",
+      "lat": 5.35,
+      "lon": -4.02,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Libreville",
+      "lat": 0.39,
+      "lon": 9.45,
+      "cote": "gauche"
+     }
+    ],
+    "legende": "Quatorze pays utilisent un franc CFA. La plupart sont d'anciennes colonies françaises, mais pas la Guinée-Bissau (portugaise) ni la Guinée équatoriale (espagnole)."
+   }
+  },
+  {
+   "titre": "🪖 L'armée, la monnaie, le pétrole",
+   "texte": "L'armée. En février 1964, des militaires renversent le président du Gabon, Léon M'ba. Des parachutistes français le remettent au pouvoir. Les historiens comptent plus d'une centaine d'interventions françaises en Afrique entre 1960 et le milieu des années 1990.\n\nLa monnaie. Le franc CFA naît en décembre 1945. Sa valeur est fixe : 1 euro vaut 655,957 francs CFA. Paris garantit l'échange. Avantage : des prix plus stables que chez beaucoup de voisins. Inconvénient : ces pays ne peuvent pas baisser la valeur de leur monnaie pour vendre moins cher à l'étranger. En janvier 1994, le CFA a d'ailleurs perdu la moitié de sa valeur d'un seul coup.\n\nLe pétrole. L'entreprise publique Elf servait aussi de bras officieux à la diplomatie française. En novembre 2003, la justice a condamné trois anciens dirigeants à des peines de prison, dont l'ex-président Loïk Le Floch-Prigent et André Tarallo, surnommé « Monsieur Afrique ». Ici, il ne s'agit plus de soupçons mais d'un jugement."
+  },
+  {
+   "titre": "🏝️ Tout près : les Comores",
+   "texte": "L'océan Indien a connu sa version de cette histoire.\n\nLe mercenaire français Bob Denard participe au renversement du président comorien Ahmed Abdallah en 1975, quelques semaines après l'indépendance. En 1978, il le ramène au pouvoir et prend la tête de la garde présidentielle. Abdallah est tué en 1989, en présence de Denard.\n\nEn 1995, Denard renverse un autre président, Saïd Mohamed Djohar. Cette fois, l'armée française débarque et l'arrête.\n\nQuel était le rôle de Paris ? Selon le site d'histoire Herodote, des responsables français ont approuvé les coups de 1975 et 1978. Cette mémoire pèse encore dans les relations avec Moroni, en plus du désaccord sur Mayotte.",
+   "carte": {
+    "titre": "Les Comores et Mayotte",
+    "bbox": [
+     38,
+     -17,
+     52,
+     -8
+    ],
+    "groupes": [
+     {
+      "nom": "Union des Comores",
+      "pays": [
+       "KM"
+      ]
+     },
+     {
+      "nom": "Pays voisins",
+      "pays": [
+       "MZ",
+       "MG",
+       "TZ"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Moroni",
+      "lat": -11.7,
+      "lon": 43.26,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Mayotte",
+      "lat": -12.8,
+      "lon": 45.15,
+      "cote": "droite"
+     }
+    ],
+    "legende": "Moroni est à environ 240 km de Mayotte. Les coups d'État menés par Denard se sont déroulés dans l'archipel voisin."
+   }
+  },
+  {
+   "titre": "📦 Ce qui a changé, ce qui reste",
+   "texte": "Les bases. Les soldats français ont quitté le Mali en 2022, le Burkina Faso et le Niger en 2023, puis le Tchad et le Sénégal en 2025. En Côte d'Ivoire et au Gabon, il reste de petites équipes dans des camps partagés. Djibouti garde environ 1 500 militaires.\n\nLa monnaie. Une réforme annoncée en décembre 2019 a mis fin à deux symboles dans la zone ouest : le dépôt obligatoire d'une partie des réserves au Trésor français et la présence de la France dans la direction de la banque centrale. Mais le nouveau nom, « eco », n'est toujours pas en circulation, et le lien fixe avec l'euro demeure.\n\nLe commerce. Selon un rapport du Sénat de décembre 2025, les parts de marché françaises en Afrique ont fondu de moitié depuis le début des années 2000. L'Afrique subsaharienne ne pesait qu'environ 1,9 % du commerce extérieur français en 2023.\n\nLa diplomatie. En mai 2026, Paris a tenu son sommet africain à Nairobi, au Kenya : une première dans un pays anglophone. Le président français y a défendu une relation « d'égal à égal ». Des critiques y ont vu une façon de contourner l'hostilité de pays francophones.\n\nLa Françafrique est-elle morte ? Ses réseaux et ses bases ont largement disparu. Sa mémoire, elle, reste un argument politique puissant, parfois sincère, parfois utilisé par des juntes ou par Moscou."
+  }
+ ],
+ "chiffres": [
+  {
+   "valeur": "14",
+   "legende": "pays utilisant un franc CFA (2026)",
+   "sens": "Leur monnaie suit l'euro : une décision prise à Francfort touche Dakar et Libreville."
+  },
+  {
+   "valeur": "655,957",
+   "legende": "francs CFA pour 1 euro, taux fixe",
+   "sens": "Les prix sont prévisibles, mais un pays en crise ne peut pas ajuster sa monnaie seul."
+  },
+  {
+   "valeur": "≈ 1 500",
+   "legende": "militaires français à Djibouti (2026)",
+   "sens": "La dernière grande base surveille l'entrée de la mer Rouge, pas les anciennes colonies de l'Ouest."
+  },
+  {
+   "valeur": "1,9 %",
+   "legende": "part de l'Afrique subsaharienne dans le commerce extérieur français (2023)",
+   "sens": "L'idée d'une France qui vit surtout de l'Afrique ne correspond pas aux chiffres."
+  }
+ ],
+ "racines": {
+  "origines": "La France bâtit son empire africain surtout à la fin du 19e siècle. Affaiblie par la Seconde Guerre mondiale et par les guerres d'Indochine puis d'Algérie, elle choisit en 1960 de céder les drapeaux pour conserver l'influence.",
+  "dates_cles": [
+   {
+    "date": "Décembre 1945",
+    "fait": "Création du franc CFA."
+   },
+   {
+    "date": "1958",
+    "fait": "La Guinée refuse la Communauté proposée par De Gaulle et devient indépendante ; Paris coupe son aide."
+   },
+   {
+    "date": "1960",
+    "fait": "Quatorze territoires français d'Afrique deviennent indépendants."
+   },
+   {
+    "date": "1964",
+    "fait": "L'armée française rétablit le président du Gabon."
+   },
+   {
+    "date": "Janvier 1994",
+    "fait": "Le franc CFA est dévalué de moitié."
+   },
+   {
+    "date": "Novembre 2003",
+    "fait": "D'anciens dirigeants d'Elf sont condamnés."
+   },
+   {
+    "date": "Juillet 2025",
+    "fait": "Le Sénégal récupère les dernières bases françaises sur son sol."
+   }
+  ],
+  "precedent": "Le Royaume-Uni a aussi gardé des liens avec ses anciennes colonies, grâce au Commonwealth, une association d'États. Différence : Londres n'a pas maintenu une monnaie commune ni un réseau de bases aussi dense en Afrique de l'Ouest. Le détachement y a été plus rapide."
+ },
+ "a_retenir": [
+  "La Françafrique désigne des liens opaques et inégaux, pas toute relation entre la France et l'Afrique.",
+  "Elle reposait sur cinq appuis : réseaux, armée, monnaie, pétrole, entreprises.",
+  "Les bases ont presque toutes fermé, mais le franc CFA et la mémoire demeurent."
+ ],
+ "dans_l_actu": "Le 31 décembre 2026, la trêve entre Kinshasa et les rebelles a été négociée avec, entre autres, le Qatar, les États-Unis, le Togo et la Suisse. La France n'est pas citée parmi les participants que nous avons relevés : en Afrique francophone, Paris n'est plus le médiateur obligé.",
+ "quiz": [
+  {
+   "question": "Que désigne surtout le mot Françafrique aujourd'hui ?",
+   "choix": [
+    "Tout commerce entre la France et l'Afrique",
+    "Des liens opaques et inégaux entre Paris et ses anciennes colonies",
+    "Une organisation internationale officielle"
+   ],
+   "reponse": 1,
+   "explication": "Le mot vise l'opacité et l'inégalité, pas le commerce ordinaire."
+  },
+  {
+   "question": "Qui était Jacques Foccart ?",
+   "choix": [
+    "Le conseiller de l'Élysée pour l'Afrique",
+    "Le président de la Côte d'Ivoire",
+    "Le patron d'Elf"
+   ],
+   "reponse": 0,
+   "explication": "Il occupe ce poste de 1960 à 1974, auprès de De Gaulle puis de Pompidou."
+  },
+  {
+   "question": "Quel inconvénient a un taux fixe entre le CFA et l'euro ?",
+   "choix": [
+    "Les prix changent chaque jour",
+    "On ne peut plus payer en espèces",
+    "Un pays ne peut pas baisser seul la valeur de sa monnaie"
+   ],
+   "reponse": 2,
+   "explication": "La stabilité a un prix : moins de liberté en cas de crise."
+  },
+  {
+   "question": "Où se trouve la dernière grande base française en Afrique ?",
+   "choix": [
+    "Au Sénégal",
+    "À Djibouti",
+    "Au Mali"
+   ],
+   "reponse": 1,
+   "explication": "Environ 1 500 militaires y restent, à l'entrée de la mer Rouge."
+  }
+ ],
+ "etapes": {
+  "memoriser": [
+   {
+    "type": "association",
+    "consigne": "Associe chaque chiffre à ce qu'il mesure.",
+    "paires": [
+     [
+      "14",
+      "Pays utilisant un franc CFA"
+     ],
+     [
+      "655,957",
+      "Francs CFA pour un euro"
+     ],
+     [
+      "1 500",
+      "Militaires français à Djibouti, environ"
+     ],
+     [
+      "1,9 %",
+      "Part de l'Afrique subsaharienne dans le commerce extérieur français"
+     ]
+    ],
+    "explication": "Des pays, un taux de change, des soldats, une part de commerce."
+   },
+   {
+    "type": "classement",
+    "consigne": "À quel appui de la Françafrique se rattache chaque élément ?",
+    "categories": [
+     "Réseaux",
+     "Armée",
+     "Monnaie"
+    ],
+    "elements": [
+     {
+      "t": "Les appels de Foccart",
+      "c": 0
+     },
+     {
+      "t": "L'intervention au Gabon en 1964",
+      "c": 1
+     },
+     {
+      "t": "La dévaluation de 1994",
+      "c": 2
+     },
+     {
+      "t": "L'amitié avec Houphouët-Boigny",
+      "c": 0
+     },
+     {
+      "t": "Les bases de Dakar",
+      "c": 1
+     },
+     {
+      "t": "Le lien fixe avec l'euro",
+      "c": 2
+     }
+    ],
+    "explication": "Pense à la RAMPE : Réseaux, Armée, Monnaie, Pétrole, Entreprises."
+   }
+  ],
+  "comprendre": [
+   {
+    "type": "scenario",
+    "situation": "Une vidéo affirme : « La France vit grâce à l'Afrique, sans elle son économie s'écroulerait. » Tu as en tête le rapport du Sénat.",
+    "question": "Quelle réponse est la plus solide ?",
+    "choix": [
+     "C'est vrai, la France a toujours tout pris",
+     "L'Afrique subsaharienne représente environ 1,9 % de son commerce extérieur : c'est très exagéré, même si certains produits comptent",
+     "C'est faux, la France n'a jamais eu d'intérêts en Afrique"
+    ],
+    "reponse": 1,
+    "retours": [
+     "Non : l'affirmation ne s'appuie sur aucun chiffre.",
+     "Oui : tu cites une donnée et tu gardes la nuance.",
+     "Non : Elf, les bases et le CFA montrent l'inverse."
+    ],
+    "explication": "On peut critiquer la Françafrique sans exagérer son poids économique actuel."
+   },
+   {
+    "type": "ordre",
+    "consigne": "Remets ces événements dans l'ordre.",
+    "elements": [
+     "Création du franc CFA (1945)",
+     "Indépendance de quatorze territoires (1960)",
+     "Dévaluation du franc CFA (1994)",
+     "Condamnation d'anciens dirigeants d'Elf (2003)",
+     "Départ des soldats français du Sénégal (2025)"
+    ],
+    "explication": "Les outils sont créés, utilisés, contestés, puis retirés un à un."
+   }
+  ],
+  "verifier": [
+   {
+    "type": "vrai_faux",
+    "affirmation": "Tous les pays du franc CFA sont d'anciennes colonies françaises.",
+    "reponse": false,
+    "explication": "Faux : la Guinée-Bissau était portugaise et la Guinée équatoriale espagnole."
+   },
+   {
+    "type": "qcm",
+    "question": "Que montre l'affaire Elf ?",
+    "choix": [
+     "Que le franc CFA a disparu",
+     "Qu'une entreprise publique pouvait servir de bras officieux à la diplomatie",
+     "Que l'ONU dirigeait le pétrole africain"
+    ],
+    "reponse": 1,
+    "explication": "D'anciens dirigeants ont été condamnés en 2003."
+   },
+   {
+    "type": "trous",
+    "consigne": "Complète.",
+    "texte": "En 1960, la France accorde l'___ à quatorze territoires, mais cherche à conserver son ___.",
+    "reponses": [
+     "indépendance",
+     "influence"
+    ],
+    "intrus": [
+     "empire",
+     "impôt"
+    ],
+    "explication": "Céder les drapeaux, garder l'influence."
+   },
+   {
+    "type": "reponse_courte",
+    "question": "Quel mercenaire français a participé à plusieurs coups d'État aux Comores ?",
+    "reponses": [
+     "Bob Denard",
+     "Denard"
+    ],
+    "explication": "Il intervient en 1975, 1978 et 1995."
+   },
+   {
+    "type": "tri",
+    "consigne": "Sélectionne ce qui existe encore en 2026.",
+    "elements": [
+     {
+      "t": "Le taux fixe entre le franc CFA et l'euro",
+      "ok": true,
+      "pourquoi": "Il n'a pas changé avec la réforme de 2019."
+     },
+     {
+      "t": "Les bases françaises au Mali",
+      "ok": false,
+      "pourquoi": "Les derniers soldats sont partis en août 2022."
+     },
+     {
+      "t": "La base de Djibouti",
+      "ok": true,
+      "pourquoi": "Environ 1 500 militaires y sont présents."
+     },
+     {
+      "t": "L'eco, en circulation à la place du CFA",
+      "ok": false,
+      "pourquoi": "Le changement est annoncé, pas réalisé."
+     }
+    ],
+    "explication": "Les bases ont reculé plus vite que la monnaie."
+   }
+  ]
+ },
+ "sources": [
+  {
+   "nom": "IRIS",
+   "titre": "La Françafrique et ses ramifications contemporaines",
+   "url": "https://www.iris-france.org/ris/la-francafrique-et-ses-ramifications-contemporaines-une-influence-en-desherence/"
+  },
+  {
+   "nom": "Wikipédia (en anglais)",
+   "titre": "Françafrique",
+   "url": "https://en.wikipedia.org/wiki/Fran%C3%A7afrique"
+  },
+  {
+   "nom": "Wikipédia (en anglais)",
+   "titre": "Jacques Foccart",
+   "url": "https://en.wikipedia.org/wiki/Jacques_Foccart"
+  },
+  {
+   "nom": "Wikipédia",
+   "titre": "Franc CFA (UEMOA)",
+   "url": "https://fr.wikipedia.org/wiki/Franc_CFA_(UEMOA)"
+  },
+  {
+   "nom": "Connectionivoirienne",
+   "titre": "La banque centrale ouest-africaine annonce la clôture du compte d'opérations au Trésor français (2022)",
+   "url": "https://connectionivoirienne.net/2022/07/25/la-bceao-annonce-un-stock-de-reserves-de-14-mille-milliards-de-fcfa-a-la-fin-2021-le-compte-doperations-au-tresor-francais-cloture-rapport-annuel/"
+  },
+  {
+   "nom": "Cadreco",
+   "titre": "Passage du franc CFA à l'eco : six ans après l'annonce (juin 2026)",
+   "url": "https://cadreco.media/economie/2026/passage-du-franc-cfa-a-eco-six-ans-apres-lannonce-zero-rupture"
+  },
+  {
+   "nom": "Al Jazeera",
+   "titre": "D'anciens dirigeants du pétrole français condamnés à la prison (2003)",
+   "url": "https://www.aljazeera.com/news/2003/11/12/top-french-oil-executives-jailed"
+  },
+  {
+   "nom": "Herodote",
+   "titre": "L'Union des Comores, paradis des mercenaires et des coups tordus",
+   "url": "https://www.herodote.net/L_Union_des_Comores_paradis_des_mercenaires_et_des_coups_tordus-synthese-3532-610.php"
+  },
+  {
+   "nom": "Public Sénat",
+   "titre": "La France met fin à sa présence permanente en Afrique de l'Ouest (juillet 2025)",
+   "url": "https://www.publicsenat.fr/actualites/international/defense-la-france-met-fin-a-sa-presence-permanente-en-afrique-de-louest-et-amorce-une-nouvelle-forme-de-cooperation"
+  },
+  {
+   "nom": "The Rio Times",
+   "titre": "La fin des bases françaises au Sahel (2026)",
+   "url": "https://www.riotimesonline.com/france-military-exit-africa-2026/"
+  },
+  {
+   "nom": "Afrik.com",
+   "titre": "Commerce en Afrique : le rapport du Sénat sur le décrochage français (janvier 2026)",
+   "url": "https://www.afrik.com/commerce-en-afrique-face-au-decrochage-la-france-invitee-par-le-senat-a-copier-le-modele-italien"
+  },
+  {
+   "nom": "RTBF",
+   "titre": "Africa Forward : le dernier sommet de Macron, entre contournement et bilan (mai 2026)",
+   "url": "https://www.rtbf.be/article/africa-forward-le-dernier-sommet-de-macron-entre-contournement-et-bilan-d-echec-11722243"
+  }
+ ]
+}
