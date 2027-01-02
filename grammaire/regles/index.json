@@ -1,6 +1,11 @@
 {
   "regles": [
     {
+      "id": "g-complements-circ",
+      "titre": "Les compléments circonstanciels",
+      "debut": "2027-01-02"
+    },
+    {
       "id": "g-attribut",
       "titre": "L'attribut du sujet",
       "debut": "2026-12-31"

@@ -1,0 +1,859 @@
+{
+ "id": "g-complements-circ",
+ "titre": "Les compléments circonstanciels",
+ "debut": "2027-01-02",
+ "accroche": "« Il travaille la nuit » et « Il aime la nuit » : les mêmes mots après le verbe, mais pas la même fonction. Dans une phrase, tu peux déplacer « la nuit ». Dans l'autre, impossible. Pourquoi ?",
+ "carte_mentale": {
+  "centre": "Les compléments circonstanciels",
+  "sous_titre": "le décor de la phrase",
+  "branches": [
+   {
+    "titre": "À quoi ça sert ?",
+    "ico": "🎬",
+    "points": [
+     "Donner les **circonstances** de l'action",
+     "Il pleut [depuis lundi]."
+    ]
+   },
+   {
+    "titre": "Les questions",
+    "ico": "❓",
+    "points": [
+     "Où ? Quand ? Comment ?",
+     "Pourquoi ? Dans quel but ?"
+    ]
+   },
+   {
+    "titre": "Le test",
+    "ico": "🔍",
+    "points": [
+     "Je peux le **supprimer**",
+     "Je peux le **déplacer**"
+    ]
+   },
+   {
+    "titre": "Sa forme",
+    "ico": "🎭",
+    "points": [
+     "{adverbe:Adverbe} : [hier]",
+     "Avec {preposition:préposition} : [dans le port]",
+     "Groupe nominal : [ce matin]"
+    ]
+   },
+   {
+    "titre": "La virgule",
+    "ico": "✍️",
+    "points": [
+     "Placé en tête, il est souvent suivi d'une virgule",
+     "[Ce matin], le port est fermé."
+    ]
+   },
+   {
+    "titre": "Les pièges",
+    "ico": "⚠️",
+    "points": [
+     "Il va [à Paris] : on ne peut pas l'enlever",
+     "Il aime [la nuit] : c'est un COD"
+    ]
+   }
+  ],
+  "mnemo": {
+   "phrase": "Le circonstanciel est un décor : on le déplace, on l'enlève, la scène continue",
+   "liste": "deux tests : déplacer et supprimer. Cinq questions : où ? quand ? comment ? pourquoi ? dans quel but ?",
+   "image": "🎭🪑",
+   "explication": "Le sujet, le verbe et le COD sont les acteurs. Sans eux, plus de scène."
+  }
+ },
+ "rappel": {
+  "regle": "Le complément circonstanciel précise les circonstances : lieu, temps, manière, cause, but. On peut en général le supprimer et le déplacer.",
+  "astuce": "Mets le groupe en tête de phrase, puis enlève-le. « Il travaille la nuit » → « La nuit, il travaille » → « Il travaille » : les deux marchent, c'est un circonstanciel. « Il aime la nuit » → « Il aime » : il manque quelque chose, c'est un COD."
+ },
+ "regle": [
+  {
+   "titre": "📌 C'est quoi ?",
+   "texte": "Tu as vu que le COD et le COI complètent le verbe, et que l'attribut décrit le sujet. Voici le dernier grand complément.\n\nLE COMPLÉMENT CIRCONSTANCIEL (CC) donne le décor de l'action :\n\nLIEU, où ? « Il pêche DANS LE LAGON. »\n\nTEMPS, quand ? « Il pêche LE MATIN. »\n\nMANIÈRE, comment ? « Il pêche AVEC PATIENCE. »\n\nCAUSE, pourquoi ? « Il rentre À CAUSE DU VENT. »\n\nBUT, dans quel but ? « Il pêche POUR NOURRIR SA FAMILLE. »",
+   "schema": {
+    "type": "phrase",
+    "titre": "Les acteurs et le décor",
+    "phrases": [
+     [
+      {
+       "t": "Ce matin,",
+       "nature": "nom",
+       "etiquette": "CC de temps"
+      },
+      {
+       "t": "le navire",
+       "nature": "nom",
+       "etiquette": "sujet",
+       "id": "a"
+      },
+      {
+       "t": "quitte",
+       "nature": "verbe",
+       "id": "b"
+      },
+      {
+       "t": "le port.",
+       "nature": "nom",
+       "etiquette": "COD",
+       "id": "c"
+      }
+     ]
+    ],
+    "liens": [
+     {
+      "de": "a",
+      "vers": "b",
+      "nom": "fait l'action"
+     },
+     {
+      "de": "b",
+      "vers": "c",
+      "nom": "porte sur"
+     }
+    ],
+    "legende": "« Ce matin » plante le décor : sans lui, la phrase tient encore. Sans « le navire », elle s'écroule."
+   }
+  },
+  {
+   "titre": "🔍 Comment le reconnaître ?",
+   "texte": "Beaucoup pensent qu'il suffit de demander « où ? » ou « quand ? ». Ce n'est pas assez sûr. Fais deux tests.\n\nSUPPRIMER : « Il dort DANS LE BUS. » → « Il dort. » La phrase reste correcte.\n\nDÉPLACER : « DANS LE BUS, il dort. » Cela marche aussi : c'est un CC.\n\nEssaie avec « Il va À PARIS. » « Il va » est incomplet. « À Paris » répond à « où ? », mais le verbe en a besoin : c'est un complément du verbe, pas un CC.",
+   "schema": {
+    "type": "manip",
+    "titre": "Supprimer, puis déplacer",
+    "lignes": [
+     {
+      "avant": "Il dort *dans le bus*.",
+      "geste": "supprimer",
+      "apres": "Il dort.",
+      "ok": true,
+      "verdict": "La phrase tient."
+     },
+     {
+      "avant": "Il dort *dans le bus*.",
+      "geste": "déplacer",
+      "apres": "*Dans le bus*, il dort.",
+      "ok": true,
+      "verdict": "C'est un CC."
+     },
+     {
+      "avant": "Il va *à Paris*.",
+      "geste": "supprimer",
+      "apres": "Il va.",
+      "ok": false,
+      "verdict": "Incomplet : complément du verbe."
+     }
+    ],
+    "legende": "Les deux groupes répondent à « où ? ». Seuls les tests montrent la différence."
+   }
+  },
+  {
+   "titre": "💡 L'astuce",
+   "texte": "Pense à une scène de théâtre. Le sujet, le verbe et le COD sont les acteurs. Le CC est le décor : on peut le pousser ou l'enlever, la scène continue.\n\nDevant un groupe sans préposition, fais attention :\n\n« Il travaille LA NUIT. » → « La nuit, il travaille. » Décor : CC de temps.\n\n« Il aime LA NUIT. » → « Il aime quoi ? » Acteur : COD.",
+   "schema": {
+    "type": "arbre",
+    "titre": "CC ou COD ?",
+    "question": "Puis-je mettre le groupe en tête, puis l'enlever ?",
+    "branches": [
+     {
+      "si": "Oui, la phrase garde son sens",
+      "alors": "Complément circonstanciel",
+      "nature": "adverbe",
+      "exemples": [
+       "Il travaille *la nuit*. → *La nuit*, il travaille."
+      ],
+      "note": "Le décor"
+     },
+     {
+      "si": "Non, il manque quelque chose",
+      "alors": "Complément du verbe",
+      "nature": "nom",
+      "exemples": [
+       "Il aime *la nuit*. → Il aime… quoi ?"
+      ],
+      "note": "Un acteur : ici, un COD"
+     }
+    ],
+    "legende": "Même groupe, deux fonctions : c'est le verbe qui décide."
+   }
+  },
+  {
+   "titre": "⚠️ Les pièges et à quoi ça sert",
+   "texte": "LA VIRGULE. Un CC placé en tête est généralement suivi d'une virgule : « Depuis lundi, le port est fermé. »\n\nL'ACCORD. Un CC en tête n'est pas le sujet : « Dans la rue CIRCULENT des camions. » Ce sont les camions qui circulent : pluriel.\n\nCAUSE OU BUT ? La cause vient avant l'action : « Il tousse à cause de la fumée. » Le but vient après : « Il économise pour voyager. »\n\nÀ quoi ça sert ? À bien placer la virgule, à trouver le vrai sujet et à varier tes phrases.",
+   "schema": {
+    "type": "tableau",
+    "titre": "Cinq circonstances",
+    "colonnes": [
+     "Sens",
+     "Question",
+     "Exemple"
+    ],
+    "lignes": [
+     [
+      "Lieu",
+      "où ?",
+      "dans le lagon"
+     ],
+     [
+      "Temps",
+      "quand ?",
+      "depuis lundi"
+     ],
+     [
+      "Manière",
+      "comment ?",
+      "avec patience"
+     ],
+     [
+      "Cause",
+      "pourquoi ?",
+      "à cause du vent"
+     ],
+     [
+      "But",
+      "dans quel but ?",
+      "pour voyager"
+     ]
+    ],
+    "legende": "La question aide à trouver le sens. Pour la fonction, garde les deux tests : supprimer et déplacer."
+   }
+  }
+ ],
+ "exemples": [
+  {
+   "bon": "Depuis lundi, le port est fermé.",
+   "pourquoi": "« Depuis lundi » se supprime et se déplace : CC de temps. En tête, il est suivi d'une virgule."
+  },
+  {
+   "bon": "Les habitants stockent de l'eau par prudence.",
+   "pourquoi": "« Par prudence » dit pourquoi ils le font : CC de cause. « De l'eau » est le COD."
+  },
+  {
+   "bon": "Sur le quai attendent trois camions.",
+   "pourquoi": "« Sur le quai » est un CC de lieu. Le sujet est « trois camions » : verbe au pluriel."
+  }
+ ],
+ "type": "grammaire",
+ "exercices": [
+  {
+   "jour": 1,
+   "titre": "Repérer le décor",
+   "items": [
+    {
+     "consigne": "Quel est le complément circonstanciel ?",
+     "phrase": "Ce matin, le bateau quitte le port.",
+     "choix": [
+      "le bateau",
+      "ce matin",
+      "le port"
+     ],
+     "reponse": 1,
+     "explication": "On peut l'enlever : « Le bateau quitte le port. »"
+    },
+    {
+     "consigne": "Quel est le complément circonstanciel ?",
+     "phrase": "Les enfants jouent sur la plage.",
+     "choix": [
+      "les enfants",
+      "jouent",
+      "sur la plage"
+     ],
+     "reponse": 2,
+     "explication": "Sur la plage, les enfants jouent : il se déplace."
+    },
+    {
+     "consigne": "Quel est le complément circonstanciel ?",
+     "phrase": "Hier, la ministre a signé un accord.",
+     "choix": [
+      "hier",
+      "la ministre",
+      "un accord"
+     ],
+     "reponse": 0,
+     "explication": "« Hier » est un adverbe qui indique le temps."
+    },
+    {
+     "consigne": "Quel est le complément circonstanciel ?",
+     "phrase": "Le maire répond avec calme aux habitants.",
+     "choix": [
+      "le maire",
+      "avec calme",
+      "aux habitants"
+     ],
+     "reponse": 1,
+     "explication": "Comment répond-il ? Avec calme. « Aux habitants » est un COI."
+    },
+    {
+     "consigne": "Quel est le complément circonstanciel ?",
+     "phrase": "Les pêcheurs rentrent à cause de la tempête.",
+     "choix": [
+      "les pêcheurs",
+      "rentrent",
+      "à cause de la tempête"
+     ],
+     "reponse": 2,
+     "explication": "C'est la cause du retour."
+    }
+   ]
+  },
+  {
+   "jour": 2,
+   "titre": "Où, quand, comment ?",
+   "items": [
+    {
+     "consigne": "Quelle circonstance indique le groupe en majuscules ?",
+     "phrase": "Le marché ouvre À SIX HEURES.",
+     "choix": [
+      "Le lieu",
+      "Le temps",
+      "La manière"
+     ],
+     "reponse": 1,
+     "explication": "Quand ouvre-t-il ? À six heures."
+    },
+    {
+     "consigne": "Quelle circonstance indique le groupe en majuscules ?",
+     "phrase": "Des tortues nagent DANS LE LAGON.",
+     "choix": [
+      "Le lieu",
+      "Le temps",
+      "La manière"
+     ],
+     "reponse": 0,
+     "explication": "Où nagent-elles ? Dans le lagon."
+    },
+    {
+     "consigne": "Quelle circonstance indique le groupe en majuscules ?",
+     "phrase": "Le négociateur parle LENTEMENT.",
+     "choix": [
+      "Le lieu",
+      "Le temps",
+      "La manière"
+     ],
+     "reponse": 2,
+     "explication": "Comment parle-t-il ? Lentement."
+    },
+    {
+     "consigne": "Quelle circonstance indique le groupe en majuscules ?",
+     "phrase": "La trêve a commencé EN DÉCEMBRE.",
+     "choix": [
+      "Le lieu",
+      "Le temps",
+      "La manière"
+     ],
+     "reponse": 1,
+     "explication": "Quand a-t-elle commencé ? En décembre."
+    },
+    {
+     "consigne": "Quelle circonstance indique le groupe en majuscules ?",
+     "phrase": "Elle a ouvert la lettre AVEC PRÉCAUTION.",
+     "choix": [
+      "Le lieu",
+      "Le temps",
+      "La manière"
+     ],
+     "reponse": 2,
+     "explication": "Comment l'a-t-elle ouverte ? Avec précaution."
+    }
+   ]
+  },
+  {
+   "jour": 3,
+   "titre": "Cause ou but ?",
+   "items": [
+    {
+     "consigne": "Quelle circonstance indique le groupe en majuscules ?",
+     "phrase": "Le vol est annulé EN RAISON DU CYCLONE.",
+     "choix": [
+      "La cause",
+      "Le but"
+     ],
+     "reponse": 0,
+     "explication": "Le cyclone vient avant et provoque l'annulation."
+    },
+    {
+     "consigne": "Quelle circonstance indique le groupe en majuscules ?",
+     "phrase": "Il apprend l'anglais POUR TRAVAILLER À NAIROBI.",
+     "choix": [
+      "La cause",
+      "Le but"
+     ],
+     "reponse": 1,
+     "explication": "Travailler à Nairobi est l'objectif visé."
+    },
+    {
+     "consigne": "Quelle circonstance indique le groupe en majuscules ?",
+     "phrase": "Les prix montent À CAUSE DE LA GUERRE.",
+     "choix": [
+      "La cause",
+      "Le but"
+     ],
+     "reponse": 0,
+     "explication": "La guerre provoque la hausse."
+    },
+    {
+     "consigne": "Quelle circonstance indique le groupe en majuscules ?",
+     "phrase": "Les ministres se réunissent AFIN DE TROUVER UN ACCORD.",
+     "choix": [
+      "La cause",
+      "Le but"
+     ],
+     "reponse": 1,
+     "explication": "« Afin de » annonce toujours un objectif."
+    },
+    {
+     "consigne": "Quelle circonstance indique le groupe en majuscules ?",
+     "phrase": "Le témoin se tait PAR PEUR.",
+     "choix": [
+      "La cause",
+      "Le but"
+     ],
+     "reponse": 0,
+     "explication": "La peur explique son silence."
+    }
+   ]
+  },
+  {
+   "jour": 4,
+   "titre": "CC ou COD ?",
+   "items": [
+    {
+     "consigne": "Quelle est la fonction du groupe en majuscules ?",
+     "phrase": "Le gardien travaille LA NUIT.",
+     "choix": [
+      "CC de temps",
+      "COD"
+     ],
+     "reponse": 0,
+     "explication": "La nuit, le gardien travaille : il se déplace."
+    },
+    {
+     "consigne": "Quelle est la fonction du groupe en majuscules ?",
+     "phrase": "Le gardien déteste LA NUIT.",
+     "choix": [
+      "CC de temps",
+      "COD"
+     ],
+     "reponse": 1,
+     "explication": "Il déteste quoi ? La nuit."
+    },
+    {
+     "consigne": "Quelle est la fonction du groupe en majuscules ?",
+     "phrase": "Nous attendons LE PRINTEMPS.",
+     "choix": [
+      "CC de temps",
+      "COD"
+     ],
+     "reponse": 1,
+     "explication": "Nous attendons quoi ? Le printemps. Le groupe parle de temps, mais il est COD."
+    },
+    {
+     "consigne": "Quelle est la fonction du groupe en majuscules ?",
+     "phrase": "Elle court LE MATIN.",
+     "choix": [
+      "CC de temps",
+      "COD"
+     ],
+     "reponse": 0,
+     "explication": "Le matin, elle court : décor."
+    },
+    {
+     "consigne": "Quelle est la fonction du groupe en majuscules ?",
+     "phrase": "Le journaliste raconte SA JOURNÉE.",
+     "choix": [
+      "CC de temps",
+      "COD"
+     ],
+     "reponse": 1,
+     "explication": "Il raconte quoi ? Sa journée."
+    }
+   ]
+  },
+  {
+   "jour": 5,
+   "titre": "Peut-on l'enlever ?",
+   "items": [
+    {
+     "consigne": "Le groupe en majuscules est-il un complément circonstanciel ?",
+     "phrase": "Il habite À MAMOUDZOU.",
+     "choix": [
+      "Oui",
+      "Non"
+     ],
+     "reponse": 1,
+     "explication": "« Il habite » est incomplet : c'est un complément du verbe."
+    },
+    {
+     "consigne": "Le groupe en majuscules est-il un complément circonstanciel ?",
+     "phrase": "Il lit un roman À LA PLAGE.",
+     "choix": [
+      "Oui",
+      "Non"
+     ],
+     "reponse": 0,
+     "explication": "« Il lit un roman » est complet, et « à la plage » se déplace."
+    },
+    {
+     "consigne": "Le groupe en majuscules est-il un complément circonstanciel ?",
+     "phrase": "La délégation va À GENÈVE.",
+     "choix": [
+      "Oui",
+      "Non"
+     ],
+     "reponse": 1,
+     "explication": "« La délégation va » est incomplet."
+    },
+    {
+     "consigne": "Le groupe en majuscules est-il un complément circonstanciel ?",
+     "phrase": "La délégation dîne À GENÈVE.",
+     "choix": [
+      "Oui",
+      "Non"
+     ],
+     "reponse": 0,
+     "explication": "« La délégation dîne » est complet : CC de lieu."
+    },
+    {
+     "consigne": "Le groupe en majuscules est-il un complément circonstanciel ?",
+     "phrase": "Il a mangé une mangue DANS LE JARDIN.",
+     "choix": [
+      "Oui",
+      "Non"
+     ],
+     "reponse": 0,
+     "explication": "Dans le jardin, il a mangé une mangue : le groupe se déplace."
+    }
+   ]
+  },
+  {
+   "jour": 6,
+   "titre": "Virgule et accord",
+   "items": [
+    {
+     "consigne": "Quelle phrase est la mieux ponctuée ?",
+     "phrase": "Un complément de temps est placé en tête.",
+     "choix": [
+      "Depuis trois jours, la ville manque d'eau.",
+      "Depuis trois jours la ville, manque d'eau."
+     ],
+     "reponse": 0,
+     "explication": "La virgule sépare le décor du reste. On ne sépare jamais le sujet de son verbe par une seule virgule."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "Dans le port ___ deux navires.",
+     "choix": [
+      "attend",
+      "attendent"
+     ],
+     "reponse": 1,
+     "explication": "Le sujet est « deux navires », pas « le port »."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "Chaque matin, les élèves ___ le bus.",
+     "choix": [
+      "prend",
+      "prennent"
+     ],
+     "reponse": 1,
+     "explication": "« Chaque matin » est un CC de temps ; le sujet est « les élèves »."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "Au milieu des ruines ___ un arbre.",
+     "choix": [
+      "reste",
+      "restent"
+     ],
+     "reponse": 0,
+     "explication": "Le sujet est « un arbre », pas « les ruines »."
+    },
+    {
+     "consigne": "Quel est le sujet du verbe ?",
+     "phrase": "Sur la place défilent des manifestants.",
+     "choix": [
+      "la place",
+      "des manifestants"
+     ],
+     "reponse": 1,
+     "explication": "Qui est-ce qui défile ? Des manifestants."
+    }
+   ]
+  },
+  {
+   "jour": 7,
+   "titre": "Bilan",
+   "items": [
+    {
+     "consigne": "Quelle est la fonction du groupe en majuscules ?",
+     "phrase": "En janvier, le Congrès vote LA LOI.",
+     "choix": [
+      "COD",
+      "CC de temps",
+      "Attribut du sujet"
+     ],
+     "reponse": 0,
+     "explication": "Il vote quoi ? La loi. Le CC de temps est « en janvier »."
+    },
+    {
+     "consigne": "Quelle est la fonction du groupe en majuscules ?",
+     "phrase": "Le détroit reste DANGEREUX.",
+     "choix": [
+      "COD",
+      "CC de manière",
+      "Attribut du sujet"
+     ],
+     "reponse": 2,
+     "explication": "« Reste » est un verbe d'état : le détroit est dangereux."
+    },
+    {
+     "consigne": "Quelle est la fonction du groupe en majuscules ?",
+     "phrase": "Le médecin parle DOUCEMENT au malade.",
+     "choix": [
+      "COI",
+      "CC de manière"
+     ],
+     "reponse": 1,
+     "explication": "Comment parle-t-il ? Doucement. Le COI est « au malade »."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "Les lettres qu'elle a ___ ce matin sont parties.",
+     "choix": [
+      "écrit",
+      "écrites"
+     ],
+     "reponse": 1,
+     "explication": "« Que » remplace « les lettres », COD placé avant avoir : accord."
+    },
+    {
+     "consigne": "Complète.",
+     "phrase": "Hier, ils ___ parlé, puis ils ___ partis.",
+     "choix": [
+      "leur ont / sont",
+      "leurs ont / sont",
+      "leur ont / ont"
+     ],
+     "reponse": 0,
+     "explication": "« Leur » devant un verbe ne prend pas de s ; « partir » se conjugue avec être."
+    }
+   ]
+  }
+ ],
+ "etapes": {
+  "memoriser": [
+   {
+    "type": "etiquetage",
+    "consigne": "Touche chaque groupe surligné : décor (CC) ou COD ?",
+    "mots": [
+     {
+      "t": "Ce soir",
+      "r": "CC"
+     },
+     ", le pilote vérifie",
+     {
+      "t": "son avion",
+      "r": "COD"
+     },
+     {
+      "t": "avec soin",
+      "r": "CC"
+     },
+     ". Il prépare",
+     {
+      "t": "son départ",
+      "r": "COD"
+     },
+     {
+      "t": "dans le hangar",
+      "r": "CC"
+     },
+     "."
+    ],
+    "etiquettes": [
+     "CC",
+     "COD"
+    ],
+    "explication": "Sans « ce soir », « avec soin » et « dans le hangar », les phrases tiennent. Sans « son avion », on demande : il vérifie quoi ?"
+   },
+   {
+    "type": "classement",
+    "consigne": "Quelle circonstance indique chaque groupe ?",
+    "categories": [
+     "Lieu",
+     "Temps",
+     "Cause",
+     "But"
+    ],
+    "elements": [
+     {
+      "t": "derrière l'école",
+      "c": 0
+     },
+     {
+      "t": "depuis mardi",
+      "c": 1
+     },
+     {
+      "t": "à cause du bruit",
+      "c": 2
+     },
+     {
+      "t": "afin de gagner du temps",
+      "c": 3
+     },
+     {
+      "t": "pendant la réunion",
+      "c": 1
+     },
+     {
+      "t": "sous le pont",
+      "c": 0
+     }
+    ],
+    "explication": "Où ? Quand ? Pourquoi ? Dans quel but ?"
+   }
+  ],
+  "comprendre": [
+   {
+    "type": "scenario",
+    "situation": "Tu relis un courriel : « Depuis le début de la semaine les livraisons sont bloquées. » La phrase te paraît longue à lire.",
+    "question": "Que corriges-tu ?",
+    "choix": [
+     "J'ajoute une virgule après « semaine »",
+     "J'ajoute une virgule après « livraisons »",
+     "J'écris « bloqué », à cause de « semaine »"
+    ],
+    "reponse": 0,
+    "retours": [
+     "Oui : la virgule sépare le décor, « depuis le début de la semaine », du reste.",
+     "Non : on ne sépare pas le sujet « les livraisons » de son verbe.",
+     "Non : le sujet est « les livraisons », féminin pluriel : « bloquées »."
+    ],
+    "explication": "Un CC assez long placé en tête est suivi d'une virgule."
+   },
+   {
+    "type": "tri",
+    "consigne": "Sélectionne les phrases où le groupe en majuscules est un CC.",
+    "elements": [
+     {
+      "t": "Il neige SUR LES ALPES.",
+      "ok": true,
+      "pourquoi": "« Il neige » suffit : CC de lieu."
+     },
+     {
+      "t": "Elle choisit LE SOIR plutôt que le matin.",
+      "ok": false,
+      "pourquoi": "Elle choisit quoi ? Le soir : COD."
+     },
+     {
+      "t": "On dîne tard LE SOIR.",
+      "ok": true,
+      "pourquoi": "Le soir, on dîne tard : CC de temps."
+     },
+     {
+      "t": "Le village se trouve AU NORD.",
+      "ok": false,
+      "pourquoi": "« Le village se trouve » est incomplet : complément du verbe."
+     },
+     {
+      "t": "Ils marchent EN SILENCE.",
+      "ok": true,
+      "pourquoi": "« Ils marchent » suffit : CC de manière."
+     }
+    ],
+    "explication": "Supprime, puis déplace : si les deux marchent, c'est le décor."
+   }
+  ],
+  "verifier": [
+   {
+    "type": "qcm",
+    "consigne": "Quelle circonstance indique le groupe en majuscules ?",
+    "phrase": "L'usine ferme FAUTE DE GAZ.",
+    "choix": [
+     "Le but",
+     "La cause",
+     "La manière"
+    ],
+    "reponse": 1,
+    "explication": "Le manque de gaz provoque la fermeture."
+   },
+   {
+    "type": "vrai_faux",
+    "affirmation": "Dans « Il va à Moroni », le groupe « à Moroni » peut être supprimé sans problème.",
+    "reponse": false,
+    "explication": "Faux : « Il va » est incomplet. Le verbe a besoin de ce complément."
+   },
+   {
+    "type": "trous",
+    "consigne": "Place chaque complément.",
+    "texte": "Le bateau reste au port ___ du vent ; l'équipage attend ___ de pouvoir repartir.",
+    "reponses": [
+     "à cause",
+     "afin"
+    ],
+    "intrus": [
+     "grâce",
+     "malgré"
+    ],
+    "explication": "Le vent est la cause ; repartir est le but."
+   },
+   {
+    "type": "reponse_courte",
+    "question": "Dans « Hier soir, les deux pays ont signé la paix », quel est le COD ?",
+    "reponses": [
+     "la paix",
+     "paix"
+    ],
+    "explication": "Ils ont signé quoi ? La paix. « Hier soir » est un CC de temps."
+   },
+   {
+    "type": "classement",
+    "consigne": "Quelle est la fonction des mots en majuscules ?",
+    "categories": [
+     "CC",
+     "COD",
+     "Attribut du sujet"
+    ],
+    "elements": [
+     {
+      "t": "Il chante SOUS LA DOUCHE.",
+      "c": 0
+     },
+     {
+      "t": "Il chante UNE BERCEUSE.",
+      "c": 1
+     },
+     {
+      "t": "Il devient CHANTEUR.",
+      "c": 2
+     },
+     {
+      "t": "Il chante DEPUIS L'ENFANCE.",
+      "c": 0
+     }
+    ],
+    "explication": "Décor : CC. Cible : COD. Miroir du sujet : attribut."
+   }
+  ]
+ },
+ "sources": [
+  {
+   "nom": "Office québécois de la langue française",
+   "titre": "Le complément de phrase",
+   "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/24286/la-grammaire/la-grammaire-actuelle/les-fonctions/le-complement-de-phrase"
+  },
+  {
+   "nom": "Académie de Strasbourg",
+   "titre": "Le complément circonstanciel (fiche, 2025)",
+   "url": "https://pedagogie.ac-strasbourg.fr/fileadmin/pedagogie/lettres/Choc_des_savoirs/Fiche_prof_5_Le_complement_circonstanciel_14.02.2025.pdf"
+  },
+  {
+   "nom": "SchoolMouv",
+   "titre": "Les compléments circonstanciels de lieu, de temps, de cause et de manière",
+   "url": "https://www.schoolmouv.fr/cours/complements-circonstanciels-lieu-temps-cause-maniere/"
+  }
+ ]
+}
