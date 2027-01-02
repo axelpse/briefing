@@ -1,0 +1,976 @@
+{
+ "date": "2027-01-02",
+ "titre_du_jour": "La guerre reprend en Iran, la trêve s'achève en Ukraine, une pause commence au Congo",
+ "temps_lecture": 3,
+ "essentiel": [
+  {
+   "id": "iran-guerre-reprend",
+   "titre": "Iran : les États-Unis et Israël relancent la guerre, Téhéran riposte",
+   "faits": "Vers 2 h du matin à Mayotte, Américains et Israéliens ont bombardé plusieurs villes d'Iran, dont Téhéran et Machhad. L'Iran a répondu par des missiles et des drones contre Israël et des bases américaines. Les opérations doivent durer plusieurs jours, selon un responsable américain.",
+   "pourquoi": "La guerre de février reprend à grande échelle dans la région qui exporte le plus de pétrole.",
+   "non_confirme": "Selon CBS et Axios, le guide suprême Mojtaba Khamenei était visé. Son sort est inconnu : des médias évoquent sa mort sans confirmation officielle. L'agence iranienne Fars annonce la mort d'un enfant de deux ans. Aucun bilan complet n'existe. Trump accuse l'Iran de préparer des armes chimiques ; nous n'avons pas trouvé de preuve publique.",
+   "regards": [
+    {
+     "media": "Axios (États-Unis)",
+     "angle": "Note que l'attaque tombe moins de 48 heures avant l'arrivée d'un Congrès démocrate hostile à cette guerre."
+    },
+    {
+     "media": "Al Jazeera (Qatar)",
+     "angle": "Insiste sur les villes touchées et sur les enfants blessés dans des habitations."
+    },
+    {
+     "media": "AFP (agence)",
+     "angle": "Relève qu'Israël dit ne pas chercher à changer le régime, et que l'Arabie saoudite demande d'arrêter l'escalade."
+    }
+   ],
+   "comprendre": {
+    "cest_quoi": "L'Iran compte environ 90 millions d'habitants. Le guide suprême, un religieux, y a le dernier mot sur l'armée et la diplomatie. Les Gardiens de la Révolution, armée parallèle au régime, contrôlent les missiles et une partie de l'économie. Le 28 février 2026, les États-Unis et Israël ont attaqué le pays et tué le guide Ali Khamenei. Son fils Mojtaba lui a succédé. Un accord signé en juin s'est effondré en juillet.",
+    "racines": {
+     "origines": "En 1953, la CIA et Londres aident à renverser le Premier ministre Mossadegh, qui avait nationalisé le pétrole. Le chah, allié de Washington, gouverne ensuite en maître. La révolution de 1979 le chasse et fait de l'hostilité aux États-Unis et à Israël un pilier du régime. Le programme nucléaire iranien a ensuite aggravé la méfiance.",
+     "dates_cles": [
+      {
+       "date": "1953",
+       "fait": "Coup d'État soutenu par la CIA et les Britanniques."
+      },
+      {
+       "date": "1979",
+       "fait": "Révolution islamique et prise d'otages à l'ambassade américaine."
+      },
+      {
+       "date": "2015",
+       "fait": "Accord limitant le programme nucléaire iranien."
+      },
+      {
+       "date": "2018",
+       "fait": "Donald Trump en retire les États-Unis."
+      },
+      {
+       "date": "28 février 2026",
+       "fait": "Première grande offensive américano-israélienne ; Ali Khamenei est tué."
+      },
+      {
+       "date": "Juin-juillet 2026",
+       "fait": "Un accord est signé, puis s'effondre en quelques semaines."
+      }
+     ],
+     "precedent": "En 2003, la prise de Bagdad avait fait tomber Saddam Hussein en trois semaines, mais la guerre avait duré des années. En Iran, tuer le guide en février n'a pas fait tomber le régime. Différence avec l'Irak : aucune invasion terrestre n'est annoncée."
+    },
+    "pourquoi_maintenant": "Trump a pris sa décision jeudi soir, selon Axios, alors qu'il disait le même jour que rien n'était imminent. Il invoque des complots contre lui et les attaques de navires. Israël affirme que l'Iran accélérait son programme nucléaire. Le calendrier compte aussi : dimanche, les démocrates prennent le contrôle du Congrès et veulent voter la fin de la guerre.",
+    "gagnants": [
+     "Les producteurs de pétrole hors du Golfe, si les prix montent.",
+     "Les partisans d'une ligne dure, à Washington, en Israël et à Téhéran."
+    ],
+    "perdants": [
+     "Les civils iraniens, sous les bombes et presque sans internet.",
+     "Les Israéliens, de nouveau aux abris.",
+     "Les pays du Golfe, pris entre leur allié américain et leur voisin.",
+     "Les médiateurs : des ministres de cinq pays étaient attendus à Téhéran."
+    ],
+    "liens": [
+     {
+      "sujet": "Golfe",
+      "explication": "Les pays qui hébergent des bases américaines sont sous la menace des missiles (voir Défense)."
+     },
+     {
+      "sujet": "Pétrole",
+      "explication": "Le marché n'a pas encore réagi : il est fermé (voir Économie)."
+     },
+     {
+      "sujet": "Cuba",
+      "explication": "Washington envisage un second front au même moment."
+     }
+    ],
+    "pour_moi": "Une hausse durable du pétrole se verrait en quelques jours à la pompe en France. À Mayotte, où le préfet fixe les prix chaque mois, l'effet viendrait plus tard, puis par le fret. Les voyages passant par Dubaï ou Doha peuvent aussi être perturbés : vérifie ton vol.",
+    "a_retenir": "Tuer un dirigeant ne suffit pas à gagner une guerre : celle de février n'avait pas fait plier l'Iran."
+   },
+   "sources": [
+    {
+     "nom": "AFP (via Boursorama)",
+     "pays": "Agence",
+     "titre": "Les États-Unis et Israël frappent à nouveau l'Iran",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/les-etats-unis-et-israel-frappent-a-nouveau-l-iran-7eecc3fffaaef98f97d1ec8442596f23"
+    },
+    {
+     "nom": "Al Jazeera",
+     "pays": "Qatar",
+     "titre": "Les États-Unis et Israël attaquent ensemble l'Iran, Téhéran riposte par des missiles",
+     "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+    },
+    {
+     "nom": "Axios",
+     "pays": "États-Unis",
+     "titre": "Les États-Unis et Israël lancent de grandes frappes contre l'Iran",
+     "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+    },
+    {
+     "nom": "CBS News",
+     "pays": "États-Unis",
+     "titre": "Nouvelles frappes sur l'Iran : le guide suprême visé",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+    },
+    {
+     "nom": "Bloomberg (via Business Standard)",
+     "pays": "États-Unis",
+     "titre": "Les États-Unis et Israël rallument la guerre contre l'Iran, Téhéran riposte",
+     "url": "https://www.business-standard.com/amp/world-news/us-israel-reignite-iran-war-with-wave-of-new-attacks-tehran-retaliates-127010200057_1.html"
+    }
+   ],
+   "carte": {
+    "titre": "Les villes iraniennes frappées cette nuit",
+    "bbox": [
+     32,
+     22,
+     66,
+     40
+    ],
+    "groupes": [
+     {
+      "nom": "Iran, bombardé",
+      "pays": [
+       "IR"
+      ]
+     },
+     {
+      "nom": "Israël, qui attaque et reçoit des missiles",
+      "pays": [
+       "IL"
+      ]
+     },
+     {
+      "nom": "Jordanie, qui dit avoir intercepté des missiles",
+      "pays": [
+       "JO"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Téhéran",
+      "lat": 35.69,
+      "lon": 51.39,
+      "cote": "droite"
+     },
+     {
+      "nom": "Machhad",
+      "lat": 36.3,
+      "lon": 59.61,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Ispahan",
+      "lat": 32.65,
+      "lon": 51.67,
+      "cote": "droite"
+     },
+     {
+      "nom": "Bandar Abbas",
+      "lat": 27.18,
+      "lon": 56.28,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Jérusalem",
+      "lat": 31.78,
+      "lon": 35.22,
+      "cote": "droite"
+     }
+    ],
+    "legende": "Machhad, où le guide aurait été visé, est tout à l'est, à environ 2 300 km d'Israël. Les frappes couvrent presque tout le pays."
+   }
+  },
+  {
+   "id": "ukraine-fin-treve",
+   "titre": "Ukraine : la trêve est finie, les alertes aux missiles reprennent",
+   "faits": "La trêve du Nouvel An a expiré samedi à 0 h 01 à Mayotte. Quelques minutes plus tard, Kiev et d'autres régions étaient en alerte. Pendant les 48 heures, aucune grande frappe lointaine n'a été signalée, mais les combats ont continué au front. Kiev compte six civils tués.",
+   "pourquoi": "Ces pauses testent une question : Moscou et Kiev peuvent-ils tenir un vrai cessez-le-feu ?",
+   "non_confirme": "Kiev dénonce plus de 5 000 violations russes, Moscou plus de 4 000 violations ukrainiennes. Aucun chiffre n'est vérifié. À l'heure où nous écrivons, nous n'avons pas trouvé de bilan de frappes après l'expiration.",
+   "regards": [
+    {
+     "media": "DPA (Allemagne)",
+     "angle": "Rapporte que Zelensky voit dans les attaques menées autour des trêves un « jeu » de Poutine."
+    },
+    {
+     "media": "Al Jazeera (Qatar)",
+     "angle": "Cite l'armée américaine en Europe, qui parle d'une « étape notable » vers la paix."
+    }
+   ],
+   "comprendre": {
+    "cest_quoi": "La Russie a envahi l'Ukraine en février 2022 et occupe environ un cinquième du pays. Washington a obtenu trois courtes pauses pour les fêtes : Noël, Nouvel An, puis Noël orthodoxe. Elles suspendent surtout les frappes lointaines contre les villes et les centrales électriques. Le front, lui, ne s'est jamais tu.",
+    "racines": {
+     "origines": "L'Ukraine devient indépendante en 1991, à la chute de l'URSS. Elle hésite ensuite entre Moscou et l'Europe. En 2014, après la chute d'un président prorusse, la Russie annexe la Crimée et soutient des séparatistes dans le Donbass.",
+     "dates_cles": [
+      {
+       "date": "1991",
+       "fait": "Indépendance de l'Ukraine."
+      },
+      {
+       "date": "2014",
+       "fait": "Annexion de la Crimée, guerre dans le Donbass."
+      },
+      {
+       "date": "2015",
+       "fait": "Accords de Minsk : un cessez-le-feu sans cesse violé."
+      },
+      {
+       "date": "24 février 2022",
+       "fait": "Invasion russe à grande échelle."
+      },
+      {
+       "date": "Décembre 2026",
+       "fait": "Premières trêves de fêtes négociées par Washington."
+      }
+     ],
+     "precedent": "À Noël 1914, des soldats allemands et britanniques avaient cessé le feu d'eux-mêmes. La guerre avait duré quatre ans de plus. Différence : ici, la pause est décidée par les chefs d'État et peut servir de base à des discussions."
+    },
+    "pourquoi_maintenant": "La durée était fixée à l'avance. Après la trêve de Noël, Moscou avait frappé Kiev presque aussitôt. Une nouvelle pause est prévue autour du 6 janvier, et le Kremlin évoque des pourparlers courant janvier.",
+    "gagnants": [
+     "Les civils des villes, qui ont eu deux nuits plus calmes.",
+     "Washington, qui peut montrer un résultat."
+    ],
+    "perdants": [
+     "Les habitants proches du front, toujours sous les drones.",
+     "Le réseau électrique ukrainien, cible probable en plein hiver."
+    ],
+    "liens": [
+     {
+      "sujet": "Iran",
+      "explication": "La guerre relancée au Moyen-Orient peut détourner l'attention et les missiles antiaériens américains."
+     },
+     {
+      "sujet": "Golfe",
+      "explication": "Les pays du Golfe utilisent souvent les mêmes défenses antiaériennes que Kiev : les stocks sont partagés."
+     }
+    ],
+    "pour_moi": "Pas d'effet direct à Mayotte. En France, l'enjeu est budgétaire et énergétique : soutien à Kiev, dépenses militaires, prix du gaz.",
+    "a_retenir": "Une trêve courte protège les villes quelques heures ; elle ne dit pas encore si la paix est possible."
+   },
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "pays": "Qatar",
+     "titre": "Alertes aux missiles dans toute l'Ukraine après la fin de la trêve du Nouvel An",
+     "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends"
+    },
+    {
+     "nom": "DPA (via Yahoo)",
+     "pays": "Agence",
+     "titre": "La trêve prend fin, l'Ukraine se prépare à de nouvelles attaques",
+     "url": "https://www.yahoo.com/news/world/articles/years-ceasefire-ends-ukraine-braces-000319597.html"
+    },
+    {
+     "nom": "AP (via PBS)",
+     "pays": "Agence",
+     "titre": "L'Ukraine annonce six morts, les deux camps s'accusent d'avoir violé la trêve",
+     "url": "https://www.pbs.org/newshour/world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations"
+    }
+   ],
+   "carte": {
+    "titre": "Où l'on s'est battu malgré la trêve",
+    "bbox": [
+     20,
+     43,
+     46,
+     57
+    ],
+    "groupes": [
+     {
+      "nom": "Ukraine",
+      "pays": [
+       "UA"
+      ]
+     },
+     {
+      "nom": "Russie",
+      "pays": [
+       "RU"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Kiev",
+      "lat": 50.45,
+      "lon": 30.52,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Kharkiv",
+      "lat": 49.99,
+      "lon": 36.23,
+      "cote": "droite"
+     },
+     {
+      "nom": "Sloviansk",
+      "lat": 48.85,
+      "lon": 37.62,
+      "cote": "droite"
+     },
+     {
+      "nom": "Houliaïpole",
+      "lat": 47.66,
+      "lon": 36.26,
+      "cote": "gauche"
+     }
+    ],
+    "legende": "Les combats se sont poursuivis près de Sloviansk et Houliaïpole, le long du front. Kiev, loin à l'ouest, a surtout profité de l'arrêt des missiles."
+   }
+  },
+  {
+   "id": "cuba-deuxieme-vague",
+   "titre": "Cuba : Washington se prépare à une possible deuxième frappe",
+   "faits": "L'armée américaine déplace du matériel pour pouvoir frapper Cuba à nouveau, selon le Wall Street Journal. Trump n'aurait pas tranché. Jeudi, il a demandé au ministère de la Justice d'étudier une loi anticommuniste de 1954 contre les soutiens de La Havane aux États-Unis.",
+   "pourquoi": "La pression devient aussi intérieure : des opinions politiques pourraient être poursuivies aux États-Unis.",
+   "non_confirme": "Les préparatifs reposent sur des responsables anonymes cités par un seul journal. Un document du renseignement américain, révélé par Reuters, affirme que Cuba dépend de la Chine pour ses drones. Le directeur du site frappé parle de drones défensifs.",
+   "regards": [
+    {
+     "media": "The Guardian (Royaume-Uni)",
+     "angle": "Donne la parole à des juristes qui jugent cet usage de la loi contraire à la Constitution."
+    },
+    {
+     "media": "Al Jazeera (Qatar)",
+     "angle": "Décrit La Havane entre fête de la révolution et canons antiaériens dans les rues."
+    }
+   ],
+   "comprendre": {
+    "cest_quoi": "Cuba, île d'environ dix millions d'habitants, est dirigée par un parti communiste unique. Elle se trouve à 150 km de la Floride. Lundi, des F-35 américains ont bombardé des entrepôts du port de La Havane. La loi de 1954, le Communist Control Act, a mis hors la loi le Parti communiste américain. Elle n'a presque jamais servi.",
+    "racines": {
+     "origines": "Après la révolution de 1959, Cuba s'allie à l'URSS. Aux États-Unis, la peur du communisme a déjà conduit aux purges des années 1950, le maccarthysme. Les deux histoires se rejoignent aujourd'hui dans une même décision.",
+     "dates_cles": [
+      {
+       "date": "1954",
+       "fait": "Eisenhower signe le Communist Control Act."
+      },
+      {
+       "date": "1959",
+       "fait": "Fidel Castro prend le pouvoir."
+      },
+      {
+       "date": "1962",
+       "fait": "Crise des missiles et embargo américain."
+      },
+      {
+       "date": "1991",
+       "fait": "La fin de l'URSS prive Cuba de son principal soutien."
+      },
+      {
+       "date": "28 décembre 2026",
+       "fait": "Frappe américaine sur le port de La Havane."
+      }
+     ],
+     "precedent": "Dans les années 1950, le sénateur McCarthy accusait sans preuve des fonctionnaires et des artistes. Des milliers de personnes ont perdu leur emploi avant que les tribunaux et le Sénat n'y mettent un frein. Différence : cette fois, l'initiative vient du président lui-même."
+    },
+    "pourquoi_maintenant": "Après la frappe de lundi, Cuba n'a pas cédé : Raúl Castro, 95 ans, assure que l'île peut « surmonter tous les obstacles ». Trump doit choisir entre négocier et frapper encore, avant que le nouveau Congrès ne cherche à le limiter.",
+    "gagnants": [
+     "Les exilés cubains favorables à la fermeté.",
+     "La Chine, qui peut dénoncer l'ingérence américaine."
+    ],
+    "perdants": [
+     "Les Cubains, qui subissent pénuries et peur d'une nouvelle attaque.",
+     "Les associations américaines liées à l'île.",
+     "Les opposants cubains, arrêtés après la frappe."
+    ],
+    "liens": [
+     {
+      "sujet": "Iran",
+      "explication": "Deux fronts ouverts en une semaine : l'armée américaine doit partager ses moyens."
+     },
+     {
+      "sujet": "Taïwan",
+      "explication": "Plus Washington agit seul, plus Pékin peut s'en réclamer."
+     }
+    ],
+    "pour_moi": "Pas d'effet direct à Mayotte. Aux Antilles françaises, voisines de Cuba, une guerre pèserait sur le trafic aérien, le tourisme et les migrations.",
+    "a_retenir": "Une guerre à l'étranger sert souvent à justifier des mesures à l'intérieur."
+   },
+   "sources": [
+    {
+     "nom": "The Guardian",
+     "pays": "Royaume-Uni",
+     "titre": "Trump veut utiliser une loi anticommuniste des années 1950 contre les soutiens de Cuba",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+    },
+    {
+     "nom": "Radio-Canada",
+     "pays": "Canada",
+     "titre": "Trump exhume une loi anticommuniste de la Guerre froide après sa frappe à Cuba",
+     "url": "https://ici.radio-canada.ca/article/info/2310736/trump-exhume-loi-anticommuniste-guerre-froide-frappe-cuba"
+    },
+    {
+     "nom": "Mediaite",
+     "pays": "États-Unis",
+     "titre": "Washington déplacerait du matériel pour une deuxième série de frappes sur Cuba",
+     "url": "https://www.mediaite.com/media/news/just-in-u-s-reportedly-moving-military-equipment-for-potential-round-two-of-strikes-on-cuba/"
+    },
+    {
+     "nom": "Al Jazeera",
+     "pays": "Qatar",
+     "titre": "Cuba dépendrait de la Chine pour ses drones, selon le renseignement américain",
+     "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report"
+    },
+    {
+     "nom": "France 24",
+     "pays": "France",
+     "titre": "Cuba « surmontera tous les obstacles » : Raúl Castro sort de son silence",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20270101-cuba-surmontera-tous-les-obstacles-raul-castro-sort-de-son-silence-apr%C3%A8s-l-attaque-am%C3%A9ricaine"
+    }
+   ],
+   "carte": {
+    "titre": "Cuba, tout près des États-Unis",
+    "bbox": [
+     -90,
+     15,
+     -62,
+     32
+    ],
+    "groupes": [
+     {
+      "nom": "Cuba",
+      "pays": [
+       "CU"
+      ]
+     },
+     {
+      "nom": "États-Unis",
+      "pays": [
+       "US"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "La Havane",
+      "lat": 23.13,
+      "lon": -82.38,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Miami",
+      "lat": 25.76,
+      "lon": -80.19,
+      "cote": "droite"
+     },
+     {
+      "nom": "Guantánamo (base américaine)",
+      "lat": 19.9,
+      "lon": -75.1,
+      "cote": "droite"
+     }
+    ],
+    "legende": "Les États-Unis ont une base sur l'île même, à Guantánamo. Des centaines de soldats y ont été envoyés mi-décembre, selon la presse américaine."
+   }
+  },
+  {
+   "id": "rdc-treve-un-mois",
+   "titre": "RD Congo : un mois de trêve entre Kinshasa et les rebelles",
+   "faits": "Le gouvernement congolais et le FRN, la rébellion qui inclut le M23, ont suspendu les combats jeudi soir dans l'est du pays. La pause dure un mois et peut être prolongée. Elle doit laisser passer l'aide humanitaire.",
+   "pourquoi": "Dans cette région, la guerre empêche de soigner Ebola, qui a tué plus de 7 000 personnes.",
+   "non_confirme": "Le gouvernement, l'ONU et Washington accusent le Rwanda de soutenir les rebelles ; Kigali nie. Personne ne sait si la pause sera respectée : des combats étaient signalés près d'Uvira juste avant.",
+   "regards": [
+    {
+     "media": "The Hindu (Inde)",
+     "angle": "Présente d'abord la trêve comme un moyen de lutter contre le virus."
+    },
+    {
+     "media": "The Observer (Ouganda)",
+     "angle": "Détaille les zones concernées et le mécanisme de surveillance, vus d'un pays voisin."
+    }
+   ],
+   "comprendre": {
+    "cest_quoi": "Le FRN, Front pour la refondation de la nation, est dirigé par l'ex-président Joseph Kabila. Il a absorbé le M23, qui a pris Goma et Bukavu en 2025. L'est du Congo, collé au Rwanda, à l'Ouganda et au Burundi, est riche en coltan, en or et en étain. Le coltan sert à fabriquer des composants de téléphones. Plus de 665 000 personnes ont fui le Sud-Kivu depuis novembre, selon l'ONU.",
+    "racines": {
+     "origines": "En 1994, après le génocide des Tutsi au Rwanda, plus d'un million de réfugiés passent au Congo, avec des génocidaires parmi eux. Le Rwanda intervient en 1996, au nom de sa sécurité. Deux guerres suivent et des dizaines de groupes armés restent, souvent financés par les mines.",
+     "dates_cles": [
+      {
+       "date": "1994",
+       "fait": "Génocide des Tutsi au Rwanda ; exode vers l'est du Congo."
+      },
+      {
+       "date": "1996-2003",
+       "fait": "Deux guerres du Congo, avec plusieurs armées étrangères."
+      },
+      {
+       "date": "2012",
+       "fait": "Le M23 naît et prend brièvement Goma."
+      },
+      {
+       "date": "Janvier-février 2025",
+       "fait": "Le M23 s'empare de Goma, puis de Bukavu."
+      },
+      {
+       "date": "31 décembre 2026",
+       "fait": "Pause humanitaire d'un mois."
+      }
+     ],
+     "precedent": "En juillet 2025, Kinshasa et le M23 avaient signé à Doha une déclaration promettant un cessez-le-feu, sans arrêter les combats. Différence : cette fois, le texte prévoit une durée, des zones et des responsables chargés de faire passer l'aide."
+    },
+    "pourquoi_maintenant": "L'Organisation mondiale de la santé réclamait des trêves pour arrêter Ebola. Le plan était discuté depuis le 24 novembre, avec le Qatar et les États-Unis. Les rebelles, aux portes d'Uvira, négocient en position de force.",
+    "gagnants": [
+     "Les déplacés et les malades, si l'aide passe vraiment.",
+     "Le Qatar, médiateur qui obtient un résultat."
+    ],
+    "perdants": [
+     "Les habitants de l'Ituri, province la plus touchée par Ebola, non couverte par l'accord.",
+     "Les groupes armés exclus du texte."
+    ],
+    "liens": [
+     {
+      "sujet": "Ebola",
+      "explication": "La pause peut permettre aux soignants d'atteindre des zones fermées depuis des mois."
+     },
+     {
+      "sujet": "Iran",
+      "explication": "Le Qatar, médiateur au Congo, est lui-même dans une région en guerre."
+     }
+    ],
+    "pour_moi": "Une partie des demandeurs d'asile à Mayotte vient des Grands Lacs, dont la RD Congo. Une trêve durable réduirait les départs, mais l'effet ne serait pas immédiat.",
+    "a_retenir": "Une pause humanitaire ne règle pas une guerre : elle donne du temps aux soignants et aux négociateurs."
+   },
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "pays": "France",
+     "titre": "RDC : Kinshasa et le groupe armé FRN s'accordent sur une trêve d'un mois",
+     "url": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html"
+    },
+    {
+     "nom": "RFI",
+     "pays": "France",
+     "titre": "Est de la RDC : une « pause humanitaire » d'un mois entre en vigueur",
+     "url": "https://www.rfi.fr/fr/afrique/20261231-est-de-la-rdc-le-frn-et-kinshasa-annoncent-l-entr%C3%A9e-en-vigueur-d-une-pause-humanitaire-d-un-mois"
+    },
+    {
+     "nom": "The Hindu",
+     "pays": "Inde",
+     "titre": "Le Congo et les rebelles acceptent un mois de pause pour faire passer l'aide",
+     "url": "https://www.thehindu.com/news/international/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-delivery-of-humanitarian-aid/article71878012.ece"
+    },
+    {
+     "nom": "The Observer",
+     "pays": "Ouganda",
+     "titre": "Les rebelles du M23 et le gouvernement conviennent d'un cessez-le-feu humanitaire",
+     "url": "https://observer.ug/news/m23-rebels-drc-govt-agree-to-one-month-humanitarian-ceasefire/"
+    }
+   ],
+   "carte": {
+    "titre": "L'est du Congo, au contact de trois voisins",
+    "bbox": [
+     22,
+     -7,
+     38,
+     3
+    ],
+    "groupes": [
+     {
+      "nom": "RD Congo",
+      "pays": [
+       "CD"
+      ]
+     },
+     {
+      "nom": "Rwanda, accusé de soutenir les rebelles (il nie)",
+      "pays": [
+       "RW"
+      ]
+     },
+     {
+      "nom": "Burundi et Ouganda, voisins directs",
+      "pays": [
+       "BI",
+       "UG"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Goma",
+      "lat": -1.68,
+      "lon": 29.22,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Bukavu",
+      "lat": -2.51,
+      "lon": 28.86,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Uvira",
+      "lat": -3.4,
+      "lon": 29.14,
+      "cote": "gauche"
+     }
+    ],
+    "legende": "Goma, Bukavu et Uvira se suivent le long de la frontière. Kinshasa, la capitale, est à plus de 1 500 km à l'ouest, hors de la carte."
+   }
+  },
+  {
+   "id": "taiwan-voeux-lai-xi",
+   "titre": "Taïwan : Xi parle de réunification, Lai répond à Trump",
+   "faits": "Dans ses vœux, Xi Jinping a invité davantage de Taïwanais à soutenir la « réunification ». Vendredi, le président taïwanais Lai Ching-te a défendu la paix et le statu quo. Il a rappelé que « fabriqué à Taïwan » n'est pas « fabriqué en Chine », après un message de Donald Trump confondant les deux.",
+   "pourquoi": "Si Washington laisse croire que l'île est chinoise, sa promesse de la protéger perd de sa force.",
+   "regards": [
+    {
+     "media": "Libération (France)",
+     "angle": "Estime que la frappe sur Cuba offre à Pékin un précédent pour justifier une attaque."
+    },
+    {
+     "media": "South China Morning Post (Hong Kong)",
+     "angle": "Cite un universitaire de Pékin pour qui Taïwan et la technologie resteront les grands points de friction en 2027."
+    }
+   ],
+   "comprendre": {
+    "cest_quoi": "Taïwan est une île de 23 millions d'habitants, avec son armée, sa monnaie et ses élections. La Chine la considère comme une province et n'exclut pas la force. Peu de pays la reconnaissent officiellement. Les États-Unis lui vendent des armes, mais restent volontairement flous sur ce qu'ils feraient en cas d'attaque. L'entreprise TSMC y fabrique l'essentiel des puces les plus avancées du monde.",
+    "racines": {
+     "origines": "Le Japon occupe l'île de 1895 à 1945. En 1949, les nationalistes chinois, battus par les communistes de Mao, s'y réfugient. Depuis, deux gouvernements se font face, de chaque côté d'un détroit de 130 à 180 km.",
+     "dates_cles": [
+      {
+       "date": "1895",
+       "fait": "La Chine cède Taïwan au Japon."
+      },
+      {
+       "date": "1949",
+       "fait": "Les nationalistes se replient sur l'île."
+      },
+      {
+       "date": "1979",
+       "fait": "Washington reconnaît Pékin, mais promet des armes à Taïwan."
+      },
+      {
+       "date": "1996",
+       "fait": "Première élection présidentielle au suffrage direct."
+      },
+      {
+       "date": "2022",
+       "fait": "La visite de Nancy Pelosi déclenche de grandes manœuvres chinoises."
+      },
+      {
+       "date": "Décembre 2026",
+       "fait": "Pékin contrôle des navires à l'est de l'île."
+      }
+     ],
+     "precedent": "En janvier 1950, un ministre américain avait laissé la Corée du Sud hors de la zone défendue par Washington. Cinq mois plus tard, le Nord attaquait. Les historiens débattent encore du lien. Différence : Taïwan est une île, bien plus difficile à envahir."
+    },
+    "pourquoi_maintenant": "Trump a écrit que « presque toutes les puces sont fabriquées en Chine (Taïwan !) ». L'année est aussi chargée pour Xi : l'armée chinoise fête ses 100 ans et le congrès du Parti communiste, à l'automne, pourrait lui ouvrir un quatrième mandat.",
+    "gagnants": [
+     "Pékin, qui profite du flou américain.",
+     "Les fabricants d'armes, car Taipei veut renforcer sa défense."
+    ],
+    "perdants": [
+     "Taïwan, dont le principal protecteur semble hésiter.",
+     "Le Japon et les Philippines, voisins exposés."
+    ],
+    "liens": [
+     {
+      "sujet": "Corée du Sud",
+      "explication": "Ses exportations record montrent combien le monde dépend des puces d'Asie (voir Économie)."
+     },
+     {
+      "sujet": "Cuba",
+      "explication": "Une puissance qui frappe son voisin fragilise les règles qu'elle invoque ailleurs."
+     }
+    ],
+    "pour_moi": "Pas d'effet immédiat. Mais un blocus de Taïwan ferait manquer de puces pour les téléphones, les voitures et le matériel médical, en France comme à Mayotte.",
+    "a_retenir": "Pour Taïwan, les mots de Washington comptent presque autant que ses armes."
+   },
+   "sources": [
+    {
+     "nom": "AP (via KSAT)",
+     "pays": "Agence",
+     "titre": "Le président taïwanais appelle à la paix, Xi à la réunification",
+     "url": "https://www.ksat.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/"
+    },
+    {
+     "nom": "The Hindu",
+     "pays": "Inde",
+     "titre": "« Fabriqué à Taïwan » et « fabriqué en Chine » sont différents, dit le président Lai",
+     "url": "https://www.thehindu.com/news/international/taiwan-made-and-china-made-are-different-must-not-be-confused-president-lai-ching-te-after-trumps-remark/article71879005.ece"
+    },
+    {
+     "nom": "Libération",
+     "pays": "France",
+     "titre": "Après les frappes sur Cuba, Taïwan s'inquiète",
+     "url": "https://www.liberation.fr/international/asie-pacifique/apres-les-frappes-sur-cuba-taiwan-sinquiete-20261231_UQSGJRRXJFDZ5IT7NOS7S6ZFTQ/"
+    },
+    {
+     "nom": "RFI",
+     "pays": "France",
+     "titre": "Dans ses vœux, Xi Jinping affiche sa confiance",
+     "url": "https://www.rfi.fr/fr/asie-pacifique/20270101-lors-de-ses-v%C5%93ux-du-nouvel-an-le-pr%C3%A9sident-chinois-xi-jinping-affiche-sa-confiance"
+    },
+    {
+     "nom": "South China Morning Post",
+     "pays": "Hong Kong",
+     "titre": "Taïwan et la technologie mettront à l'épreuve les relations entre Washington et Pékin en 2027",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379975/taiwan-question-and-tech-rivalry-test-us-china-ties-2027-wang-jisi-warns"
+    }
+   ],
+   "carte": {
+    "titre": "Taïwan, entre la Chine et le Pacifique",
+    "bbox": [
+     108,
+     16,
+     140,
+     36
+    ],
+    "groupes": [
+     {
+      "nom": "Chine, qui revendique l'île",
+      "pays": [
+       "CN"
+      ]
+     },
+     {
+      "nom": "Taïwan",
+      "pays": [
+       "TW"
+      ]
+     },
+     {
+      "nom": "Japon et Philippines, alliés de Washington",
+      "pays": [
+       "JP",
+       "PH"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Taipei",
+      "lat": 25.03,
+      "lon": 121.57,
+      "cote": "droite"
+     },
+     {
+      "nom": "Okinawa (bases américaines)",
+      "lat": 26.33,
+      "lon": 127.8,
+      "cote": "droite"
+     }
+    ],
+    "legende": "Le détroit mesure 130 à 180 km de large. Taïwan fait partie d'une chaîne d'îles qui sépare la Chine du Pacifique."
+   }
+  }
+ ],
+ "economie": [
+  {
+   "id": "canada-voitures-35",
+   "titre": "Canada : Trump taxe les voitures à 35 %",
+   "faits": "La taxe sur les voitures et pièces canadiennes passe de 25 à 35 %. Pour celles qui respectent l'accord commercial nord-américain, seule la part non américaine est taxée. Le Premier ministre Mark Carney dénonce une mesure « injustifiée » et menace de répondre.",
+   "pourquoi": "Une voiture passe plusieurs fois la frontière pendant sa fabrication : usines et acheteurs américains paieront aussi.",
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "pays": "France",
+     "titre": "Washington augmente les droits de douane sur les voitures canadiennes, Ottawa proteste",
+     "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html"
+    },
+    {
+     "nom": "AP (via PBS)",
+     "pays": "Agence",
+     "titre": "Trump porte à 35 % la taxe sur les voitures du Canada",
+     "url": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move"
+    },
+    {
+     "nom": "BBC",
+     "pays": "Royaume-Uni",
+     "titre": "Trump augmente les taxes automobiles contre le Canada",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
+    },
+    {
+     "nom": "Le Temps",
+     "pays": "Suisse",
+     "titre": "Donald Trump hausse les taxes sur les voitures produites au Canada",
+     "url": "https://www.letemps.ch/monde/ameriques/donald-trump-hausse-les-taxes-sur-les-voitures-produites-au-canada-et-ravive-la-guerre-commerciale"
+    }
+   ]
+  },
+  {
+   "id": "petrole-marche-ferme",
+   "titre": "Pétrole : + 48 % en 2026, et une réouverture sous tension",
+   "faits": "Le Brent a fini l'année à 90,33 dollars, sa plus forte hausse annuelle depuis 2021. Les marchés étaient fermés lors des frappes. Trump menace de détruire l'énergie iranienne si Téhéran vise celle du Golfe.",
+   "pourquoi": "La réouverture, dans la nuit de dimanche à lundi, dira si les investisseurs craignent une pénurie.",
+   "non_confirme": "Le renseignement américain s'attendrait à des attaques iraniennes contre des sites pétroliers du Golfe, selon IntelliNews. Aucune n'était vérifiée samedi matin.",
+   "sources": [
+    {
+     "nom": "The National",
+     "pays": "Émirats arabes unis",
+     "titre": "Le Brent signe sa plus forte hausse annuelle en cinq ans",
+     "url": "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/"
+    },
+    {
+     "nom": "IntelliNews",
+     "pays": "Allemagne",
+     "titre": "L'Iran pourrait viser les sites pétroliers du Golfe après les frappes",
+     "url": "https://www.intellinews.com/iran-expected-to-target-gulf-oil-facilities-after-us-strikes/"
+    }
+   ]
+  },
+  {
+   "id": "coree-exportations-puces",
+   "titre": "Corée du Sud : les puces font exploser les exportations",
+   "faits": "Le pays a exporté pour 1 190 milliards de dollars en 2026, soit 68 % de plus qu'en 2025. En décembre, les ventes de puces ont bondi de 258 %, portées par l'intelligence artificielle.",
+   "pourquoi": "La Corée deviendrait quatrième exportateur mondial, mais dépend de plus en plus d'un seul secteur.",
+   "sources": [
+    {
+     "nom": "Reuters (via Business Recorder)",
+     "pays": "Agence",
+     "titre": "La Corée du Sud signe sa meilleure année d'exportations depuis plus d'un demi-siècle",
+     "url": "https://www.brecorder.com/news/40456318/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom"
+    },
+    {
+     "nom": "The Korea Times",
+     "pays": "Corée du Sud",
+     "titre": "Les exportations atteignent 141,3 milliards de dollars en décembre",
+     "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
+    }
+   ]
+  }
+ ],
+ "defense": [
+  {
+   "id": "golfe-sous-missiles",
+   "titre": "Le Golfe de nouveau sous les missiles",
+   "faits": "L'Iran dit viser les bases américaines de la région. Le Koweït affirme repousser des missiles iraniens. Des explosions ont retenti à Dubaï, où la défense antiaérienne s'est activée.",
+   "pourquoi": "Héberger des soldats américains protège ces pays, mais fait aussi d'eux des cibles.",
+   "non_confirme": "Aucune victime ni aucun dégât important n'était confirmé dans le Golfe samedi matin. Les Émirats n'ont pas dit d'où venaient les missiles.",
+   "sources": [
+    {
+     "nom": "Bloomberg (via Business Standard)",
+     "pays": "États-Unis",
+     "titre": "Les États-Unis et Israël rallument la guerre contre l'Iran, Téhéran riposte",
+     "url": "https://www.business-standard.com/amp/world-news/us-israel-reignite-iran-war-with-wave-of-new-attacks-tehran-retaliates-127010200057_1.html"
+    },
+    {
+     "nom": "Seoul Economic Daily",
+     "pays": "Corée du Sud",
+     "titre": "Explosions à Dubaï : les Émirats et la Jordanie activent leur défense antiaérienne",
+     "url": "https://en.sedaily.com/world/2027/01/02/uae-detects-missile-threat-jordan-says-it-is-responding-to"
+    },
+    {
+     "nom": "Middle East Eye",
+     "pays": "Royaume-Uni",
+     "titre": "Les Gardiens de la Révolution annoncent une première vague de missiles et de drones",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-launches-first-wave-missiles-and-drones-wont-allow-enemy-escape"
+    }
+   ],
+   "carte": {
+    "titre": "Les pays du Golfe face à l'Iran",
+    "bbox": [
+     43,
+     21,
+     62,
+     32
+    ],
+    "groupes": [
+     {
+      "nom": "Iran",
+      "pays": [
+       "IR"
+      ]
+     },
+     {
+      "nom": "Pays où des alertes ou explosions sont signalées",
+      "pays": [
+       "KW",
+       "AE",
+       "SA"
+      ]
+     },
+     {
+      "nom": "Autres pays abritant des forces américaines",
+      "pays": [
+       "BH",
+       "QA"
+      ]
+     }
+    ],
+    "points": [
+     {
+      "nom": "Koweït",
+      "lat": 29.38,
+      "lon": 47.98,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Hafar al-Batin",
+      "lat": 28.43,
+      "lon": 45.97,
+      "cote": "gauche"
+     },
+     {
+      "nom": "Dubaï",
+      "lat": 25.2,
+      "lon": 55.27,
+      "cote": "droite"
+     },
+     {
+      "nom": "Détroit d'Ormuz",
+      "lat": 26.57,
+      "lon": 56.25,
+      "cote": "droite"
+     }
+    ],
+    "legende": "Le Golfe est étroit : Dubaï est à moins de 200 km des côtes iraniennes. Un missile y arrive en quelques minutes."
+   }
+  },
+  {
+   "id": "finul-retrait-commence",
+   "titre": "Liban : les Casques bleus commencent à partir",
+   "faits": "La Finul, force de l'ONU présente depuis 1978, a entamé vendredi son retrait du sud du Liban. Ses 7 500 membres doivent être partis fin 2027. D'ici là, elle aidera encore au déminage et gardera le contact entre armées libanaise et israélienne.",
+   "pourquoi": "Le témoin neutre s'efface au moment où Israël avertit le Hezbollah de ne pas rejoindre la guerre.",
+   "sources": [
+    {
+     "nom": "AFP (via Arab News)",
+     "pays": "Agence",
+     "titre": "La force de l'ONU annonce le début d'un retrait « ordonné » du Liban",
+     "url": "https://www.arabnews.com/middle-east/un-force-says-begins-orderly-withdrawal-from-lebanon-3018507"
+    },
+    {
+     "nom": "RFI",
+     "pays": "France",
+     "titre": "Avec les soldats français de la Finul, aux portes de la zone occupée",
+     "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261231-liban-avec-les-soldats-fran%C3%A7ais-de-la-finul-aux-portes-de-la-zone-occup%C3%A9e"
+    },
+    {
+     "nom": "France 24",
+     "pays": "France",
+     "titre": "La Finul au Liban : près de cinquante ans de maintien de la paix controversé",
+     "url": "https://www.france24.com/fr/moyen-orient/20261231-finul-liban-bilan-mandat-israel-casques-bleus-maintien-paix-onu"
+    }
+   ]
+  },
+  {
+   "id": "yemen-port-salif",
+   "titre": "Yémen : six morts annoncés dans un port houthi",
+   "faits": "Une frappe a touché jeudi soir Salif, port de la mer Rouge tenu par les Houthis. La coalition saoudienne dit avoir intercepté le même soir un missile visant Riyad.",
+   "pourquoi": "Alliés de l'Iran, les Houthis peuvent élargir la guerre à une deuxième route du pétrole.",
+   "non_confirme": "Le bilan vient du ministère houthi de la Santé, qui accuse l'Arabie saoudite. AP n'a pas pu le vérifier et Riyad n'a pas répondu.",
+   "sources": [
+    {
+     "nom": "AP (via ClickOnDetroit)",
+     "pays": "Agence",
+     "titre": "Gaza, Yémen : les nouvelles du Moyen-Orient",
+     "url": "https://www.clickondetroit.com/news/world/2027/01/01/israeli-strikes-kill-14-palestinians-and-other-mideast-news/"
+    },
+    {
+     "nom": "The Siasat Daily",
+     "pays": "Inde",
+     "titre": "Six morts dans un port yéménite, les Houthis accusent l'Arabie saoudite",
+     "url": "https://www.siasat.com/6-killed-in-strike-on-yemeni-port-houthis-blames-saudi-arabia-3611842/"
+    }
+   ]
+  }
+ ],
+ "a_surveiller": [
+  {
+   "quand": "Samedi 2 janv., 17 h à Mayotte",
+   "evenement": "Conférence de presse de Trump et de ses chefs militaires sur l'Iran.",
+   "enjeu": "Il pourrait préciser les buts de guerre et le sort du guide suprême."
+  },
+  {
+   "quand": "Dimanche 3 janv., Washington",
+   "evenement": "Entrée en fonction du Congrès à majorité démocrate.",
+   "enjeu": "Ses chefs promettent un vote pour arrêter la guerre en Iran."
+  }
+ ]
+}
